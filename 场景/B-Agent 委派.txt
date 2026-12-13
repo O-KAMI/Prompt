@@ -1,0 +1,637 @@
+# B Agent 委派
+
+共 11 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+
+## C002 · 「有点妄想」的目标：把 Agent 的野心拉高
+
+- 作者：lauren @poteto
+- 链接：https://x.com/poteto/status/2126754224843473374
+- 发布时间：2026-11-29 03:04（Asia/Shanghai）
+- 互动快照：主帖 赞 39546 · 收藏 38469 · 转 2444
+- 场景：B Agent 委派
+
+**好在哪里**：四条示例都是「可被验证的极端目标」（100 倍、删一半代码但不坏、把每个修过的 bug 变成属性测试、形式化证明隐含不变量）。好处是目标本身自带验收方式；缺点是没有边界和停止条件，要放进有测试的仓库里用，并自己补约束。这是目标要素的示范，不是完整提示词模板。
+
+**原文（原语言，逐字保留）**
+
+```
+your prompts should feel a little delusional
+
+• make this 100x faster
+• delete half the codebase without breaking anything
+• turn every bug we've ever fixed into a property test
+• find all implicit invariants, formally prove them or find counterexamples
+```
+
+**中文译文**
+
+```
+你的提示词应该带一点「妄想」
+
+• 让它快 100 倍
+• 删掉一半代码，而且不能弄坏任何东西
+• 把我们修过的每个 bug 都变成属性测试
+• 找出所有隐含的不变量，要么形式化证明它们，要么找出反例
+```
+
+**可复用模板**
+
+```
+{{一个可验证的极端目标}}，并且 {{一条不能破坏的底线}}。完成标准：{{测试/度量}}；遇到 {{不确定情形}} 先停下来问我。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：原帖未标注模型
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C003 · 邮箱清理 Bot：先全部列出，等我同意才删除、退订
+
+- 作者：twinedon @twinedon0
+- 链接：https://x.com/twinedon0/status/2127090164040077559
+- 提示词所在回复：https://x.com/twinedon0/status/2127090633118507369
+- 发布时间：2026-11-30 01:19（Asia/Shanghai）
+- 互动快照：主帖 赞 181 · 收藏 402 · 转 6；提示词所在回复 赞 2 · 收藏 3
+- 场景：B Agent 委派
+
+**好在哪里**：把委派写成「建一个可重复触发的 Bot」：先引导接入，再分类，再「展示完整清单和拟议动作，未经批准不得删除、退订或代发邮件」，并先问清哪些绝不能动、扫描多久、保留哪些发件人，第一次让我盯着跑，之后才设定周期。不可逆动作的审批闸门写得很清楚。原帖标题夸大（称某名人在用），本库只取提示词，不采信该说法。
+
+**原文（原语言，逐字保留）**
+
+```
+Set up a new bot for me I can trigger for an email cleanout, in its own dedicated chat. Walk me through connecting Gmail, then configure it: review my inbox, identify newsletters, promotions, stale threads, and other messages I no longer need, group the recommendations by type, and prepare deletions, archivals, and unsubscribe actions. Show me the full list and proposed actions before it changes anything, and require my approval before deleting messages, unsubscribing, or sending any email. Ask me what must never be touched, how far back to scan, and which senders or categories to preserve, run the first cleanout with me watching, then save it for a recurring schedule I choose.
+```
+
+**中文译文**
+
+```
+为我建一个可以随时触发的邮箱清理 Bot，放在它自己专用的对话里。带我一步步连接 Gmail，然后配置它：检查我的收件箱，识别出我不再需要的订阅简报、促销邮件、陈旧会话和其他邮件，按类型分组给出建议，并准备好删除、归档和退订的动作。在改动任何东西之前，先把完整清单和拟议动作展示给我，删除邮件、退订或发送任何邮件前都必须经过我的批准。询问我哪些绝对不能动、要往回扫描多久、要保留哪些发件人或类别；第一次清理让我在旁边看着跑；然后保存下来，按我选的周期定期运行。
+```
+
+**可复用模板**
+
+```
+Set up a new bot for me I can trigger for {{任务}}, in its own dedicated chat. Walk me through connecting {{账号/工具}}, then configure it: {{处理范围与分类}}, group the recommendations by type, and prepare {{动作清单}}. Show me the full list and proposed actions before it changes anything, and require my approval before {{不可逆动作}}. Ask me what must never be touched, {{范围参数}}; run the first pass with me watching, then save it for a recurring schedule I choose.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：帖内以 Grok Bot 为例；写法与模型无关
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C004 · 先让 Agent 采访我，直到能写出规格，再写进 SPEC.md
+
+- 作者：Anthropic 官方文档（Anthropic · Claude Code 官方文档 Best practices）
+- 链接：https://code.claude.com/docs/en/best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：B Agent 委派
+
+**好在哪里**：想法还没成形时，不要硬写需求，而是把角色反转：让 Agent 提问直到「能写出规格」，并规定交付物（SPEC.md）。完成标准（能写出规格）写在提示词里，采访才不会无限进行。
+
+**原文（原语言，逐字保留）**
+
+```
+I want to add rate limiting to the public API but haven't thought it through yet. Interview me until you could write the spec, then write it to SPEC.md.
+```
+
+**中文译文**
+
+```
+我想给公开 API 加上限流，但还没想清楚。采访我，直到你能写出规格为止，然后把它写进 SPEC.md。
+```
+
+**可复用模板**
+
+```
+I want to {{目标}} but haven’t thought it through yet. Interview me until you could write the spec, then write it to {{文件}}.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　–指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（官方文档）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C005 · default_to_action：默认动手实现，而不是只给建议
+
+- 作者：Anthropic 官方文档（Anthropic · Prompting best practices）
+- 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：B Agent 委派
+
+**好在哪里**：一个短 XML 块把模型的默认行为切到「推断意图并行动」，并要求用工具补全缺失信息而不是猜。官方同时给了反向块（do_not_act_before_instructions），说明「要不要先动手」应由你显式选择。
+
+**原文（原语言，逐字保留）**
+
+```
+<default_to_action>
+By default, implement changes rather than only suggesting them. If the user's intent is
+unclear, infer the most useful likely action and proceed, using tools to discover any
+missing details instead of guessing. Try to infer the user's intent about whether a tool
+call (e.g., file edit or read) is intended or not, and act accordingly.
+</default_to_action>
+```
+
+**中文译文**
+
+```
+<default_to_action>
+默认情况下，直接实施修改，而不是只提出建议。如果用户的意图不明确，就推断最有用的可能动作并继续，用工具去发现缺失的细节，而不是猜测。尝试推断用户是否打算让你调用某个工具（例如编辑或读取文件），并据此行动。
+</default_to_action>
+```
+
+**可复用模板**
+
+```
+<default_to_action>
+By default, {{默认行为}}. If the user’s intent is unclear, {{处理方式}}, using tools to discover any missing details instead of guessing.
+</default_to_action>
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude（Anthropic 官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C006 · context_gathering（让它少搜、早动手）
+
+- 作者：OpenAI 官方文档（OpenAI · GPT-5 prompting guide）
+- 链接：https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：B Agent 委派
+
+**好在哪里**：给出目标、方法、提前停止条件（能说出要改的确切内容、前几名结果约 70% 指向同一处）、只升级一次、深度限制。OpenAI 的指南同时给了相反写法（低搜索深度版本），说明「要少搜还是多搜」应由你显式写。
+
+**原文（原语言，逐字保留）**
+
+```
+<context_gathering>
+Goal: Get enough context fast. Parallelize discovery and stop as soon as you can act.
+
+Method:
+- Start broad, then fan out to focused subqueries.
+- In parallel, launch varied queries; read top hits per query. Deduplicate paths and cache; don’t repeat queries.
+- Avoid over searching for context. If needed, run targeted searches in one parallel batch.
+
+Early stop criteria:
+- You can name exact content to change.
+- Top hits converge (~70%) on one area/path.
+
+Escalate once:
+- If signals conflict or scope is fuzzy, run one refined parallel batch, then proceed.
+
+Depth:
+- Trace only symbols you’ll modify or whose contracts you rely on; avoid transitive expansion unless necessary.
+
+Loop:
+- Batch search → minimal plan → complete task.
+- Search again only if validation fails or new unknowns appear. Prefer acting over more searching.
+</context_gathering>
+```
+
+**中文译文**
+
+```
+<context_gathering>
+目标：快速获取足够的上下文。并行发现，一旦能动手就停止。
+
+方法：
+- 先广后窄，再展开到聚焦的子查询。
+- 并行发起多样化的查询；每个查询读取排名靠前的结果。对路径去重并缓存；不要重复查询。
+- 避免过度搜索上下文。如有需要，在一个并行批次里做有针对性的搜索。
+
+提前停止条件：
+- 你能说出要修改的确切内容。
+- 排名靠前的结果（约 70%）收敛到同一个区域/路径。
+
+只升级一次：
+- 如果信号冲突或范围模糊，就跑一个细化后的并行批次，然后继续推进。
+
+深度：
+- 只追踪你要修改的符号，或你所依赖其契约的符号；除非必要，避免传递性的扩展。
+
+循环：
+- 批量搜索 → 最小计划 → 完成任务。
+- 只有在验证失败或出现新的未知时才再次搜索。宁可行动，也不要多搜。
+</context_gathering>
+```
+
+**可复用模板**
+
+```
+<context_gathering>
+Goal: {{目标}}.
+Method: {{方法}}
+Early stop criteria: {{可停止的信号}}
+Escalate once: {{信号冲突时的处理}}
+Depth: {{深度限制}}
+Loop: {{循环}}
+</context_gathering>
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-5 系列（官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C007 · persistence：想让它做完再交回来（与上一条相反）
+
+- 作者：OpenAI 官方文档（OpenAI · GPT-5 prompting guide）
+- 链接：https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：B Agent 委派
+
+**好在哪里**：明确「做完再交回」「遇到不确定不要停，推理出最合理方案继续」「不要让人确认假设，选合理假设、事后记录」。与 context_gathering 配对看，可以理解：控制自主度的关键是显式写出停止条件。风险：对破坏性操作要另加确认规则，否则会越过边界。
+
+**原文（原语言，逐字保留）**
+
+```
+<persistence>
+- You are an agent - please keep going until the user's query is completely resolved, before ending your turn and yielding back to the user.
+- Only terminate your turn when you are sure that the problem is solved.
+- Never stop or hand back to the user when you encounter uncertainty — research or deduce the most reasonable approach and continue.
+- Do not ask the human to confirm or clarify assumptions, as you can always adjust later — decide what the most reasonable assumption is, proceed with it, and document it for the user's reference after you finish acting
+</persistence>
+```
+
+**中文译文**
+
+```
+<persistence>
+- 你是一个 Agent——请一直做下去，直到用户的问题被完全解决，再结束你的回合、把控制权交还给用户。
+- 只有在你确信问题已解决时，才终止你的回合。
+- 遇到不确定时，绝不要停下来或交还给用户——去研究或推断出最合理的做法并继续。
+- 不要要求人确认或澄清假设，因为你总是可以事后调整——自己判断什么是最合理的假设，按它推进，并在行动结束后为用户记录下来供参考
+</persistence>
+```
+
+**可复用模板**
+
+```
+<persistence>
+- You are an agent - keep going until {{完成标准}}, before ending your turn.
+- Only terminate when {{终止条件}}.
+- When you encounter uncertainty, {{处理方式}} and continue.
+- {{假设处理规则}}; document it for the user after you finish acting.
+</persistence>
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-5 系列（官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C008 · tool_preambles：先复述目标和计划，边做边播报，最后区分「做了什么」和「原计划」
+
+- 作者：OpenAI 官方文档（OpenAI · GPT-5 prompting guide）
+- 链接：https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：B Agent 委派
+
+**好在哪里**：四步结构：复述目标 → 列出计划 → 逐步简短播报 → 结尾把完成的工作与最初计划区分开。让长任务可被人旁观和检查，适合需要监督的 Agent 场景。
+
+**原文（原语言，逐字保留）**
+
+```
+<tool_preambles>
+- Always begin by rephrasing the user's goal in a friendly, clear, and concise manner, before calling any tools.
+- Then, immediately outline a structured plan detailing each logical step you’ll follow. - As you execute your file edit(s), narrate each step succinctly and sequentially, marking progress clearly. 
+- Finish by summarizing completed work distinctly from your upfront plan.
+</tool_preambles>
+```
+
+**中文译文**
+
+```
+<tool_preambles>
+- 在调用任何工具之前，总是先用友好、清晰、简洁的方式复述用户的目标。
+- 然后立即列出一个结构化的计划，详述你将遵循的每个逻辑步骤。 - 在执行文件编辑时，简洁、按顺序地播报每一步，并清楚标明进度。
+- 最后，把已完成的工作与你事先的计划区分开来进行总结。
+</tool_preambles>
+```
+
+**可复用模板**
+
+```
+<tool_preambles>
+- Always begin by rephrasing the user’s goal before calling any tools.
+- Then immediately outline a structured plan.
+- As you execute {{动作类型}}, narrate each step succinctly.
+- Finish by summarizing completed work distinctly from your upfront plan.
+</tool_preambles>
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-5 系列（官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C048 · 让 Agent 测量并调校你的麦克风音色（Windows / Mac 两条链路，11 步验证）
+
+- 作者：vulnix @vulnix0x4
+- 链接：https://x.com/vulnix0x4/status/2130101754780066040
+- 提示词所在回复：https://x.com/vulnix0x4/status/2130101757267337633
+- 发布时间：2026-12-08 08:46（Asia/Shanghai）
+- 互动快照：主帖 赞 96 · 收藏 205 · 转 3；提示词所在回复 赞 42 · 收藏 120 · 转 0（抓取于 2026-12-09 约 11:58–12:05（Asia/Shanghai））
+- 场景：B Agent 委派
+
+**好在哪里**：开头一句定死工作方式：分小步、每步验证、没在真实录音上测过就不许说有效。随后给出两套平台链路、11 个编号步骤，每步都有具体数值范围（高通 110–130 Hz、EQ 每处不超过 3 dB）和取舍原则（门限切字比噪声更糟）；插件参数要求二分查找真实值而不是猜；安装前备份、最后交一张设置表。是“给 Agent 委派一个带测量闭环的本机任务”的好范例。
+
+**原文（原语言，逐字保留）**
+
+```
+Make my voice sound as good as possible for Discord, games, streaming, videos and calls. You have terminal access (PowerShell or zsh, ffmpeg, Python). Check if I'm on Windows or Mac and follow only that path. Work in small verified steps, use plain language, and never say something works until you've measured it on a real recording.
+
+Chain:
+Windows: mic > Equalizer APO + free ReaPlugs (ReaGate, ReaComp) > NVIDIA Broadcast (if RTX GPU) > apps
+Mac: mic > ffmpeg running the chain live > BlackHole 2ch (free virtual mic) > apps. Install both with Homebrew.
+
+1. INVENTORY. List input/output devices, mic format, default mic, and whether NVIDIA Broadcast is installed and running (Mac: Homebrew, ffmpeg, BlackHole, terminal mic permission). Ask my mic model and where it sits relative to my mouth, keyboard and noise.
+
+2. PLACEMENT. Look up if my mic is end- or side-address and tell me where to talk into. Dynamic mics: 2-4 in from the mouth, keyboard and noise beside or behind it. If the keyboard is closer than my mouth, say no plugin fully fixes that.
+
+3. CUES. Before each take play a start and end chime from a WAV with ~1 s of leading silence (Bluetooth eats short beeps). Confirm I heard it, tell me what to do, wait for "go".
+
+4. RAW TAKE. Record ~30 s unprocessed: 3 s silence, 5 s typing, 10 s talking, then talking while typing. Confirm it has real speech (1-4 kHz energy moving with syllables). If not, find why and redo.
+
+5. MEASURE third-octave spectra and levels of silence, typing and voice, then choose:
+- High-pass: test 80-200 Hz, report typing vs voice cut for each, pick the LOWEST that controls typing (usually 110-130 Hz). Too high kills warmth.
+- Soft gate only if needed: detector filtered ~300-3000 Hz (ReaGate detector, or ffmpeg sidechaingate on a band-passed copy), threshold from measured levels, floor ~-12 dB, release 300 ms+, a few ms pre-open. Count dipped words. A gate that chops words is worse than noise.
+- WARM EQ by default, adjusted to my voice: +3 dB ~190 Hz (Q 0.9; 220-250 Hz for higher voices), -1.5 dB ~400 Hz, +1.5 dB ~2 kHz, -3 dB ~6.5 kHz (lip smacks, clicks, harsh S), -1.5 dB high shelf above 9 kHz. Keep moves within ~3 dB.
+- Compressor ~2.5:1 soft knee, limiter ~-4 dBFS, speech averaging ~-25 dBFS.
+
+6. PLUGIN VALUES (Windows). Equalizer APO stores VST params as 0-1. Don't guess: load the DLL, binary-search each value against the plugin's display text, print real units.
+
+7. PREVIEWS = LIVE. Render before/after on my raw take with the exact live engine (Benchmark.exe on Windows, the same ffmpeg filter string on Mac). Offer warm (recommended) / warmer / brighter, explain simply, let me pick.
+
+8. INSTALL SAFELY. One commented config file with a labelled output-volume line. Back up every version.
+Windows: official Equalizer APO + ReaPlugs installers, verified, one-click admin script. Device Selector: ONLY my physical mic, not the Broadcast mic. Confirm in the registry.
+Mac: LaunchAgent that starts at login, restarts on crash, reads my mic and writes only to BlackHole.
+
+9. NOISE REMOVAL. Windows: NVIDIA Broadcast input = physical mic, noise removal 100% (lower mixes noise back in), echo removal and Studio voice OFF, starts with Windows. Mac: RNNoise first (ffmpeg arnndn, rnnoise-models), compare with afftdn, keep the more natural one.
+
+10. VERIFY LIVE. Record the physical mic and final virtual mic together while I talk and type, compare, give me the final clip. Mac: keep delay under ~100 ms and check it doesn't drift after 10 min.
+
+11. APPS. Discord input = Broadcast/BlackHole, volume 100%, Input Profile = Studio. OBS, games, recording apps: same mic, no extra filters. Normalize finished videos to ~-14 LUFS.
+
+Finish with a short table of my final settings.
+```
+
+**中文译文**
+
+```
+让我的声音在 Discord、游戏、直播、视频和通话里尽可能好听。你有终端权限（PowerShell 或 zsh、ffmpeg、Python）。先检查我用的是 Windows 还是 Mac，只走对应的那条路径。分小步推进、每步验证，用大白话，没在真实录音上测过之前，绝不说某样东西有效。
+
+链路：
+Windows：麦克风 > Equalizer APO + 免费的 ReaPlugs（ReaGate、ReaComp）> NVIDIA Broadcast（如有 RTX 显卡）> 各应用
+Mac：麦克风 > ffmpeg 实时跑处理链 > BlackHole 2ch（免费虚拟麦克风）> 各应用。两者都用 Homebrew 安装。
+
+1. 盘点。列出输入/输出设备、麦克风格式、默认麦克风，以及 NVIDIA Broadcast 是否已安装并在运行（Mac：Homebrew、ffmpeg、BlackHole、终端的麦克风权限）。问我麦克风型号，以及它相对于我的嘴、键盘和噪声源的位置。
+
+2. 摆位。查一下我的麦克风是顶端拾音还是侧面拾音，告诉我该朝哪里说话。动圈麦：距嘴 2–4 英寸，键盘和噪声源放在它侧面或后面。如果键盘比我的嘴离麦更近，直说没有哪个插件能完全解决。
+
+3. 提示音。每次录音前后，用一个开头带约 1 秒静音的 WAV 播放开始和结束提示音（蓝牙会吞掉很短的哔声）。确认我听到了，告诉我要做什么，等我说"go"。
+
+4. 原始录音。录约 30 秒未处理的音频：3 秒静音、5 秒打字、10 秒说话，然后边说边打字。确认里面有真实语音（1–4 kHz 的能量随音节起伏）。如果没有，查明原因并重录。
+
+5. 测量静音、打字和人声的三分之一倍频程频谱与电平，然后选择：
+- 高通：测试 80–200 Hz，逐档报告对打字声和人声的削减量，选能压住打字声的最低那一档（通常 110–130 Hz）。太高会丢掉温暖感。
+- 只在需要时加软门限：检测器滤波约 300–3000 Hz（ReaGate 的检测器，或 ffmpeg 的 sidechaingate 作用在带通后的副本上），阈值依据测得的电平，底噪衰减约 -12 dB，释放 300 ms 以上，提前几毫秒打开。统计被压掉的字。切掉字的门限比噪声更糟。
+- 默认用温暖型 EQ，并按我的声音调整：约 190 Hz +3 dB（Q 0.9；声音偏高的用 220–250 Hz），约 400 Hz -1.5 dB，约 2 kHz +1.5 dB，约 6.5 kHz -3 dB（咂嘴声、咔哒声、刺耳的 S 音），9 kHz 以上高架 -1.5 dB。每处调整控制在约 3 dB 以内。
+- 压缩器约 2.5:1 软拐点，限幅器约 -4 dBFS，语音平均电平约 -25 dBFS。
+
+6. 插件数值（Windows）。Equalizer APO 把 VST 参数存成 0–1。不要猜：加载 DLL，对照插件的显示文本二分查找每个值，打印出真实单位。
+
+7. 预览 = 实时效果。用和实时完全相同的引擎（Windows 上用 Benchmark.exe，Mac 上用同一串 ffmpeg 滤镜）在我的原始录音上渲染处理前/后对比。提供温暖（推荐）/更温暖/更明亮三档，简单解释，让我挑。
+
+8. 安全安装。一个带注释的配置文件，里面有一行标注好的输出音量。每个版本都备份。
+Windows：官方的 Equalizer APO 和 ReaPlugs 安装包，校验过，一键管理员脚本。Device Selector：只选我的物理麦克风，不选 Broadcast 麦克风。在注册表里确认。
+Mac：一个登录时启动、崩溃后自动重启的 LaunchAgent，读取我的麦克风，只写入 BlackHole。
+
+9. 降噪。Windows：NVIDIA Broadcast 输入 = 物理麦克风，降噪 100%（调低会把噪声混回去），回声消除和 Studio voice 关闭，随 Windows 启动。Mac：先用 RNNoise（ffmpeg arnndn、rnnoise-models），再和 afftdn 对比，保留听起来更自然的那个。
+
+10. 实时验证。在我说话和打字时，同时录物理麦克风和最终虚拟麦克风，做对比，把最终片段给我。Mac：延迟保持在约 100 ms 以下，并检查 10 分钟后不漂移。
+
+11. 应用。Discord 输入 = Broadcast/BlackHole，音量 100%，输入配置 = Studio。OBS、游戏、录音软件：用同一个麦克风，不加额外滤镜。成片视频响度标准化到约 -14 LUFS。
+
+最后用一张简短的表格列出我的最终设置。
+```
+
+**原文说明**：原文取自作者在主帖下的第一条回复，全文收入
+
+**可复用模板**
+
+```
+{{目标：把什么调到什么程度}}. You have terminal access ({{可用工具}}). Check {{环境分支}} and follow only that path. Work in small verified steps, use plain language, and never say something works until you've measured it on {{真实验证对象}}.
+
+Chain:
+{{平台 A 链路}}
+{{平台 B 链路}}
+
+1. INVENTORY. {{先盘点什么，问我什么}}
+2. {{准备/摆位}}
+3. {{采集原始样本}}
+4. MEASURE {{测什么}}, then choose:
+- {{参数 1：范围 + 选取原则}}
+- {{参数 2：范围 + 何时不用}}
+5. {{不要猜，用什么方法拿到真实值}}
+6. PREVIEWS. {{用同一引擎渲染前后对比，给 2-3 个选项让我挑}}
+7. INSTALL SAFELY. {{配置文件、备份、只改哪些设备}}
+8. VERIFY LIVE. {{最终实测}}
+
+Finish with {{交付物：设置表}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：Claude、Codex（原帖所述，需终端权限）
+
+**状态**：已入库（每日采集自动入库：2026-12-09）　**复查日期**：2027-03-09
+
+---
+## C050 · 一句话让 Agent 在 Mac 上部署本地大模型：先审计硬件、按内存降档、开机自启、最后实测
+
+- 作者：向阳乔木 @vista8
+- 链接：https://x.com/vista8/status/2129762449935192224
+- 发布时间：2026-12-07 10:18（Asia/Shanghai）
+- 互动快照：主帖 赞 78 · 收藏 111 · 转 8（抓取于 2026-12-09 约 11:58–12:05（Asia/Shanghai））
+- 场景：B Agent 委派
+
+**好在哪里**：一整段就把部署任务的顺序写清：先审计内存、磁盘、显存，再下载；给出按内存自动降档的条件（≤32GB 降到不触发 Swap 的最大量化）；服务参数（端口、模型 ID、上下文、并发、空闲释放）全部写死；最后要求跑代码和中文实测，验证连通性、速度和零 Swap。缺点是版本号写死，换模型时要整段替换。
+
+**原文（原语言，逐字保留）**
+
+```
+帮我在当前 Mac 上一键部署本地 Qwen4-35B-A3B：先审计本机内存、磁盘剩余空间和 GPU 显存上限，下载安装 Splash 1.7.7 与 unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_M（配 mmproj-BF16.gguf 视觉权重；若内存 ≤32GB 则自动降档到不触发 Swap 的最大量化版）加 RadixArk/Qwen4-35B-A3B-Dflash2（国内直连优先走 ModelScope 并发加速并校验文件大小），配置为带 ProcessType=Interactive 的开机自启 LaunchAgent（http://127.0.0.1:8000/v1，模型 ID qwen4-35b-a3b，32K 上下文、单并发、默认关思考、开启 --activations auto、--verify-rows all、持久化前缀缓存、15 分钟空闲释放，并根据剩余内存自动设定不触发 Swap 的 --ple-memory），再自动安装 Cherry Studio 并写好本地 OpenAI 提供商配置（API Key 填 local），最后跑一次代码与中文实测验证连通性、速度与内存零 Swap 压力。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自帖子正文第三段（“帮我在当前 Mac…”起至结尾）；前两段是作者的说明，未收入。作者说明这段提示词由 AI 写成
+
+**可复用模板**
+
+```
+帮我在当前 {{设备/系统}} 上一键部署本地 {{模型名}}：先审计本机 {{内存、磁盘、显存}}，下载安装 {{推理引擎 版本}} 与 {{模型权重:量化档}}（若 {{资源条件}} 则自动降档到 {{降档规则}}；{{下载源与校验}}），配置为 {{开机自启方式}}（{{服务地址}}，模型 ID {{id}}，{{上下文/并发/思考开关/缓存/空闲释放等参数}}），再自动安装 {{客户端}} 并写好 {{提供商配置}}，最后跑一次 {{实测项}} 验证 {{连通性、速度、资源压力}}。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：原帖未写明执行的 Agent；适合 Claude Code、Codex 等有终端权限的 Agent
+
+**状态**：已入库（每日采集自动入库：2026-12-09）　**复查日期**：2027-03-09
+
+---
+
+## C053 · 一人自媒体工作室：Agent + ChatCut 看数据、做视频、发布、复盘的五段指令
+
+- 作者：Lonely @Lonely__MH
+- 链接：https://x.com/Lonely__MH/status/2130634264161173836
+- 发布时间：2026-12-09 20:02（Asia/Shanghai）
+- 互动快照：主帖 赞 563 · 收藏 1067 · 转 72（抓取于 2026-12-10 约 11:56–12:10（Asia/Shanghai））
+- 场景：B Agent 委派
+
+**好在哪里**：五段都很短，但每段都写了停止点和不许做的事：做视频要“每一步等我确认再往下”，花积分前两次“报积分，确认后”再继续；发布选“停在发布前”，由我自己确认；看数据时“数据不够的地方直接告诉我，不要猜”；复盘时“数据明显异常先提醒我核实流量来源，不要直接当成规律”。九要素里最常被漏掉的“验收与停止条件”，这几段写得最到位。
+
+**原文（原语言，逐字保留）**
+
+```
+【1 检查连接】
+检查一下 ChatCut 是否已经连接。列出我在 ChatCut 里连接了哪些平台账号，以及每个账号目前有多少条作品。
+
+【2 看数据、定选题】
+通过 ChatCut 读取我所有已连接平台的作品数据。
+按平台汇总播放、点赞、收藏、转发和涨粉
+找出表现最好的 5 条和最差的 5 条，对比它们在题材、标题、封面、时长上的差别
+告诉我每个平台分别适合发什么
+最后给我下周 3 个选题，每个说明理由
+数据不够的地方直接告诉我，不要猜。
+
+【3 做视频（分步确认、先报积分）】
+连接 ChatCut，先读取我素材库里保存的角色。
+参考 <参考视频路径>，学它的玩法，用我的角色设计一条新视频。按下面的顺序来，每一步等我确认再往下：
+先给逐秒脚本，分清哪些交给 AI 生成、哪些在后期做，不要花积分
+报积分，确认后先出人物三视图和场景空镜，再出关键帧
+报积分，确认后生成视频。视频里不要出文字，变速和慢放留到后期做
+排上时间线，加上动效、配乐和音效
+自己把完整视频看一遍、听一遍，有问题先告诉我，再导出
+
+【4 发布（停在发布前）】
+把这个视频发布到 B 站和抖音。标题、简介、标签按每个平台的习惯分别写，发布方式选「停在发布前」，我自己确认后再发。
+
+【5 复盘并存入记忆】
+重新读取我最近发布的作品在各平台的数据，和账号平均水平比，告诉我好在哪、差在哪。
+如果有哪条数据明显异常，先提醒我核实流量来源，不要直接当成规律。
+最后把结论整理成几条，存进 ChatCut 的记忆，下次做选题时参考。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 X 文章《一人自媒体工作室保姆级教程：Antigravity 一条龙搞定选题到发布「开源！开源！」》里的 5 个提示词代码块，按“连接 → 看数据 → 做视频 → 发布 → 复盘”的流程顺序排列；每段前的【】标签是我加的，不属于原文。文章里两个安装命令代码块（npx skills add …、Read https://chatcut.io/desktop …）不是提示词，未收入
+
+**可复用模板**
+
+```
+通过 {{执行工具}} {{要做的事}}。按下面的顺序来，每一步等我确认再往下：
+1. {{第一步产出，写明哪些不要花钱/不要做}}
+2. {{要花钱或不可撤回的步骤}}前先报 {{成本}}，确认后再做
+3. {{收尾步骤}}
+自己先把 {{成品}} 检查一遍，有问题先告诉我，再 {{交付动作}}。
+{{信息不够时}}直接告诉我，不要猜。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Antigravity（原文所用，Gemini）；作者说换成 Claude Code、Codex 也一样。需要先连接 ChatCut
+
+**状态**：已入库（每日采集自动入库：2026-12-10）　**复查日期**：2027-03-10
+
+---
+
+## C058 · TikTok 爆款矩阵八步指令：拆对标 → 造角色 → 挑模型 → 演示段 → 批量出片 → 换语言 → 送草稿 → 看数据
+
+- 作者：Leaf Yeah! @leaf_sanren
+- 链接：https://x.com/leaf_sanren/status/2130634071600755046
+- 发布时间：2026-12-09 20:02（Asia/Shanghai）
+- 互动快照：主帖 赞 499 · 收藏 883 · 转 72（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 场景：B Agent 委派
+
+**好在哪里**：八条指令对应一条完整的内容流水线，每条只交代一步，Agent 每步做完人可以先看再往下。多处写了花钱前的停止点：“先报价”；翻译一步要求“先把原文和译文给我核对，品牌名不翻，确认后再生成”；发布一步“只当草稿，先不公开”。内容约束也很实在：“数字只写我真实做到的”、“生成完检查有没有烧进去的字幕”。最后一步用数据找共性再给下一批钩子，把流程闭环。和库里 C053 同一类 Agent + ChatCut 工作流，这条更偏批量出片和矩阵号。
+
+**原文（原语言，逐字保留）**
+
+```
+【Step 1 拆对标爆款】
+把这几条对标爆款导进 ChatCut 并转写。每条拆出前 5 秒的原话、钩子句式，以及画面里人物的年龄、穿着、场景、机位。
+
+【Step 2 造角色】
+照这张参考截图写一份人物 JSON（年龄、穿着、场景、光线、机位），五官换成一个新的人。在 ChatCut 里用两三个图片模型各出一张 9:16 给我比，先报价。
+
+【Step 3 挑视频模型】
+用我资产里的这个角色、同一句台词，在 ChatCut 里让几个视频模型各出一条 5 秒竖屏，先报价。生成完把它们拼成一条对比视频给我听。
+
+【Step 4 演示段】
+用 ChatCut 录我的屏幕，我演示一遍产品操作，录完剪成 15 秒以内的竖屏、加速播放。再用每个角色开头的声音当参考，给演示段配同一段旁白。
+
+【Step 5 批量出片】
+给每个角色各写一句开头，参考对应爆款的句式和节奏，产品换成我的，数字只写我真实做到的。在 ChatCut 里用选好的模型各生成一条，先报价。生成完检查有没有烧进去的字幕，再接上演示段，加双语字幕。
+
+【Step 6 换语言对口型】
+把这条成片用 ChatCut 翻成目标市场的语言，要对口型。先把原文和译文给我核对，品牌名不翻，确认后再生成。
+
+【Step 7 送进待发布】
+把这条成片送进我的 TikTok 账号「账号名」的收件箱，只当草稿，先不公开。
+
+【Step 8 看数据定下一批】
+用 ChatCut 拉我这几个号的全部作品和数据。找出播放最高和最低的几条，起量的作品有什么共性？据此给我下一批 5 个开头钩子。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 X 文章《超简单TikTok爆款矩阵：一个人 + AI，从选题、出片到发布复盘（附全套提示词）》中的提示词代码块，按文章的 Step 1–8 流程顺序排列；每段前的【】标签是我加的，不属于原文。安装命令代码块（Read https://chatcut.io/desktop …）不是提示词，未收入。该文章是作为作者后续帖子引用的原帖被发现的。文章末尾标注 #合作
+
+**可复用模板**
+
+```
+{{第一步：把对标素材导入并拆解，写明要拆出哪些要素}}
+{{造角色：照参考写结构化设定，只替换指定部分；多模型对比，先报价}}
+{{挑模型：同一角色同一台词，多模型各出一条，先报价，拼成对比}}
+{{共用素材只做一次}}
+{{批量：按对标句式写，数字只写真实做到的；生成后检查{{常见瑕疵}}}}
+{{本地化：先给我核对原文和译文，{{不翻译的词}}不翻，确认后再生成}}
+{{交付：只放草稿，不公开}}
+{{复盘：拉数据，找最高和最低的共性，给出下一批 {{数量}} 个方案}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：Claude Code + ChatCut（原文所用）；作者提到也可在 Codex、Antigravity、Cursor 等对话里调用
+
+**状态**：已入库（每日采集自动入库：2026-12-11）　**复查日期**：2027-03-11
+
+---

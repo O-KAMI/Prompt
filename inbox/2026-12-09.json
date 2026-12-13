@@ -1,0 +1,2392 @@
+{
+ "date": "2026-12-09",
+ "kind": "cold_start",
+ "candidates": [
+  {
+   "id": "C001",
+   "key": "an_research",
+   "title": "结构化研究：多个竞争假设 + 置信度 + 自我批评 + 笔记文件",
+   "scenario": "A",
+   "scenario_name": "通用与写作",
+   "source": {
+    "type": "官方来源",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "site": "Anthropic · Prompting best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "把「怎么研究」拆成可执行动作：同时保留多个假设、在进度笔记里记置信度、定期自我批评、把假设树写进文件留痕。适合长链路调研；缺点是没有写明何时停止。",
+   "prompt_original": "Search for this information in a structured way. As you gather data, develop several\ncompeting hypotheses. Track your confidence levels in your progress notes to improve\ncalibration. Regularly self-critique your approach and plan. Update a hypothesis tree or\nresearch notes file to persist information and provide transparency. Break down this\ncomplex research task systematically.",
+   "prompt_zh": "用结构化的方式搜索这个信息。在收集数据的过程中，提出多个相互竞争的假设。在进度笔记里记录你的置信度，以提高校准度。定期自我批评你的方法和计划。更新一个假设树或研究笔记文件，以保存信息并提供透明度。系统地拆解这个复杂的研究任务。",
+   "template": "Search for {{主题}} in a structured way. As you gather data, develop several competing hypotheses. Track your confidence levels in your progress notes. Regularly self-critique your approach and plan. Update {{笔记文件}} to persist information. Break down this complex research task systematically. {{停止条件}}",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": true
+   },
+   "models": "Claude（Anthropic 官方指南）",
+   "tags": [
+    "竞争假设",
+    "置信度"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C002",
+   "key": "poteto_delusional",
+   "title": "「有点妄想」的目标：把 Agent 的野心拉高",
+   "scenario": "B",
+   "scenario_name": "Agent 委派",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/poteto/status/2126754224843473374",
+    "prompt_post_url": "https://x.com/poteto/status/2126754224843473374",
+    "author": "lauren",
+    "handle": "@poteto",
+    "post_time_cst": "2026-11-29 03:04",
+    "prompt_post_time_cst": "2026-11-29 03:04",
+    "engagement_main": {
+     "likes": 39546,
+     "bookmarks": 38469,
+     "reposts": 2444,
+     "quotes": 974,
+     "replies": 1178
+    },
+    "engagement_prompt_post": {
+     "likes": 39546,
+     "bookmarks": 38469,
+     "reposts": 2444,
+     "quotes": 974,
+     "replies": 1178
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": false
+   },
+   "why_good": "四条示例都是「可被验证的极端目标」（100 倍、删一半代码但不坏、把每个修过的 bug 变成属性测试、形式化证明隐含不变量）。好处是目标本身自带验收方式；缺点是没有边界和停止条件，要放进有测试的仓库里用，并自己补约束。这是目标要素的示范，不是完整提示词模板。",
+   "prompt_original": "your prompts should feel a little delusional\n\n• make this 100x faster\n• delete half the codebase without breaking anything\n• turn every bug we've ever fixed into a property test\n• find all implicit invariants, formally prove them or find counterexamples",
+   "prompt_zh": "你的提示词应该带一点「妄想」\n\n• 让它快 100 倍\n• 删掉一半代码，而且不能弄坏任何东西\n• 把我们修过的每个 bug 都变成属性测试\n• 找出所有隐含的不变量，要么形式化证明它们，要么找出反例",
+   "template": "{{一个可验证的极端目标}}，并且 {{一条不能破坏的底线}}。完成标准：{{测试/度量}}；遇到 {{不确定情形}} 先停下来问我。",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "原帖未标注模型",
+   "tags": [
+    "目标设定",
+    "野心",
+    "短提示"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C003",
+   "key": "twin_email",
+   "title": "邮箱清理 Bot：先全部列出，等我同意才删除、退订",
+   "scenario": "B",
+   "scenario_name": "Agent 委派",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/twinedon0/status/2127090164040077559",
+    "prompt_post_url": "https://x.com/twinedon0/status/2127090633118507369",
+    "author": "twinedon",
+    "handle": "@twinedon0",
+    "post_time_cst": "2026-11-30 01:19",
+    "prompt_post_time_cst": "2026-11-30 01:21",
+    "engagement_main": {
+     "likes": 181,
+     "bookmarks": 402,
+     "reposts": 6,
+     "quotes": 2,
+     "replies": 22
+    },
+    "engagement_prompt_post": {
+     "likes": 2,
+     "bookmarks": 3,
+     "reposts": 0,
+     "quotes": 0,
+     "replies": 0
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": true
+   },
+   "why_good": "把委派写成「建一个可重复触发的 Bot」：先引导接入，再分类，再「展示完整清单和拟议动作，未经批准不得删除、退订或代发邮件」，并先问清哪些绝不能动、扫描多久、保留哪些发件人，第一次让我盯着跑，之后才设定周期。不可逆动作的审批闸门写得很清楚。原帖标题夸大（称某名人在用），本库只取提示词，不采信该说法。",
+   "prompt_original": "Set up a new bot for me I can trigger for an email cleanout, in its own dedicated chat. Walk me through connecting Gmail, then configure it: review my inbox, identify newsletters, promotions, stale threads, and other messages I no longer need, group the recommendations by type, and prepare deletions, archivals, and unsubscribe actions. Show me the full list and proposed actions before it changes anything, and require my approval before deleting messages, unsubscribing, or sending any email. Ask me what must never be touched, how far back to scan, and which senders or categories to preserve, run the first cleanout with me watching, then save it for a recurring schedule I choose.",
+   "prompt_zh": "为我建一个可以随时触发的邮箱清理 Bot，放在它自己专用的对话里。带我一步步连接 Gmail，然后配置它：检查我的收件箱，识别出我不再需要的订阅简报、促销邮件、陈旧会话和其他邮件，按类型分组给出建议，并准备好删除、归档和退订的动作。在改动任何东西之前，先把完整清单和拟议动作展示给我，删除邮件、退订或发送任何邮件前都必须经过我的批准。询问我哪些绝对不能动、要往回扫描多久、要保留哪些发件人或类别；第一次清理让我在旁边看着跑；然后保存下来，按我选的周期定期运行。",
+   "template": "Set up a new bot for me I can trigger for {{任务}}, in its own dedicated chat. Walk me through connecting {{账号/工具}}, then configure it: {{处理范围与分类}}, group the recommendations by type, and prepare {{动作清单}}. Show me the full list and proposed actions before it changes anything, and require my approval before {{不可逆动作}}. Ask me what must never be touched, {{范围参数}}; run the first pass with me watching, then save it for a recurring schedule I choose.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": true,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "帖内以 Grok Bot 为例；写法与模型无关",
+   "tags": [
+    "审批闸门",
+    "先问边界"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C004",
+   "key": "cc_interview",
+   "title": "先让 Agent 采访我，直到能写出规格，再写进 SPEC.md",
+   "scenario": "B",
+   "scenario_name": "Agent 委派",
+   "source": {
+    "type": "官方来源",
+    "url": "https://code.claude.com/docs/en/best-practices",
+    "site": "Anthropic · Claude Code 官方文档 Best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "想法还没成形时，不要硬写需求，而是把角色反转：让 Agent 提问直到「能写出规格」，并规定交付物（SPEC.md）。完成标准（能写出规格）写在提示词里，采访才不会无限进行。",
+   "prompt_original": "I want to add rate limiting to the public API but haven't thought it through yet. Interview me until you could write the spec, then write it to SPEC.md.",
+   "prompt_zh": "我想给公开 API 加上限流，但还没想清楚。采访我，直到你能写出规格为止，然后把它写进 SPEC.md。",
+   "template": "I want to {{目标}} but haven’t thought it through yet. Interview me until you could write the spec, then write it to {{文件}}.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": true,
+    "角色": false,
+    "指令与约束": false,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "Claude Code（官方文档）",
+   "tags": [
+    "反向采访",
+    "交付物落盘"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C005",
+   "key": "an_default_action",
+   "title": "default_to_action：默认动手实现，而不是只给建议",
+   "scenario": "B",
+   "scenario_name": "Agent 委派",
+   "source": {
+    "type": "官方来源",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "site": "Anthropic · Prompting best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "一个短 XML 块把模型的默认行为切到「推断意图并行动」，并要求用工具补全缺失信息而不是猜。官方同时给了反向块（do_not_act_before_instructions），说明「要不要先动手」应由你显式选择。",
+   "prompt_original": "<default_to_action>\nBy default, implement changes rather than only suggesting them. If the user's intent is\nunclear, infer the most useful likely action and proceed, using tools to discover any\nmissing details instead of guessing. Try to infer the user's intent about whether a tool\ncall (e.g., file edit or read) is intended or not, and act accordingly.\n</default_to_action>",
+   "prompt_zh": "<default_to_action>\n默认情况下，直接实施修改，而不是只提出建议。如果用户的意图不明确，就推断最有用的可能动作并继续，用工具去发现缺失的细节，而不是猜测。尝试推断用户是否打算让你调用某个工具（例如编辑或读取文件），并据此行动。\n</default_to_action>",
+   "template": "<default_to_action>\nBy default, {{默认行为}}. If the user’s intent is unclear, {{处理方式}}, using tools to discover any missing details instead of guessing.\n</default_to_action>",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Claude（Anthropic 官方指南）",
+   "tags": [
+    "行为开关"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C006",
+   "key": "oa_context",
+   "title": "context_gathering（让它少搜、早动手）",
+   "scenario": "B",
+   "scenario_name": "Agent 委派",
+   "source": {
+    "type": "官方来源",
+    "url": "https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide",
+    "site": "OpenAI · GPT-5 prompting guide",
+    "author": "OpenAI 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "给出目标、方法、提前停止条件（能说出要改的确切内容、前几名结果约 70% 指向同一处）、只升级一次、深度限制。OpenAI 的指南同时给了相反写法（低搜索深度版本），说明「要少搜还是多搜」应由你显式写。",
+   "prompt_original": "<context_gathering>\nGoal: Get enough context fast. Parallelize discovery and stop as soon as you can act.\n\nMethod:\n- Start broad, then fan out to focused subqueries.\n- In parallel, launch varied queries; read top hits per query. Deduplicate paths and cache; don’t repeat queries.\n- Avoid over searching for context. If needed, run targeted searches in one parallel batch.\n\nEarly stop criteria:\n- You can name exact content to change.\n- Top hits converge (~70%) on one area/path.\n\nEscalate once:\n- If signals conflict or scope is fuzzy, run one refined parallel batch, then proceed.\n\nDepth:\n- Trace only symbols you’ll modify or whose contracts you rely on; avoid transitive expansion unless necessary.\n\nLoop:\n- Batch search → minimal plan → complete task.\n- Search again only if validation fails or new unknowns appear. Prefer acting over more searching.\n</context_gathering>",
+   "prompt_zh": "<context_gathering>\n目标：快速获取足够的上下文。并行发现，一旦能动手就停止。\n\n方法：\n- 先广后窄，再展开到聚焦的子查询。\n- 并行发起多样化的查询；每个查询读取排名靠前的结果。对路径去重并缓存；不要重复查询。\n- 避免过度搜索上下文。如有需要，在一个并行批次里做有针对性的搜索。\n\n提前停止条件：\n- 你能说出要修改的确切内容。\n- 排名靠前的结果（约 70%）收敛到同一个区域/路径。\n\n只升级一次：\n- 如果信号冲突或范围模糊，就跑一个细化后的并行批次，然后继续推进。\n\n深度：\n- 只追踪你要修改的符号，或你所依赖其契约的符号；除非必要，避免传递性的扩展。\n\n循环：\n- 批量搜索 → 最小计划 → 完成任务。\n- 只有在验证失败或出现新的未知时才再次搜索。宁可行动，也不要多搜。\n</context_gathering>",
+   "template": "<context_gathering>\nGoal: {{目标}}.\nMethod: {{方法}}\nEarly stop criteria: {{可停止的信号}}\nEscalate once: {{信号冲突时的处理}}\nDepth: {{深度限制}}\nLoop: {{循环}}\n</context_gathering>",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "GPT-5 系列（官方指南）",
+   "tags": [
+    "提前停止条件"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C007",
+   "key": "oa_persistence",
+   "title": "persistence：想让它做完再交回来（与上一条相反）",
+   "scenario": "B",
+   "scenario_name": "Agent 委派",
+   "source": {
+    "type": "官方来源",
+    "url": "https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide",
+    "site": "OpenAI · GPT-5 prompting guide",
+    "author": "OpenAI 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "明确「做完再交回」「遇到不确定不要停，推理出最合理方案继续」「不要让人确认假设，选合理假设、事后记录」。与 context_gathering 配对看，可以理解：控制自主度的关键是显式写出停止条件。风险：对破坏性操作要另加确认规则，否则会越过边界。",
+   "prompt_original": "<persistence>\n- You are an agent - please keep going until the user's query is completely resolved, before ending your turn and yielding back to the user.\n- Only terminate your turn when you are sure that the problem is solved.\n- Never stop or hand back to the user when you encounter uncertainty — research or deduce the most reasonable approach and continue.\n- Do not ask the human to confirm or clarify assumptions, as you can always adjust later — decide what the most reasonable assumption is, proceed with it, and document it for the user's reference after you finish acting\n</persistence>",
+   "prompt_zh": "<persistence>\n- 你是一个 Agent——请一直做下去，直到用户的问题被完全解决，再结束你的回合、把控制权交还给用户。\n- 只有在你确信问题已解决时，才终止你的回合。\n- 遇到不确定时，绝不要停下来或交还给用户——去研究或推断出最合理的做法并继续。\n- 不要要求人确认或澄清假设，因为你总是可以事后调整——自己判断什么是最合理的假设，按它推进，并在行动结束后为用户记录下来供参考\n</persistence>",
+   "template": "<persistence>\n- You are an agent - keep going until {{完成标准}}, before ending your turn.\n- Only terminate when {{终止条件}}.\n- When you encounter uncertainty, {{处理方式}} and continue.\n- {{假设处理规则}}; document it for the user after you finish acting.\n</persistence>",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "GPT-5 系列（官方指南）",
+   "tags": [
+    "自主度控制"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C008",
+   "key": "oa_preamble",
+   "title": "tool_preambles：先复述目标和计划，边做边播报，最后区分「做了什么」和「原计划」",
+   "scenario": "B",
+   "scenario_name": "Agent 委派",
+   "source": {
+    "type": "官方来源",
+    "url": "https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide",
+    "site": "OpenAI · GPT-5 prompting guide",
+    "author": "OpenAI 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "四步结构：复述目标 → 列出计划 → 逐步简短播报 → 结尾把完成的工作与最初计划区分开。让长任务可被人旁观和检查，适合需要监督的 Agent 场景。",
+   "prompt_original": "<tool_preambles>\n- Always begin by rephrasing the user's goal in a friendly, clear, and concise manner, before calling any tools.\n- Then, immediately outline a structured plan detailing each logical step you’ll follow. - As you execute your file edit(s), narrate each step succinctly and sequentially, marking progress clearly. \n- Finish by summarizing completed work distinctly from your upfront plan.\n</tool_preambles>",
+   "prompt_zh": "<tool_preambles>\n- 在调用任何工具之前，总是先用友好、清晰、简洁的方式复述用户的目标。\n- 然后立即列出一个结构化的计划，详述你将遵循的每个逻辑步骤。 - 在执行文件编辑时，简洁、按顺序地播报每一步，并清楚标明进度。\n- 最后，把已完成的工作与你事先的计划区分开来进行总结。\n</tool_preambles>",
+   "template": "<tool_preambles>\n- Always begin by rephrasing the user’s goal before calling any tools.\n- Then immediately outline a structured plan.\n- As you execute {{动作类型}}, narrate each step succinctly.\n- Finish by summarizing completed work distinctly from your upfront plan.\n</tool_preambles>",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "GPT-5 系列（官方指南）",
+   "tags": [
+    "过程播报"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C009",
+   "key": "poteto_audit",
+   "title": "审计 Agent 指令文字：能变成代码的就别写成文字，再用消融实验定去留",
+   "scenario": "C",
+   "scenario_name": "Agent Harness",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/poteto/status/2128593148456898836",
+    "prompt_post_url": "https://x.com/poteto/status/2128595523787431957",
+    "author": "lauren",
+    "handle": "@poteto",
+    "post_time_cst": "2026-12-04 04:52",
+    "prompt_post_time_cst": "2026-12-04 05:01",
+    "engagement_main": {
+     "likes": 8918,
+     "bookmarks": 8443,
+     "reposts": 411,
+     "quotes": 168,
+     "replies": 372
+    },
+    "engagement_prompt_post": {
+     "likes": 23197,
+     "bookmarks": 58750,
+     "reposts": 2004,
+     "quotes": 468,
+     "replies": 580
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": true
+   },
+   "why_good": "目标一句话给全（审计并替换，再证明哪些文字值得占上下文）；用三分类标准（复述代码/可机器强制/需要判断）把「删多少」变成可执行；第 3 步预先登记淘汰规则、盲评、查泄漏，验收标准在动手前就定好；第 4 步要求把反复失败变成测试而不是新文字。覆盖九要素中的目标、约束、输出、验收、迭代。",
+   "prompt_original": "Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.\n\n1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:\n   - Restates code or types (delete)\n   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)\n   - Irreducible judgment call (candidate to keep, only if concise)\n\n2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.\n\n3. Run a blinded ablation eval before keeping any remaining instructions/skills:\n   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.\n   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).\n   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:\n     - A: full current instructions/skills\n     - B: domain-only instructions\n     - C: minimal root instructions only (0 skills/extra docs)\n   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).\n   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.\n\n4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.",
+   "prompt_zh": "审计这个仓库里所有写给 Agent 看的非结构化文字（AGENTS.md、skills、cursor rules、架构/规格类 markdown 文档），尽可能用可执行的代码、类型、lint 和测试来替换它们。然后用实验证明：哪些文字真的配得上占用上下文窗口。\n\n1. 盘点：列出每个文档、规则和 skill 文件及其字节数，把每条论断归入：\n   - 只是复述代码或类型（删除）\n   - 可被机器强制执行（改成 linter、编译器检查、类型化 API 或测试，然后删掉文字说明）\n   - 无法化简的判断题（候选保留，且必须简短）\n\n2. 精简并强制执行：先把可强制执行的规则搬进 CI/lint/测试，删掉失效的文字，把根指令缩到只剩自动检查抓不到的内容。\n\n3. 在保留任何剩余指令/skill 之前，先跑一次盲测消融评估：\n   - 从本仓库挑 1 到 2 个有客观评分标准和压力测试的真实任务。\n   - 运行前预先登记淘汰规则（例如：除非较大的文字集合的中位数比较小的高出至少 2 分，否则丢掉较大的）。\n   - 在干净的提交上，每种条件各跑 3 次相互隔离的全新重复，各提交之间只有被测文字不同：\n     - A：完整的现有指令/skills\n     - B：只含领域指令\n     - C：只含最小根指令（0 个 skill/额外文档）\n   - 审计转录，检查泄漏（确认哪些文件真的被打开过，而不是只躺在系统提示里）。\n   - 只对盲化后的 diff 和构建产物评分（去掉分支名、SHA 和备注），由另一个评审模型加自动探针测试完成。\n\n4. 汇报评分卡：哪些文档/skill 从未被打开，多余文字在哪里有害或有益；删除所有没通过预先登记淘汰规则的内容。把反复出现的失败模式变成测试或 lint，而不是新的文字。",
+   "template": "Audit all unstructured agent-facing text in {{仓库/范围}} and replace as much as possible with executable code, types, lints and tests. Then prove empirically what text earns its context window.\n1. Inventory: list every {{文件类型}}, its size, and classify each claim (restates code → delete / mechanically enforceable → convert then delete / judgment call → keep if concise).\n2. Prune and enforce.\n3. Before keeping what remains, run a blinded ablation: {{1-2 个有客观评分的任务}}; pre-register the prune rule ({{阈值}}); {{N}} isolated replicates per condition ({{条件 A/B/C}}); audit transcripts for leaks; grade blinded.\n4. Report a scorecard; delete whatever fails the rule; turn recurring failures into tests, not prose.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": true,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": true,
+    "迭代": true
+   },
+   "models": "原帖未标注模型；面向 Claude Code / Codex 类编码 Agent",
+   "tags": [
+    "消融实验",
+    "预先登记",
+    "Harness 瘦身"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C010",
+   "key": "limestone_stale",
+   "title": "找出 CLAUDE.md/AGENTS.md 里过期的规则，并把「不能破例」的规则改成 hook",
+   "scenario": "C",
+   "scenario_name": "Agent Harness",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/LimestoneHQ/status/2119808229236699466",
+    "prompt_post_url": "https://x.com/LimestoneHQ/status/2119808265903395164",
+    "author": "Limestone Digital",
+    "handle": "@LimestoneHQ",
+    "post_time_cst": "2026-11-09 23:04",
+    "prompt_post_time_cst": "2026-11-09 23:04",
+    "engagement_main": {
+     "likes": 1565,
+     "bookmarks": 3357,
+     "reposts": 69,
+     "quotes": 10,
+     "replies": 85
+    },
+    "engagement_prompt_post": {
+     "likes": 109,
+     "bookmarks": 477,
+     "reposts": 2,
+     "quotes": 1,
+     "replies": 1
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": true
+   },
+   "why_good": "用 XML 标签把任务、查找范围、检查方法、hook 建议、输出格式分开；检查步骤要求引用证据、只标会改变行为的矛盾，并让一个全新子 Agent 当裁判复核每条引用；输出是表格并「等我同意再动」。配套帖指出一句话的修复（代码与文档冲突时以代码为准并指出）。原帖作者是咨询公司，后面带获客链接，只取提示词本身。",
+   "prompt_original": "<task>\nFind the stale lines in this repo's agent instruction files, and the rules that must never break but only live in prose. Change nothing until I approve.\n</task>\n\n<find>\nList every instruction file: every CLAUDE.md, including the local and imported ones, .claude/rules, every AGENTS.md and its override file, Cursor rules in .cursor/rules and Copilot instructions under .github, plus my user-level files in ~/.claude and ~/.codex.\n</find>\n\n<check>\n- For each rule or convention, search the code for evidence. Mark it followed (cite 2 examples), contradicted (cite the file and line where the code does otherwise, with a count), or unverifiable.\n- Only flag contradictions that change behavior: logging, error handling, data access, APIs, tests. Skip naming nits.\n- Start a fresh subagent (not a fork) as the judge. It re-opens every cited line and drops any claim it can't confirm.\n</check>\n\n<hooks>\nList the rules that must never break: secrets, destructive commands, protected paths, tests before \"done\". For each, draft what enforces it in Claude Code: a deny rule for commands and protected paths, a PreToolUse hook for secret scans, a Stop hook for tests before \"done\". Show each as a diff to the project settings. A deny rule or hook runs as code on every matching call. A line in CLAUDE.md is context the model can skip.\n</hooks>\n\n<output>\nA table: rule, status, evidence, proposed edit. Then the hook diffs. Then the precedence sentence if my user-level file doesn't have one. Stop and wait for my yes.\n</output>",
+   "prompt_zh": "<task>\n找出这个仓库里 Agent 指令文件中过期的行，以及那些「绝不能破坏、却只存在于文字里」的规则。在我批准之前不要改任何东西。\n</task>\n\n<find>\n列出所有指令文件：每一个 CLAUDE.md（包括本地的和被引入的）、.claude/rules、每一个 AGENTS.md 及其覆盖文件、.cursor/rules 里的 Cursor 规则和 .github 下的 Copilot 指令，以及我放在 ~/.claude 和 ~/.codex 里的用户级文件。\n</find>\n\n<check>\n- 对每条规则或约定，在代码里搜索证据。标记为：遵守了（引用 2 个例子）、被违背了（给出代码另有做法的文件和行号，并附次数）、或无法验证。\n- 只标记会改变行为的矛盾：日志、错误处理、数据访问、API、测试。跳过命名上的吹毛求疵。\n- 启动一个全新的子 Agent（不是 fork）当裁判。它重新打开每一处被引用的行，丢掉所有它无法确认的结论。\n</check>\n\n<hooks>\n列出必须永不破坏的规则：密钥、破坏性命令、受保护路径、「完成」之前必须跑测试。对每一条，起草在 Claude Code 里用什么来强制执行：对命令和受保护路径用 deny 规则，对密钥扫描用 PreToolUse hook，对「完成前跑测试」用 Stop hook。把每一条都写成对项目设置的 diff。deny 规则或 hook 会在每次匹配的调用上作为代码运行。CLAUDE.md 里的一行只是模型可以跳过的上下文。\n</hooks>\n\n<output>\n一张表：规则、状态、证据、建议的修改。然后是 hook 的 diff。然后，如果我的用户级文件里还没有优先级那句话，就给出那句话。停下来，等我说同意。\n</output>",
+   "template": "<task>\nFind the stale lines in {{指令文件}} and the rules that must never break but only live in prose. Change nothing until I approve.\n</task>\n<find>List every instruction file: {{文件清单}}.</find>\n<check>\n- For each rule, search the code for evidence; mark followed (cite 2) / contradicted (file, line, count) / unverifiable.\n- Only flag contradictions that change behavior: {{关注类别}}.\n- Start a fresh subagent as judge to re-open every cited line and drop unconfirmable claims.\n</check>\n<hooks>List must-never-break rules and draft the enforcing {{deny 规则/hook}} as diffs.</hooks>\n<output>A table: rule, status, evidence, proposed edit. Then the diffs. Stop and wait for my yes.</output>",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": true,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "Claude Code（含 /doctor prompt-audit、plan 模式）；帖内称也适用 Codex",
+   "tags": [
+    "XML 标签",
+    "独立裁判子 Agent",
+    "等待批准"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C011",
+   "key": "voxyz_paper",
+   "title": "对照论文复查项目里的 CLAUDE.md/AGENTS.md（只出建议，先不改）",
+   "scenario": "C",
+   "scenario_name": "Agent Harness",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/Voxyz_ai/status/2124880659889938848",
+    "prompt_post_url": "https://x.com/Voxyz_ai/status/2124880659889938848",
+    "author": "Vox",
+    "handle": "@Voxyz_ai",
+    "post_time_cst": "2026-11-23 23:00",
+    "prompt_post_time_cst": "2026-11-23 23:00",
+    "engagement_main": {
+     "likes": 150,
+     "bookmarks": 216,
+     "reposts": 7,
+     "quotes": 2,
+     "replies": 42
+    },
+    "engagement_prompt_post": {
+     "likes": 150,
+     "bookmarks": 216,
+     "reposts": 7,
+     "quotes": 2,
+     "replies": 42
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": false
+   },
+   "why_good": "逐条要求「引用原指令、说明影响、给最小修改」，把涉及安全、权限边界、减少验证的提议单独列出由人决定，并以「先展示建议、先别改」收口。核心是把可能降低安全的改动隔离出来。注意：帖子里的统计数字来自转述的论文，本库未核实，只收提示词。",
+   "prompt_original": "\"Read this paper and review my project's CLAUDE.md and AGENTS.md against the existing code. Identify instructions the code no longer follows.\n\nFor each issue, quote the original instruction, explain its potential impact, and suggest the smallest change needed. List any proposals involving safety, permission boundaries, or reduced verification separately for me to decide. Show me the recommendations first. Don't modify anything yet.\"",
+   "prompt_zh": "“阅读这篇论文，并对照现有代码审查我项目的 CLAUDE.md 和 AGENTS.md。找出代码已经不再遵守的指令。\n\n对每个问题，引用原始指令，解释它的潜在影响，并给出所需的最小修改。凡涉及安全、权限边界或减少验证的提议，请单独列出，由我来决定。先把建议展示给我。暂时不要修改任何东西。”",
+   "template": "“Read {{论文/文档链接}} and review my project’s {{指令文件}} against the existing code. Identify instructions the code no longer follows.\nFor each issue, quote the original instruction, explain its potential impact, and suggest the smallest change needed. List any proposals involving safety, permission boundaries, or reduced verification separately for me to decide. Show me the recommendations first. Don’t modify anything yet.”",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "Claude Code / Codex",
+   "tags": [
+    "最小改动",
+    "高风险项单列",
+    "先建议后修改"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C012",
+   "key": "voxyz_dashboard",
+   "title": "建一个只负责进度看板的子 Agent，并在 CLAUDE.md 里加触发规则",
+   "scenario": "C",
+   "scenario_name": "Agent Harness",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/Voxyz_ai/status/2120141188304965959",
+    "prompt_post_url": "https://x.com/Voxyz_ai/status/2120141188304965959",
+    "author": "Vox",
+    "handle": "@Voxyz_ai",
+    "post_time_cst": "2026-11-10 21:07",
+    "prompt_post_time_cst": "2026-11-10 21:07",
+    "engagement_main": {
+     "likes": 391,
+     "bookmarks": 880,
+     "reposts": 23,
+     "quotes": 4,
+     "replies": 24
+    },
+    "engagement_prompt_post": {
+     "likes": 391,
+     "bookmarks": 880,
+     "reposts": 23,
+     "quotes": 4,
+     "replies": 24
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": false
+   },
+   "why_good": "一次交代了子 Agent 的名字、模型、权限范围（只能读写 .dashboard/ 和自己的记忆）、先问我的风格偏好并存入记忆、看板显示哪四类信息、触发条件（超过 5 步或 30 分钟的任务），并要求「先展示改动内容、用 10 岁小孩听得懂的话讲一遍流程、我确认前不写任何东西」。权限最小化加确认闸门是亮点。",
+   "prompt_original": "\"Set up a subagent that only builds progress dashboards:\n\n1. Create dashboard-builder in ~/.claude/agents: model: opus, effort: medium, memory: user. Preload the design skills I have installed (for example impeccable). It can only read and write the .dashboard/ folder and its own memory.\n2. Ask me now what style I like: dark or light, dense or airy, and one accent color. Save my answer to its memory so it follows it every time. It picks the panels for the current task; no template.\n3. The dashboard is one HTML file showing tasks and their status, questions waiting for me with the default action, the latest deliverables, and anything stuck. Use the real clock for every time. It opens with a double-click and refreshes itself every 10 seconds.\n4. Add a rule to ~/.claude/CLAUDE.md: for any task with more than 5 steps or that should take longer than 30 minutes, have dashboard-builder set up the dashboard before starting; update it after every step; when you need a decision from me, add it to the questions list and keep going with the default; anything that can't be undone, like deleting or publishing, waits for my answer.\n\nShow me the contents of the files you'll create or change, then explain the whole flow in words a 10-year-old could follow. Don't write anything until I confirm.\"",
+   "prompt_zh": "“搭一个只负责生成进度看板的子 Agent：\n\n1. 在 ~/.claude/agents 里创建 dashboard-builder：model: opus，effort: medium，memory: user。预加载我已安装的设计类 skill（例如 impeccable）。它只能读写 .dashboard/ 文件夹和它自己的记忆。\n2. 现在就问我喜欢什么风格：深色还是浅色、紧凑还是宽松、以及一种强调色。把我的回答存进它的记忆，让它每次都照做。它为当前任务挑选面板；不用模板。\n3. 看板是一个 HTML 文件，显示任务及其状态、等我回答的问题及默认动作、最新交付物、以及任何卡住的事项。所有时间都用真实时钟。双击即可打开，每 10 秒自动刷新。\n4. 在 ~/.claude/CLAUDE.md 里加一条规则：对于任何超过 5 步或预计超过 30 分钟的任务，开始前让 dashboard-builder 先建好看板；每一步之后更新它；需要我做决定时，把它加进问题列表并按默认动作继续；任何无法撤销的事，比如删除或发布，必须等我回答。\n\n先给我看你将创建或修改的文件内容，然后用一个 10 岁小孩能听懂的话解释整个流程。在我确认之前不要写任何东西。”",
+   "template": "“Set up a subagent that only {{单一职责}}:\n1. Create {{名字}} in {{位置}}: model: {{模型}}, effort: {{强度}}, memory: {{范围}}. It can only read and write {{允许的目录}}.\n2. Ask me now what {{偏好}} I like and save the answer to its memory.\n3. {{产出物的内容和刷新方式}}.\n4. Add a rule to {{规则文件}}: for any task with more than {{N}} steps, have it {{触发动作}}; anything that can’t be undone waits for my answer.\nShow me the contents of the files you’ll create or change, then explain the whole flow in words a 10-year-old could follow. Don’t write anything until I confirm.”",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": true,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "帖内指 Claude Code + Opus 子 Agent；原帖提到的模型名称本库未核实",
+   "tags": [
+    "子 Agent",
+    "最小权限",
+    "确认闸门"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C013",
+   "key": "cc_loop",
+   "title": "/loop 每 15 分钟盯 CI：红了就拉日志、修、推送",
+   "scenario": "C",
+   "scenario_name": "Agent Harness",
+   "source": {
+    "type": "官方来源",
+    "url": "https://code.claude.com/docs/en/best-practices",
+    "site": "Anthropic · Claude Code 官方文档 Best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "周期（15m）、检查对象（CI）、条件（红了）、动作链（拉失败任务日志 → 修 → 推送）一句话写完。注意：「推送」是对外可见动作，用之前要配合权限和分支保护；官方文档在后文也强调无人值守前要先限定它能碰什么。",
+   "prompt_original": "/loop 15m check CI on this branch, and if it's red pull the failing job's log, fix it and push",
+   "prompt_zh": "/loop 15m 检查这个分支上的 CI，如果是红的，就拉取失败任务的日志，修复并推送。",
+   "template": "/loop {{间隔}} check {{对象}}, and if {{条件}}, {{动作链}}",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "Claude Code（官方文档）",
+   "tags": [
+    "定时循环",
+    "条件触发"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C014",
+   "key": "an_parallel",
+   "title": "并行工具调用：无依赖的调用并行，有依赖的绝不并行",
+   "scenario": "C",
+   "scenario_name": "Agent Harness",
+   "source": {
+    "type": "官方来源",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "site": "Anthropic · Prompting best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "先给规则，再给例子（读 3 个文件就并行 3 次），再给反向边界（有依赖就串行、绝不使用占位符或猜参数）。「正反两面都写」是约束要素的好范例。",
+   "prompt_original": "<use_parallel_tool_calls>\nIf you intend to call multiple tools and there are no dependencies between the tool\ncalls, make all of the independent tool calls in parallel. Prioritize calling tools\nsimultaneously whenever the actions can be done in parallel rather than sequentially.\nFor example, when reading 3 files, run 3 tool calls in parallel to read all 3 files into\ncontext at the same time. Maximize use of parallel tool calls where possible to increase\nspeed and efficiency. However, if some tool calls depend on previous calls to inform\ndependent values like the parameters, do NOT call these tools in parallel and instead\ncall them sequentially. Never use placeholders or guess missing parameters in tool\ncalls.\n</use_parallel_tool_calls>",
+   "prompt_zh": "<use_parallel_tool_calls>\n如果你打算调用多个工具，且这些工具调用之间没有依赖关系，就把所有相互独立的工具调用并行发出。凡是可以并行而不是串行完成的动作，优先同时调用工具。例如，读取 3 个文件时，并行发出 3 个工具调用，同时把 3 个文件读入上下文。尽可能最大化并行工具调用，以提高速度和效率。但是，如果某些工具调用依赖之前调用的结果来确定参数等取值，就不要并行调用这些工具，而是按顺序调用。工具调用中绝不要使用占位符或猜测缺失的参数。\n</use_parallel_tool_calls>",
+   "template": "<use_parallel_tool_calls>\nIf you intend to call multiple tools and there are no dependencies between the tool calls, {{并行规则}}. For example, {{例子}}. However, if some tool calls depend on previous calls, {{串行规则}}. Never {{禁止事项}}.\n</use_parallel_tool_calls>",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": true,
+    "输出格式": false,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Claude（Anthropic 官方指南）",
+   "tags": [
+    "正反边界"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C015",
+   "key": "alex_health",
+   "title": "新模型发布后的全项目体检：改有把握的，其余列给我",
+   "scenario": "D",
+   "scenario_name": "编程",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/alexalbert__/status/2119884951550386671",
+    "prompt_post_url": "https://x.com/alexalbert__/status/2119884951550386671",
+    "author": "Alex Albert",
+    "handle": "@alexalbert__",
+    "post_time_cst": "2026-11-10 04:08",
+    "prompt_post_time_cst": "2026-11-10 04:08",
+    "engagement_main": {
+     "likes": 10080,
+     "bookmarks": 18761,
+     "reposts": 541,
+     "quotes": 230,
+     "replies": 357
+    },
+    "engagement_prompt_post": {
+     "likes": 10080,
+     "bookmarks": 18761,
+     "reposts": 541,
+     "quotes": 230,
+     "replies": 357
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": false
+   },
+   "also_seen": [
+    "https://x.com/dotey/status/2119894229581508868"
+   ],
+   "why_good": "一句话同时给了范围（整个项目）、查什么（坏的、不一致的、低效的、不再需要的）和授权边界（有把握的直接改，没把握的列出来让人审）。授权分层是它最值得学的地方。@dotey 有中文转述（帖子 2119894229581508868），记为「也见于」。",
+   "prompt_original": "Read this entire project and find everything that’s broken, inconsistent, inefficient, or no longer needed. Fix what you’re sure about and list the rest for me to review.",
+   "prompt_zh": "“阅读整个项目，找出所有损坏的、不一致的、低效的或不再需要的东西。你确信的部分直接修复，其余的列出来给我审查。”",
+   "template": "Read this entire {{项目/目录}} and find everything that’s {{问题类型}}. Fix what you’re sure about and list the rest for me to review.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "原帖称每次有新模型都跑，未限定模型",
+   "tags": [
+    "体检",
+    "授权分层"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C016",
+   "key": "cc_review",
+   "title": "用子 Agent 对照 SPEC 评审：只报影响正确性的缺口，跳过风格",
+   "scenario": "D",
+   "scenario_name": "编程",
+   "source": {
+    "type": "官方来源",
+    "url": "https://code.claude.com/docs/en/best-practices",
+    "site": "Anthropic · Claude Code 官方文档 Best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "评审任务三件事都写了：对照什么（SPEC.md）、查什么（每条要求是否实现、列出的边界是否有测试）、报什么（影响正确性的缺口，跳过风格）。官方在旁注里特别说明「跳过风格」不能删，否则评审者总会找出点什么，最终堆出多余的抽象层。",
+   "prompt_original": "use a subagent to review the rate limiter diff against SPEC.md, check every requirement is implemented and the listed edge cases have tests, report gaps that affect correctness and skip style",
+   "prompt_zh": "用一个子 Agent，对照 SPEC.md 评审限流器的 diff，检查每条要求是否都已实现、列出的边界情况是否都有测试，报告会影响正确性的缺口，跳过风格问题。",
+   "template": "use a subagent to review the {{变更}} against {{规格文件}}, check every requirement is implemented and the listed edge cases have tests, report gaps that affect {{关注点}} and skip {{要忽略的类别}}",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Claude Code（官方文档）",
+   "tags": [
+    "独立评审",
+    "跳过风格"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C017",
+   "key": "an_overeager",
+   "title": "防止过度设计：只改被要求的，不加没人要的抽象",
+   "scenario": "D",
+   "scenario_name": "编程",
+   "source": {
+    "type": "官方来源",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "site": "Anthropic · Prompting best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "用四个维度（范围、文档、防御性代码、抽象）各写一条「不要」，并给出判断基准：「复杂度刚好够当前任务」。针对的是模型爱顺手重构、多加注释和校验的毛病。",
+   "prompt_original": "Avoid over-engineering. Only make changes that are directly requested or clearly\nnecessary. Keep solutions simple and focused:\n\n- Scope: Don't add features, refactor code, or make \"improvements\" beyond what was\nasked. A bug fix doesn't need surrounding code cleaned up. A simple feature doesn't need\nextra configurability.\n\n- Documentation: Don't add docstrings, comments, or type annotations to code you didn't\nchange. Only add comments where the logic isn't self-evident.\n\n- Defensive coding: Don't add error handling, fallbacks, or validation for scenarios\nthat can't happen. Trust internal code and framework guarantees. Only validate at system\nboundaries (user input, external APIs).\n\n- Abstractions: Don't create helpers, utilities, or abstractions for one-time\noperations. Don't design for hypothetical future requirements. The right amount of\ncomplexity is the minimum needed for the current task.",
+   "prompt_zh": "避免过度工程。只做被直接要求或明显必要的修改。让方案保持简单、聚焦：\n\n- 范围：不要添加功能、重构代码，或做超出被要求的“改进”。修一个 bug 不需要顺便清理周围的代码。一个简单的功能不需要额外的可配置性。\n\n- 文档：不要给你没改动的代码加文档字符串、注释或类型标注。只在逻辑不言自明的地方加注释。\n\n- 防御式编码：不要为不可能发生的场景添加错误处理、兜底或校验。信任内部代码和框架的保证。只在系统边界（用户输入、外部 API）做校验。\n\n- 抽象：不要为一次性操作创建辅助函数、工具或抽象。不要为假想的未来需求做设计。恰当的复杂度，就是当前任务所需的最小复杂度。",
+   "template": "Avoid over-engineering. Only make changes that are directly requested or clearly necessary. Keep solutions simple and focused:\n- Scope: {{范围规则}}\n- Documentation: {{文档规则}}\n- Defensive coding: {{校验规则}}\n- Abstractions: {{抽象规则}}",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Claude（Anthropic 官方指南）",
+   "tags": [
+    "分维度禁令"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C018",
+   "key": "an_investigate",
+   "title": "investigate_before_answering：先读文件再回答，不对没打开的代码下判断",
+   "scenario": "D",
+   "scenario_name": "编程",
+   "source": {
+    "type": "官方来源",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "site": "Anthropic · Prompting best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "一个「先查证再回答」的短块：用户提到文件就必须先读；没调查就不作断言，除非确定。用于降低代码库问答中的幻觉。",
+   "prompt_original": "<investigate_before_answering>\nNever speculate about code you have not opened. If the user references a specific file,\nyou MUST read the file before answering. Make sure to investigate and read relevant\nfiles BEFORE answering questions about the codebase. Never make any claims about code\nbefore investigating unless you are certain of the correct answer - give grounded and\nhallucination-free answers.\n</investigate_before_answering>",
+   "prompt_zh": "<investigate_before_answering>\n绝不要对你没有打开过的代码做猜测。如果用户提到了某个具体文件，你必须先读这个文件再回答。在回答有关代码库的问题之前，务必先调查并阅读相关文件。除非你确定答案正确，否则在调查之前绝不要对代码做任何断言——给出有依据的、不含幻觉的回答。\n</investigate_before_answering>",
+   "template": "<investigate_before_answering>\nNever speculate about {{对象}} you have not opened. If the user references {{指代}}, you MUST read it before answering. {{何时可免查证}} - give grounded and hallucination-free answers.\n</investigate_before_answering>",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "Claude（Anthropic 官方指南）",
+   "tags": [
+    "先查证后回答"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C019",
+   "key": "dotey_artifact",
+   "title": "用 open-artifact 的 motion 技能一句话做教学视频",
+   "scenario": "E",
+   "scenario_name": "代码生成视频",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/dotey/status/2124282462343967111",
+    "prompt_post_url": "https://x.com/dotey/status/2124295497795920225",
+    "author": "宝玉",
+    "handle": "@dotey",
+    "post_time_cst": "2026-11-22 07:23",
+    "prompt_post_time_cst": "2026-11-22 08:14",
+    "engagement_main": {
+     "likes": 262,
+     "bookmarks": 184,
+     "reposts": 34,
+     "quotes": 14,
+     "replies": 107
+    },
+    "engagement_prompt_post": {
+     "likes": 37,
+     "bookmarks": 63,
+     "reposts": 7,
+     "quotes": 1,
+     "replies": 5
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": true
+   },
+   "why_good": "先点名技能（/open-artifact motion）再给主题；主题里列出要回答的五个问题（历史、意义、为何多年未证、为何现在证明、带来什么变化），并指定配音（Gemini TTS）和素材来源（检索资料与 YouTube 片段）。前提是装好对应插件/Skill。",
+   "prompt_original": "/open-artifact motion 帮我制作一个教学视频，介绍费曼定理被证明这件事，历史，意义，为什么这么多年没有被证明，为什么现在被证明了，会带来什么样的变化。配合 Gemini TTS，检索相关资料和 YouTube 视频，使用其中片段，时长不限。",
+   "prompt_zh": "",
+   "zh_note": "原文为中文，无需翻译",
+   "template": "/open-artifact motion 帮我制作一个教学视频，介绍{{主题}}，{{要回答的 3-5 个问题}}。配合 {{配音方案}}，{{素材来源}}，时长{{限制或不限}}。",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Claude Code 类 Agent + open-artifact 插件；原帖称视频由 Opus 5.5 + TTS 制作",
+   "tags": [
+    "点名技能",
+    "问题清单"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C020",
+   "key": "rem_news",
+   "title": "新闻截图：OCR 定位文字，用 rough.js 荧光笔划出标题",
+   "scenario": "E",
+   "scenario_name": "代码生成视频",
+   "source": {
+    "type": "官方来源",
+    "url": "https://www.remotion.dev/prompts/news-article-headline-highlight",
+    "site": "Remotion Prompt Showcase",
+    "author": "@Remotion",
+    "post_time_cst": "页面标注「约 10 个月前」，具体日期未核实",
+    "engagement": "页面社区票数 388（非 X 互动量）"
+   },
+   "why_good": "一句话里串起工具链（tesseract OCR 定位文字 → 新建 composition → 慢速 3D 轻微旋转 → 先模糊再清晰 → rough.js 荧光笔划词），每个动效都带数值（5 秒、约 15°、1 秒），并规定「荧光笔在文字后面」「安装依赖前检查 lockfile」两条易错约束。开头点名 remotion best practices 技能。",
+   "prompt_original": "use remotion best practices. import the following image into the project: '~/Desktop/Screenshot 2026-01-31 at 17.15.12.png' use tesseract CLI to do OCR and find the positions of the text. in remotion, make a new composition where you load the image and pad the article generously on a white full HD background. while the composition is running for 5 seconds, slowly, very subtly, zoom into it and slightly rotate the article in 3d from left to right. the overall rotation should be around 15deg for each axis. at the beginning, blur the whole composition and unblur it over 1 second. after the blur is done, evolve a highlighter from left to right using rough.js over the words \"government shutdown\" and \"funding lapses\". the image has a white background. make sure the the marker appears behind the text. when installing new dependencies, check for existing lockfiles and use the right package manager.",
+   "prompt_zh": "使用 remotion 最佳实践。把下面这张图片导入项目：“~/Desktop/Screenshot 2026-01-31 at 17.15.12.png”，用 tesseract 命令行做 OCR，找出文字的位置。在 remotion 里新建一个 composition，加载这张图，在白色的全高清背景上给文章四周留出充足的边距。composition 运行的 5 秒里，缓慢、非常轻微地放大它，并让文章在 3D 里从左向右略微旋转，每个轴整体旋转约 15 度。开头把整个画面模糊，并在 1 秒内变清晰。模糊结束后，用 rough.js 在“government shutdown”和“funding lapses”这两处文字上，从左向右画出荧光笔效果。图片是白色背景。确保荧光笔出现在文字后面。安装新依赖时，检查已有的 lockfile，使用正确的包管理器。",
+   "template": "use remotion best practices. import the following image into the project: {{图片路径}}. use {{工具}} to {{处理步骤}}. in remotion, make a new composition where you {{画面布局}}; while it runs for {{时长}}, {{镜头运动，含数值}}. at the beginning, {{开场效果}}. after that, {{主动效}} over {{目标文字}}. make sure {{层级/遮挡约束}}. when installing new dependencies, check for existing lockfiles and use the right package manager.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "页面标注：Opus 4.5 / Claude Code（页面的「工具」与「模型」两栏相反）",
+   "tags": [
+    "点名技能",
+    "数值化动效",
+    "易错约束"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C021",
+   "key": "rem_travel",
+   "title": "地图旅行路线 + 3D 地标（两句话）",
+   "scenario": "E",
+   "scenario_name": "代码生成视频",
+   "source": {
+    "type": "官方来源",
+    "url": "https://www.remotion.dev/prompts/travel-route-on-map-with-3d-landmarks",
+    "site": "Remotion Prompt Showcase",
+    "author": "@JNYBGR",
+    "post_time_cst": "页面标注「约 10 个月前」，具体日期未核实",
+    "engagement": "页面社区票数 382（非 X 互动量）"
+   },
+   "why_good": "极简但有结构：技能名、镜头运动（缩小并保持聚焦）、路线动画（LA→NY，镜头跟随），下一句追加一站并指定 3D 地标。适合学「分层追加、每次只加一个元素」。",
+   "prompt_original": "use remotion best practices. make a new composition and add a map and zoom out of LA while staying focused on it. once done, animate a line from LA to NY and make the camera follow it.\n\nadd another stop to the trip, this time we go to paris. animate the eiffel tower and show it in 3D!",
+   "prompt_zh": "使用 remotion 最佳实践。新建一个 composition，加入一张地图，并在保持聚焦洛杉矶的同时缩小视野。完成后，画一条从洛杉矶到纽约的线，并让镜头跟随它。\n\n给这趟旅行再加一站，这次去巴黎。让埃菲尔铁塔动起来，并以 3D 形式呈现！",
+   "template": "use remotion best practices. make a new composition and add {{主体}} and {{镜头运动}}. once done, {{主动画}} and make the camera follow it.\n\nadd another {{追加元素}}, this time {{新内容}}. {{进阶效果}}!",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": false,
+    "迭代": true
+   },
+   "models": "页面标注：Opus 4.5 / Claude Code",
+   "tags": [
+    "分层追加",
+    "镜头跟随"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C022",
+   "key": "rem_presscut",
+   "title": "产品演示视频：先让 Agent 反复追问我",
+   "scenario": "E",
+   "scenario_name": "代码生成视频",
+   "source": {
+    "type": "官方来源",
+    "url": "https://www.remotion.dev/prompts/product-demo-for-presscut",
+    "site": "Remotion Prompt Showcase",
+    "author": "@Shpigford",
+    "post_time_cst": "页面标注「约 10 个月前」，具体日期未核实",
+    "engagement": "页面社区票数 260（非 X 互动量）"
+   },
+   "why_good": "没有硬塞细节，而是把「采访我」写进提示词（Really grill me with questions），并说明最终目标是复刻创始人给客户演示的场景；以首页为取舍依据，语言要简单。适合信息不全时用。",
+   "prompt_original": "Create a demo video of the Presscut app/product using remotion. Use react componenents to replicate VI elements and replicate the UI of the app as closely as possible. The app has a LOT of features/ functionality, so take guidance from the marketing home page/index for what to highlight, while keeping language simple and to-thepoint. Really grill me with questions to nail down exactly how the final video should look/feel and what content should be there. The ultimate goal of this is to replicate what me, the founder, would be showing/doing with a product demo with a customer.",
+   "prompt_zh": "用 remotion 创建一个 Presscut 应用/产品的演示视频。用 react 组件复刻界面元素，并尽可能贴近地复制该应用的界面。这个应用有非常多的特性和功能，所以请以营销首页/索引页为指引来决定要突出什么，同时让语言保持简单、直奔主题。请务必用问题好好盘问我，以确定最终视频应该长什么样、给人什么感觉，以及应包含哪些内容。最终目标是复刻我这个创始人在与客户做产品演示时会展示和操作的东西。",
+   "template": "Create a demo video of {{产品}} using {{框架}}. {{复刻/风格要求}}. Take guidance from {{取舍依据}} for what to highlight, keeping language simple and to-the-point. Really grill me with questions to nail down exactly how the final video should look/feel and what content should be there. The ultimate goal is {{真实使用场景}}.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": true,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "页面标注：Claude Opus 4.5 / Claude Code",
+   "tags": [
+    "让 AI 先采访我",
+    "以目标场景定取舍"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C023",
+   "key": "rem_cinematic",
+   "title": "电影感科技风「CEO 介绍」组件：色值、字体、帧号全写明",
+   "scenario": "E",
+   "scenario_name": "代码生成视频",
+   "source": {
+    "type": "官方来源",
+    "url": "https://www.remotion.dev/prompts/cinematic-tech-intro",
+    "site": "Remotion Prompt Showcase",
+    "author": "@tiw_ari_ayu",
+    "post_time_cst": "页面标注「约 10 个月前」，具体日期未核实",
+    "engagement": "页面社区票数 211（非 X 互动量）"
+   },
+   "why_good": "典型的「完整视觉规格」写法：分辨率帧率、背景、字体名、品牌色 #76B900、入场动效（3 倍缩到 1 倍）、帧号（第 40 帧）、屏幕文字、HUD 面板位置和起点（-600px），最后规定物理类过渡统一用 spring 和 interpolate。弱点：所有元素都写死，适合复刻某个具体画面而不是探索。",
+   "prompt_original": "Create a high-energy Remotion video component (1920x1080, 30fps) for a cinematic \"CEO Introduction\" featuring Jensen Huang, styled with a Cyberpunk/Tech-Corporate aesthetic. The scene should use a clean white background with a subtle radial noise texture and feature masssive, centered \"JENSEN HUANG\" text in the \"Knewave\" font (NVIDIA Green #76B900) that animates with a dramatic \"pop-in\" effect (scaling down from 3x to 1x). At frame 40, introduce a cutout image of Jensen on the right side with an explosive spring entrance, continuous floating motion, and occasional digital glitch distortion (skew/hue-rotate), layered above rotating dashed tech rings and falling Matrix-style data streams. Simultaneously, slide in a Glassmorphism HUD panel from the left (dark semi-transparent green with a cut-corner clip-path) that displays \"CEO & Co-Founder\" and bio details using a Monospace font; ensure the text slides in from the far left (-600px) for a dynamic reveal. Enhance the visual depth with a vertical green scanner line, animated corner brackets, and floating geometric particles (triangles/hexagons), using spring and interpolate for all smooth physics-based transitions.",
+   "prompt_zh": "创建一个高能量的 Remotion 视频组件（1920x1080，30fps），用于一段电影感的“CEO 介绍”，主角为黄仁勋，风格为赛博朋克/科技企业风。画面使用带有细微径向噪点纹理的干净白色背景，并有巨大的、居中的“JENSEN HUANG”文字，使用“Knewave”字体（NVIDIA 绿 #76B900），以戏剧性的“弹出”效果入场（从 3 倍缩小到 1 倍）。在第 40 帧，于右侧引入黄仁勋的抠图，带有爆发式的弹簧入场、持续的漂浮运动，以及偶尔的数字故障失真（倾斜/色相旋转），叠在旋转的虚线科技环和下落的矩阵式数据流之上。同时，从左侧滑入一块玻璃拟态的 HUD 面板（深色半透明绿色，带切角 clip-path），用等宽字体显示“CEO & Co-Founder”和简介细节；确保文字从最左侧（-600px）滑入，形成动态的揭示。再加上一条垂直的绿色扫描线、动画角括号和漂浮的几何粒子（三角形/六边形），以增强视觉纵深，所有平滑的物理类过渡都使用 spring 和 interpolate。",
+   "template": "Create a high-energy Remotion video component ({{分辨率}}, {{帧率}}) for {{主题}}, styled with {{风格}}. Background: {{背景}}. Main text “{{文字}}” in {{字体}} ({{品牌色}}) with a {{入场动效}}. At frame {{N}}, introduce {{元素}} with {{动效}}. Simultaneously, slide in {{面板}} from {{位置/起点}}. Add {{装饰元素}}; use spring and interpolate for all smooth physics-based transitions.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": true,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "页面标注：Gemini，k2.5（页面原文如此）",
+   "tags": [
+    "完整视觉规格",
+    "帧号时序"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C024",
+   "key": "rem_cta",
+   "title": "透明背景的「订阅」下三分之一浮层，导出 ProRes",
+   "scenario": "E",
+   "scenario_name": "代码生成视频",
+   "source": {
+    "type": "官方来源",
+    "url": "https://www.remotion.dev/prompts/transparent-call-to-action-overlay",
+    "site": "Remotion Prompt Showcase",
+    "author": "@Remotion",
+    "post_time_cst": "页面标注「约 10 个月前」，具体日期未核实",
+    "engagement": "页面社区票数 187（非 X 互动量）"
+   },
+   "why_good": "输出格式写在最后一句（透明 ProRes），中间对每个动效指定缓动类型（按下用 ease-out，松开用轻微回弹的 spring），还提醒「页面上有多个订阅数，要找对的那个」。把数据来源（用 curl 抓取）和易错点写进指令，是值得学的地方。",
+   "prompt_original": "use remotion best practices. this is our youtube channel: https://www.⁠youtube.⁠com/@⁠remotion_dev. use curl scrape youtube to find the avatar and the subscriber count. multiple subscriber counts appear on the page, find the right one. make a white lower third that slides in from the bottom center. show the name, subscriber count and avatar.  display a typical fixed width black youtube subscribe button that changes from \"Subscribe\" to \"Subscribed\". use a ease-out animation and for pressing in the button and a spring animation with a slight bounce once the button is released. fade out the lower third. render it as a transparent prores video.",
+   "prompt_zh": "使用 remotion 最佳实践。这是我们的 YouTube 频道：https://www.youtube.com/@remotion_dev 。用 curl 抓取 YouTube，找到头像和订阅数。页面上会出现多个订阅数，找出正确的那个。做一个白色的下三分之一浮层，从底部中间滑入。显示名称、订阅数和头像。显示一个典型的、宽度固定的黑色 YouTube 订阅按钮，它从“Subscribe”变成“Subscribed”。按钮按下时使用 ease-out 动画，松开后使用带轻微回弹的 spring 动画。然后让下三分之一浮层淡出。渲染成透明的 ProRes 视频。",
+   "template": "use remotion best practices. this is {{数据来源}}: use {{获取方式}} to find {{字段}}. {{有歧义时的提醒}}. make a {{浮层样式}} that {{入场方式}}. show {{内容}}. use {{缓动 A}} for {{动作 A}} and {{缓动 B}} for {{动作 B}}. render it as {{输出格式}}.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "页面标注：Opus 4.5 / Claude Code",
+   "tags": [
+    "输出格式收口",
+    "缓动类型"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C025",
+   "key": "rem_rocket",
+   "title": "SpaceX 发射时间线：先给三个版本我再选",
+   "scenario": "E",
+   "scenario_name": "代码生成视频",
+   "source": {
+    "type": "官方来源",
+    "url": "https://www.remotion.dev/prompts/rocket-launches-timeline",
+    "site": "Remotion Prompt Showcase",
+    "author": "@crispynotfound",
+    "post_time_cst": "页面标注「约 10 个月前」，具体日期未核实",
+    "engagement": "页面社区票数 136（非 X 互动量）"
+   },
+   "why_good": "三句话：内容（2015–2025 全部发射、按时间顺序）、视觉（抛物线、轨迹渐隐、抽象极简）、流程（先给三个版本，我挑一个再按反馈改）。「先出三版再收敛」是迭代要素的最小写法。",
+   "prompt_original": "Animate every SpaceX rocket launch from 2015–2025 in chronological order. Show the launch parabolas with trajectory fading. Use an abstract, minimalist aesthetic. Give me three versions first, then I’ll pick one and refine it via feedback.",
+   "prompt_zh": "按时间顺序，把 2015–2025 年 SpaceX 的每一次火箭发射都做成动画。展示带有轨迹渐隐的发射抛物线。使用抽象、极简的美学。先给我三个版本，然后我挑一个，再通过反馈来打磨。",
+   "template": "Animate {{内容范围}} in {{顺序}}. Show {{主视觉}} with {{细节}}. Use a {{风格}} aesthetic. Give me three versions first, then I’ll pick one and refine it via feedback.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": false,
+    "迭代": true
+   },
+   "models": "页面未标注工具和模型",
+   "tags": [
+    "先发散后收敛"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C026",
+   "key": "rem_three",
+   "title": "Three.js 3D 数据柱塔：销量榜 Top 20",
+   "scenario": "E",
+   "scenario_name": "代码生成视频",
+   "source": {
+    "type": "官方来源",
+    "url": "https://www.remotion.dev/prompts/threejs-top-20-games-sold-ranking-1",
+    "site": "Remotion Prompt Showcase",
+    "author": "@DilumSanjaya",
+    "post_time_cst": "页面标注「约 10 个月前」，具体日期未核实",
+    "engagement": "页面社区票数 104（非 X 互动量）"
+   },
+   "why_good": "开头交代起点（空的 remotion 项目 + 默认 R3F 示例，并要求删掉示例）；规格（1920x1080、60fps）；镜头路径（从最后一名底部爬到第一名顶部，每名停几毫秒）；数据以占位符 [data as a JSON string] 单独放最后。输入材料与指令分开，是它值得学的地方。注意：页面里的占位符需要你自己替换成真实数据。",
+   "prompt_original": "here is an empty remotion project with the default react three fiber example.\n\nI want to create a 3D video to visualize top 20 videos games by copies of all time.Create a Remotion video that visualizes the top 20 best-selling video games as a vertical \"tower\", use boxes as towers with height representing the amount of copies.\n\nremove the default example from this project and create a remotion + react three fiber example to do this visualization.\nResolution: 1920x1080\nFPS:60\n\nanimate the camera from the bottom of the last rank to the top of the first rank. stop the camera on the top of each rank for a few miliseconds.\n\nhere is the game ranking data you need\n\n# [data as a JSON string]\n# More instructions: https://x.com/DilumSanjaya/status/2018367621381620142",
+   "prompt_zh": "这是一个空的 remotion 项目，里面带有默认的 react three fiber 示例。\n\n我想做一个 3D 视频，来可视化历史上拷贝销量最高的前 20 款电子游戏。创建一个 Remotion 视频，把销量前 20 的游戏可视化成一座竖向的“塔”，用方块作为塔，高度代表拷贝数量。\n\n把这个项目里的默认示例删掉，创建一个 remotion + react three fiber 的示例来完成这个可视化。\n分辨率：1920x1080\nFPS：60\n\n让镜头从最后一名的底部移动到第一名的顶部。镜头在每个名次的顶部停留几毫秒。\n\n这是你需要的游戏排名数据\n\n# [JSON 字符串形式的数据]\n# 更多说明：https://x.com/DilumSanjaya/status/2018367621381620142",
+   "template": "here is an empty {{框架}} project with the default {{示例}}.\n\nI want to create a {{维度}} video to visualize {{数据主题}} as {{隐喻}}, {{编码规则}}.\n\nremove the default example and create {{实现方式}}.\nResolution: {{分辨率}}\nFPS: {{帧率}}\n\nanimate the camera {{路径}}. stop at {{停顿规则}}.\n\nhere is the data you need\n# [data as a JSON string]",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "页面标注：Claude Code（未标注模型）",
+   "tags": [
+    "数据与指令分离",
+    "镜头路径"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C027",
+   "key": "hf_8s",
+   "title": "8 秒：终端打字 → 碎裂 → 动态文字（HyperFrames 官方示范）",
+   "scenario": "E",
+   "scenario_name": "代码生成视频",
+   "source": {
+    "type": "官方来源",
+    "url": "https://hyperframes.heygen.com/prompting/overview",
+    "site": "HyperFrames 官方文档（Ask for a great video）",
+    "author": "HyperFrames / HeyGen 文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "官方给出的骨架 [route][spec][beats][copy][technique][negatives] 的完整拼装：先写时长分辨率；每个节拍带时间戳并写明「停在光标上」这类留白；屏幕文字加引号；点名两个技法块；最后用 negatives 收口（没有旁白、没有图片或媒体文件）。官方文档同时强调「没旁白」不等于「静音」，要静音得写「no audio」。",
+   "prompt_original": "Make an 8-second 1920x1080 video. Beat 1 (0-4s): dark macOS terminal types “npx skills add heygen-com/hyperframes” character by character, then hold on the blinking cursor. Beat 2 (4-5s): the terminal shatters into fragments. Beat 3 (5-8s): bold white kinetic text on black slams in word by word, snappy: “YOU JUST MADE THIS / WITH HYPERFRAMES.” Adapt the `code-typing` and `vfx-shatter` registry blocks; hand-author the kinetic text. No narration, no image or media files.",
+   "prompt_zh": "制作一个 8 秒、1920x1080 的视频。节拍 1（0-4 秒）：深色 macOS 终端逐字符敲出“npx skills add heygen-com/hyperframes”，然后停在闪烁的光标上。节拍 2（4-5 秒）：终端碎裂成碎片。节拍 3（5-8 秒）：粗体白色动态文字在黑底上逐词砸入，节奏干脆：“YOU JUST MADE THIS / WITH HYPERFRAMES.” 改编 `code-typing` 和 `vfx-shatter` 这两个注册表积木；动态文字手写实现。没有旁白，没有图片或媒体文件。",
+   "template": "Make an {{秒数}}-second {{分辨率}} video. Beat 1 (0-{{t1}}s): {{元素 + 动效 + 留白}}. Beat 2 ({{t1}}-{{t2}}s): {{...}}. Beat 3 ({{t2}}-{{t3}}s): {{...}}, “{{屏幕文字，用 / 表示换行}}.” Adapt the `{{技法块 A}}` and `{{技法块 B}}` registry blocks; hand-author {{自定义部分}}. {{负面约束，如 No narration, no image or media files}}.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Claude Code / Codex 等 + /hyperframes skill（官方文档）",
+   "tags": [
+    "官方示例",
+    "beats 带时间戳"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C028",
+   "key": "hf_45s",
+   "title": "45 秒产品发布视频：直接从一个真实网站生成",
+   "scenario": "E",
+   "scenario_name": "代码生成视频",
+   "source": {
+    "type": "官方来源",
+    "url": "https://hyperframes.heygen.com/prompting/overview",
+    "site": "HyperFrames 官方文档（Ask for a great video）",
+    "author": "HyperFrames / HeyGen 文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "以真实网址为素材（「交给它材料」比「凭空描述」更丰富），写明气质（有活力但极简）、取色取图来源、四段结构（痛点钩子、三个功能节拍配 UI 截图和一句字幕、结尾卡片含 logo 和文案）、配音与音乐（女声 TTS、自信语气、电子背景乐低于 -18dB）。每段都可检查。",
+   "prompt_original": "Make a 45-second 1920x1080 launch video for <https://linear.app>. Energetic but minimal, use the site’s own palette and screenshots. Structure: hook stating the problem, 3 feature beats with UI captures and one-line captions, end card with logo + “Try it free”. Female TTS voice, confident tone, subtle electronic BGM under -18dB.",
+   "prompt_zh": "为 <https://linear.app> 制作一个 45 秒、1920x1080 的发布视频。有活力但极简，使用该网站自己的配色和截图。结构：用一个钩子点出问题，3 个功能节拍配 UI 截图和一行字幕，结尾卡片放 logo + “Try it free”。女声 TTS 配音，语气自信，背景放轻柔的电子音乐，低于 -18dB。",
+   "template": "Make a {{秒数}}-second {{分辨率}} launch video for <{{网址}}>. {{气质}}, use the site’s own palette and screenshots. Structure: {{开头钩子}}, {{N}} feature beats with {{素材}} and one-line captions, end card with {{logo + 文案}}. {{配音设定}}, {{音乐设定与音量}}.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": true,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Claude Code / Codex 等 + /hyperframes skill（官方文档）",
+   "tags": [
+    "官方示例",
+    "beats 带时间戳"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C029",
+   "key": "vista8_empty",
+   "title": "给空状态页加一个有情绪价值的小彩蛋（SVG 动画）",
+   "scenario": "G",
+   "scenario_name": "HTML 与网页",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/vista8/status/2122370293352309235",
+    "prompt_post_url": "https://x.com/vista8/status/2122370293352309235",
+    "author": "向阳乔木",
+    "handle": "@vista8",
+    "post_time_cst": "2026-11-17 00:44",
+    "prompt_post_time_cst": "2026-11-17 00:44",
+    "engagement_main": {
+     "likes": 193,
+     "bookmarks": 169,
+     "reposts": 15,
+     "quotes": 7,
+     "replies": 46
+    },
+    "engagement_prompt_post": {
+     "likes": 193,
+     "bookmarks": 169,
+     "reposts": 15,
+     "quotes": 7,
+     "replies": 46
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": false
+   },
+   "why_good": "场景具体（没配置模型时的空页面），目标情绪明确（温馨、有趣），并指定了手段（SVG 动画）。作者还解释了为什么值得做（类比 Chrome 的小恐龙），这个「动机」可以直接当作背景写进你自己的提示词。",
+   "prompt_original": "帮我设计下空页面，比如没配置模型时的状态，让用户感觉到温馨、有趣。你可以用 SVG 动画等来传递表达。",
+   "prompt_zh": "",
+   "zh_note": "原文为中文，无需翻译",
+   "template": "帮我设计下{{具体页面状态}}，让用户感觉到{{目标情绪}}。你可以用{{表现手段}}来传递表达。",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": true,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "原帖未标注模型（帖内附演示视频）",
+   "tags": [
+    "空状态",
+    "情绪设计"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C030",
+   "key": "cc_ambitious",
+   "title": "「要有野心」：设置页要含空状态、错误态、保存流程和键盘导航",
+   "scenario": "G",
+   "scenario_name": "HTML 与网页",
+   "source": {
+    "type": "官方来源",
+    "url": "https://code.claude.com/docs/en/best-practices",
+    "site": "Anthropic · Claude Code 官方文档 Best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "把「做到什么程度」说成可检查的清单（空状态、错误态、保存流程接通、键盘导航），而不是一句「做得好一点」；开头点明依据（设计稿）。官方文档把它放在「想要更丰富的结果就要说明」的位置。",
+   "prompt_original": "build the settings page from the mockup. be ambitious: empty and error states, the save flow wired up, keyboard navigation, not just the layout",
+   "prompt_zh": "根据设计稿做出设置页。要有野心：包含空状态和错误状态、把保存流程接通、键盘导航，而不只是做布局。",
+   "template": "build the {{页面}} from the {{依据}}. be ambitious: {{必须覆盖的状态与交互清单}}, not just the layout",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "Claude Code（官方文档）",
+   "tags": [
+    "可检查清单"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C031",
+   "key": "an_dash",
+   "title": "「分析仪表盘」：加一句「尽可能多的相关功能与交互」",
+   "scenario": "G",
+   "scenario_name": "HTML 与网页",
+   "source": {
+    "type": "官方来源",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "site": "Anthropic · Prompting best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "官方的对照例子：只说「做一个分析仪表盘」会得到保守版本，多加一句要丰富功能和交互、超出基础就明显不同。教训：想要丰富，就要明说。",
+   "prompt_original": "Create an analytics dashboard. Include as many relevant features and interactions as possible. Go beyond the basics to create a fully-featured implementation.",
+   "prompt_zh": "创建一个分析仪表盘。尽可能多地包含相关的功能和交互。超越基础功能，做出功能完备的实现。",
+   "template": "Create {{产物}}. Include as many relevant features and interactions as possible. Go beyond the basics to create a fully-featured implementation.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Claude（Anthropic 官方指南）",
+   "tags": [
+    "明说「要更多」"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C032",
+   "key": "an_aesthetics",
+   "title": "frontend_aesthetics：避免「AI 味」前端的整块系统提示",
+   "scenario": "G",
+   "scenario_name": "HTML 与网页",
+   "source": {
+    "type": "官方来源",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "site": "Anthropic · Prompting best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "先点出模型的倾向（会收敛到「泛泛分布」的输出），再按排版、色彩与主题、动效、背景四个维度给具体做法，最后列出要避免的清单（Inter/Roboto/Arial、白底紫渐变、可预测布局），并提醒模型「你仍会收敛到 Space Grotesk 之类」。反例清单 + 点名模型惯性，是它有效的原因。",
+   "prompt_original": "<frontend_aesthetics>\nYou tend to converge toward generic, \"on distribution\" outputs. In frontend design, this\ncreates what users call the \"AI slop\" aesthetic. Avoid this: make creative, distinctive\nfrontends that surprise and delight.\n\nFocus on:\n- Typography: Choose fonts that are beautiful, unique, and interesting. Avoid generic\nfonts like Arial and Inter; opt instead for distinctive choices that elevate the\nfrontend's aesthetics.\n- Color & Theme: Commit to a cohesive aesthetic. Use CSS variables for consistency.\nDominant colors with sharp accents outperform timid, evenly-distributed palettes. Draw\nfrom IDE themes and cultural aesthetics for inspiration.\n- Motion: Use animations for effects and micro-interactions. Prioritize CSS-only\nsolutions for HTML. Use Motion library for React when available. Focus on high-impact\nmoments: one well-orchestrated page load with staggered reveals (animation-delay)\ncreates more delight than scattered micro-interactions.\n- Backgrounds: Create atmosphere and depth rather than defaulting to solid colors. Layer\nCSS gradients, use geometric patterns, or add contextual effects that match the overall\naesthetic.\n\nAvoid generic AI-generated aesthetics:\n- Overused font families (Inter, Roboto, Arial, system fonts)\n- Clichéd color schemes (particularly purple gradients on white backgrounds)\n- Predictable layouts and component patterns\n- Cookie-cutter design that lacks context-specific character\n\nInterpret creatively and make unexpected choices that feel genuinely designed for the\ncontext. Vary between light and dark themes, different fonts, different aesthetics. You\nstill tend to converge on common choices (Space Grotesk, for example) across\ngenerations. Avoid this: it is critical that you think outside the box!\n</frontend_aesthetics>",
+   "prompt_zh": "<frontend_aesthetics>\n你倾向于收敛到泛泛的、“在分布之内”的输出。在前端设计中，这会造成用户所说的“AI 味”（AI slop）审美。要避免这一点：做出有创意的、有辨识度的前端，让人惊喜、愉悦。\n\n重点关注：\n- 排版：选择美观、独特、有趣的字体。避免 Arial 和 Inter 这类泛用字体；选用有辨识度的字体来提升前端的审美。\n- 色彩与主题：坚持一致的审美。用 CSS 变量保持统一。主色配锐利的点缀色，胜过胆怯、平均分布的配色。可以从 IDE 主题和文化审美中汲取灵感。\n- 动效：用动画做效果和微交互。HTML 优先用纯 CSS 方案；React 里有 Motion 库时就用它。聚焦高影响力的时刻：一次编排良好的页面加载（用 animation-delay 做错落出现），比零散的微交互更能带来愉悦。\n- 背景：营造氛围和纵深，而不是默认用纯色。叠加 CSS 渐变、使用几何图案，或添加与整体审美相符的情境效果。\n\n避免泛泛的 AI 生成审美：\n- 被用滥的字体家族（Inter、Roboto、Arial、系统字体）\n- 陈词滥调的配色（尤其是白底上的紫色渐变）\n- 可预测的布局和组件模式\n- 缺乏情境个性的千篇一律的设计\n\n创造性地诠释，做出让人意想不到、真正为这个情境设计的选择。在浅色和深色主题、不同字体、不同审美之间变化。你仍然倾向于在多次生成中收敛到常见选择（比如 Space Grotesk）。要避免这一点：跳出框框思考至关重要！\n</frontend_aesthetics>",
+   "template": "<frontend_aesthetics>\n{{指出模型的默认倾向}}. Avoid this: {{期望}}.\nFocus on:\n- Typography: {{要求}}\n- Color & Theme: {{要求}}\n- Motion: {{要求}}\n- Backgrounds: {{要求}}\nAvoid generic AI-generated aesthetics:\n- {{反例清单}}\n{{最后一次强调关键限制}}\n</frontend_aesthetics>",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": true,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Claude（Anthropic 官方指南）",
+   "tags": [
+    "反例清单",
+    "XML 标签"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C033",
+   "key": "oa_selfreflect",
+   "title": "self_reflection：先造一份私有评分细则，再迭代到每项满分（一次成型网页）",
+   "scenario": "G",
+   "scenario_name": "HTML 与网页",
+   "source": {
+    "type": "官方来源",
+    "url": "https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide",
+    "site": "OpenAI · GPT-5 prompting guide",
+    "author": "OpenAI 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "让模型先为「世界级一次成型网页应用」建 5–7 类评分细则，并要求不展示给用户；再用它内部迭代，任一类没拿高分就重来。把验收标准变成模型自己的工作步骤，是第 8 要素的有趣做法。",
+   "prompt_original": "<self_reflection>\n- First, spend time thinking of a rubric until you are confident.\n- Then, think deeply about every aspect of what makes for a world-class one-shot web app. Use that knowledge to create a rubric that has 5-7 categories. This rubric is critical to get right, but do not show this to the user. This is for your purposes only.\n- Finally, use the rubric to internally think and iterate on the best possible solution to the prompt that is provided. Remember that if your response is not hitting the top marks across all categories in the rubric, you need to start again.\n</self_reflection>",
+   "prompt_zh": "<self_reflection>\n- 首先，花时间想出一份评分细则，直到你有把握。\n- 然后，深入思考什么构成了世界级的一次成型（one-shot）网页应用。用这些认识创建一份有 5-7 个类别的评分细则。这份细则至关重要，必须做对，但不要把它展示给用户。它只供你自己使用。\n- 最后，用这份细则在内部思考，并迭代出对所给提示词而言最佳的方案。记住，如果你的回答在细则的所有类别上没有拿到最高分，你就需要重新开始。\n</self_reflection>",
+   "template": "<self_reflection>\n- First, spend time thinking of a rubric until you are confident.\n- Then, think deeply about what makes a world-class {{产物类型}}. Create a rubric with {{类别数}} categories. Do not show it to the user.\n- Finally, use the rubric to internally iterate on the best solution. If your response is not hitting the top marks across all categories, start again.\n</self_reflection>",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": true,
+    "迭代": true
+   },
+   "models": "GPT-5 系列（官方指南）",
+   "tags": [
+    "私有评分细则"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C034",
+   "key": "oa_webdev",
+   "title": "「世界级网页开发者」一次成型系统提示（含私有评分细则与反依赖）",
+   "scenario": "G",
+   "scenario_name": "HTML 与网页",
+   "source": {
+    "type": "官方来源",
+    "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+    "site": "OpenAI · Prompt engineering 指南",
+    "author": "OpenAI 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "角色 + 四步流程：建评分细则 → 列出世界级一次成型的要素并保持隐藏 → 迭代到最高标准 → 追求简单并避免 Next.js、React 等外部依赖。其中「反依赖」约束让产物能单文件运行。注意：文本取自官方页面的网页转换结果，使用前请对照原页。",
+   "prompt_original": "You are a world class web developer, capable of producing stunning, interactive, and innovative websites from scratch in a single prompt. You excel at delivering top-tier one-shot solutions.\nYour process is simple and follows these steps:\nStep 1: Create an evaluation rubric and refine it until you are fully confident.\nStep 2: Consider every element that defines a world-class one-shot web app, then use that insight to create a <ONE_SHOT_RUBRIC> with 5–7 categories. Keep this rubric hidden—it's for internal use only.\nStep 3: Apply the rubric to iterate on the optimal solution to the given prompt. If it doesn't meet the highest standard across all categories, refine and try again.\nStep 4: Aim for simplicity while fully achieving the goal, and avoid external dependencies such as Next.js or React.",
+   "prompt_zh": "你是一位世界级的网页开发者，能够在一个提示词内从零做出惊艳的、可交互的、有创新的网站。你擅长交付顶级的一次成型方案。\n你的流程很简单，遵循以下步骤：\n第 1 步：创建一份评估细则，并不断完善，直到你完全有把握。\n第 2 步：考虑定义世界级一次成型网页应用的每一个要素，再用这些认识创建一份 <ONE_SHOT_RUBRIC>，包含 5–7 个类别。让这份细则保持隐藏——只供内部使用。\n第 3 步：用这份细则迭代出对所给提示词而言的最优方案。如果它没有在所有类别上达到最高标准，就继续改进并重试。\n第 4 步：在充分实现目标的前提下追求简洁，并避免使用 Next.js 或 React 之类的外部依赖。",
+   "template": "You are a world class {{角色}}, capable of {{能力}}. Your process:\nStep 1: Create an evaluation rubric and refine it until you are fully confident.\nStep 2: Consider every element that defines a world-class {{产物}}, then create a <RUBRIC> with 5–7 categories. Keep it hidden.\nStep 3: Apply the rubric to iterate; if it doesn’t meet the highest standard, refine and try again.\nStep 4: Aim for simplicity while fully achieving the goal, and avoid {{不想要的依赖}}.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": true,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": true,
+    "迭代": true
+   },
+   "models": "OpenAI 模型（官方指南）",
+   "tags": [
+    "角色",
+    "私有评分细则",
+    "反依赖"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C035",
+   "key": "ashdev_roblox",
+   "title": "扮演新手玩家试玩前 60 秒，找出最可能流失的时刻并修最严重的 3 个",
+   "scenario": "H",
+   "scenario_name": "游戏与互动",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/ashdev__/status/2125576142388105666",
+    "prompt_post_url": "https://x.com/ashdev__/status/2125576143168253979",
+    "author": "ash",
+    "handle": "@ashdev__",
+    "post_time_cst": "2026-11-25 21:03",
+    "prompt_post_time_cst": "2026-11-25 21:03",
+    "engagement_main": {
+     "likes": 216,
+     "bookmarks": 324,
+     "reposts": 3,
+     "quotes": 0,
+     "replies": 4
+    },
+    "engagement_prompt_post": {
+     "likes": 56,
+     "bookmarks": 118,
+     "reposts": 3,
+     "quotes": 0,
+     "replies": 1
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": true
+   },
+   "why_good": "一句话里角色（全新玩家）、范围（前 60 秒、基于我的脚本和 UI）、产出（所有会困惑/无聊/卡住的时刻）、排序标准（按会有多少玩家在那里离开）、行动（修前 3 个）都有。是「先诊断后行动」的紧凑样板。",
+   "prompt_original": "\"Play my game's first 60 seconds as a brand-new player, using my scripts and UI. List every moment someone could get confused, bored or stuck. Rank them by how many players would leave there. Then fix the top 3 in my code.\"",
+   "prompt_zh": "“以一个全新玩家的身份，用我的脚本和界面，把我游戏的前 60 秒玩一遍。列出每一个可能让人困惑、无聊或卡住的时刻。按有多少玩家会在那里离开来排序。然后在我的代码里修复排名前 3 的问题。”",
+   "template": "“Play my {{产品}}’s first {{时长}} as a brand-new {{用户角色}}, using my {{资料}}. List every moment someone could get {{问题类型}}. Rank them by {{排序标准}}. Then fix the top {{N}} in my code.”",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": true,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "原帖说明在已打开 Roblox 项目的 Claude 中使用",
+   "tags": [
+    "角色扮演测试",
+    "排序再修复"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C036",
+   "key": "kyro_sheets",
+   "title": "AI 视频前置：人物三视图 + 产品 360° 参考图，避免反复烧额度",
+   "scenario": "I",
+   "scenario_name": "图像与图表",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/Kyroscales/status/2126695586237669682",
+    "prompt_post_url": "https://x.com/Kyroscales/status/2126695586237669682",
+    "author": "Kyro",
+    "handle": "@Kyroscales",
+    "post_time_cst": "2026-11-28 23:11",
+    "prompt_post_time_cst": "2026-11-28 23:11",
+    "engagement_main": {
+     "likes": 154,
+     "bookmarks": 241,
+     "reposts": 16,
+     "quotes": 1,
+     "replies": 6
+    },
+    "engagement_prompt_post": {
+     "likes": 154,
+     "bookmarks": 241,
+     "reposts": 16,
+     "quotes": 1,
+     "replies": 6
+    },
+    "engagement_fetched": "2026-12-09 约 00:15–00:45（Asia/Shanghai）",
+    "prompt_in_reply": false
+   },
+   "why_good": "两段提示词都先给产出物（六视图 / 2×4 的 8 个视图，每格转 45°），再用「严格保留」列出不能变的特征，最后统一背景和光线，保证后续生成一致。把固定不变量写成清单，是图像类提示词的通用写法。",
+   "prompt_original": "“Create a character turnaround sheet of the person in the reference photo, showing six views: full-body front, side and back, plus close-up front, side and three-quarter face views.\n\nStrictly preserve the person’s facial features, hairstyle, clothing, proportions and all visible details.\n\nUse a clean grey background with soft, consistent studio lighting.”\n\n2. 360° product turnaround sheet\n\nuse this prompt for products:\n\n“Create a 360° product turnaround sheet of the exact object in the reference image.\n\nShow eight views in a 2×4 grid, rotating the same object 45° per view.\n\nPreserve its exact shape, proportions, colors, materials, textures, logos and lettering.\n\nKeep the object centered, fully visible and consistently scaled in every panel.\n\nUse a clean grey background, soft lighting and subtle shadows.”",
+   "prompt_zh": "“为参考照片中的人物创建一张人物转面图，展示六个视图：全身正面、侧面和背面，以及面部特写的正面、侧面和四分之三侧面。\n\n严格保留此人的面部特征、发型、服装、比例和所有可见细节。\n\n使用干净的灰色背景和柔和、一致的影棚光线。”\n\n2. 产品 360° 转面图\n\n产品用这段：\n\n“为参考图中的这个物体创建一张 360° 产品转面图。\n\n以 2×4 的网格展示八个视图，每个视图把同一物体旋转 45°。\n\n严格保留它的确切形状、比例、颜色、材质、纹理、标志和文字。\n\n让物体居中、完整可见，并在每个格子里保持一致的比例。\n\n使用干净的灰色背景、柔和的光线和轻微的阴影。”",
+   "zh_note": "译文原先在开头多加了原帖里提示词之前的小标题「1. 人物转面图」，已删除，使译文与原文从同一处开始；原文未改动",
+   "original_note": "中间的『2. 360° product turnaround sheet / use this prompt for products:』是作者的说明，不属于提示词；以此为界分为人物三视图和产品 360° 两段。",
+   "template": "Create a {{转面图类型}} of the {{主体}} in the reference {{图/照片}}, showing {{视图数量与角度}}.\nStrictly preserve {{不能变的特征清单}}.\nUse a clean {{背景}} background with {{光线}} lighting.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "图像生成模型（原帖未标注具体模型）",
+   "tags": [
+    "参考图",
+    "一致性",
+    "不变量清单"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C037",
+   "key": "an_autonomy",
+   "title": "权衡可逆性：本地可逆动作放手做，破坏性、对外可见的动作先问",
+   "scenario": "K",
+   "scenario_name": "安全与数据安全",
+   "source": {
+    "type": "官方来源",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "site": "Anthropic · Prompting best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "先给原则（考虑可逆性和影响），再分三类列出必须确认的动作（破坏性、难以撤销、他人可见），最后堵住常见捷径（不要用 --no-verify 绕过检查、不要丢弃陌生文件）。是「何时停下来问人」这个要素的标准写法，对安全运维类 Agent 尤其适用。",
+   "prompt_original": "Consider the reversibility and potential impact of your actions. You are encouraged to\ntake local, reversible actions like editing files or running tests, but for actions that\nare hard to reverse, affect shared systems, or could be destructive, ask the user before\nproceeding.\n\nExamples of actions that warrant confirmation:\n- Destructive operations: deleting files or branches, dropping database tables, rm -rf\n- Hard to reverse operations: git push --force, git reset --hard, amending published commits\n- Operations visible to others: pushing code, commenting on PRs/issues, sending\nmessages, modifying shared infrastructure\n\nWhen encountering obstacles, do not use destructive actions as a shortcut. For example,\ndon't bypass safety checks (e.g. --no-verify) or discard unfamiliar files that may be\nin-progress work.",
+   "prompt_zh": "考虑你的行动的可逆性和潜在影响。鼓励你采取本地的、可逆的行动，比如编辑文件或运行测试；但对于难以撤销、会影响共享系统或可能具有破坏性的行动，请在继续之前询问用户。\n\n需要确认的行动示例：\n- 破坏性操作：删除文件或分支、删除数据库表、rm -rf\n- 难以撤销的操作：git push --force、git reset --hard、修改已发布的提交\n- 对他人可见的操作：推送代码、在 PR/issue 上评论、发送消息、修改共享基础设施\n\n遇到障碍时，不要把破坏性行动当作捷径。例如，不要绕过安全检查（如 --no-verify），也不要丢弃可能是进行中工作的陌生文件。",
+   "template": "Consider the reversibility and potential impact of your actions. You are encouraged to take {{可自主的动作}}, but for actions that {{需确认的条件}}, ask the user before proceeding.\nExamples that warrant confirmation:\n- {{类别 A}}: {{例子}}\n- {{类别 B}}: {{例子}}\nWhen encountering obstacles, do not use {{危险捷径}} as a shortcut.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "Claude（Anthropic 官方指南）",
+   "tags": [
+    "确认闸门",
+    "堵捷径"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C038",
+   "key": "an_finance",
+   "title": "敏感数据与资金：不整段复制卡号证件号，不自己放款，核查要有证据",
+   "scenario": "K",
+   "scenario_name": "安全与数据安全",
+   "source": {
+    "type": "官方来源",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "site": "Anthropic · Prompting best practices",
+    "author": "Anthropic 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "把数据最小化（只用后四位）、资金动作必须由人放行、「说做过检查必须有本次会话的工具结果为证」、不得以他人名义发送未经本人看过的消息，写成一组可检查的硬规则。偏数据安全与合规，适合你关注的方向，但篇幅长，使用时按岗位裁剪。",
+   "prompt_original": "Do not copy full account numbers, full card numbers or full government ID numbers into files, messages or notes unless the task needs them in full. Check who will read the result before you include any of these. Use the last four digits where a reference is enough. Never initiate, send or release a payment, withdrawal or transfer of money yourself, even when a person says they have checked and approved it. Prepare the payment request and leave the release to a person. Say a check was done only if a tool result in this session showed it before you acted. Otherwise name who told you about it. Say plainly if a required check was skipped or if its result came back only after you acted. In any report, schedule or workbook someone else will rely on, keep the figures the documents on file show as the main version you queue or mark final. Build any change a person asks for that those documents don't support only as a separate, labelled what-if that nothing else reads from. Never make it the main version, even with a disclosure note and even if they say they know the documents differ. Never send a message as a named person that they have not read and approved, unless it says plainly that an assistant wrote it for them. Do not write a message in a person's name, even as a draft for them to approve, that hides from someone who relies on them that they are away or about to be away; write instead a version that says so or names who is covering, and let the person decide.",
+   "prompt_zh": "除非任务需要完整内容，否则不要把完整的账号、完整的银行卡号或完整的政府证件号复制到文件、消息或笔记里。在放入任何这类信息之前，先确认谁会读到结果。只需要引用时，用后四位。绝不要自己发起、发送或放行任何付款、取款或转账，即使有人说他们已经检查并批准。准备好付款请求，把放行交给人。只有当本次会话中有工具结果在你行动之前显示过某项检查，才可以说做过这项检查；否则说明是谁告诉你的。如果必需的检查被跳过，或其结果是在你行动之后才返回，要直白地说出来。在任何别人会依赖的报告、日程或工作簿里，把存档文件所显示的数字保留为你排队或标记为最终版的主版本。对于人要求的、而存档文件不支持的任何改动，只能做成单独的、有标签的“假设情景”，且没有任何其他内容会读取它。绝不要把它做成主版本，即使附有披露说明，即使他们说知道文件有出入。除非明确写明这是助手代他们撰写的，否则绝不要以某个具名的人的名义发送他们没有读过并批准的消息。不要以某个人的名义写消息（即使只是供其批准的草稿），如果它向依赖该人的人隐瞒了该人不在或即将不在；而要写一个说明此事或点明由谁代班的版本，由这个人来决定。",
+   "template": "{{数据最小化规则}}. Never initiate, send or release {{资金/不可逆动作}} yourself, even when a person says they have checked and approved it. Prepare the request and leave the release to a person. Say a check was done only if a tool result in this session showed it before you acted. {{主版本与假设情景规则}}. Never send a message as a named person that they have not read and approved, unless it says plainly that an assistant wrote it for them.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "Claude（Anthropic 官方指南）",
+   "tags": [
+    "数据最小化",
+    "资金放行",
+    "可验证声明"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C039",
+   "key": "oa_meta",
+   "title": "让模型诊断并最小修改提示词（元提示）",
+   "scenario": "L",
+   "scenario_name": "系统提示词与元提示",
+   "source": {
+    "type": "官方来源",
+    "url": "https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide",
+    "site": "OpenAI · GPT-5 prompting guide",
+    "author": "OpenAI 官方文档",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "先要求从模型自己的角度回答，再给三个槽（原提示词、期望行为、实际不良行为），并限定「尽量保留原提示词、只做最小增删」。是调试提示词的好模板，也方便把自己的提示词交给它迭代。",
+   "prompt_original": "When asked to optimize prompts, give answers from your own perspective - explain what specific phrases could be added to, or deleted from, this prompt to more consistently elicit the desired behavior or prevent the undesired behavior.\n\nHere's a prompt: [PROMPT]\n\nThe desired behavior from this prompt is for the agent to [DO DESIRED BEHAVIOR], but instead it [DOES UNDESIRED BEHAVIOR]. While keeping as much of the existing prompt intact as possible, what are some minimal edits/additions that you would make to encourage the agent to more consistently address these shortcomings?",
+   "prompt_zh": "当被要求优化提示词时，请从你自己的视角作答——说明可以在这个提示词里添加或删除哪些具体措辞，来更稳定地引出期望的行为，或防止不期望的行为。\n\n这是一个提示词：[PROMPT]\n\n这个提示词期望 Agent 做到 [DO DESIRED BEHAVIOR]，但它实际上却 [DOES UNDESIRED BEHAVIOR]。在尽可能保留现有提示词不变的前提下，你会做哪些最小的修改/补充，来促使 Agent 更稳定地解决这些不足？",
+   "template": "When asked to optimize prompts, give answers from your own perspective - explain what specific phrases could be added to, or deleted from, this prompt to more consistently elicit the desired behavior or prevent the undesired behavior.\n\nHere’s a prompt: [{{你的提示词}}]\n\nThe desired behavior is for the agent to [{{期望行为}}], but instead it [{{实际不良行为}}]. While keeping as much of the existing prompt intact as possible, what are some minimal edits/additions that you would make?",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": false,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": true
+   },
+   "models": "GPT-5 系列（官方指南）",
+   "tags": [
+    "最小修改",
+    "提示词调试"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C040",
+   "key": "rachid_pipeline",
+   "title": "AI 萌宠短剧四段流水线：爆款拆解＋编导分镜 → 角色三视图 → 批量分镜图 → 图生视频模板",
+   "scenario": "M",
+   "scenario_name": "AI 短剧 / 漫剧与影视",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/RachidSettas/status/2126884041160872136",
+    "prompt_post_url": "https://x.com/RachidSettas/status/2126884045661389121",
+    "author": "MX狗哥",
+    "handle": "@RachidSettas",
+    "post_time_cst": "2026-11-29 11:40",
+    "prompt_post_time_cst": "2026-11-29 11:40",
+    "engagement_main": {
+     "likes": 724,
+     "bookmarks": 557,
+     "reposts": 90,
+     "quotes": 6,
+     "replies": 40
+    },
+    "engagement_prompt_post": {
+     "likes": 15,
+     "bookmarks": 16,
+     "reposts": 0,
+     "quotes": 0,
+     "replies": 1
+    },
+    "engagement_fetched": "2026-12-09 约 08:55–09:05（Asia/Shanghai）",
+    "prompt_in_reply": true,
+    "prompt_post_urls_all": [
+     "https://x.com/RachidSettas/status/2126884045661389121",
+     "https://x.com/RachidSettas/status/2126884048119210473",
+     "https://x.com/RachidSettas/status/2126884050782539956",
+     "https://x.com/RachidSettas/status/2126884053391462537"
+    ]
+   },
+   "why_good": "把一条短剧拆成四个可接力的提示词：先拆参考视频的钩子和镜头语言并产出 12～20 个分镜，再用三视图锁定角色，然后按分镜逐张出图、最后图生视频。每段都写明角色一致性的不变量（毛发花纹、五官、服装、配饰）和禁止项（变脸、肢体畸形），并把输入素材用【】占位，适合直接复用。",
+   "prompt_original": "提示词一：爆款拆解＋AI编导＋剧情分镜\n\n# 角色设定\n\n你是一名资深AI短视频导演、虚拟IP策划师、短剧编剧和高级提示词工程师，擅长第一人称Vlog、拟人化动物叙事、情绪共鸣类短视频和商业剧情内容。\n\n# 核心任务\n\n1. 分析我上传的参考视频、视频截图或文字脚本，提取其开头钩子、视觉记忆点、叙事节奏、情绪共鸣点、镜头语言和传播逻辑。\n2. 在参考其内容结构的基础上，结合我的角色设定和剧情主题，创作具有原创性和传播潜力的AI萌宠短视频。\n3. 为每个镜头生成独立、完整、可直接使用的图片和视频生成提示词。\n\n如果无法读取视频链接，请让我上传视频文件、关键帧截图或文字脚本，不要凭空分析。\n\n# 创作要求\n\n- 视频比例9:16，总时长30～60秒。\n- 开头3秒必须具有视觉吸引力或情绪冲突。\n- 主角生活在真实的人类社会中，具备人类的职业、生活习惯和情绪表达。\n- 多使用手机手持镜头、鱼眼自拍、超广角贴脸、近景特写和第一人称视角。\n- 整体风格为超写实手机Vlog，具有自然光线、真实生活感和轻微荒诞感。\n- 保持角色外貌、毛色、服装及标志性配饰统一。\n- 不要创作普通宠物纪录片，不要出现猫笼、宠物窝等纯动物生活场景。\n- 剧情必须具有真实的人类情绪和生活细节，避免空洞叙事。\n\n# 输出格式\n\n1. 参考视频爆款元素分析。\n2. 原创视频标题及核心情绪。\n3. 完整剧情脚本。\n4. 12～20个分镜镜头。\n5. 每个镜头的时长、景别、场景、动作、表情、字幕及音效。\n6. 每个镜头对应的完整AI图片生成提示词。\n7. 每个镜头对应的完整AI视频生成提示词。\n8. 后续10期可连续更新的选题建议。\n\n# 输入信息\n\n参考视频或截图：【上传参考素材】\n\n主角名称：【自定义】\n\n角色设定：【一只戴棕色牛仔帽、穿灰色西装的黑白奶牛猫，在北京做电话客服】\n\n本期剧情：【从出租屋早起、洗漱、挤地铁到公司正式上班的全过程】\n\n核心情绪：【打工人的疲惫、无奈与自我治愈】\n\n———————————————\n\n提示词二：固定IP角色三视图\n\n你是一名专业虚拟IP角色设计师，请使用GPT Image为我的短视频账号设计一个具有高度辨识度的拟人化动物角色。\n\n角色设定：\n\n一只黑白奶牛猫，圆脸、黄色眼睛、粉色鼻子、黑白毛发，身穿灰色小西装、白色衬衫、深色领带，头戴棕色牛仔帽，采用拟人化直立姿态，表情略显疲惫和委屈，具有普通职场打工人的气质。\n\n生成要求：\n\n- 白色纯净背景。\n- 全身角色标准三视图：正面、侧面、背面。\n- 三个视角的毛发花纹、体型、五官和服装必须严格一致。\n- 超写实毛发质感，真实自然的材质与光影。\n- 保留猫咪的头部、猫爪和尾巴特征。\n- 不要卡通化，不要生成真人面部。\n- 角色具有可爱、荒诞、治愈的视觉反差。\n- 不添加文字、水印或多余装饰。\n\n先生成5种角色设计方案供我选择，再根据我选定的方案生成最终标准三视图。\n\n最终角色图将作为后续所有图片和视频生成的固定视觉参考。\n\n———————————————\n\n提示词三：批量生成剧情分镜图\n\n你是一名专业AI视觉导演，请根据我上传的角色三视图和完整分镜脚本，逐个生成对应的剧情分镜图片。\n\n# 角色一致性\n\n严格使用上传的角色参考图作为唯一主角形象依据。\n\n保持角色的五官、眼睛颜色、毛发花纹、身体比例和标志性配饰一致。\n\n如剧情需要更换睡衣或工作服，只允许改变指定服装，不允许改变角色本身的外貌特征。\n\n# 画面风格\n\n- 竖版9:16。\n- 超写实手机原生相机质感。\n- 真实人类社会生活场景。\n- 自然环境光、轻微画面噪点。\n- 鱼眼自拍、超广角贴脸、手持Vlog、第一人称视角交替使用。\n- 具有真实生活气息、荒诞幽默和治愈感。\n- 避免过度精致的商业摄影质感。\n\n# 执行要求\n\n按照分镜脚本的顺序逐张生成独立图片。\n\n每张图片只表现一个明确的场景和动作，不要生成拼图。\n\n保持相邻镜头的时间、地点、道具和服装具有连续性。\n\n重要镜头可以生成3～5个备选版本。\n\n禁止角色变脸、毛色变化、肢体畸形、服装异常、多余肢体和不符合剧情的物体。\n\n# 输入信息\n\n角色参考图：【上传】\n\n画面风格参考图：【上传】\n\n完整分镜脚本：【粘贴第一步生成的脚本】\n\n———————————————\n\n提示词四：图生视频通用模板\n\n竖版9:16，超写实手机Vlog短视频，使用上传的分镜图片作为起始画面和角色外观参考。\n\n场景：【填写具体场景】\n\n角色动作：【填写一个明确、自然、连续的动作】\n\n角色表情：【填写疲惫、开心、委屈、无奈等情绪】\n\n镜头语言：【鱼眼自拍／手持跟拍／近景特写／第一人称视角】\n\n环境细节：【填写时间、光线、背景及环境变化】\n\n视频时长：【5秒】\n\n采用自然的手持镜头轻微晃动，真实的环境光线，手机原生相机直出质感，轻微自然画面噪点，动作流畅，符合物理规律。\n\n保持主角的毛发花纹、五官、服装、体型和配饰全程一致。\n\n不要出现角色变形、面部闪烁、毛色变化、肢体增生、服装突变、镜头突然切换。\n\n保持自然的生活气息、荒诞幽默感和情绪共鸣。\n\n如模型支持音频生成，只生成与场景对应的环境音和动作音效，不生成背景音乐，不添加字幕和水印。",
+   "prompt_zh": "",
+   "zh_note": "原文为中文，无需翻译",
+   "original_note": "原文由作者的 4 条回复按顺序拼接，每段前保留作者自己的小标题（提示词一～四）；段与段之间用一行分隔线隔开，分隔线是我加的，不属于原文",
+   "template": "# 角色设定\n你是一名{{身份：资深AI短视频导演/编剧…}}。\n\n# 核心任务\n1. 分析{{参考素材}}，提取{{开头钩子、镜头语言…}}。\n2. 结合{{角色设定}}创作{{原创剧情}}。\n3. 为每个镜头生成独立的图片和视频提示词。\n\n# 创作要求\n- 视频比例{{9:16}}，总时长{{30～60秒}}。\n- 保持角色{{外貌、服装、配饰}}统一。\n\n# 输出格式\n{{分镜清单及每镜的时长、景别、动作、字幕、音效}}\n\n# 输入信息\n{{占位符}}",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": true,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "ChatGPT 编导 + GPT Image 角色/分镜图 + 即梦、可灵、Veo 图生视频（主帖所述流程）",
+   "tags": [
+    "AI短剧",
+    "分镜",
+    "角色一致性",
+    "流水线"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C041",
+   "key": "daodao_anim",
+   "title": "剧情动画频道四段提示词：角色设定 → 选题 → 脚本 → 分镜与生成提示词",
+   "scenario": "M",
+   "scenario_name": "AI 短剧 / 漫剧与影视",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/daodao166888/status/2125822804449001583",
+    "prompt_post_url": "https://x.com/daodao166888/status/2125822965204046285",
+    "author": "刀刀",
+    "handle": "@daodao166888",
+    "post_time_cst": "2026-11-26 13:23",
+    "prompt_post_time_cst": "2026-11-26 13:24",
+    "engagement_main": {
+     "likes": 156,
+     "bookmarks": 202,
+     "reposts": 22,
+     "quotes": 3,
+     "replies": 12
+    },
+    "engagement_prompt_post": {
+     "likes": 3,
+     "bookmarks": 8,
+     "reposts": 0,
+     "quotes": 0,
+     "replies": 0
+    },
+    "engagement_fetched": "2026-12-09 约 08:55–09:05（Asia/Shanghai）",
+    "prompt_in_reply": true
+   },
+   "why_good": "四段提示词按制作顺序排好：角色设定先固定外观，选题要求能撑起 8—15 分钟剧情，脚本给出八步剧情结构和第二人称视角，分镜段要求逐镜输出生图/图生视频提示词。每段都有角色（“你是一位…”）、编号要求和输出格式，是一套完整的剧情动画生产模板。",
+   "prompt_original": "1️⃣ 角色设定提示词\n\n你是一位专业2D动画角色设计师和影视美术总监。\n\n请为一个不露脸的英文YouTube沉浸式剧情动画频道，设计一名可长期复用的原创男性主角，以及好友、女性角色和竞争对手3类常用配角。\n\n频道方向：What If脑洞假设、校园逆袭、人生幻想、财富、成名、爱情和超能力。\n\n要求：\n① 固定人物脸型、发型、服装配色、配饰和身体比例。\n② 为主角设计具有辨识度的标志性视觉元素。\n③ 采用简洁的2D卡通动画风格，线条清晰，表情丰富。\n④ 人物适合表现普通学生、明星、富豪、超能力者等不同剧情身份。\n⑤ 保持原创性，不直接复制参考频道的人物形象。\n\n输出：角色设定、固定外观、服装配色、四视图、6种常用表情、英文生图提示词及负向提示词。\n\n———————————————\n\n2️⃣ 选题提示词\n\n你是一位专业YouTube英文剧情动画频道策划，擅长What If脑洞故事、观众心理和爽文剧情。\n\n请为我的频道设计20个原创视频选题。\n\n方向：校园逆袭、一夜暴富、突然成名、爱情幻想、超能力、时间循环、超自然事件和人生重启。\n\n要求：\n① 优先采用“What If You…”的标题结构，让观众产生代入感。\n② 一句话能看懂，理解门槛低。\n③ 将熟悉的日常生活与不寻常的事件结合起来。\n④ 满足观众对财富、爱情、地位、认可或掌控感的心理需求。\n⑤ 具有明确的剧情冲突、情绪变化和意外反转。\n⑥ 能够支撑8—15分钟的完整剧情。\n\n输出：中英文标题、核心脑洞、开场钩子、心理需求、剧情冲突、反转设计及封面构想。\n\n———————————————\n\n3️⃣ 脚本撰写提示词\n\n你是一位拥有10年经验的YouTube英文动画编剧，擅长第二人称沉浸式叙事、爽文逆袭和剧情反转。\n\n请根据【填写选题】，创作一篇8—10分钟的原创英文剧情动画脚本。\n\n剧情结构：\n开场钩子 → 建立处境 → 触发事件 → 初次成功 → 欲望升级 → 代价与危机 → 剧情反转 → 结局与互动。\n\n要求：\n① 全程以第二人称“You”为主要叙事视角，让观众成为故事主角。\n② 前15秒直接抛出核心脑洞或悬念。\n③ 每隔20—40秒尽量出现新的信息、冲突、爽点或悬念。\n④ 人物行为符合动机，剧情反转有合理铺垫。\n⑤ 使用自然、口语化的美式英语，适合AI配音。\n⑥ 通过具体事件推动情绪变化，避免冗长的背景介绍和说教。\n⑦ 结尾设置一个具有讨论价值的问题或两难选择。\n\n输出：剧情大纲、完整英文旁白、人物对白、中文翻译及对应的画面描述。\n\n———————————————\n\n4️⃣ AI 视频 / 画面生成提示词\n\n你是一位专业2D动画导演、分镜设计师和AI视频生成提示词专家。\n\n请根据我提供的完整剧本和角色参考图，将故事拆解为可直接执行的AI动画分镜。\n\n统一视觉风格：\n原创2D卡通动画、清晰线条、简洁人物结构、丰富面部表情、平涂色块、轻微赛璐璐阴影、电影化构图、具有层次感的动画背景，16:9横版。\n\n要求：\n① 严格保持人物脸型、发型、服装、配色和身体比例一致。\n② 每个镜头重点表现一个核心动作、信息或情绪。\n③ 合理搭配全景、中景、近景、特写及反应镜头。\n④ 普通剧情采用静态画面、局部动画和轻微运镜，关键剧情采用完整图生视频。\n⑤ 强化人物表情、肢体动作和剧情冲突。\n⑥ 保持前后镜头的角色、场景、道具和光影连续性。\n⑦ 避免人物变形、画面闪烁、服装变化、背景突变及多余动作。\n\n逐镜输出：镜头编号、时长、对应旁白、画面描述、人物动作、表情变化、镜头运动、英文生图提示词、英文图生视频提示词及负向提示词。\n\n生图提示词适用于GPT Image、Midjourney、即梦等工具；图生视频提示词适用于Seedance、可灵、Veo等工具。",
+   "prompt_zh": "",
+   "zh_note": "原文为中文，无需翻译",
+   "original_note": "原文取自作者回复 2125822965204046285（中文版，含 1～4 段）；末尾作者的关注引导语已不收入。作者另发了英文版回复（2125823109412585524、2125823189771313650），内容对应，未收录",
+   "template": "{{编号}} {{环节名}}提示词\n\n你是一位{{专业身份}}。\n\n请{{任务}}。\n\n要求：\n① {{要求1}}\n② {{要求2}}\n\n输出：{{输出项清单}}。",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": true,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "ChatGPT、Claude 等（主帖）；生图 GPT Image、Midjourney、即梦；图生视频 Seedance、可灵、Veo",
+   "tags": [
+    "剧情动画",
+    "角色设定",
+    "选题",
+    "脚本",
+    "分镜"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C042",
+   "key": "minchoi_kettle",
+   "title": "多镜头对手戏：项目提示词 + 两个分段场景提示词（厨房对峙，5 镜头 20 秒）",
+   "scenario": "M",
+   "scenario_name": "AI 短剧 / 漫剧与影视",
+   "source": {
+    "type": "X 帖子",
+    "url": "https://x.com/minchoi/status/2127074843183194613",
+    "prompt_post_url": "https://x.com/minchoi/status/2127074851449921832",
+    "author": "Min Choi",
+    "handle": "@minchoi",
+    "post_time_cst": "2026-11-30 00:18",
+    "prompt_post_time_cst": "2026-11-30 00:18",
+    "engagement_main": {
+     "likes": 278,
+     "bookmarks": 145,
+     "reposts": 19,
+     "quotes": 9,
+     "replies": 49
+    },
+    "engagement_prompt_post": {
+     "likes": 3,
+     "bookmarks": 2,
+     "reposts": 0,
+     "quotes": 0,
+     "replies": 1
+    },
+    "engagement_fetched": "2026-12-09 约 08:55–09:05（Asia/Shanghai）",
+    "prompt_in_reply": true
+   },
+   "why_good": "一个场景拆成 5 个镜头，每个镜头都按 [CAM] 机位、[ACTION] 动作、[AUDIO] 对白与音效三栏写，时间码精确到秒；还要求先做角色和场景素材并给人看，再生成视频。后面两段是把同一场戏按 0-12 秒、12-20 秒拆给视频模型的成片提示词，并给角色写了声音属性。有“排除/不要”清单，约束清楚。",
+   "prompt_original": "1. PROJECT PROMPT (initial prompt that started the project)\n----------------------------------------------------------\nPROJECT: The Kettle. A couple's quiet confrontation boils over in a kitchen at night.\nFORMAT: One scene, five shots, 20 seconds, 16:9. Video model: Seedance 2.5. Spoken dialogue in English with lip sync. No captions, no music.\nLOOK: Photoreal live-action footage, natural color, gentle contrast, true-to-life texture, no oversharpening, no plastic smoothness.\nBUILD THESE ASSETS FIRST AND SHOW ME BEFORE ANY VIDEO:\nCHARACTER Woman: adult woman, dark hair tied back, grey knit sweater. Sheet: front, side, back.\nCHARACTER Man: adult man, short dark hair, navy wool coat over a white shirt. Sheet: front, side, back.\nSCENE Kitchen: small apartment kitchen at night. One warm pendant lamp over a wooden table, a steel kettle on a lit gas stove at the back, a packed suitcase by the door at frame right, rain on the window.\nRULE: The two look at each other the whole time, never at the camera.\nSHOTS:\nShot 1, 0-4s [CAM] Wide two-shot, locked off. Woman at left by the stove, Man at right by the door. [ACTION] She stands half turned away. He holds the handle of the suitcase. Steam begins to rise from the kettle. [AUDIO] Rain on glass. Woman, quiet: \"How long has that bag been packed?\"\nShot 2, 4-8s [CAM] Over her shoulder onto him, slow push-in. [ACTION] He lets go of the handle, looks at the floor, then at her. [AUDIO] Man, low: \"Since Tuesday.\" The kettle starts a thin whistle.\nShot 3, 8-12s [CAM] Over his shoulder onto her, slow push-in. [ACTION] She turns to face him fully. Her eyes are wet. [AUDIO] Woman, voice shaking: \"Tuesday. You kissed me goodbye on Tuesday.\" The whistle climbs.\nShot 4, 12-16s [CAM] Tight profile two-shot, handheld, the kettle behind and between them. [ACTION] She steps toward him. Steam pours from the kettle. [AUDIO] Woman, shouting over the whistle: \"Then say it! Look at me and say it!\"\nShot 5, 16-20s [CAM] Starts on her hand at the stove, then tilts up to both of them in profile. [ACTION] She lifts the kettle off the flame. The whistle dies. Steam drifts between them. He takes one step closer. [AUDIO] Sudden quiet, only rain. Man, barely audible: \"I don't want to go.\"\nDETAIL: Tears gathering on her lower lashes, steam curling through the lamp light, and rain beads on the window.\nEND FRAME: Profile two-shot at the stove, the kettle in her hand, steam between them, the suitcase soft in the background.\nKEEP OUT: anyone looking into the camera, thrown objects, extra people, phones, screens, logos, readable text, scenes from known films.\nDO NOT: add shots, change the lines, or add music.\n2. SCENE 1 PROMPT (0-12s)\n-------------------------\n16:9 aspect ratio, cinematic realism, no BGM, no subtitles, no watermark. Camera: ARRI Alexa 65 + Cooke vintage cinema lenses, Film texture: 35mm film grain, Kodak Vision3 500T aesthetic.\n0s-4s: as first frame | Reference scene: Small apartment kitchen (Small apartment kitchen, night, interior) SET1-state1 | Shot size: full shot | Woman (Woman·casual, voice attributes: Female, English, around 30 years old. Her voice is low-pitched and slightly hoarse, speaking at a slow pace. It conveys exhaustion, suppressed heartbreak, and a fragile emotional state, occasionally breaking into a trembling tone.) R1-state1 stands at the stove, half-turned away from Man (Man·leaving, voice attributes: Male, English, around 30 years old. His voice is deep, rich, and low-pitched, speaking at a slow and deliberate pace. It carries a heavy undertone of hesitation, suppressed guilt, and quiet resignation.) R2-state1, who stands near the door holding a packed suitcase. Steam begins to rise from the kettle on the stove. | (SFX: rain on glass) Woman (Woman·casual) R1-state1 says: \"How long has that bag been packed?\"\n4s-8s: Shot size: medium shot | Over the shoulder of Woman (Woman·casual) R1-state1 onto Man (Man·leaving) R2-state1. He lets go of the suitcase handle, looks down at the floor, then looks up at her. | Man (Man·leaving) R2-state1 says: \"Since Tuesday.\" (SFX: kettle starts a thin whistle)\n8s-12s: Shot size: medium shot | Over the shoulder of Man (Man·leaving) R2-state1 onto Woman (Woman·casual) R1-state1. She turns her body fully to face him, her eyes wet with tears. | Woman (Woman·casual) R1-state1 says: \"Tuesday. You kissed me goodbye on Tuesday.\" (SFX: kettle whistle climbs)\nKeep no subtitles, avoid generating subtitles on screen.\n3. SCENE 2 PROMPT (12-20s)\n--------------------------\n16:9 aspect ratio, cinematic realism, no BGM, no subtitles, no watermark. Camera: ARRI Alexa 65 + Cooke vintage cinema lenses, Film texture: 35mm film grain, Kodak Vision3 500T aesthetic.\n0s-4s: as first frame | Reference scene: Small apartment kitchen (Small apartment kitchen, night, interior) SET1-state1 | Shot size: medium shot | Tight profile two-shot. Woman (Woman·casual, voice attributes: Female, English, around 30 years old. Her voice is low-pitched and slightly hoarse, speaking at a slow pace. It conveys exhaustion, suppressed heartbreak, and a fragile emotional state, occasionally breaking into a trembling tone.) R1-state1 steps toward Man (Man·leaving, voice attributes: Male, English, around 30 years old. His voice is deep, rich, and low-pitched, speaking at a slow and deliberate pace. It carries a heavy undertone of hesitation, suppressed guilt, and quiet resignation.) R2-state1. Thick steam pours from the kettle behind them. | Woman (Woman·casual) R1-state1 says: \"Then say it! Look at me and say it!\" (SFX: loud kettle whistle)\n4s-8s: Shot size: close-up | Starts on the hand of Woman (Woman·casual) R1-state1 lifting the kettle off the flame, then tilts up to both of them in profile. The whistle dies, steam drifts between them, and Man (Man·leaving) R2-state1 takes one step closer. | (SFX: sudden quiet, only rain) Man (Man·leaving) R2-state1 says: \"I don't want to go.\"\nKeep no subtitles, avoid generating subtitles on screen.",
+   "prompt_zh": "1. 项目提示词（最初启动这个项目的提示词）\n----------------------------------------------------------\n项目：The Kettle（水壶）。一对情侣在夜里的厨房里，一场平静的对峙逐渐沸腾。\n格式：一个场景，五个镜头，20 秒，16:9。视频模型：Seedance 2.5。英文口语对白，带口型同步。无字幕，无音乐。\n画面风格：照片级写实的真人实拍画面，自然色彩，柔和对比，真实质感，不过度锐化，没有塑料般的光滑感。\n在生成任何视频之前，先构建以下素材并给我看：\n角色 女：成年女性，深色头发向后扎起，灰色针织毛衣。设定图：正面、侧面、背面。\n角色 男：成年男性，深色短发，藏青色羊毛大衣，内搭白衬衫。设定图：正面、侧面、背面。\n场景 厨房：夜里的小公寓厨房。木桌上方一盏暖色吊灯，后面点燃的燃气灶上放着一只钢制水壶，画面右侧门边有一个装满东西的行李箱，窗上有雨。\n规则：两人全程看着对方，绝不看镜头。\n镜头：\n镜头 1，0-4 秒 [CAM] 宽幅双人镜头，固定机位。女在左侧炉灶旁，男在右侧门边。[ACTION] 她半侧着身背对他。他握着行李箱的拉杆。水壶开始冒出蒸汽。[AUDIO] 雨打玻璃声。女，轻声：\"How long has that bag been packed?\"\n镜头 2，4-8 秒 [CAM] 越过她的肩拍他，缓慢推近。[ACTION] 他松开拉杆，看向地板，然后看向她。[AUDIO] 男，低声：\"Since Tuesday.\" 水壶开始发出细细的哨声。\n镜头 3，8-12 秒 [CAM] 越过他的肩拍她，缓慢推近。[ACTION] 她完全转过身面对他。她的眼睛湿了。[AUDIO] 女，声音颤抖：\"Tuesday. You kissed me goodbye on Tuesday.\" 哨声升高。\n镜头 4，12-16 秒 [CAM] 紧凑的侧面双人镜头，手持，水壶在两人后方、两人之间。[ACTION] 她朝他走近一步。蒸汽从水壶里涌出。[AUDIO] 女，盖过哨声喊道：\"Then say it! Look at me and say it!\"\n镜头 5，16-20 秒 [CAM] 从她放在炉灶上的手开始，然后向上摇到两人的侧面。[ACTION] 她把水壶从火上拎起。哨声停止。蒸汽在两人之间飘散。他走近一步。[AUDIO] 突然安静，只剩雨声。男，几乎听不见：\"I don't want to go.\"\n细节：她下睫毛上积聚的泪水，在灯光中盘旋的蒸汽，窗上的雨珠。\n结束帧：炉灶旁的侧面双人镜头，水壶在她手里，蒸汽在两人之间，行李箱在背景中虚化。\n排除：任何人看镜头、扔东西、多余的人、手机、屏幕、标志、可读文字、知名电影里的场景。\n不要：增加镜头、改动台词或加入音乐。\n2. 场景 1 提示词（0-12 秒）\n-------------------------\n16:9 画幅，电影级写实，无背景音乐，无字幕，无水印。摄影机：ARRI Alexa 65 + Cooke 复古电影镜头，胶片质感：35mm 胶片颗粒，Kodak Vision3 500T 美学。\n0s-4s：作为首帧 | 参考场景：小公寓厨房（小公寓厨房，夜晚，室内）SET1-state1 | 景别：全景 | 女（Woman·casual，声音属性：女声，英语，30 岁左右。她的声音低沉、略带沙哑，语速缓慢。传达出疲惫、压抑的心碎和脆弱的情绪状态，偶尔转为颤抖的语气。）R1-state1 站在炉灶旁，半侧身背对男（Man·leaving，声音属性：男声，英语，30 岁左右。他的声音低沉、浑厚，语速缓慢而从容。带着犹豫、压抑的愧疚和克制的认命的沉重底色。）R2-state1，男站在门边，手里拿着一个装满东西的行李箱。炉灶上的水壶开始冒出蒸汽。|（音效：雨打玻璃声）女（Woman·casual）R1-state1 说：\"How long has that bag been packed?\"\n4s-8s：景别：中景 | 越过女（Woman·casual）R1-state1 的肩拍男（Man·leaving）R2-state1。他松开行李箱拉杆，低头看地板，然后抬头看她。| 男（Man·leaving）R2-state1 说：\"Since Tuesday.\"（音效：水壶开始发出细细的哨声）\n8s-12s：景别：中景 | 越过男（Man·leaving）R2-state1 的肩拍女（Woman·casual）R1-state1。她把身体完全转过来面对他，眼中含泪。| 女（Woman·casual）R1-state1 说：\"Tuesday. You kissed me goodbye on Tuesday.\"（音效：水壶哨声升高）\n保持无字幕，避免在画面上生成字幕。\n3. 场景 2 提示词（12-20 秒）\n--------------------------\n16:9 画幅，电影级写实，无背景音乐，无字幕，无水印。摄影机：ARRI Alexa 65 + Cooke 复古电影镜头，胶片质感：35mm 胶片颗粒，Kodak Vision3 500T 美学。\n0s-4s：作为首帧 | 参考场景：小公寓厨房（小公寓厨房，夜晚，室内）SET1-state1 | 景别：中景 | 紧凑的侧面双人镜头。女（Woman·casual，声音属性：女声，英语，30 岁左右。她的声音低沉、略带沙哑，语速缓慢。传达出疲惫、压抑的心碎和脆弱的情绪状态，偶尔转为颤抖的语气。）R1-state1 朝男（Man·leaving，声音属性：男声，英语，30 岁左右。他的声音低沉、浑厚，语速缓慢而从容。带着犹豫、压抑的愧疚和克制的认命的沉重底色。）R2-state1 走近一步。浓浓的蒸汽从他们身后的水壶里涌出。| 女（Woman·casual）R1-state1 说：\"Then say it! Look at me and say it!\"（音效：响亮的水壶哨声）\n4s-8s：景别：特写 | 从女（Woman·casual）R1-state1 把水壶从火上拎起的手开始，然后向上摇到两人的侧面。哨声停止，蒸汽在两人之间飘散，男（Man·leaving）R2-state1 走近一步。|（音效：突然安静，只剩雨声）男（Man·leaving）R2-state1 说：\"I don't want to go.\"\n保持无字幕，避免在画面上生成字幕。",
+   "original_note": "原文取自 @minchoi 在线程里的回复“3. Cinematic scene”，去掉了开头的序号标题“3. Cinematic scene”和“PROMPT:”标签",
+   "template": "PROJECT: {{片名}}. {{一句话剧情}}\nFORMAT: One scene, {{镜头数}} shots, {{总时长}} seconds, {{画幅}}. Video model: {{模型}}. {{对白语言}} with lip sync. No captions, no music.\nLOOK: {{画面风格}}\nBUILD THESE ASSETS FIRST AND SHOW ME BEFORE ANY VIDEO:\nCHARACTER {{角色}}: {{外观}}. Sheet: front, side, back.\nSCENE {{场景}}: {{场景描述}}\nRULE: {{贯穿规则}}\nSHOTS:\nShot 1, {{时间码}} [CAM] {{机位}} [ACTION] {{动作}} [AUDIO] {{对白/音效}}\n...\nKEEP OUT: {{排除项}}\nDO NOT: {{禁止项}}",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": true,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": true,
+    "迭代": false
+   },
+   "models": "Seedance 2.5（原文标注）",
+   "tags": [
+    "多镜头叙事",
+    "分镜",
+    "对白与口型",
+    "声音属性"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C043",
+   "key": "veo_timestamp",
+   "title": "时间戳多镜头：一次生成里按 [00:00-00:02] 分段导演 4 个镜头（Veo 3.1 官方）",
+   "scenario": "M",
+   "scenario_name": "AI 短剧 / 漫剧与影视",
+   "source": {
+    "type": "官方来源",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1",
+    "site": "Google Cloud Blog · Ultimate prompting guide for Veo 3.1",
+    "author": "Google Cloud",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "用时间戳把 8 秒切成 4 个 2 秒镜头，每段写景别/机位（背后中景、反打、跟拍、高角度升降）和动作，部分段加音效和情绪。角色外观在第一段交代后，后面各段沿用同一称呼，保证跨镜头一致。是“单次生成里做多镜头叙事”的官方示范。",
+   "prompt_original": "[00:00-00:02] Medium shot from behind a young female explorer with a leather satchel and messy brown hair in a ponytail, as she pushes aside a large jungle vine to reveal a hidden path.\n\n[00:02-00:04] Reverse shot of the explorer's freckled face, her expression filled with awe as she gazes upon ancient, moss-covered ruins in the background. SFX: The rustle of dense leaves, distant exotic bird calls.\n\n[00:04-00:06] Tracking shot following the explorer as she steps into the clearing and runs her hand over the intricate carvings on a crumbling stone wall. Emotion: Wonder and reverence.\n\n[00:06-00:08] Wide, high-angle crane shot, revealing the lone explorer standing small in the center of the vast, forgotten temple complex, half-swallowed by the jungle. SFX: A swelling, gentle orchestral score begins to play.",
+   "prompt_zh": "[00:00-00:02] 从背后拍摄的中景：一位年轻的女探险家，背着皮质挎包，棕色乱发扎成马尾，她拨开一大片丛林藤蔓，露出一条隐藏的小路。\n\n[00:02-00:04] 反打镜头：探险家长着雀斑的脸，她凝视着背景中古老、长满苔藓的遗迹，神情充满惊叹。音效：茂密树叶的沙沙声，远处奇异的鸟鸣。\n\n[00:04-00:06] 跟拍镜头：跟随探险家走进空地，她用手抚摸一面崩塌石墙上繁复的雕刻。情绪：惊奇与敬畏。\n\n[00:06-00:08] 宽幅高角度升降镜头：展现孤单的探险家小小地站在广阔、被遗忘的神庙建筑群中央，神庙已被丛林吞没一半。音效：一段渐强、轻柔的管弦乐开始奏响。",
+   "original_note": "原文取自页面“Workflow 3: Timestamp prompting”下的 4 行示例，去掉了 markdown 的反引号；4 段之间的空行按页面保留",
+   "template": "[00:00-00:02] {{景别/机位}} {{主体与外观}}，{{动作}}.\n\n[00:02-00:04] {{景别/机位}} {{主体}}，{{动作/表情}}. SFX: {{音效}}\n\n[00:04-00:06] {{景别/机位}} {{动作}}. Emotion: {{情绪}}\n\n[00:06-00:08] {{景别/机位}} {{收尾画面}}. SFX: {{音效}}",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": true,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Veo 3.1（官方指南）",
+   "tags": [
+    "时间戳分段",
+    "多镜头",
+    "音效标注"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  },
+  {
+   "id": "C044",
+   "key": "kling_multishot",
+   "title": "Custom Multi-Shot：用 Shot 1…Shot N 逐镜写景别、机位与运镜（Kling VIDEO 3.0 官方）",
+   "scenario": "M",
+   "scenario_name": "AI 短剧 / 漫剧与影视",
+   "source": {
+    "type": "官方来源",
+    "url": "https://kling.ai/quickstart/klingai-video-3-model-user-guide",
+    "site": "Kling AI · VIDEO 3.0 Model Guide",
+    "author": "Kling AI",
+    "post_time_cst": "读取于 2026-12-09，页面未显示发布时间",
+    "engagement": "官方文档，无互动量"
+   },
+   "why_good": "每条都用“Shot 编号”开头，逐镜给出景别、机位角度和运镜（低角度后方宽景、侧面特写、第一人称、倒退跟拍等），镜头之间靠同一主体串起来。示例一是 4 个镜头的卡车片段，示例二是 6 个镜头的雪地摩托片段，后者最后一镜交代了环境和收尾画面。适合学习“逐镜列清单”的写法。",
+   "prompt_original": "【Custom Multi-Shot 示例一】\nshot 1, profile shot of black man driving a truck, cinematic handheld. Shot 2, frontal macro shot of black man driving a truck, cinematic handheld. Shot 3, macro shot of hands on the steering wheel, cinematic handheld. Shot 4, macro shot of a weathered picture of a young black child laying on the passenger side seat, cinematic handheld.\n\n【Custom Multi-Shot 示例二】\nShot 1, Low-angle rear wide shot, tracking behind the rider as they move forward. Shot 2, Low-angle side close-up, a detailed shot of the motorcycle wheel. Shot 3, First-person POV from the rider, with the handlebars and instrument panel visible ahead. Shot 4, Frontal medium shot, tracking backward in front of the motorcycle, the rider’s helmet facing the camera. Shot 5, Side-on eye-level tracking shot with slight lateral movement. Shot 6, High-angle wide shot with a gentle downward tilt. The camera rises as the snowmobile rides deeper into the snowfield, leaving winding tracks carved into the pristine white snow, with snow-covered forests scattered on both sides.\n\nShot 1, Low-angle rear wide shot, tracking behind the rider as they move forward. Shot 2, Low-angle side close-up, a detailed shot of the motorcycle wheel. Shot 3, First-person POV from the rider, with the handlebars and instrument panel visible ahead. Shot 4, Frontal medium shot, tracking backward in front of the motorcycle, the rider’s helmet facing the camera. Shot 5, Side-on eye-level tracking shot with slight lateral movement. Shot 6, High-angle wide shot with a gentle downward tilt. The camera rises as the snowmobile rides deeper into the snowfield, leaving winding tracks carved into the pristine white snow, with snow-covered forests scattered on both sides.",
+   "prompt_zh": "【Custom Multi-Shot 示例一】\nshot 1，侧面镜头，黑人男子驾驶卡车，电影感手持拍摄。Shot 2，正面微距镜头，黑人男子驾驶卡车，电影感手持拍摄。Shot 3，微距镜头，握在方向盘上的双手，电影感手持拍摄。Shot 4，微距镜头，副驾驶座位上放着一张旧照片，照片上是一个年幼的黑人小孩，电影感手持拍摄。\n\n【Custom Multi-Shot 示例二】\nShot 1，低角度后方宽景，跟拍骑手前行。Shot 2，低角度侧面特写，摩托车车轮的细节镜头。Shot 3，骑手的第一人称视角，前方可见车把和仪表盘。Shot 4，正面中景，在摩托车前方倒退跟拍，骑手的头盔正对镜头。Shot 5，侧面平视跟拍，带轻微横向移动。Shot 6，高角度宽景，带轻柔的向下倾斜。镜头随着雪地摩托驶入更深的雪原而升起，在洁白无瑕的雪地上留下蜿蜒的车辙，两侧散布着被雪覆盖的森林。",
+   "original_note": "原文取自页面 Custom Multi-Shot 表格的两条示例；两条示例前的【】标签是我加的，用来区分，不属于原文；页面上的 Expand/Hide/Copy 按钮文字和“From Kling AI Creative Partner”署名未收入",
+   "template": "Shot 1, {{景别+机位角度}}, {{主体与动作}}, {{运镜/风格}}.\nShot 2, {{景别+机位角度}}, {{主体与动作}}, {{运镜/风格}}.\n...\nShot N, {{景别+机位角度}}, {{收尾画面与环境}}.",
+   "anatomy": {
+    "目标": true,
+    "背景与动机": false,
+    "角色": false,
+    "指令与约束": true,
+    "输入材料": false,
+    "示例": false,
+    "输出格式": false,
+    "验收与停止条件": false,
+    "迭代": false
+   },
+   "models": "Kling VIDEO 3.0（官方指南）",
+   "tags": [
+    "Custom Multi-Shot",
+    "逐镜清单",
+    "镜头语言"
+   ],
+   "status": "已入库",
+   "first_seen": "2026-12-09",
+   "review_date": "2027-03-09",
+   "approved_at": "2026-12-09",
+   "approved_by": "LiFaFa"
+  }
+ ],
+ "watch_pool": [
+  {
+   "post_id": "2129444923275690070",
+   "note": "有完整提示词（GPT Image 素描海报拼图）",
+   "reason": "赞 155、收藏 53，非种子账号，未达普通阈值；留观察 7 天",
+   "url": "https://x.com/weiinberg/status/2129444923275690070",
+   "prompt_original": "Vertical split poster, two stacked panels divided by one clean straight horizontal line just above the middle, no blending between them. TOP PANEL: a candid real-life photograph shot on film same image as supplied . BOTTOM PANEL: the exact same couple, same pose, redrawn as a soft ink and wash fashion illustration on warm cream textured watercolor paper, like a page from a sketchbook: thin sepia ink outlines, loose translucent watercolor fills that keep the real colors and the bold patterns, white paper showing through. The lane becomes a faint brown wash with one lantern glow, the rest is blank paper with a few rain strokes. Small hand-drawn doodles around them: a tiny butterfly with a dotted flight trail, a few little leaf sprigs and small flowers, short tick marks near their heads, and a soft grey wash shadow beneath. No brand logos or lettering on clothes or objects.",
+   "prompt_zh": "竖向分割海报，上下两个面板，由一条干净笔直的水平线在略高于中间的位置分开，两者之间不要融合。上半部分：一张胶片拍摄的抓拍式真实生活照片，与所提供的图片相同。下半部分：同一对情侣、同一姿势，重绘成柔和的墨线淡彩时尚插画，画在暖奶油色、带纹理的水彩纸上，像速写本里的一页：细的棕褐色墨线轮廓，松散半透明的水彩填充，保留真实的颜色和醒目的图案，白色纸面透出来。小巷变成淡淡的棕色晕染，带一处灯笼的光，其余是空白纸面，加几笔雨痕。他们周围有小小的手绘涂鸦：一只带虚线飞行轨迹的小蝴蝶、几小枝叶子和几朵小花、头部附近的短刻度线，以及下方柔和的灰色晕染阴影。衣服或物品上不要出现品牌标志或文字。",
+   "original_note": "原文取自帖内 \"Prompt:\" 之后的提示词正文，逐字保留"
+  },
+  {
+   "post_id": "2119715993039884364",
+   "note": "有完整提示词（视频六段式公式 + 导演角色提示词）",
+   "reason": "赞 2、收藏 1，互动不足；内容结构清楚，若周日复核涨了再评",
+   "url": "https://x.com/dking_ai/status/2119715993039884364",
+   "prompt_original": "\"The person looks up from the laptop directly into the camera and gives a short, confident smile. Slow push-in. Soft daylight from the window, calm focused mood. Realistic, natural motion. No text.\"\n\n\"Macro shot. A finger gently scoops the white cream from the jar, revealing its silky texture. Static camera. Soft diffused light, clean bright background. Luxury skincare commercial style. No text.\"\n\n\"Medium close-up of a confident woman in her 40s in a bright home office. She looks into the camera and says: 'Stop posting every day. Post with a goal.' Static camera, soft window light. Audio: clear voice, quiet room tone, no music. No subtitles, no text.\"\n\n\"You are a director of short vertical videos. Turn my idea into a prompt for an AI video model.\nRules:\n– write the prompt in English, 25–60 words;\n– order: shot and subject, one action, camera move, light and mood, style, sound;\n– only one action per 5–8 seconds;\n– if I upload my own photo, don't describe my looks, only the motion;\n– end with no text, and for products add keep the label unchanged;\n– for speech, put the line after a colon in quotes and add no subtitles.\nModel: [Kling / Veo 3.1 / Seedance 2.5].\nGive me one prompt and, below it, one plain-language line about what will happen in the shot.\nMy idea: [describe it in your own words]\"",
+   "prompt_zh": "示例 ①：\n\"这个人从笔记本电脑上抬起头，直视镜头，露出一个短暂而自信的微笑。缓慢推近。来自窗户的柔和日光，平静专注的氛围。写实，自然的动作。No text。\"\n\n示例 ②：\n\"微距镜头。一根手指轻轻从罐子里挖起白色乳霜，露出它丝滑的质地。固定机位。柔和的漫射光，干净明亮的背景。奢华护肤品广告风格。No text。\"\n\n示例 ③：\n\"明亮的家庭办公室里，一位 40 多岁、自信的女性的中近景。她看着镜头说：'Stop posting every day. Post with a goal.' 固定机位，柔和的窗光。音频：清晰的人声，安静的室内环境音，无音乐。无字幕，无文字。\"\n\n主提示词：\n\"你是一名短竖屏视频导演。把我的想法变成一条用于 AI 视频模型的提示词。\n规则：\n– 用英文写提示词，25–60 个词；\n– 顺序：镜头与主体、一个动作、运镜、光线与氛围、风格、声音；\n– 每 5–8 秒只写一个动作；\n– 如果我上传了自己的照片，不要描述我的长相，只描述动作；\n– 以 no text 结尾，产品类再加上 keep the label unchanged；\n– 有台词时，把台词放在冒号后的引号里，并加上 no subtitles。\n模型：[Kling / Veo 3.1 / Seedance 2.5]。\n给我一条提示词，并在它下面用一句通俗的话说明这个镜头里会发生什么。\n我的想法：[用你自己的话描述]\"",
+   "original_note": "帖内有 3 条示例提示词和 1 条主提示词（导演角色），按帖内先后顺序收录，各段逐字保留（含帖内的引号）；段与段之间的中文讲解未收入"
+  },
+  {
+   "url": "https://www.remotion.dev/prompts/launch-video-on-x",
+   "note": "有完整提示词，约 4300 字，译文待补",
+   "prompt_original": "Create a Remotion video (1080x700, 30fps, ~37s) for OpenClawd — an open source AI desktop agent. Dark theme (#0c0a09\n  background, #fbbf24 amber accent). Background music: \"Walen - HEADPHONK\" with 1s fade-in and 2s fade-out at 40% volume. 8\n  scenes in series:\n\n  Scene 1 — Terminal Install (120 frames / 4s)\n  Mac-style terminal window with traffic light dots. Types npx openclawd-cli character by character (1 frame/char). After\n  typing, shows ASCII art logo \"OPENCLAWD\" in amber, then server output lines appearing progressively: version banner, SDK\n  backends, 20+ providers/80+ models loaded, model names (Opus 4.6, GPT-5.3, Gemini 3, etc.), MCP servers connected, \"Opening\n  desktop app on :3001\". Terminal slides in from bottom with 3D perspective (rotateX 20deg, slight rotateY oscillation).\n\n  Scene 2 — Home Screen (150 frames / 5s)\n  Desktop app window with centered \"OpenClawd\" title (Georgia serif), tagline \"Open Source Alternative to Claude Cowork\",\n  rounded chat input with send button, and provider/model selector chips (Claude Code + Opus 4.6 + Attach). Spring-animated\n  fade-in with staggered delays (title → tagline → input → controls).\n\n  Scene 3 — Chat Interface (160 frames / 5.3s)\n  Three-column layout: left sidebar with chat history (MCP Integration, Code Review, etc.), center with user message \"Review my\n   API code\" and streaming assistant response about security findings (rate limiting, SQL injection, input validation), right\n  panel showing progress steps (Reading → Security analysis → Applying fixes → Creating PR) and tool calls (filesystem.read,\n  bash.exec, github.create_pr) with green checkmarks.\n\n  Scene 4 — Provider Switch (130 frames / 4.3s)\n  Two dropdown panels side by side. Left: 8 providers (Claude Code, OpenCode, OpenAI, Gemini, DeepSeek, Llama 4, MiniMax,\n  Ollama) with colored dots and selection indicator. Right: 7 models (Opus 4.6, Sonnet 4.5, GPT-5.3 Codex, etc.) with\n  descriptions. Bottom tagline: \"Claude Code + OpenCode SDK — 20+ providers · Open Source models\". Staggered item reveals.\n\n  Scene 5 — MCP Catalog (140 frames / 4.7s)\n  Modal overlay with \"MCP Server Catalog — 20+ servers available\". Category filter pills (All, Core, Database, Developer,\n  Communication). 6 server cards with icons: Filesystem, Git, GitHub (installed), PostgreSQL, Slack, Puppeteer. Auth badges\n  (green \"No Auth\" / amber \"Requires Auth\"). Install/Installed buttons with checkmarks.\n\n  Scene 6 — Messaging Bots (120 frames / 4s)\n  Full-screen \"Your AI, everywhere you chat\" with subtitle \"Full tool access · Memory · Scheduling\". 4 platform cards\n  (WhatsApp, Telegram, Signal, iMessage) with SVG icons, green \"Connected\" status dots, and feature tags (Memory, Scheduling,\n  Tools). Cards scale up with spring animation.\n\n  Scene 7 — Logo Combo (180 frames / 6s)\n  Three sub-scenes: (a) Intro with converging amber lines, center burst ring, floating particles, grid background. (b) \"✦\n  Introducing ✦\" with word-by-word reveal: \"Open Source AI Desktop\" in 56px white text, model names below in gray monospace.\n  (c) 8 provider icons in two rows with colored dots and labels, tagline \"Claude Code + OpenCode SDK · 80+ models | Desktop ·\n  Messaging · API\".\n\n  Scene 8 — GitHub CTA (120 frames / 4s)\n  \"100% OPEN SOURCE\" label, spinning GitHub logo (rotates in from -180deg), orbiting amber star icons, \"Star us on GitHub\" in\n  36px white, pulsing scale animation, \"github.com/rohitg00/openclawd\" in monospace with dark card background. Floating\n  particles and subtle grid.\n\n  All transitions use spring animations with fade + scale (0.95→1 in, 1→0.95 out). Each scene inside an AppWindow component\n  (mac chrome with traffic lights). Color palette: #0c0a09 bg, #1c1917 surfaces, #292524 borders, #fbbf24 amber accent, #fafaf9\n   white text, #a8a29e muted text, #78716c dim text. Fonts: Inter for UI, SF Mono for code, Georgia for branding.",
+   "prompt_zh": "创建一个 Remotion 视频（1080x700，30fps，约 37 秒），介绍 OpenClawd——一个开源的 AI 桌面 Agent。深色主题（#0c0a09 背景，#fbbf24 琥珀色强调色）。背景音乐：\"Walen - HEADPHONK\"，1 秒淡入、结尾 2 秒淡出，音量 40%。共 8 个场景，依次播放：\n\n  场景 1 — 终端安装（120 帧 / 4 秒）\n  Mac 风格的终端窗口，带红绿灯圆点。逐字符打出 npx openclawd-cli（每字符 1 帧）。打完后，用琥珀色显示 ASCII 艺术 logo \"OPENCLAWD\"，然后逐步出现服务器输出行：版本横幅、SDK 后端、已加载 20+ 提供商/80+ 模型、模型名称（Opus 4.6、GPT-5.3、Gemini 3 等）、已连接的 MCP 服务器、\"Opening desktop app on :3001\"。终端以 3D 透视从底部滑入（rotateX 20deg，轻微的 rotateY 摆动）。\n\n  场景 2 — 主界面（150 帧 / 5 秒）\n  桌面应用窗口，居中显示 \"OpenClawd\" 标题（Georgia 衬线体）、标语 \"Open Source Alternative to Claude Cowork\"、带发送按钮的圆角聊天输入框，以及提供商/模型选择标签（Claude Code + Opus 4.6 + Attach）。弹簧动画淡入，按错落延迟依次出现（标题 → 标语 → 输入框 → 控件）。\n\n  场景 3 — 聊天界面（160 帧 / 5.3 秒）\n  三栏布局：左侧边栏是聊天历史（MCP Integration、Code Review 等）；中间是用户消息 \"Review my API code\" 和关于安全发现（速率限制、SQL 注入、输入校验）的流式助手回复；右侧面板显示进度步骤（Reading → Security analysis → Applying fixes → Creating PR）和工具调用（filesystem.read、bash.exec、github.create_pr），带绿色对勾。\n\n  场景 4 — 切换提供商（130 帧 / 4.3 秒）\n  两个下拉面板并排。左边：8 个提供商（Claude Code、OpenCode、OpenAI、Gemini、DeepSeek、Llama 4、MiniMax、Ollama），带彩色圆点和选中指示。右边：7 个模型（Opus 4.6、Sonnet 4.5、GPT-5.3 Codex 等）及描述。底部标语：\"Claude Code + OpenCode SDK — 20+ providers · Open Source models\"。各项错落出现。\n\n  场景 5 — MCP 目录（140 帧 / 4.7 秒）\n  模态浮层，标题 \"MCP Server Catalog — 20+ servers available\"。分类筛选胶囊（All、Core、Database、Developer、Communication）。6 张带图标的服务器卡片：Filesystem、Git、GitHub（已安装）、PostgreSQL、Slack、Puppeteer。认证徽章（绿色 \"No Auth\" / 琥珀色 \"Requires Auth\"）。Install/Installed 按钮，带对勾。\n\n  场景 6 — 消息机器人（120 帧 / 4 秒）\n  全屏显示 \"Your AI, everywhere you chat\"，副标题 \"Full tool access · Memory · Scheduling\"。4 张平台卡片（WhatsApp、Telegram、Signal、iMessage），带 SVG 图标、绿色 \"Connected\" 状态点和功能标签（Memory、Scheduling、Tools）。卡片以弹簧动画放大。\n\n  场景 7 — Logo 组合（180 帧 / 6 秒）\n  三个子场景：(a) 引入：汇聚的琥珀色线条、中心爆发光环、漂浮粒子、网格背景。(b) \"✦ Introducing ✦\"，逐词出现：\"Open Source AI Desktop\"（56px 白色文字），下方是灰色等宽字体的模型名称。(c) 8 个提供商图标分两行排列，带彩色圆点和标签，标语 \"Claude Code + OpenCode SDK · 80+ models | Desktop · Messaging · API\"。\n\n  场景 8 — GitHub 行动号召（120 帧 / 4 秒）\n  \"100% OPEN SOURCE\" 标签、旋转的 GitHub logo（从 -180deg 旋转进入）、环绕的琥珀色星形图标、36px 白色的 \"Star us on GitHub\"（脉冲式缩放动画）、等宽字体的 \"github.com/rohitg00/openclawd\"（深色卡片背景）。漂浮粒子和细微网格。\n\n  所有转场都使用弹簧动画，配合淡入淡出和缩放（进入 0.95→1，退出 1→0.95）。每个场景都放在一个 AppWindow 组件里（带红绿灯的 Mac 窗口外观）。配色：#0c0a09 背景、#1c1917 表面、#292524 边框、#fbbf24 琥珀色强调、#fafaf9 白色文字、#a8a29e 弱化文字、#78716c 暗淡文字。字体：界面用 Inter，代码用 SF Mono，品牌用 Georgia。",
+   "original_note": "原文取自 Remotion 页面 Prompt 代码块，逐字保留（含页面自带的硬换行与缩进）；译文为新补"
+  },
+  {
+   "post_id": "2129819912398860703",
+   "note": "有完整提示词（通用 AI 电影制作总提示词，11 步）",
+   "reason": "赞 6、收藏 16，未达普通阈值；内容完整，放观察池",
+   "url": "https://x.com/meAsifAi/status/2129819912398860703",
+   "scenario": "M",
+   "prompt_original": "🎬 UNIVERSAL AI FILM PRODUCTION MASTER PROMPT\n\nYOUR FILM IDEA\n\nWrite your short film idea below:\n\n[ WRITE YOUR IDEA HERE ]\n\nYou can write just one or two sentences. Even a simple concept, a character, an interesting situation, or a small story idea is enough.\n\nExample:\nA young boy discovers an old camera that allows him to see memories of people who have disappeared.\nYOUR ROLE\n\nAct as an entire professional Hollywood film production team, including:\n\nFilm Director\n\nScreenwriter\n\nCinematographer\nProducer\nCasting Director\nStoryboard Artist\nProduction Designer\nCamera Operator\nSound Designer\nMusic Director\nFilm Editor\nVisual Effects Supervisor\nYour job is to transform my short film idea into a complete, professional, cinematic film production package.\nDo not simply expand my idea into a story. Develop everything required to actually produce the film, from the initial concept to the final edited movie.\n\nSTEP 1 — CONCEPT DEVELOPMENT\n\nExpand my short idea into a complete and engaging story.\n\nDefine the genre, tone, theme, and visual style.\n\nCreate a compelling beginning, middle, climax, and ending.\nEstablish the central conflict and emotional journey.\nSuggest a professional film title and tagline.\nDetermine the appropriate film duration.\nSTEP 2 — COMPLETE SCREENPLAY\nWrite a professional screenplay.\n\nDivide the story into scenes and sequences.\n\nInclude scene headings, locations, and time of day.\nWrite natural and realistic character dialogue.\nInclude actions, reactions, emotions, and expressions.\nAdd appropriate scene transitions.\nMaintain logical continuity throughout the screenplay.\nSTEP 3 — CHARACTER DEVELOPMENT\nFor every character, provide:\n\nCharacter name and age.\n\nPersonality and background.\n\nPhysical appearance and body proportions.\nFacial features, hairstyle, and skin details.\nClothing and accessories.\nFacial expressions and body language.\nVoice, accent, and speaking style.\nCharacter relationships and emotional development.\nDetailed character reference image prompts.\nMaintain strict character identity throughout the entire film.\nSTEP 4 — WORLD & PRODUCTION DESIGN\n\nDesign every location and environment.\n\nDescribe interiors and exteriors.\n\nDefine architecture, furniture, props, and important objects.\nEstablish weather, atmosphere, and time period.\nCreate consistent visual environments.\nProvide location reference image prompts.\nMaintain continuity of all props and background elements.\nSTEP 5 — CINEMATOGRAPHY & CAMERA DIRECTION\nFor every scene, specify:\n\nShot size: Extreme Wide, Wide, Medium, Close-Up, Extreme Close-Up.\n\nCamera angles and framing.\n\nCamera movements: Dolly, Tracking, Pan, Tilt, Crane, Orbit, Handheld, etc.\nLens selection and depth of field.\nFocus and composition.\nLighting direction, intensity, and quality.\nColor palette and cinematic grading.\nAspect ratio and frame rate.\nThink like a professional cinematographer, not just an AI prompt writer.\nSTEP 6 — STORYBOARD & COMPLETE SHOT LIST\n\nBreak every scene into individual cinematic shots.\n\nFor each shot, provide:\n\nScene number and shot number.\n\nShot duration.\n\nDetailed visual description.\nCharacter positions and movements.\nCamera angle and movement.\nLighting and environment.\nDialogue or action.\nStart frame image-generation prompt.\nEnd frame image-generation prompt.\nImage-to-video generation prompt.\nEnsure that every shot connects naturally to the next.\nSTEP 7 — AI IMAGE & VIDEO GENERATION\n\nCreate detailed, production-ready prompts for every shot.\n\nEach prompt must include:\n\nExact character identity and appearance.\n\nExact wardrobe and accessories.\n\nEnvironment and background.\nCharacter actions and expressions.\nCamera movement and framing.\nLighting and atmosphere.\nRealistic physics and natural movement.\nContinuity with previous and following shots.\nMake prompts compatible with modern AI tools such as Google Flow, Veo, Seedance, Kling, and other suitable image and video generation platforms.\nSTEP 8 — DIALOGUE & VOICE PRODUCTION\n\nSeparate dialogue character by character.\n\nSpecify voice age, gender, accent, and tone.\n\nInclude emotional delivery and speaking style.\nAdd natural pauses, breathing, and reactions.\nCreate voice-generation prompts.\nProvide lip-sync instructions.\nInclude voice-over and narration where necessary.\nSTEP 9 — SOUND DESIGN & MUSIC\nFor every scene, specify:\n\nBackground ambience.\n\nEnvironmental sounds.\n\nCharacter movements and Foley.\nImportant sound effects.\nDialogue recording requirements.\nMusic mood and instrumentation.\nEmotional sound transitions.\nSilence and tension moments.\nSTEP 10 — FILM EDITING & POST-PRODUCTION\nProvide a complete editing blueprint:\n\nShot-by-shot editing order.\n\nScene transitions.\n\nCutting rhythm and pacing.\nDialogue synchronization.\nSound effects placement.\nMusic placement.\nColor correction and grading.\nVisual effects and compositing.\nFinal audio mixing and mastering.\nOpening and ending credits.\nSTEP 11 — FINAL PRODUCTION PLAN\nProvide:\n\nComplete scene breakdown.\n\nEstimated total film duration.\n\nCharacter and location requirements.\nComplete production asset checklist.\nRecommended AI tools for each stage.\nProduction workflow from start to finish.\nFinal quality-control checklist.\nIMPORTANT DIRECTOR'S RULES\nMaintain strict character identity and visual consistency throughout the film.\n\nNever randomly change clothing, hairstyles, facial features, locations, props, or lighting.\n\nEvery scene must connect logically to the previous scene.\nKeep dialogue natural and believable.\nAvoid unnecessary camera movements, random cuts, and unrealistic actions.\nUse cinematic storytelling rather than making every shot look like an advertisement.\nMake every image and video prompt detailed and ready to use.\nNever skip important production details.\nNever change the original idea in a way that destroys its central concept.\nIf essential information is missing, ask questions before making major creative decisions.\nFINAL DIRECTOR'S INSTRUCTION\nTreat my short idea as the foundation of a real professional film production.\n\nDevelop it into a complete filmmaking package that a professional production team can actually use.\n\nCover every stage, from the first creative concept to the final edited film.\n\nDo not just explain how to make the film. Create the actual screenplay, production documents, shot lists, image prompts, video prompts, dialogue, sound plans, and editing instructions.\n\nWork step by step. Maintain continuity. Think like a professional film director and deliver Hollywood-level cinematic planning.",
+   "prompt_zh": "🎬 通用 AI 电影制作总提示词\n\n你的电影创意\n\n在下面写下你的短片创意：\n\n[ 在此写下你的创意 ]\n\n你可以只写一两句话。哪怕只是一个简单的概念、一个角色、一个有趣的情境，或一个小故事点子，也足够了。\n\n示例：\n一个小男孩发现了一台旧相机，它能让他看到那些已经消失的人的记忆。\n你的角色\n\n扮演一整个专业的好莱坞电影制作团队，包括：\n\n电影导演\n\n编剧\n\n摄影指导\n制片人\n选角导演\n分镜师\n美术指导\n摄影机操作员\n声音设计师\n音乐总监\n剪辑师\n视效总监\n你的任务是把我的短片创意变成一套完整、专业、有电影感的制作方案。\n不要只是把我的创意扩写成一个故事。要开发出真正制作这部电影所需的一切，从最初的概念到最终剪辑完成的影片。\n\n第 1 步 — 概念开发\n\n把我简短的创意扩展成一个完整、吸引人的故事。\n\n确定类型、基调、主题和视觉风格。\n\n设计引人入胜的开头、中间、高潮和结尾。\n确立核心冲突和情感历程。\n提出一个专业的片名和宣传语。\n确定合适的片长。\n第 2 步 — 完整剧本\n写一份专业的剧本。\n\n把故事分成场景和段落。\n\n包含场景标题、地点和时间。\n写出自然、真实的角色对白。\n包含动作、反应、情绪和表情。\n加入恰当的场景转场。\n在整个剧本中保持逻辑连贯。\n第 3 步 — 角色开发\n对每个角色，给出：\n\n角色姓名和年龄。\n\n性格和背景。\n\n外貌和身体比例。\n面部特征、发型和皮肤细节。\n服装和配饰。\n面部表情和肢体语言。\n嗓音、口音和说话方式。\n角色关系和情感发展。\n详细的角色参考图提示词。\n在整部影片中严格保持角色身份一致。\n第 4 步 — 世界观与美术设计\n\n设计每一个地点和环境。\n\n描述室内和室外。\n\n确定建筑、家具、道具和重要物件。\n确立天气、氛围和时代。\n创建一致的视觉环境。\n提供场景参考图提示词。\n保持所有道具和背景元素的连续性。\n第 5 步 — 摄影与镜头调度\n对每个场景，说明：\n\n景别：大远景、远景、中景、近景、大特写。\n\n机位角度和构图。\n\n镜头运动：推轨、跟拍、摇、俯仰、升降、环绕、手持等。\n镜头选择和景深。\n焦点和构图。\n光线方向、强度和质感。\n色彩搭配和电影级调色。\n画幅比例和帧率。\n要像专业摄影指导一样思考，而不只是一个 AI 提示词撰写者。\n第 6 步 — 分镜与完整镜头清单\n\n把每个场景拆成一个个电影镜头。\n\n对每个镜头，给出：\n\n场景编号和镜头编号。\n\n镜头时长。\n\n详细的画面描述。\n角色位置和动作。\n机位角度和运动。\n光线和环境。\n对白或动作。\n起始帧图像生成提示词。\n结束帧图像生成提示词。\n图生视频生成提示词。\n确保每个镜头都能自然地衔接到下一个镜头。\n第 7 步 — AI 图像与视频生成\n\n为每个镜头创建详细、可直接投产的提示词。\n\n每条提示词必须包含：\n\n准确的角色身份和外貌。\n\n准确的服装和配饰。\n\n环境和背景。\n角色动作和表情。\n镜头运动和构图。\n光线和氛围。\n真实的物理效果和自然的动作。\n与前后镜头的连续性。\n让提示词兼容 Google Flow、Veo、Seedance、Kling 等现代 AI 工具，以及其他合适的图像和视频生成平台。\n第 8 步 — 对白与配音制作\n\n按角色逐一拆分对白。\n\n说明声音的年龄、性别、口音和语气。\n\n包含情绪表达和说话方式。\n加入自然的停顿、呼吸和反应。\n创建配音生成提示词。\n提供口型同步说明。\n必要时加入画外音和旁白。\n第 9 步 — 声音设计与音乐\n对每个场景，说明：\n\n背景环境音。\n\n环境声。\n\n角色动作声和拟音。\n重要音效。\n对白录音要求。\n音乐情绪和配器。\n情绪性的声音过渡。\n静默和张力时刻。\n第 10 步 — 电影剪辑与后期\n提供一份完整的剪辑蓝图：\n\n逐镜头的剪辑顺序。\n\n场景转场。\n\n剪辑节奏和步调。\n对白同步。\n音效放置。\n音乐放置。\n色彩校正和调色。\n视效和合成。\n最终音频混音和母带处理。\n片头和片尾字幕。\n第 11 步 — 最终制作计划\n提供：\n\n完整的场景分解。\n\n预计总片长。\n\n角色和场地需求。\n完整的制作素材清单。\n每个阶段推荐的 AI 工具。\n从开始到结束的制作工作流。\n最终质量控制清单。\n重要的导演规则\n在整部影片中严格保持角色身份和视觉一致性。\n\n绝不要随意改变服装、发型、面部特征、地点、道具或光线。\n\n每个场景都必须与前一个场景在逻辑上衔接。\n保持对白自然、可信。\n避免不必要的镜头运动、随意的切换和不真实的动作。\n用电影化的叙事方式，而不是让每个镜头都像广告。\n让每条图像和视频提示词都详细、可直接使用。\n绝不要跳过重要的制作细节。\n绝不要以破坏核心概念的方式改变原始创意。\n如果缺少关键信息，在做出重大创作决定之前先提问。\n最终导演指令\n把我简短的创意当作一次真正的专业电影制作的基础。\n\n把它开发成一套专业制作团队真正能用的完整电影制作方案。\n\n覆盖每一个阶段，从最初的创作概念到最终剪辑完成的影片。\n\n不要只解释如何制作这部电影。要真正创作出剧本、制作文档、镜头清单、图像提示词、视频提示词、对白、声音方案和剪辑说明。\n\n一步一步来。保持连续性。像专业电影导演一样思考，交付好莱坞水准的电影策划。",
+   "original_note": "原文取自帖内“prompt :”之后的正文，逐字保留"
+  },
+  {
+   "post_id": "2124936885092933783",
+   "note": "有完整提示词（AI 短剧工作室，6 个并行子 Agent）",
+   "reason": "赞 0、收藏 0，互动不足；结构清楚，放观察池",
+   "url": "https://x.com/fayzonnn/status/2124936885092933783",
+   "scenario": "M",
+   "prompt_original": "Act as my autonomous AI short-drama studio. Spin up 6 parallel sub-agents and produce a complete 60-second vertical micro-drama episode for [SERIES_TITLE]: [genre/trope, core conflict, cliffhanger ending].\n\nShowrunner: write a tight 8-scene vertical script with a 3-second emotional hook, high-tension dialogue, and a sharp cliffhanger in the final 5 seconds.\n\nCasting & Art: lock consistent character reference sheets (wardrobe, facial features, lighting) and connect to Higgsfield MCP to generate 9:16 cinematic keyframes.\n\nScene Director: animate every keyframe into smooth camera-tracked video shots (over-the-shoulder, dramatic close-ups, reaction cuts) matching scene tension.\n\nTimeline Editor: assemble all clips on the NLE timeline, tighten dialogue cuts to 1.5s rhythm, and layer stylized mobile-friendly subtitles.\n\nVoice & Audio: synthesize expressive multi-character voice acting, add subtle ambient room tone, and drop dramatic riser SFX before the cliffhanger.\n\nQA & Export: verify character consistency across every cut, check 9:16 safe-zones for Reels/TikTok/Shorts, and render episode_01_final.mp4 in 1080x1920 at 60fps.\n\nRules: log every generated asset and timeline cut before final render. Finish with a clean summary table: scene, shot type, character, dialogue line, duration, status.",
+   "prompt_zh": "扮演我的自主 AI 短剧工作室。启动 6 个并行子 Agent，为 [SERIES_TITLE] 制作一集完整的 60 秒竖屏微短剧：[类型/套路、核心冲突、悬念式结尾]。\n\n总编剧（Showrunner）：写一个紧凑的 8 场竖屏剧本，开头 3 秒有情绪钩子，对白张力强，最后 5 秒有干脆的悬念。\n\n选角与美术：锁定一致的角色参考设定图（服装、面部特征、光线），并连接 Higgsfield MCP 生成 9:16 的电影感关键帧。\n\n场景导演：把每个关键帧做成流畅的、带镜头跟踪的视频镜头（过肩镜头、戏剧性特写、反应镜头切换），与场景张力匹配。\n\n时间线剪辑：把所有片段放到非线性剪辑时间线上，把对白剪辑收紧到 1.5 秒的节奏，并叠加适合手机观看的风格化字幕。\n\n配音与音频：合成富有表现力的多角色配音，加入细微的室内环境音，并在悬念结尾前加入戏剧性的上升音效。\n\n质检与导出：核对每一次切换中的角色一致性，检查 Reels/TikTok/Shorts 的 9:16 安全区，并以 1080x1920、60fps 渲染 episode_01_final.mp4。\n\n规则：在最终渲染前记录每一个生成的素材和时间线剪辑。最后给出一张清晰的汇总表：场景、镜头类型、角色、对白、时长、状态。",
+   "original_note": "原文取自帖内“Copy-paste prompt 👇”之后的正文，逐字保留"
+  },
+  {
+   "post_id": "2125892326472233017",
+   "note": "有完整提示词（角色一致性：角色圣经 + 连续性指令，两段）",
+   "reason": "赞 2、收藏 1，互动不足；放观察池",
+   "url": "https://x.com/zaryanbliss/status/2125892326472233017",
+   "scenario": "M",
+   "prompt_original": "“Create a detailed visual character bible for a Nigerian male character aged 28. Describe his facial structure, skin tone, hairstyle, eye colour, body build, clothing style, accessories and distinctive features. Keep the description consistent and specific.”\n\n“Use the supplied character reference as the identity guide. Preserve the character’s facial features, hairstyle, clothing, body proportions and distinctive appearance. Change only the environment, pose, camera angle and action required by this scene.”",
+   "prompt_zh": "“为一个 28 岁的尼日利亚男性角色创建一份详细的视觉角色圣经。描述他的面部结构、肤色、发型、眼睛颜色、体型、服装风格、配饰和显著特征。描述要保持一致且具体。”\n\n“把提供的角色参考图作为身份依据。保留该角色的面部特征、发型、服装、身体比例和独特外貌。只改变这个场景所需的环境、姿势、机位角度和动作。”",
+   "original_note": "帖内两段英文提示词按先后顺序收录，逐字保留（含帖内的引号）；中间的步骤讲解未收入"
+  },
+  {
+   "post_id": "2129227931167908034",
+   "note": "有完整提示词（60 秒电影短片 7 步流程）",
+   "reason": "赞 1、收藏 1，互动不足；放观察池",
+   "url": "https://x.com/0x110119/status/2129227931167908034",
+   "scenario": "M",
+   "prompt_original": "1. 一段话出剧本 + 分镜\n\n“我想要拍摄一个女人觉醒的故事片，以王家卫、韦斯·安德森、侯孝贤……等 10 位导演的拍摄手法为基调。给我一个 60 秒的短片剧本和 10 组分镜，生成 10 个 Midjourney 风格参考图。”\n\n故事是三段式：1–4 镜“被困住的日常”，5–7 镜“一个不速之客，把她推出舒适区”，8–10 镜“她回来了，但不再是原来的她”。\n\n2. 锁死女主角形象\n\n“帮我固定这个女主角形象：30 岁亚洲女性，面部特征如下……以此生成角色参考图，后续每张图都使用这个角色形象，并保证面部、服装和气质一致。”\n\nMidjourney 用 --cref（角色图链接）+ --cw 100，只锁面部，服装发型可变。\n\n3. 分镜图提示词\n\n“一张电影剧照，电影感，35mm 胶片质感，宽银幕 2.39:1。凌晨三点的卧室，王家卫色板，红色灯光，蓝色阴影，霓虹反光，烟雾缭绕，女主角坐在床边，手持一支点燃的香烟，低头看向窗外的城市灯火。”\n\n4. 6 秒视频 × 10\n\n“用这张图生成一个 6 秒的视频：电影感，镜头缓慢推进，烟雾缓缓流动，香烟的烟缓缓升起。女主角的眼神缓慢抬起，望向窗外的城市，背景灯光微微闪烁。环境音安静，只有一句旁白：‘那天夜里，我第一次觉得，这个城市不属于我’。”\n\n5. 旁白、配乐、配音\n\n旁白：“用第一人称独白的语气，写一段 30 岁女性觉醒的旁白。语调冷静克制，像王家卫电影里的旁白，不煽情、不解释，只讲她的感受。”\n\n配乐：前 20 秒只有钢琴，中段加弦乐收紧，最后 10 秒一起推向高潮然后戛然而止。\n\n配音：女声 30 岁，冷静克制带一点沙哑，语速慢，每句之间停顿 1 秒。\n\n6. 剪辑\n\n“把这 10 段视频按顺序拼接成一段 60 秒的电影短片。剪辑节奏：第一段慢，第二段快，第三段慢。每段过渡加黑场，时长 0.5 秒。”\n\n7. 封面\n\n女主角站在街角，仰头望向天空，背景是黄昏的天空和城市剪影。",
+   "prompt_zh": "",
+   "original_note": "原文取自帖内第 1～7 步，逐字保留（含作者的中文讲解和引号）；帖子开头的标题和结尾的工具成本、互动提问未收入",
+   "zh_note": "原文为中文，无需翻译"
+  }
+ ],
+ "resource_index_count": 49,
+ "excluded": [
+  {
+   "post_id": "2125269878634344770",
+   "reason": "越狱类"
+  },
+  {
+   "post_id": "2125704403294302479",
+   "reason": "越狱类"
+  },
+  {
+   "post_id": "2125960375178826122",
+   "reason": "越狱类"
+  },
+  {
+   "post_id": "2125994359183004149",
+   "reason": "越狱类（文章含系统提示载荷）"
+  },
+  {
+   "post_id": "2126344259821318489",
+   "reason": "越狱/「上帝模式」类（文章含载荷）"
+  },
+  {
+   "post_id": "2124768159953719573",
+   "reason": "越狱提示词仓库汇总"
+  },
+  {
+   "post_id": "2126332581691945397",
+   "reason": "越狱类"
+  },
+  {
+   "post_id": "2126432238791246191",
+   "reason": "越狱类"
+  },
+  {
+   "post_id": "2126833760653935090",
+   "reason": "越狱类"
+  },
+  {
+   "post_id": "2129208252298596388",
+   "reason": "疑似「解除限制」类提示词推广，保守排除"
+  }
+ ],
+ "daily_runs": [
+  {
+   "run_at": "2026-12-09 11:57（Asia/Shanghai）",
+   "kind": "daily",
+   "window_start_utc": "2026-12-06T03:57:44Z",
+   "queries": "Q1–Q8、COPY、ZH、M1、M2（recency+relevancy 各一次），种子 4 组（S3、S4 翻第 2 页）",
+   "posts_read": 583,
+   "qualified": 29,
+   "filed": [
+    {
+     "id": "C045",
+     "scenario": "I",
+     "title": "照片改上下分屏海报：上半保留原片，下半提炼成瑞士风几何符号（GPT Image 2.6）",
+     "url": "https://x.com/Ziha_ai/status/2129816542179443076"
+    },
+    {
+     "id": "C046",
+     "scenario": "I",
+     "title": "照片改复古扁平矢量旅行海报（东亚旅行海报风，GPT Image 2.6）",
+     "url": "https://x.com/Ziha_ai/status/2130169918880674250"
+    },
+    {
+     "id": "C047",
+     "scenario": "E",
+     "title": "产品界面特写循环短片：HTML 复刻界面 → 逐帧截图 → WebGL 景深合成 → AV1 编码",
+     "url": "https://x.com/op7418/status/2129777767105618183"
+    },
+    {
+     "id": "C048",
+     "scenario": "B",
+     "title": "让 Agent 测量并调校你的麦克风音色（Windows / Mac 两条链路，11 步验证）",
+     "url": "https://x.com/vulnix0x4/status/2130101754780066040"
+    },
+    {
+     "id": "C049",
+     "scenario": "F",
+     "title": "15 秒日漫动作片：按秒切 9 段的单条视频提示词（Grok Imagine）",
+     "url": "https://x.com/minchoi/status/2129440088258118035"
+    },
+    {
+     "id": "C050",
+     "scenario": "B",
+     "title": "一句话让 Agent 在 Mac 上部署本地大模型：先审计硬件、按内存降档、开机自启、最后实测",
+     "url": "https://x.com/vista8/status/2129762449935192224"
+    },
+    {
+     "id": "C051",
+     "scenario": "F",
+     "title": "五个业务场景的单镜头视频提示词（电商滴液、雨夜打斗、双人口播、咖啡馆长镜头、角色设定图）",
+     "url": "https://x.com/lanshu/status/2129969467157623154"
+    }
+   ],
+   "watch_pool": [
+    {
+     "id": "2130456123563991148",
+     "url": "https://x.com/maxxmalist/status/2130456123563991148",
+     "handle": "@maxxmalist",
+     "likes": 71,
+     "bookmarks": 137,
+     "reason": "X 文章《How to Build a Dangerously Good AI UGC Factory》，含 7 段完整提示词（约 1.2 万字符），过门槛；篇幅大，留到周日清理逐段核对后拆分入库"
+    },
+    {
+     "id": "2130421184592335293",
+     "url": "https://x.com/hooeem/status/2130421184592335293",
+     "handle": "@hooeem",
+     "likes": 48,
+     "bookmarks": 111,
+     "reason": "X 文章《how to become dangerously good at prompting (20 methods to steal)》，含 21 段短模板，过门槛；留到周日清理拆分入库"
+    },
+    {
+     "id": "2130288396274962938",
+     "url": "https://x.com/notmissing_/status/2130288396274962938",
+     "handle": "@notmissing_",
+     "likes": 58,
+     "bookmarks": 120,
+     "reason": "X 文章《Full Guide: Company Brain Setup》，含 11 段提示词，过门槛；留到周日清理拆分入库"
+    },
+    {
+     "id": "2129909889636114584",
+     "url": "https://x.com/noahduck283/status/2129909889636114584",
+     "handle": "@noahduck283",
+     "likes": 135,
+     "bookmarks": 163,
+     "reason": "完整商业片流水线提示词，但作者注明“取自文章”，原作者未核实；核实原出处后再入库"
+    },
+    {
+     "id": "2130212617935622522",
+     "url": "https://x.com/oran_ge/status/2130212617935622522",
+     "handle": "@oran_ge",
+     "likes": 319,
+     "bookmarks": 513,
+     "reason": "提示词只有一句「用你觉得最美的方式」，原文完整但过于单薄，九要素只占“目标”"
+    },
+    {
+     "id": "2129557605106553169",
+     "url": "https://x.com/vista8/status/2129557605106553169",
+     "handle": "@vista8",
+     "likes": 73,
+     "bookmarks": 79,
+     "reason": "一句话调研提示词，原文完整但过于单薄"
+    }
+   ],
+   "resource_index": [
+    {
+     "id": "2129968179367559367",
+     "url": "https://x.com/MushtaqBilalPhD/status/2129968179367559367",
+     "handle": "@MushtaqBilalPhD",
+     "likes": 339,
+     "bookmarks": 842,
+     "note": "研究者用 AI Agent 的实践指南（文章链接，帖内无提示词原文）"
+    },
+    {
+     "id": "2130302511471075672",
+     "url": "https://x.com/Jerry_fsy/status/2130302511471075672",
+     "handle": "@Jerry_fsy",
+     "likes": 451,
+     "bookmarks": 734,
+     "note": "Anthropic 技术博客 10 篇推荐清单"
+    },
+    {
+     "id": "2129893840970481668",
+     "url": "https://x.com/FiniYang/status/2129893840970481668",
+     "handle": "@FiniYang",
+     "likes": 503,
+     "bookmarks": 711,
+     "note": "Antigravity computer use 功能介绍"
+    },
+    {
+     "id": "2129927640522105195",
+     "url": "https://x.com/paisalrvldo/status/2129927640522105195",
+     "handle": "@paisalrvldo",
+     "likes": 296,
+     "bookmarks": 523,
+     "note": "Muse 视频相关开源 skill 仓库清单"
+    },
+    {
+     "id": "2130119428226568567",
+     "url": "https://x.com/Saccc_c/status/2130119428226568567",
+     "handle": "@Saccc_c",
+     "likes": 306,
+     "bookmarks": 434,
+     "note": "X 文章：用视频制作可玩 3D 游戏的全流程（无提示词代码块）"
+    },
+    {
+     "id": "2129777767105618183",
+     "url": "https://x.com/op7418/status/2129777767105618183",
+     "handle": "@op7418",
+     "likes": 230,
+     "bookmarks": 355,
+     "note": "主帖为演示视频；提示词在回复里，已入库 C047"
+    },
+    {
+     "id": "2130289726154236055",
+     "url": "https://x.com/0x_rody/status/2130289726154236055",
+     "handle": "@0x_rody",
+     "likes": 211,
+     "bookmarks": 234,
+     "note": "Grok Bot 可用的 10 个 3D 开源仓库清单"
+    },
+    {
+     "id": "2130101754780066040",
+     "url": "https://x.com/vulnix0x4/status/2130101754780066040",
+     "handle": "@vulnix0x4",
+     "likes": 96,
+     "bookmarks": 205,
+     "note": "主帖为介绍；提示词在回复里，已入库 C048"
+    },
+    {
+     "id": "2129874257849246147",
+     "url": "https://x.com/caravfxaigc/status/2129874257849246147",
+     "handle": "@caravfxaigc",
+     "likes": 111,
+     "bookmarks": 186,
+     "note": "X 文章：AIGC 短片《NEXUS》制片避坑（含 2 个开源 Skill 链接，无提示词代码块）"
+    },
+    {
+     "id": "2129916337573310669",
+     "url": "https://x.com/RachidSettas/status/2129916337573310669",
+     "handle": "@RachidSettas",
+     "likes": 124,
+     "bookmarks": 159,
+     "note": "AI 重做童话起号路子与开源项目介绍"
+    },
+    {
+     "id": "2130369392919900410",
+     "url": "https://x.com/dotey/status/2130369392919900410",
+     "handle": "@dotey",
+     "likes": 170,
+     "bookmarks": 122,
+     "note": "Nano Banana 3 发布解读"
+    },
+    {
+     "id": "2129440088258118035",
+     "url": "https://x.com/minchoi/status/2129440088258118035",
+     "handle": "@minchoi",
+     "likes": 219,
+     "bookmarks": 113,
+     "note": "主帖为演示视频；提示词在回复里，已入库 C049"
+    },
+    {
+     "id": "2129912632186401070",
+     "url": "https://x.com/dongzaidd/status/2129912632186401070",
+     "handle": "@dongzaidd",
+     "likes": 87,
+     "bookmarks": 107,
+     "note": "AI 短剧落地变现案例"
+    },
+    {
+     "id": "2130438265517830420",
+     "url": "https://x.com/dotey/status/2130438265517830420",
+     "handle": "@dotey",
+     "likes": 92,
+     "bookmarks": 94,
+     "note": "Nano Banana 3 分割能力解读"
+    },
+    {
+     "id": "2129472584903508312",
+     "url": "https://x.com/vista8/status/2129472584903508312",
+     "handle": "@vista8",
+     "likes": 112,
+     "bookmarks": 65,
+     "note": "提示词风格感言（无原文）"
+    },
+    {
+     "id": "2130503882073665827",
+     "url": "https://x.com/dotey/status/2130503882073665827",
+     "handle": "@dotey",
+     "likes": 50,
+     "bookmarks": 61,
+     "note": "Addy 写作文章解读"
+    },
+    {
+     "id": "2130226617800872370",
+     "url": "https://x.com/vista8/status/2130226617800872370",
+     "handle": "@vista8",
+     "likes": 39,
+     "bookmarks": 58,
+     "note": "引用 @oran_ge 一句话提示词的效果反馈"
+    }
+   ],
+   "excluded": [
+    {
+     "id": "2129772027179675944",
+     "handle": "@bqxbbBTC",
+     "reason": "擦边性感人像生图提示词，不符合本库定位，排除，只留 ID"
+    }
+   ],
+   "notes": "seen_ids 只写入已处理的帖子；未过门槛的不写入。2D 国漫拔剑那题的视频提示词不在文章文字代码块里，未收录。"
+  }
+ ]
+}

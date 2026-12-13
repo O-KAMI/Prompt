@@ -1,0 +1,1123 @@
+{
+ "C001": {
+  "keywords": [
+   "结构化研究",
+   "research",
+   "竞争假设",
+   "competing hypotheses",
+   "置信度",
+   "confidence",
+   "自我批评",
+   "self-critique",
+   "进度笔记",
+   "notes file",
+   "假设树",
+   "hypothesis tree",
+   "长链路调研",
+   "Claude"
+  ],
+  "summary": "让模型同时保留多个竞争假设，在笔记文件里记录置信度和自我批评，适合需要长时间、可追溯的调研任务。"
+ },
+ "C002": {
+  "keywords": [
+   "目标设定",
+   "野心",
+   "delusional goal",
+   "ambitious goal",
+   "可验证目标",
+   "100 倍",
+   "删一半代码",
+   "属性测试",
+   "property test",
+   "形式化证明",
+   "formal proof",
+   "短提示",
+   "coding agent"
+  ],
+  "summary": "用几条「可被验证的极端目标」拉高 Agent 的野心（如 100 倍提升、删掉一半代码但不坏）；适合当目标要素的示范，需自己补边界。"
+ },
+ "C003": {
+  "keywords": [
+   "邮箱清理",
+   "email cleanup",
+   "退订",
+   "unsubscribe",
+   "Bot",
+   "审批闸门",
+   "approval gate",
+   "完整清单",
+   "先问边界",
+   "不可逆动作",
+   "周期任务",
+   "Grok Bot"
+  ],
+  "summary": "委派一个邮箱清理 Bot：先分类并展示完整清单和拟议动作，未经批准不得删除或退订，适合需要审批闸门的不可逆操作。"
+ },
+ "C004": {
+  "keywords": [
+   "反向采访",
+   "interview me",
+   "需求规格",
+   "SPEC.md",
+   "规格文档",
+   "提问",
+   "完成标准",
+   "交付物落盘",
+   "Claude Code"
+  ],
+  "summary": "想法还没成形时，让 Agent 反过来采访你直到能写出规格，并把规格写进 SPEC.md；适合需求模糊的起步阶段。"
+ },
+ "C005": {
+  "keywords": [
+   "default_to_action",
+   "do_not_act_before_instructions",
+   "默认动手",
+   "行为开关",
+   "推断意图",
+   "工具补全信息",
+   "XML 标签",
+   "自主度",
+   "Claude"
+  ],
+  "summary": "用一个短 XML 块把模型默认行为切到「推断意图并直接实现」，适合不想让模型只给建议的场景。"
+ },
+ "C006": {
+  "keywords": [
+   "context_gathering",
+   "少搜",
+   "早动手",
+   "搜索深度",
+   "提前停止条件",
+   "early stop",
+   "70%",
+   "只升级一次",
+   "自主度控制",
+   "GPT-5"
+  ],
+  "summary": "给 Agent 设定搜索深度和提前停止条件，让它少搜索、早动手；适合控制上下文收集的成本和速度。"
+ },
+ "C007": {
+  "keywords": [
+   "persistence",
+   "做完再交回",
+   "不要中途停",
+   "合理假设",
+   "事后记录",
+   "自主度控制",
+   "端到端完成",
+   "GPT-5"
+  ],
+  "summary": "要求 Agent 遇到不确定时自己选合理方案继续，做完再交回来；适合端到端任务，破坏性操作需另加确认规则。"
+ },
+ "C008": {
+  "keywords": [
+   "tool_preambles",
+   "复述目标",
+   "计划",
+   "过程播报",
+   "progress update",
+   "计划与实际",
+   "可监督",
+   "长任务",
+   "GPT-5"
+  ],
+  "summary": "让 Agent 先复述目标和计划、边做边播报、结尾区分完成的工作与原计划，适合需要旁观和检查的长任务。"
+ },
+ "C009": {
+  "keywords": [
+   "Harness 瘦身",
+   "Agent 指令审计",
+   "CLAUDE.md",
+   "AGENTS.md",
+   "能变代码的不写文字",
+   "三分类",
+   "消融实验",
+   "ablation",
+   "预先登记",
+   "盲评",
+   "上下文成本",
+   "coding agent"
+  ],
+  "summary": "审计 Agent 指令文字，能用代码或测试强制的就不再写成文字，并用消融实验证明哪些文字值得保留；适合给 Agent 配置瘦身。"
+ },
+ "C010": {
+  "keywords": [
+   "过期规则",
+   "stale rules",
+   "CLAUDE.md",
+   "AGENTS.md",
+   "hook",
+   "XML 标签",
+   "引用证据",
+   "独立裁判子 Agent",
+   "输出表格",
+   "等待批准",
+   "Claude Code",
+   "Codex"
+  ],
+  "summary": "找出 CLAUDE.md/AGENTS.md 里过期或矛盾的规则，把「不能破例」的规则改成 hook，并以表格列出、等你同意再动；适合清理项目规则文件。"
+ },
+ "C011": {
+  "keywords": [
+   "论文对照",
+   "CLAUDE.md",
+   "AGENTS.md",
+   "引用原指令",
+   "最小修改",
+   "安全与权限边界",
+   "高风险项单列",
+   "先建议后修改",
+   "Claude Code",
+   "Codex"
+  ],
+  "summary": "对照论文逐条复查项目规则文件，引用原指令并给最小修改建议，把涉及安全的提议单独列出由人决定；适合只出建议、先不改的复查。"
+ },
+ "C012": {
+  "keywords": [
+   "子 Agent",
+   "subagent",
+   "进度看板",
+   "dashboard",
+   "最小权限",
+   "least privilege",
+   "记忆",
+   "触发规则",
+   "确认闸门",
+   "CLAUDE.md",
+   "Claude Code"
+  ],
+  "summary": "建一个只负责进度看板的子 Agent，限定它的读写权限，并在 CLAUDE.md 里加触发规则，写之前需你确认；适合长任务的进度可视化。"
+ },
+ "C013": {
+  "keywords": [
+   "/loop",
+   "定时循环",
+   "scheduled loop",
+   "CI",
+   "每 15 分钟",
+   "条件触发",
+   "拉日志",
+   "修复",
+   "推送",
+   "无人值守",
+   "Claude Code"
+  ],
+  "summary": "用 /loop 每 15 分钟检查 CI，失败时拉日志、修复并推送；适合自动化盯构建，使用前要限定权限和分支保护。"
+ },
+ "C014": {
+  "keywords": [
+   "并行工具调用",
+   "parallel tool calls",
+   "无依赖",
+   "串行",
+   "占位符",
+   "不猜参数",
+   "正反边界",
+   "效率",
+   "Claude"
+  ],
+  "summary": "规定无依赖的工具调用并行、有依赖的绝不并行且不用占位符猜参数；适合提高 Agent 调用工具的效率和正确性。"
+ },
+ "C015": {
+  "keywords": [
+   "全项目体检",
+   "codebase audit",
+   "新模型",
+   "坏的",
+   "不一致",
+   "低效",
+   "不再需要",
+   "授权分层",
+   "有把握的直接改",
+   "没把握的列出",
+   "coding agent"
+  ],
+  "summary": "新模型发布后让它检查整个项目中坏的、不一致的、低效的部分：有把握的直接改，其余列给你审；适合定期给项目体检。"
+ },
+ "C016": {
+  "keywords": [
+   "子 Agent 评审",
+   "code review",
+   "对照 SPEC",
+   "SPEC.md",
+   "正确性缺口",
+   "边界测试",
+   "跳过风格",
+   "独立评审",
+   "Claude Code"
+  ],
+  "summary": "让子 Agent 对照 SPEC 评审实现，只报影响正确性的缺口、跳过风格问题；适合防止评审结果堆出多余抽象。"
+ },
+ "C017": {
+  "keywords": [
+   "防止过度设计",
+   "over-engineering",
+   "只改被要求的",
+   "不要多余抽象",
+   "不要多余注释",
+   "防御性代码",
+   "复杂度刚好够",
+   "分维度禁令",
+   "Claude"
+  ],
+  "summary": "从范围、文档、防御性代码、抽象四个维度禁止模型顺手多做，适合抑制过度重构和过度设计。"
+ },
+ "C018": {
+  "keywords": [
+   "investigate_before_answering",
+   "先查证后回答",
+   "先读文件",
+   "降低幻觉",
+   "hallucination",
+   "代码库问答",
+   "不作断言",
+   "Claude"
+  ],
+  "summary": "要求模型在回答涉及文件的问题前先读取文件，没调查就不下判断；适合降低代码库问答中的幻觉。"
+ },
+ "C019": {
+  "keywords": [
+   "教学视频",
+   "explainer video",
+   "motion 技能",
+   "open-artifact",
+   "点名技能",
+   "问题清单",
+   "配音",
+   "Gemini TTS",
+   "素材检索",
+   "Claude Code"
+  ],
+  "summary": "点名 open-artifact 的 motion 技能，围绕主题列出要回答的五个问题，生成带配音的教学视频；适合一句话做科普或讲解视频。"
+ },
+ "C020": {
+  "keywords": [
+   "Remotion",
+   "新闻截图",
+   "OCR",
+   "tesseract",
+   "rough.js",
+   "荧光笔",
+   "highlighter",
+   "3D 旋转",
+   "数值化动效",
+   "点名技能",
+   "lockfile",
+   "Claude Code"
+  ],
+  "summary": "用 OCR 定位新闻截图里的文字，再用 rough.js 荧光笔划出标题，并给出动效数值和易错约束；适合做新闻解读类视频动效。"
+ },
+ "C021": {
+  "keywords": [
+   "Remotion",
+   "地图动画",
+   "map animation",
+   "旅行路线",
+   "travel route",
+   "3D 地标",
+   "镜头跟随",
+   "camera follow",
+   "分层追加",
+   "Claude Code"
+  ],
+  "summary": "用两句话做地图上的旅行路线动画并追加 3D 地标，适合学习「分层追加、每次只加一个元素」的写法。"
+ },
+ "C022": {
+  "keywords": [
+   "Remotion",
+   "产品演示视频",
+   "product demo",
+   "反复追问",
+   "grill me",
+   "让 AI 先采访我",
+   "目标场景",
+   "取舍依据",
+   "信息不全",
+   "Claude Code"
+  ],
+  "summary": "让 Agent 反复追问你，再按创始人给客户演示的场景做产品演示视频；适合信息不全时让模型先采访。"
+ },
+ "C023": {
+  "keywords": [
+   "Remotion",
+   "CEO 介绍",
+   "cinematic intro",
+   "电影感",
+   "科技风",
+   "完整视觉规格",
+   "色值",
+   "字体",
+   "帧号",
+   "HUD",
+   "spring",
+   "interpolate"
+  ],
+  "summary": "用色值、字体、帧号、位置把电影感科技风的介绍组件写死成完整视觉规格；适合复刻某个具体画面。"
+ },
+ "C024": {
+  "keywords": [
+   "Remotion",
+   "下三分之一",
+   "lower third",
+   "订阅",
+   "subscribe",
+   "透明背景",
+   "ProRes",
+   "缓动",
+   "easing",
+   "spring",
+   "curl 抓数据",
+   "Claude Code"
+  ],
+  "summary": "做一个透明背景的「订阅」下三分之一浮层并导出 ProRes，指定缓动类型和数据来源；适合叠加到视频上的浮层动效。"
+ },
+ "C025": {
+  "keywords": [
+   "Remotion",
+   "时间线",
+   "timeline",
+   "SpaceX",
+   "火箭发射",
+   "抛物线轨迹",
+   "抽象极简",
+   "先给三个版本",
+   "先发散后收敛",
+   "迭代"
+  ],
+  "summary": "做一段火箭发射时间线动画，要求先给三个版本供你挑选再按反馈修改；适合学习「先发散后收敛」的迭代写法。"
+ },
+ "C026": {
+  "keywords": [
+   "Remotion",
+   "Three.js",
+   "React Three Fiber",
+   "R3F",
+   "3D 数据可视化",
+   "柱塔",
+   "销量榜",
+   "Top 20",
+   "镜头路径",
+   "数据与指令分离",
+   "JSON 数据"
+  ],
+  "summary": "用 Three.js 做 3D 数据柱塔，镜头从最后一名爬到第一名，数据以 JSON 单独放在最后；适合数据可视化视频。"
+ },
+ "C027": {
+  "keywords": [
+   "HyperFrames",
+   "终端打字",
+   "terminal typing",
+   "碎裂",
+   "动态文字",
+   "kinetic text",
+   "beats 时间戳",
+   "route spec beats copy technique negatives",
+   "negatives",
+   "官方示例",
+   "Claude Code"
+  ],
+  "summary": "HyperFrames 官方示范：用 route/spec/beats/copy/technique/negatives 骨架拼出 8 秒「终端打字→碎裂→动态文字」视频，适合学官方视频提示词结构。"
+ },
+ "C028": {
+  "keywords": [
+   "HyperFrames",
+   "产品发布视频",
+   "product launch",
+   "真实网站",
+   "网址素材",
+   "痛点钩子",
+   "功能节拍",
+   "结尾卡片",
+   "TTS 配音",
+   "背景音乐",
+   "dB",
+   "官方示例"
+  ],
+  "summary": "直接以一个真实网站为素材，生成 45 秒四段结构的产品发布视频，含配音与背景音乐要求；适合从网站快速做发布片。"
+ },
+ "C029": {
+  "keywords": [
+   "空状态",
+   "empty state",
+   "SVG 动画",
+   "情绪价值",
+   "温馨",
+   "有趣",
+   "小彩蛋",
+   "easter egg",
+   "动机",
+   "前端"
+  ],
+  "summary": "给空状态页加一个温馨有趣的 SVG 动画小彩蛋，适合提升页面的情绪价值和细节体验。"
+ },
+ "C030": {
+  "keywords": [
+   "要有野心",
+   "go beyond basics",
+   "设置页",
+   "settings page",
+   "空状态",
+   "错误态",
+   "error state",
+   "保存流程",
+   "键盘导航",
+   "可检查清单",
+   "设计稿",
+   "Claude Code"
+  ],
+  "summary": "把「设置页要做到什么程度」写成可检查清单（空状态、错误态、保存流程、键盘导航），适合让模型做出更完整的页面。"
+ },
+ "C031": {
+  "keywords": [
+   "分析仪表盘",
+   "analytics dashboard",
+   "尽可能多的相关功能",
+   "交互",
+   "明说要更多",
+   "超出基础",
+   "丰富结果",
+   "Claude"
+  ],
+  "summary": "在「做一个分析仪表盘」后加一句要求尽可能多的相关功能和交互，适合想让模型给出更丰富结果的场景。"
+ },
+ "C032": {
+  "keywords": [
+   "frontend_aesthetics",
+   "AI 味",
+   "generic AI look",
+   "排版",
+   "typography",
+   "色彩与主题",
+   "动效",
+   "背景",
+   "反例清单",
+   "Inter",
+   "紫渐变",
+   "系统提示",
+   "Claude"
+  ],
+  "summary": "一整块前端美学系统提示，按排版、色彩、动效、背景给做法并列出要避免的「AI 味」样式；适合提升前端设计质感。"
+ },
+ "C033": {
+  "keywords": [
+   "self_reflection",
+   "私有评分细则",
+   "rubric",
+   "自我迭代",
+   "一次成型",
+   "one-shot",
+   "网页应用",
+   "验收标准",
+   "GPT-5"
+  ],
+  "summary": "让模型先建一份不展示给用户的评分细则，再内部迭代到每项高分；适合一次成型的网页应用生成。"
+ },
+ "C034": {
+  "keywords": [
+   "世界级网页开发者",
+   "系统提示",
+   "system prompt",
+   "一次成型",
+   "私有评分细则",
+   "rubric",
+   "反依赖",
+   "单文件",
+   "角色设定",
+   "OpenAI"
+  ],
+  "summary": "「世界级网页开发者」系统提示，按建评分细则、列要素、迭代、追求简单并避免外部依赖四步走；适合一次成型的单文件网页。"
+ },
+ "C035": {
+  "keywords": [
+   "游戏试玩",
+   "playtest",
+   "新手玩家",
+   "角色扮演测试",
+   "前 60 秒",
+   "流失",
+   "churn",
+   "困惑时刻",
+   "按离开比例排序",
+   "修最严重的 3 个",
+   "Roblox",
+   "Claude"
+  ],
+  "summary": "让模型扮演全新玩家试玩前 60 秒，列出所有困惑、无聊或卡住的时刻，按离开比例排序后修最严重的 3 个；适合游戏新手体验诊断。"
+ },
+ "C036": {
+  "keywords": [
+   "人物三视图",
+   "character turnaround",
+   "产品 360",
+   "product turnaround",
+   "参考图",
+   "reference sheet",
+   "一致性",
+   "consistency",
+   "不变量清单",
+   "严格保留",
+   "统一背景光线",
+   "图像生成"
+  ],
+  "summary": "生成人物六视图和产品 2×4 的 360° 参考图，并列出必须保留的特征；适合作为 AI 视频前的角色/产品一致性参考。"
+ },
+ "C037": {
+  "keywords": [
+   "可逆性",
+   "reversibility",
+   "破坏性动作",
+   "对外可见",
+   "确认闸门",
+   "confirm before acting",
+   "堵捷径",
+   "--no-verify",
+   "安全运维",
+   "Agent 自主度",
+   "Claude"
+  ],
+  "summary": "让 Agent 对本地可逆动作放手做，对破坏性、难以撤销、他人可见的动作先问，并堵住绕过检查的捷径；适合安全运维类 Agent。"
+ },
+ "C038": {
+  "keywords": [
+   "敏感数据",
+   "sensitive data",
+   "数据最小化",
+   "data minimization",
+   "卡号",
+   "证件号",
+   "后四位",
+   "资金放行",
+   "核查要有证据",
+   "不以他人名义发送",
+   "合规",
+   "数据安全"
+  ],
+  "summary": "一组数据安全硬规则：不整段复制卡号证件号、资金动作由人放行、声称做过检查须有证据；适合偏数据安全与合规的 Agent。"
+ },
+ "C039": {
+  "keywords": [
+   "元提示",
+   "meta prompt",
+   "提示词调试",
+   "prompt debugging",
+   "诊断提示词",
+   "期望行为",
+   "实际不良行为",
+   "最小修改",
+   "minimal edit",
+   "迭代提示词",
+   "GPT-5"
+  ],
+  "summary": "给模型原提示词、期望行为和实际不良行为三个槽，让它诊断并做最小增删修改；适合调试和迭代自己的提示词。"
+ },
+ "C040": {
+  "keywords": [
+   "AI短剧",
+   "萌宠短剧",
+   "pet short drama",
+   "爆款拆解",
+   "编导分镜",
+   "角色三视图",
+   "批量分镜图",
+   "图生视频",
+   "image-to-video",
+   "角色一致性",
+   "流水线",
+   "GPT Image",
+   "即梦",
+   "可灵",
+   "Veo"
+  ],
+  "summary": "四段可接力的萌宠短剧流水线：拆解爆款并出分镜、三视图锁定角色、按分镜批量出图、图生视频；适合做系列 AI 短剧。"
+ },
+ "C041": {
+  "keywords": [
+   "剧情动画",
+   "动画频道",
+   "animation channel",
+   "角色设定",
+   "character sheet",
+   "选题",
+   "脚本",
+   "八步剧情结构",
+   "分镜",
+   "生图提示词",
+   "图生视频提示词",
+   "ChatGPT",
+   "Midjourney"
+  ],
+  "summary": "按制作顺序的四段提示词：角色设定、选题、脚本、分镜与生成提示词，适合搭建剧情动画频道的生产流程。"
+ },
+ "C042": {
+  "keywords": [
+   "多镜头叙事",
+   "multi-shot",
+   "对手戏",
+   "厨房对峙",
+   "分镜",
+   "CAM 机位",
+   "ACTION 动作",
+   "AUDIO 对白",
+   "口型",
+   "声音属性",
+   "分段场景",
+   "排除清单",
+   "Seedance 2.5"
+  ],
+  "summary": "把一场厨房对峙拆成 5 个镜头，每镜按机位、动作、对白音效三栏写，并分段给视频模型；适合学习多镜头对手戏的写法。"
+ },
+ "C043": {
+  "keywords": [
+   "Veo 3.1",
+   "时间戳分段",
+   "timestamp prompting",
+   "多镜头",
+   "multi-shot",
+   "一次生成",
+   "景别",
+   "机位",
+   "音效标注",
+   "跨镜头一致",
+   "官方指南",
+   "Google"
+  ],
+  "summary": "Veo 3.1 官方示范：在一次生成里用时间戳把 8 秒切成 4 个镜头，逐段写景别、机位和动作；适合单次生成的多镜头叙事。"
+ },
+ "C044": {
+  "keywords": [
+   "Kling VIDEO 3.0",
+   "可灵",
+   "Custom Multi-Shot",
+   "逐镜清单",
+   "Shot 编号",
+   "景别",
+   "机位角度",
+   "运镜",
+   "camera movement",
+   "多镜头",
+   "镜头语言",
+   "官方指南"
+  ],
+  "summary": "Kling VIDEO 3.0 官方示范：用 Shot 1…Shot N 逐镜写景别、机位角度和运镜；适合学习「逐镜列清单」的多镜头写法。"
+ },
+ "C045": {
+  "keywords": [
+   "海报",
+   "poster",
+   "图生图",
+   "分屏",
+   "split layout",
+   "瑞士平面设计",
+   "Swiss design",
+   "几何符号",
+   "Risograph",
+   "孔版印刷",
+   "GPT Image",
+   "照片改造",
+   "排版",
+   "留白"
+  ],
+  "summary": "把一张照片改成上下分屏海报：上半保留原片，下半提炼成几何符号，适合做个人作品集或设计档案风的图。"
+ },
+ "C046": {
+  "keywords": [
+   "旅行海报",
+   "travel poster",
+   "矢量插画",
+   "vector illustration",
+   "复古",
+   "retro",
+   "扁平",
+   "flat",
+   "图生图",
+   "色板",
+   "color palette",
+   "GPT Image",
+   "照片转插画",
+   "丝网印刷"
+  ],
+  "summary": "把风景或建筑照片转成复古扁平矢量的东亚旅行海报，配色和禁止项都写死，适合做城市/旅行主题插画。"
+ },
+ "C047": {
+  "keywords": [
+   "产品演示",
+   "product demo",
+   "界面动画",
+   "UI animation",
+   "循环视频",
+   "loop",
+   "景深",
+   "depth of field",
+   "WebGL",
+   "无头 Chrome",
+   "headless Chrome",
+   "ffmpeg",
+   "AV1",
+   "renderAt",
+   "纯函数",
+   "虚焦"
+  ],
+  "summary": "让编程 Agent 用 HTML 复刻界面、逐帧截图、WebGL 加景深胶片感，离线做出像实拍的产品界面循环短片。"
+ },
+ "C048": {
+  "keywords": [
+   "麦克风",
+   "microphone",
+   "音频调校",
+   "audio",
+   "EQ",
+   "降噪",
+   "noise removal",
+   "ffmpeg",
+   "Equalizer APO",
+   "BlackHole",
+   "Discord",
+   "终端 Agent",
+   "测量验证",
+   "分步验证"
+  ],
+  "summary": "让有终端权限的 Agent 录音、测频谱、调 EQ/门限/压缩并安全安装，把麦克风调到直播级音色，每步都要实测。"
+ },
+ "C049": {
+  "keywords": [
+   "动画",
+   "anime",
+   "动作场面",
+   "action",
+   "时间分段",
+   "timestamp",
+   "15秒",
+   "Grok Imagine",
+   "视频提示词",
+   "video prompt",
+   "赛璐璐",
+   "cel-shaded",
+   "镜头语言",
+   "音效",
+   "角色一致性"
+  ],
+  "summary": "一条 15 秒日漫动作片的视频提示词，按秒切段写镜头和动作，并单列镜头语言与音效，适合文生视频练手。"
+ },
+ "C050": {
+  "keywords": [
+   "本地大模型",
+   "local LLM",
+   "部署",
+   "deploy",
+   "Mac",
+   "Qwen",
+   "量化",
+   "quantization",
+   "LaunchAgent",
+   "Cherry Studio",
+   "硬件审计",
+   "Swap",
+   "OpenAI 兼容接口",
+   "一键部署"
+  ],
+  "summary": "一段话让终端 Agent 在 Mac 上审计硬件、按内存选量化档、配置开机自启的本地模型服务并实测，适合本地跑模型。"
+ },
+ "C051": {
+  "keywords": [
+   "Seedance",
+   "HappyWan",
+   "Magi-2",
+   "视频模型横评",
+   "电商广告",
+   "口播",
+   "数字人",
+   "长镜头",
+   "动作戏",
+   "文字渲染",
+   "角色设定图",
+   "时间分段",
+   "无BGM",
+   "单镜头"
+  ],
+  "summary": "三家视频模型横评用的 5 条单镜头提示词，每条都写成能逐项核对的事件（第几秒、几滴、哪只手、哪几个字），适合电商广告、口播和动作镜头。"
+ },
+ "C052": {
+  "keywords": [
+   "Nano Banana 3",
+   "gemini-nano-banana-3",
+   "sprite sheet",
+   "精灵图",
+   "游戏素材",
+   "透明 PNG",
+   "RGBA",
+   "角色一致性",
+   "web app",
+   "网页应用",
+   "一次成型",
+   "JSON atlas",
+   "图生图",
+   "fofr"
+  ],
+  "summary": "让编程 Agent 一次做出一个网页应用：上传照片，用 Nano Banana 3 生成透明背景的多帧游戏精灵图，可试玩、可导出。"
+ },
+ "C053": {
+  "keywords": [
+   "自媒体",
+   "内容工作室",
+   "ChatCut",
+   "Antigravity",
+   "Agent",
+   "选题",
+   "数据复盘",
+   "视频剪辑",
+   "发布",
+   "停在发布前",
+   "分步确认",
+   "不要猜",
+   "积分",
+   "B站",
+   "抖音",
+   "小红书"
+  ],
+  "summary": "让 Agent 接上 ChatCut 一人跑完自媒体流程：汇总各平台数据定选题、分步做视频、停在发布前、复盘存记忆，每步都留了确认点。"
+ },
+ "C054": {
+  "keywords": [
+   "Muse",
+   "Meta Muse Video",
+   "AI 视频",
+   "视频提示词",
+   "母版",
+   "流派",
+   "男友 POV",
+   "卡点",
+   "变装",
+   "UGC",
+   "带货",
+   "口播",
+   "参考图",
+   "角色一致性",
+   "ffprobe",
+   "分段",
+   "短剧",
+   "禁止清单"
+  ],
+  "summary": "Muse 视频六种常见流派各一套填空母版（生活 POV、卡点、感官、人像、多段剧情、带货口播），外加选流派和体检参考视频的两条指令。"
+ },
+ "C055": {
+  "keywords": [
+   "小游戏",
+   "HTML 游戏",
+   "单文件 HTML",
+   "Three.js",
+   "Canvas",
+   "网页 AI",
+   "Gemini Canvas",
+   "Claude Artifacts",
+   "一次成型",
+   "启动卡",
+   "防崩",
+   "错误捕获",
+   "迭代",
+   "塔防",
+   "合成大西瓜",
+   "跑酷",
+   "零代码"
+  ],
+  "summary": "零代码在网页 AI 里一次做出能玩的小游戏：一条起手词、一张 5 格填空卡、第 2-3 轮改进和修报错的话术，外加 3 个完整示例。"
+ },
+ "C056": {
+  "keywords": [
+   "master prompt",
+   "主提示词",
+   "vibecoded",
+   "氛围编程",
+   "意图",
+   "intent",
+   "简化",
+   "simplify",
+   "质疑",
+   "zoom out",
+   "重构",
+   "refactor",
+   "项目复盘",
+   "元提示",
+   "原始提示词",
+   "gabriel"
+  ],
+  "summary": "让 AI 读完项目的全部原始提示词和对话，推断你的真实意图，再退后十步质疑大方向、大幅简化，并证明结果有效；第一轮按规定清单汇报。"
+ },
+ "C057": {
+  "keywords": [
+   "multi-scene",
+   "多场景",
+   "storyboard",
+   "分镜",
+   "3D cartoon",
+   "3D 卡通",
+   "Pixar",
+   "皮克斯",
+   "character consistency",
+   "角色一致性",
+   "9:16",
+   "短片",
+   "叙事",
+   "savanna",
+   "no watermark"
+  ],
+  "summary": "用 7 个按顺序编号的场景写一条 3D 卡通喜剧短片，逐场景交代动作，最后统一风格、竖屏格式并排除字幕和水印。"
+ },
+ "C058": {
+  "keywords": [
+   "TikTok",
+   "爆款",
+   "矩阵号",
+   "ChatCut",
+   "Claude Code",
+   "UGC",
+   "钩子",
+   "hook",
+   "角色一致性",
+   "对口型",
+   "翻译",
+   "数据复盘",
+   "先报价",
+   "草稿",
+   "出海",
+   "leaf_sanren"
+  ],
+  "summary": "用八条分步指令让 Agent 配合 ChatCut 完成从拆对标爆款、造角色、批量出片、换语言到送草稿和数据复盘的 TikTok 矩阵流程，花钱和发布前都先确认。"
+ },
+ "C059": {
+  "keywords": [
+   "ChatGPT",
+   "interests",
+   "兴趣",
+   "career",
+   "职业规划",
+   "roadmap",
+   "路线图",
+   "competitive advantage",
+   "竞争优势",
+   "memory",
+   "记忆",
+   "personal",
+   "个人发展",
+   "multiple interests"
+  ],
+  "summary": "把一篇文章交给 ChatGPT，让它结合对你的了解，找出兴趣、技能和优势的独特组合，说明该专注和该放弃什么，并给出 2–3 年路线图。"
+ },
+ "C060": {
+  "keywords": [
+   "HappyWan",
+   "Renoise",
+   "Gemini 4 Neon",
+   "45秒",
+   "分秒脚本",
+   "时间轴",
+   "TVC",
+   "广告",
+   "漫剧",
+   "切镜密度",
+   "节奏",
+   "返工",
+   "参考图",
+   "产品一致性",
+   "填空"
+  ],
+  "summary": "三套让 AI 写出 45 秒分秒视频脚本的话术：平价商品拍出高奢反差、借用爆款结构量产，以及针对节奏拖沓的定量返工。"
+ },
+ "C061": {
+  "keywords": [
+   "Claude Code",
+   "Nano Banana 3",
+   "Gemini API",
+   "design",
+   "前端设计",
+   "reimagine",
+   "重新设计",
+   "implement",
+   "SVG",
+   "网页",
+   "去 AI 味",
+   "Antigravity"
+  ],
+  "summary": "一句话让 Claude Code 先通过 Gemini API 调用 Nano Banana 3 重新设计当前页面，再按设计实现，用真实素材替代手画 SVG。"
+ },
+ "C062": {
+  "keywords": [
+   "JSON prompt",
+   "JSON 提示词",
+   "poster",
+   "海报",
+   "Nano Banana 3",
+   "automotive",
+   "汽车广告",
+   "typography",
+   "文字蒙版",
+   "clipping mask",
+   "negative prompt",
+   "负面提示",
+   "brand campaign",
+   "品牌",
+   "fluted glass",
+   "4:5"
+  ],
+  "summary": "一份 JSON 结构的汽车广告海报提示词：超大文字作为连续照片的蒙版，配长虹玻璃折射、破框效果、品牌元素和 21 项负面清单。"
+ },
+ "C063": {
+  "keywords": [
+   "Grok Imagine",
+   "图生视频",
+   "I2V",
+   "角色参考图",
+   "角色一致性",
+   "MV",
+   "街头时装",
+   "动画",
+   "鱼眼",
+   "闪切",
+   "BPM",
+   "按秒分段",
+   "运镜",
+   "负面清单",
+   "日文",
+   "15秒"
+  ],
+  "summary": "Grok Imagine 15 秒图生视频提示词：锁定参考角色，按秒写动作运镜，闪切对齐 BPM150 节拍。"
+ },
+ "C064": {
+  "keywords": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "Codex",
+   "GPT-6.3 Astra",
+   "OpenAI",
+   "系统提示词",
+   "Agent 规则",
+   "pushback",
+   "被质疑",
+   "阻碍",
+   "blocker",
+   "长任务",
+   "进度汇报",
+   "停止条件",
+   "Harness"
+  ],
+  "summary": "三条可贴进 AGENTS.md 的 Agent 规则：被质疑按是非判断、遇阻换法继续、长任务约每 60 秒汇报。"
+ },
+ "C065": {
+  "keywords": [
+   "巴黎地铁",
+   "Paris Metro",
+   "模拟器",
+   "浏览器游戏",
+   "1:1",
+   "实时数据",
+   "HUD",
+   "地图",
+   "照片级",
+   "音效",
+   "GPT-6.3 Astra",
+   "persistent",
+   "一次成型",
+   "Three.js"
+  ],
+  "summary": "巴黎地铁 1:1 浏览器模拟的起手提示词：三段写清范围与实时数据、画面材质、四种声音。"
+ }
+}

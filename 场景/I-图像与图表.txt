@@ -1,0 +1,692 @@
+# I 图像与图表
+
+共 4 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+
+## C036 · AI 视频前置：人物三视图 + 产品 360° 参考图，避免反复烧额度
+
+- 作者：Kyro @Kyroscales
+- 链接：https://x.com/Kyroscales/status/2126695586237669682
+- 发布时间：2026-11-28 23:11（Asia/Shanghai）
+- 互动快照：主帖 赞 154 · 收藏 241 · 转 16
+- 场景：I 图像与图表
+
+**好在哪里**：两段提示词都先给产出物（六视图 / 2×4 的 8 个视图，每格转 45°），再用「严格保留」列出不能变的特征，最后统一背景和光线，保证后续生成一致。把固定不变量写成清单，是图像类提示词的通用写法。
+
+**原文（原语言，逐字保留）**
+
+```
+“Create a character turnaround sheet of the person in the reference photo, showing six views: full-body front, side and back, plus close-up front, side and three-quarter face views.
+
+Strictly preserve the person’s facial features, hairstyle, clothing, proportions and all visible details.
+
+Use a clean grey background with soft, consistent studio lighting.”
+
+2. 360° product turnaround sheet
+
+use this prompt for products:
+
+“Create a 360° product turnaround sheet of the exact object in the reference image.
+
+Show eight views in a 2×4 grid, rotating the same object 45° per view.
+
+Preserve its exact shape, proportions, colors, materials, textures, logos and lettering.
+
+Keep the object centered, fully visible and consistently scaled in every panel.
+
+Use a clean grey background, soft lighting and subtle shadows.”
+```
+
+**中文译文**
+
+```
+“为参考照片中的人物创建一张人物转面图，展示六个视图：全身正面、侧面和背面，以及面部特写的正面、侧面和四分之三侧面。
+
+严格保留此人的面部特征、发型、服装、比例和所有可见细节。
+
+使用干净的灰色背景和柔和、一致的影棚光线。”
+
+2. 产品 360° 转面图
+
+产品用这段：
+
+“为参考图中的这个物体创建一张 360° 产品转面图。
+
+以 2×4 的网格展示八个视图，每个视图把同一物体旋转 45°。
+
+严格保留它的确切形状、比例、颜色、材质、纹理、标志和文字。
+
+让物体居中、完整可见，并在每个格子里保持一致的比例。
+
+使用干净的灰色背景、柔和的光线和轻微的阴影。”
+```
+
+**原文说明**：中间的『2. 360° product turnaround sheet / use this prompt for products:』是作者的说明，不属于提示词；以此为界分为人物三视图和产品 360° 两段。
+
+**可复用模板**
+
+```
+Create a {{转面图类型}} of the {{主体}} in the reference {{图/照片}}, showing {{视图数量与角度}}.
+Strictly preserve {{不能变的特征清单}}.
+Use a clean {{背景}} background with {{光线}} lighting.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：图像生成模型（原帖未标注具体模型）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C045 · 照片改上下分屏海报：上半保留原片，下半提炼成瑞士风几何符号（GPT Image 2.6）
+
+- 作者：Ziha @Ziha_ai
+- 链接：https://x.com/Ziha_ai/status/2129816542179443076
+- 发布时间：2026-12-07 13:53（Asia/Shanghai）
+- 互动快照：主帖 赞 447 · 收藏 400 · 转 31（抓取于 2026-12-09 约 11:58–12:05（Asia/Shanghai））
+- 场景：I 图像与图表
+
+**好在哪里**：先锁死版式（3:4、正中等分、无缝相接），再分区下指令：上半只许延展背景、不许变形主体；下半先让模型找出照片“一眼可认”的特征，再限定成一到两个元素的几何符号。配色限定从原图取 2–3 色，结尾用“设计档案里的一页”把两半的关系讲清楚，并列出不要大标题、不要商业渐变等排除项。
+
+**原文（原语言，逐字保留）**
+
+```
+Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 50% to the top and 50% to the bottom; the two sections should abut directly, with no borders or gaps.
+
+Top Section | Photography
+Based on the original photo, preserve the structure, proportions, pose, authentic textures, natural lighting, and original color palette of the subject(s). If multiple subjects are present, maintain their relative positioning, gaze, and interactions. To accommodate the vertical format, the background may be extended naturally, ensuring the subjects themselves are not distorted or stretched. The color grading should be subtle and restrained, evoking the aesthetic of an independent photography publication.
+
+Bottom Section | Symbol
+Identify the defining characteristics that make the photo instantly recognizable—whether it be a distinctive silhouette, a recurring structural pattern, or the specific spatial relationship or pose between subjects. Select one or two key elements and distill them into an abstract symbol composed of geometric color blocks, structural lines, and negative space. Omit the full scene and secondary details, while ensuring the connection between the symbol and the original photograph remains clear.
+
+Composition and Color
+Place the symbol in the center—or slightly off-center—of a warm-white or off-white paper background, surrounded by ample negative space. Extract two to three representative colors from the original photo, with the option to include a small, localized accent color. Drawing inspiration from deconstructivist Swiss graphic design and experimental brand identity, incorporate fine arcs, nodes, or tiny file reference numbers—positioned specifically to echo the structure of the subject. Maintain a single visual focal point; avoid large headlines, dense iconography, or commercial-style gradients.
+
+Print Texture
+Apply subtle paper grain, Risograph ink stippling, and slight registration shifts to the bottom section. While the geometric structures remain precise, the edges of the ink should bear the subtle imperfections characteristic of manual printing. The final piece should resemble a page from a design archive: the top section preserving a fleeting moment from the photograph, and the bottom section serving as a unique signature or "imprint" for that specific image.
+```
+
+**中文译文**
+
+```
+把上传的照片改造成一张独立的 3:4 竖版海报。沿正中把画布水平一分为二，上下各占 50%；两部分直接相接，不留边框或缝隙。
+
+上半部分 | 摄影
+基于原照片，保留主体的结构、比例、姿态、真实质感、自然光线和原有色调。如果有多个主体，保持他们的相对位置、视线和互动。为适应竖版画幅，背景可以自然延展，但主体本身不能变形或被拉伸。调色要克制含蓄，呈现独立摄影刊物的审美。
+
+下半部分 | 符号
+找出让这张照片一眼就能被认出来的决定性特征——可以是独特的轮廓、反复出现的结构图案，或主体之间特定的空间关系或姿态。选出一到两个关键元素，把它们提炼成一个由几何色块、结构线条和留白组成的抽象符号。省略完整场景和次要细节，同时确保符号和原照片之间的联系依然清晰。
+
+构图与色彩
+把符号放在暖白或米白纸张背景的正中——或稍微偏离中心——四周留出充足的留白。从原照片中提取两到三种有代表性的颜色，可以选择加入一个小面积的局部强调色。借鉴解构主义瑞士平面设计和实验性品牌识别，加入细弧线、节点或微小的档案编号——位置要专门呼应主体的结构。保持单一视觉焦点；避免大标题、密集图标或商业风格的渐变。
+
+印刷质感
+给下半部分加上细微的纸张纹理、Risograph（孔版印刷）油墨颗粒和轻微的套印偏移。几何结构保持精确，但油墨边缘要带有手工印刷特有的细微瑕疵。成品应该像设计档案里的一页：上半部分保存照片中稍纵即逝的瞬间，下半部分则成为这张照片独有的签名或"印记"。
+```
+
+**原文说明**：原文取自帖子正文“Prompt:”之后的全部文字；开头“Made with GPT Image 2.6 on ChatGPT”和“Prompt:”标签未收入
+
+**可复用模板**
+
+```
+Transform the uploaded photo into a standalone {{画幅}} vertical poster. Divide the canvas {{分割方式与比例}}; no borders or gaps.
+
+Top Section | {{上半功能}}
+Preserve {{必须保留的结构/姿态/光线/色调}}. The background may be extended naturally; the subject must not be distorted.
+
+Bottom Section | {{下半功能}}
+Identify the defining characteristics that make the photo instantly recognizable. Select {{1-2}} key elements and distill them into {{抽象形式：几何色块/线条/留白}}.
+
+Composition and Color
+{{背景纸色、留白、取色数量、设计流派参考}}. Maintain a single visual focal point; avoid {{排除项}}.
+
+Print Texture
+{{印刷质感}}. The final piece should resemble {{一句话成品比喻}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT Image 2.6（原帖所用，ChatGPT 内）；同类图生图模型如 Nano Banana 3 可试
+
+**状态**：已入库（每日采集自动入库：2026-12-09）　**复查日期**：2027-03-09
+
+---
+## C046 · 照片改复古扁平矢量旅行海报（东亚旅行海报风，GPT Image 2.6）
+
+- 作者：Ziha @Ziha_ai
+- 链接：https://x.com/Ziha_ai/status/2130169918880674250
+- 发布时间：2026-12-08 13:17（Asia/Shanghai）
+- 互动快照：主帖 赞 238 · 收藏 180 · 转 19（抓取于 2026-12-09 约 11:58–12:05（Asia/Shanghai））
+- 场景：I 图像与图表
+
+**好在哪里**：按“风格 → 色板 → 保留原貌 → 背景装饰 → 构图 → 成品描述 → 重要禁止项”分段写，每段只管一件事。色板直接点名 8 种颜色，保留段写明机位和布局不变，最后一段把“不要照片感、不要文字、不要拼贴”集中放在结尾强调，符合“关键限制放最后”的写法。
+
+**原文（原语言，逐字保留）**
+
+```
+Transform the uploaded photograph into a beautiful retro flat vector travel poster illustration, inspired by modern Japanese and East Asian travel art.
+
+Style & Illustration:
+Convert the original photograph into a clean, colorful, hand-drawn vector illustration. Use bold, smooth outlines, simplified geometric shapes, crisp edges, subtle vintage paper grain, and a charming screen-printed texture.
+
+Color Palette:
+Use a vibrant but balanced palette of deep teal blue, turquoise, mustard yellow, burnt orange, warm red, forest green, cream, and white. Apply flat colors with minimal shading and strong color contrast.
+
+Preserve the Original:
+Keep the main subject, buildings, architecture, landmarks, composition, recognizable structures, and important details from the original photograph. Maintain the original camera angle and overall layout so the illustration remains clearly recognizable as the same location or subject.
+
+Artistic Background:
+Add tasteful decorative elements that complement the scene, such as large overlapping circular suns, stylized clouds, geometric trees, small dotted patterns, abstract landscape shapes, and flowing horizontal lines. These elements should enhance the composition without distracting from the main subject.
+
+Visual Composition:
+Create a polished, balanced illustration with the main subject prominently displayed in the center. Simplify complex photographic details into elegant vector shapes while retaining recognizable architectural features and proportions.
+
+Final Output:
+A premium editorial-style travel poster, colorful retro vector artwork, clean white background, beautiful flat illustration, bold outlines, harmonious colors, subtle vintage print texture, professional graphic design quality.
+
+Important: Do not retain the original photographic appearance. Completely transform the photograph into an illustrated artwork. No photorealism, no 3D rendering, no unnecessary text, no typography, no logos, no watermark, and no collage. The final image must contain only the transformed illustration.
+```
+
+**中文译文**
+
+```
+把上传的照片改造成一张漂亮的复古扁平矢量旅行海报插画，灵感来自现代日本和东亚旅行艺术。
+
+风格与插画：
+把原照片转换成干净、色彩丰富、手绘感的矢量插画。使用粗而顺滑的轮廓线、简化的几何形状、利落的边缘、细微的复古纸张纹理，以及迷人的丝网印刷质感。
+
+色板：
+使用鲜艳但平衡的色板：深青蓝、绿松石、芥末黄、焦橙、暖红、森林绿、奶油色和白色。使用平涂色块，阴影极少，色彩对比强烈。
+
+保留原貌：
+保留原照片中的主体、建筑、地标、构图、可辨认的结构和重要细节。保持原有的拍摄角度和整体布局，让插画依然一眼能认出是同一个地点或主体。
+
+艺术化背景：
+加入与场景相配、有品位的装饰元素，比如大而重叠的圆形太阳、风格化的云、几何化的树、小圆点图案、抽象的山水形状和流动的水平线条。这些元素应当增强构图，而不分散对主体的注意力。
+
+画面构图：
+做出一幅精致、平衡的插画，主体醒目地放在中央。把复杂的照片细节简化成优雅的矢量形状，同时保留可辨认的建筑特征和比例。
+
+最终输出：
+一张高级的杂志风旅行海报，色彩丰富的复古矢量作品，干净的白色背景，漂亮的扁平插画，粗轮廓线，和谐的配色，细微的复古印刷质感，专业平面设计水准。
+
+重要：不要保留原照片的摄影观感。把照片彻底转换成插画作品。不要照片写实，不要 3D 渲染，不要多余文字，不要字体排版，不要标志，不要水印，不要拼贴。最终图片只能包含转换后的插画。
+```
+
+**原文说明**：原文取自帖子正文“Prompt:”之后的全部文字；开头“GPT Image 2.6 on ChatGPT”和“Prompt:”标签未收入；&amp; 已还原为 &
+
+**可复用模板**
+
+```
+Transform the uploaded photograph into a {{风格}} poster illustration, inspired by {{流派/地域参考}}.
+
+Style & Illustration:
+{{线条、形状、质感}}
+
+Color Palette:
+Use {{具体颜色清单}}. {{上色方式}}
+
+Preserve the Original:
+Keep {{必须保留的主体与结构}}. Maintain the original camera angle and overall layout.
+
+Artistic Background:
+Add {{装饰元素}}, without distracting from the main subject.
+
+Visual Composition:
+{{主体位置与简化程度}}
+
+Final Output:
+{{一句话成品描述}}
+
+Important: {{放在最后的禁止项：No photorealism, no text, no logos, no watermark...}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT Image 2.6（原帖所用，ChatGPT 内）；其他图生图模型可试
+
+**状态**：已入库（每日采集自动入库：2026-12-09）　**复查日期**：2027-03-09
+
+---
+
+## C062 · JSON 结构化汽车广告海报：文字作照片蒙版、长虹玻璃折射、破框效果与负面清单（Nano Banana 3）
+
+- 作者：Sharon Riley @Just_sharon7
+- 链接：https://x.com/Just_sharon7/status/2130750261769773226
+- 发布时间：2026-12-10 03:43（Asia/Shanghai）
+- 互动快照：主帖 赞 394 · 收藏 34 · 转 12（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 场景：I 图像与图表
+
+**好在哪里**：用 JSON 把一张海报拆成项目参数、创意方向、背景、文字、摄影内容、特效、配色、品牌元素、构图规则、负面提示和最终输出，每一项都能单独替换，适合当作可复用的海报模板。文字部分写明“作为照片的剪贴蒙版”和“保持拼写完全正确”；连续性一节明确要求字母里是同一张连续照片，而不是每个字母各放一张，这正是这类海报最容易出错的地方。负面提示列了 21 项具体失败，包括错字、重复车辆、字母内照片断开。注意帖子带 #ElevenLabsAmbassador 标签，属于推广合作内容；另外收藏只有 34，是靠点赞 394 过的门槛，收藏/赞偏低。
+
+**原文（原语言，逐字保留）**
+
+```
+{
+  "project": {
+    "title": "SMALL LOUD",
+    "type": "Premium Automotive Campaign Poster",
+    "brand": "MINI",
+    "vehicle": "MINI Cooper S",
+    "model": "Nano Banana 3",
+    "resolution": "1K",
+    "credit_setting": 12,
+    "aspect_ratio": "4:5",
+    "orientation": "vertical",
+    "output_count": 1
+  },
+  "creative_direction": {
+    "concept": "Small vehicle with an oversized personality",
+    "style": [
+      "Luxury automotive advertising",
+      "Experimental editorial typography",
+      "Cinematic automotive photography",
+      "Contemporary optical art",
+      "Minimalist graphic design",
+      "High-impact commercial campaign"
+    ],
+    "mood": [
+      "Bold",
+      "Rebellious",
+      "Energetic",
+      "Sporty",
+      "Premium",
+      "Confident"
+    ]
+  },
+  "background": {
+    "color": "Electric yellow",
+    "suggested_hex": "#F5FF00",
+    "finish": "Completely flat solid color",
+    "texture": "None",
+    "gradient": false
+  },
+  "main_typography": {
+    "text_lines": [
+      "SMALL",
+      "LOUD"
+    ],
+    "layout": "Two vertically stacked lines",
+    "font_style": "Extra-bold uppercase geometric sans-serif",
+    "font_weight": "Ultra heavy",
+    "width": "Almost full canvas width",
+    "letter_spacing": "Extremely tight",
+    "line_spacing": "Minimal",
+    "letter_thickness": "Exceptionally thick",
+    "alignment": "Centered",
+    "function": "Photographic clipping masks",
+    "text_accuracy": "Preserve exact spelling"
+  },
+  "photographic_content": {
+    "composition": "One continuous photograph visible through both lines of typography",
+    "subject": {
+      "vehicle": "MINI Cooper S",
+      "body_color": "British Racing Green",
+      "roof_color": "Contrasting white",
+      "headlights": "Iconic illuminated round white headlights",
+      "paint_finish": "Glossy metallic automotive paint",
+      "condition": "Pristine premium sports compact",
+      "position": "Diagonal across both typography lines",
+      "action": "Dynamically rounding a wet curve"
+    },
+    "environment": {
+      "location": "Modern concrete parking structure",
+      "time": "Night",
+      "architecture": "Industrial charcoal concrete pillars and ceilings",
+      "ground": "Wet reflective asphalt",
+      "lighting": "Cool white architectural strip lights",
+      "atmosphere": "Cinematic urban nighttime environment",
+      "environmental_details": [
+        "Wet road reflections",
+        "Concrete architectural pillars",
+        "Subtle atmospheric mist",
+        "Realistic tire spray",
+        "Metallic body reflections"
+      ]
+    },
+    "camera": {
+      "angle": "Low-angle front three-quarter perspective",
+      "lens": "28mm cinematic automotive lens",
+      "perspective": "Dynamic and immersive",
+      "focus": "Tack-sharp vehicle",
+      "depth_of_field": "Moderate cinematic depth",
+      "motion_blur": "Subtle background and wheel motion only",
+      "photographic_quality": "Ultra-photorealistic"
+    },
+    "continuity": {
+      "single_photograph": true,
+      "independent_letter_images": false,
+      "aligned_architecture": true,
+      "continuous_road_reflections": true,
+      "consistent_perspective": true
+    }
+  },
+  "optical_glass_effect": {
+    "material": "Transparent fluted architectural glass",
+    "placement": "Selected outer sections of the letterforms",
+    "rib_orientation": "Vertical",
+    "optical_properties": [
+      "Realistic light refraction",
+      "Vertical stretching of strip lights",
+      "Elongated wet road reflections",
+      "Subtle optical distortion",
+      "Transparent sculptural depth"
+    ],
+    "vehicle_distortion": false,
+    "vehicle_sharpness": "Maximum",
+    "effect_intensity": "Controlled and sophisticated"
+  },
+  "boundary_breaking_effect": {
+    "enabled": true,
+    "direction": "Right edge of central typography",
+    "elements_extending_outside": [
+      "Front bumper",
+      "One illuminated round headlight",
+      "Small arc of realistic tire spray"
+    ],
+    "destination": "Solid electric-yellow background",
+    "masking": "Precise photorealistic subject extraction",
+    "edge_quality": "Clean and seamless",
+    "visual_purpose": "Create dimensional contrast and communicate motion"
+  },
+  "color_palette": {
+    "primary": "Electric yellow",
+    "secondary": "British Racing Green",
+    "supporting_colors": [
+      "Cool charcoal gray",
+      "Pure white",
+      "Metallic silver",
+      "Deep black"
+    ],
+    "contrast": "High",
+    "color_grading": "Premium cinematic automotive grading"
+  },
+  "branding": {
+    "top_left": {
+      "text": "2026",
+      "color": "Black",
+      "size": "Small",
+      "font": "Minimalist sans-serif"
+    },
+    "top_right": {
+      "element": "Authentic MINI winged logo",
+      "color": "Black",
+      "size": "Small"
+    },
+    "bottom_center": {
+      "text": "MAKE A LITTLE NOISE.",
+      "color": "Black",
+      "size": "Tiny",
+      "font": "Clean uppercase sans-serif",
+      "letter_spacing": "Moderately expanded"
+    }
+  },
+  "composition_rules": {
+    "full_bleed": true,
+    "flat_poster": true,
+    "visual_hierarchy": "Oversized typography first, vehicle second, branding third",
+    "negative_space": "Controlled electric-yellow breathing room",
+    "photographic_realism": "Maximum",
+    "typographic_legibility": "Maximum",
+    "commercial_quality": "Award-winning international automotive campaign"
+  },
+  "negative_prompt": [
+    "Misspelled typography",
+    "Incorrect MINI logo",
+    "Additional words",
+    "Duplicate vehicles",
+    "Disconnected photographs inside letters",
+    "Distorted vehicle proportions",
+    "Deformed headlights",
+    "Incorrect roof color",
+    "Excessive glass distortion",
+    "Unreadable lettering",
+    "Artificial reflections",
+    "Excessive motion blur",
+    "Cartoon rendering",
+    "Cheap CGI appearance",
+    "Decorative borders",
+    "Poster mockups",
+    "Picture frames",
+    "Watermarks",
+    "Background gradients",
+    "Multiple poster variations",
+    "Unnecessary graphic elements"
+  ],
+  "final_output": {
+    "quantity": 1,
+    "format": "Flat full-bleed automotive campaign poster",
+    "aspect_ratio": "4:5",
+    "resolution": "1K",
+    "quality": "Premium commercial advertising"
+  }
+}
+```
+
+**中文译文**
+
+```
+{
+  "project"（项目）: {
+    "title"（标题）: "SMALL LOUD",
+    "type"（类型）: "高端汽车广告海报",
+    "brand"（品牌）: "MINI",
+    "vehicle"（车型）: "MINI Cooper S",
+    "model"（模型）: "Nano Banana 3",
+    "resolution"（分辨率）: "1K",
+    "credit_setting"（积分设置）: 12,
+    "aspect_ratio"（画幅比例）: "4:5",
+    "orientation"（方向）: "竖版",
+    "output_count"（输出数量）: 1
+  },
+  "creative_direction"（创意方向）: {
+    "concept"（概念）: "小车拥有超大的个性",
+    "style"（风格）: [
+      "奢华汽车广告",
+      "实验性编辑排版",
+      "电影感汽车摄影",
+      "当代视错觉艺术",
+      "极简平面设计",
+      "高冲击力商业广告"
+    ],
+    "mood"（情绪）: [
+      "大胆",
+      "叛逆",
+      "有活力",
+      "运动感",
+      "高端",
+      "自信"
+    ]
+  },
+  "background"（背景）: {
+    "color"（颜色）: "电光黄",
+    "suggested_hex"（建议色值）: "#F5FF00",
+    "finish"（质感）: "完全平整的纯色",
+    "texture"（纹理）: "无",
+    "gradient"（渐变）: false
+  },
+  "main_typography"（主标题文字）: {
+    "text_lines"（文字行）: [
+      "SMALL",
+      "LOUD"
+    ],
+    "layout"（布局）: "上下两行垂直堆叠",
+    "font_style"（字体风格）: "特粗大写几何无衬线体",
+    "font_weight"（字重）: "超重",
+    "width"（宽度）: "几乎占满画布宽度",
+    "letter_spacing"（字距）: "极紧",
+    "line_spacing"（行距）: "最小",
+    "letter_thickness"（笔画粗细）: "异常粗",
+    "alignment"（对齐）: "居中",
+    "function"（作用）: "作为照片的剪贴蒙版",
+    "text_accuracy"（文字准确性）: "保持拼写完全正确"
+  },
+  "photographic_content"（摄影内容）: {
+    "composition"（构图）: "一张连续的照片，透过两行文字显现",
+    "subject"（主体）: {
+      "vehicle"（车辆）: "MINI Cooper S",
+      "body_color"（车身颜色）: "英国赛车绿",
+      "roof_color"（车顶颜色）: "对比白色",
+      "headlights"（前灯）: "标志性的点亮圆形白色前灯",
+      "paint_finish"（漆面）: "光亮的金属汽车漆",
+      "condition"（状态）: "崭新的高端运动紧凑车",
+      "position"（位置）: "斜跨两行文字",
+      "action"（动作）: "在湿滑弯道上动态过弯"
+    },
+    "environment"（环境）: {
+      "location"（地点）: "现代混凝土停车场",
+      "time"（时间）: "夜晚",
+      "architecture"（建筑）: "工业风炭灰色混凝土柱和天花板",
+      "ground"（地面）: "湿润反光的沥青",
+      "lighting"（灯光）: "冷白色建筑条形灯",
+      "atmosphere"（氛围）: "电影感的都市夜景环境",
+      "environmental_details"（环境细节）: [
+        "湿路面反光",
+        "混凝土建筑立柱",
+        "轻微的氛围薄雾",
+        "真实的轮胎水花",
+        "金属车身反光"
+      ]
+    },
+    "camera"（镜头）: {
+      "angle"（角度）: "低角度前侧四分之三视角",
+      "lens"（镜头焦段）: "28mm 电影感汽车镜头",
+      "perspective"（透视）: "动感且有沉浸感",
+      "focus"（焦点）: "车辆极其锐利",
+      "depth_of_field"（景深）: "适中的电影感景深",
+      "motion_blur"（动态模糊）: "仅背景和车轮有轻微动态模糊",
+      "photographic_quality"（摄影质量）: "超写实"
+    },
+    "continuity"（连续性）: {
+      "single_photograph"（单张照片）: true,
+      "independent_letter_images"（字母内各自独立的图像）: false,
+      "aligned_architecture"（建筑对齐）: true,
+      "continuous_road_reflections"（路面反光连续）: true,
+      "consistent_perspective"（透视一致）: true
+    }
+  },
+  "optical_glass_effect"（光学玻璃效果）: {
+    "material"（材质）: "透明的长虹（竖纹）建筑玻璃",
+    "placement"（位置）: "字形外侧的选定部分",
+    "rib_orientation"（纹路方向）: "竖直",
+    "optical_properties"（光学特性）: [
+      "真实的光线折射",
+      "条形灯被竖直拉长",
+      "湿路面反光被拉长",
+      "轻微的光学畸变",
+      "透明的雕塑感纵深"
+    ],
+    "vehicle_distortion"（车辆畸变）: false,
+    "vehicle_sharpness"（车辆锐度）: "最高",
+    "effect_intensity"（效果强度）: "克制而精致"
+  },
+  "boundary_breaking_effect"（破框效果）: {
+    "enabled"（启用）: true,
+    "direction"（方向）: "中间文字的右边缘",
+    "elements_extending_outside"（伸出框外的元素）: [
+      "前保险杠",
+      "一只点亮的圆形前灯",
+      "一小段真实的轮胎水花弧线"
+    ],
+    "destination"（伸向）: "纯电光黄背景",
+    "masking"（抠图）: "精确的写实主体抠取",
+    "edge_quality"（边缘质量）: "干净无缝",
+    "visual_purpose"（视觉目的）: "制造立体对比并传达动感"
+  },
+  "color_palette"（配色）: {
+    "primary"（主色）: "电光黄",
+    "secondary"（辅色）: "英国赛车绿",
+    "supporting_colors"（辅助色）: [
+      "冷炭灰",
+      "纯白",
+      "金属银",
+      "深黑"
+    ],
+    "contrast"（对比度）: "高",
+    "color_grading"（调色）: "高端电影感汽车调色"
+  },
+  "branding"（品牌元素）: {
+    "top_left"（左上）: {
+      "text"（文字）: "2026",
+      "color"（颜色）: "黑色",
+      "size"（大小）: "小",
+      "font"（字体）: "极简无衬线体"
+    },
+    "top_right"（右上）: {
+      "element"（元素）: "正版 MINI 翅膀标志",
+      "color"（颜色）: "黑色",
+      "size"（大小）: "小"
+    },
+    "bottom_center"（底部居中）: {
+      "text"（文字）: "MAKE A LITTLE NOISE.",
+      "color"（颜色）: "黑色",
+      "size"（大小）: "极小",
+      "font"（字体）: "干净的大写无衬线体",
+      "letter_spacing"（字距）: "适度加宽"
+    }
+  },
+  "composition_rules"（构图规则）: {
+    "full_bleed"（满版出血）: true,
+    "flat_poster"（平面海报）: true,
+    "visual_hierarchy"（视觉层级）: "超大文字第一，车辆第二，品牌第三",
+    "negative_space"（留白）: "克制的电光黄呼吸空间",
+    "photographic_realism"（摄影真实感）: "最高",
+    "typographic_legibility"（文字可读性）: "最高",
+    "commercial_quality"（商业品质）: "获奖级国际汽车广告"
+  },
+  "negative_prompt"（负面提示）: [
+    "拼写错误的文字",
+    "错误的 MINI 标志",
+    "多余的单词",
+    "重复的车辆",
+    "字母内互不相连的照片",
+    "车辆比例失真",
+    "前灯变形",
+    "车顶颜色错误",
+    "玻璃畸变过度",
+    "文字无法辨认",
+    "虚假的反光",
+    "动态模糊过度",
+    "卡通渲染",
+    "廉价 CGI 质感",
+    "装饰边框",
+    "海报样机",
+    "画框",
+    "水印",
+    "背景渐变",
+    "多个海报变体",
+    "不必要的图形元素"
+  ],
+  "final_output"（最终输出）: {
+    "quantity"（数量）: 1,
+    "format"（格式）: "平面满版汽车广告海报",
+    "aspect_ratio"（画幅比例）: "4:5",
+    "resolution"（分辨率）: "1K",
+    "quality"（品质）: "高端商业广告"
+  }
+}
+```
+
+**原文说明**：原文取自帖子正文 “prompt” 一行之后的 JSON，逐字保留。帖子带 #ElevenLabsAmbassador 标签
+
+**可复用模板**
+
+```
+{
+  "project": { "title": "{{标题文字}}", "type": "{{海报类型}}", "brand": "{{品牌}}", "aspect_ratio": "{{比例}}" },
+  "creative_direction": { "concept": "{{一句话概念}}", "style": ["{{风格}}"], "mood": ["{{情绪}}"] },
+  "background": { "color": "{{背景色}}", "suggested_hex": "{{色值}}" },
+  "main_typography": { "text_lines": ["{{文字}}"], "function": "{{如：照片剪贴蒙版}}", "text_accuracy": "Preserve exact spelling" },
+  "photographic_content": { "subject": { "{{主体}}": "{{描述}}" }, "environment": {}, "camera": {}, "continuity": { "single_photograph": true } },
+  "branding": { "{{位置}}": { "text": "{{文字}}" } },
+  "negative_prompt": ["{{要避免的失败}}"]
+}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（原文所用，发布于 ElevenCreative）
+
+**状态**：已入库（每日采集自动入库：2026-12-11）　**复查日期**：2027-03-11
+
+---

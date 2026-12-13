@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-10",
+ "kind": "daily",
+ "daily_runs": [
+  {
+   "run_at": "2026-12-10 11:56（Asia/Shanghai）",
+   "kind": "daily",
+   "window_start_utc": "2026-12-07T04:00:00Z",
+   "queries": "Q1–Q8、COPY、ZH、M1、M2、种子 4 组（relevancy 各一页，25 条）；补取 2 条（文章全文、被 @dotey 转引的 @fofrAI 原帖）",
+   "posts_read": 418,
+   "qualified": 24,
+   "qualified_already_seen": 15,
+   "filed": [
+    {
+     "id": "C052",
+     "scenario": "G",
+     "title": "一段话做出 Nano Banana 3 游戏精灵图网页应用（透明 RGBA、多帧角色一致）",
+     "url": "https://x.com/fofrAI/status/2130387363301879969",
+     "engagement": {
+      "likes": 5395,
+      "bookmarks": 7665,
+      "reposts": 355,
+      "quotes": 70,
+      "replies": 118
+     }
+    },
+    {
+     "id": "C053",
+     "scenario": "B",
+     "title": "一人自媒体工作室：Agent + ChatCut 看数据、做视频、发布、复盘的五段指令",
+     "url": "https://x.com/Lonely__MH/status/2130634264161173836",
+     "engagement": {
+      "likes": 563,
+      "bookmarks": 1067,
+      "reposts": 72,
+      "quotes": 19,
+      "replies": 80
+     }
+    },
+    {
+     "id": "C054",
+     "scenario": "F",
+     "title": "Meta Muse Video 六大流派母版 + 流派判定指令 + 参考视频体检指令",
+     "url": "https://x.com/LiEvancool/status/2130585091932045487",
+     "engagement": {
+      "likes": 688,
+      "bookmarks": 953,
+      "reposts": 71,
+      "quotes": 23,
+      "replies": 75
+     }
+    },
+    {
+     "id": "C055",
+     "scenario": "H",
+     "title": "网页 AI 一次成型小游戏：起手词、5 格启动卡、第 2–3 轮迭代词与 3 个示例",
+     "url": "https://x.com/FiniYang/status/2130626208320848377",
+     "engagement": {
+      "likes": 100,
+      "bookmarks": 104,
+      "reposts": 16,
+      "quotes": 4,
+      "replies": 39
+     }
+    }
+   ],
+   "watch_pool": [],
+   "resource_index": [
+    {
+     "id": "2130704471000834083",
+     "url": "https://x.com/GoogleAIStudio/status/2130704471000834083",
+     "handle": "@GoogleAIStudio",
+     "likes": 1670,
+     "bookmarks": 1011,
+     "note": "Google AI Studio 官方指南：用 Nano Banana 3 做可提示的视觉感知（分割、深度、法线），帖内无提示词原文，指南链接 https://ai.studio/learn/visual-perception-with-nano-banana-3 ，留给周日官方来源读取"
+    },
+    {
+     "id": "2130656488352039298",
+     "url": "https://x.com/kmeanskaran/status/2130656488352039298",
+     "handle": "@kmeanskaran",
+     "likes": 198,
+     "bookmarks": 159,
+     "note": "Transformer 注意力机制类型讲解，无提示词"
+    },
+    {
+     "id": "2130804882898837781",
+     "url": "https://x.com/dotey/status/2130804882898837781",
+     "handle": "@dotey",
+     "likes": 202,
+     "bookmarks": 154,
+     "note": "Google AI Ultra 订阅可在 7 款第三方编程工具里用 Gemini 4 的资讯，无提示词"
+    },
+    {
+     "id": "2130658734556746236",
+     "url": "https://x.com/0xwhrrari/status/2130658734556746236",
+     "handle": "@0xwhrrari",
+     "likes": 92,
+     "bookmarks": 104,
+     "note": "做发布视频用的 16 个开源仓库清单（GSAP、HyperFrames 等），无提示词原文"
+    },
+    {
+     "id": "2130349507137482899",
+     "url": "https://x.com/op7418/status/2130349507137482899",
+     "handle": "@op7418",
+     "likes": 117,
+     "bookmarks": 55,
+     "note": "Nano Banana 3 发布与新能力介绍，无提示词原文"
+    },
+    {
+     "id": "2130526870047490411",
+     "url": "https://x.com/dotey/status/2130526870047490411",
+     "handle": "@dotey",
+     "likes": 108,
+     "bookmarks": 104,
+     "note": "转引 @fofrAI 的精灵图应用提示词，原帖已入库"
+    }
+   ],
+   "excluded": [],
+   "notes": "@fofrAI 原帖未被查询直接命中，是从 @dotey 的转引里补到的；查询覆盖面有缺口，周日清理时考虑加一条 “Here is a prompt / prompt to make” 类查询。"
+  }
+ ]
+}

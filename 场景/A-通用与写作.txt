@@ -1,0 +1,81 @@
+# A 通用与写作
+
+共 2 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+
+## C001 · 结构化研究：多个竞争假设 + 置信度 + 自我批评 + 笔记文件
+
+- 作者：Anthropic 官方文档（Anthropic · Prompting best practices）
+- 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：A 通用与写作
+
+**好在哪里**：把「怎么研究」拆成可执行动作：同时保留多个假设、在进度笔记里记置信度、定期自我批评、把假设树写进文件留痕。适合长链路调研；缺点是没有写明何时停止。
+
+**原文（原语言，逐字保留）**
+
+```
+Search for this information in a structured way. As you gather data, develop several
+competing hypotheses. Track your confidence levels in your progress notes to improve
+calibration. Regularly self-critique your approach and plan. Update a hypothesis tree or
+research notes file to persist information and provide transparency. Break down this
+complex research task systematically.
+```
+
+**中文译文**
+
+```
+用结构化的方式搜索这个信息。在收集数据的过程中，提出多个相互竞争的假设。在进度笔记里记录你的置信度，以提高校准度。定期自我批评你的方法和计划。更新一个假设树或研究笔记文件，以保存信息并提供透明度。系统地拆解这个复杂的研究任务。
+```
+
+**可复用模板**
+
+```
+Search for {{主题}} in a structured way. As you gather data, develop several competing hypotheses. Track your confidence levels in your progress notes. Regularly self-critique your approach and plan. Update {{笔记文件}} to persist information. Break down this complex research task systematically. {{停止条件}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　✓迭代
+
+**适用模型**：Claude（Anthropic 官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C059 · 把文章交给 ChatGPT：结合对我的了解，找出兴趣组合的独特优势并给出 2–3 年路线图
+
+- 作者：Lessons @onlypreneurs
+- 链接：https://x.com/onlypreneurs/status/2130810474220458375
+- 发布时间：2026-12-10 07:43（Asia/Shanghai）
+- 互动快照：主帖 赞 485 · 收藏 1173 · 转 42（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 场景：A 通用与写作
+
+**好在哪里**：很短，但把输入和个性化依据分开写清：文章是输入， “based on everything you know about me” 要求结合已有记忆。输出要求具体：找出独特优势、说明该专注什么、该停止追求什么、给出 2–3 年路线图，其中“该停止追求什么”逼模型做取舍。最后用“具体、实用、有野心”限定回答风格。它依赖模型对你的了解，没有记忆或上下文时效果会打折，使用前可以先把自己的背景贴进去。
+
+**原文（原语言，逐字保留）**
+
+```
+“Read this article and, based on everything you know about me, identify how I can combine my interests, skills and natural strengths into a unique competitive advantage. Tell me what to focus on, what to stop pursuing, and create a personalized roadmap for the next 2–3 years. Be specific, practical and ambitious.”
+```
+
+**中文译文**
+
+```
+“阅读这篇文章，并根据你对我的全部了解，找出我如何能把我的兴趣、技能和天生优势组合成一种独特的竞争优势。告诉我该专注什么、该停止追求什么，并为接下来的 2–3 年制定一份个性化路线图。要具体、实用、有野心。”
+```
+
+**原文说明**：原文取自帖子正文 “use this prompt:” 之后引号内的提示词，保留了原文的弯引号。该帖未直接出现在搜索结果里，是作为其他帖子引用的原帖被发现的
+
+**可复用模板**
+
+```
+“Read this {{输入材料}} and, based on everything you know about me{{，或：以及下面我的背景：{{背景}}}}, identify how I can combine {{我的兴趣、技能和优势}} into {{目标，如 a unique competitive advantage}}. Tell me what to focus on, what to stop pursuing, and create a personalized roadmap for {{时间范围}}. Be specific, practical and ambitious.”
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：ChatGPT（原文所用）；其他带记忆功能的对话模型同理
+
+**状态**：已入库（每日采集自动入库：2026-12-11）　**复查日期**：2027-03-11
+
+---

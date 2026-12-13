@@ -1,0 +1,689 @@
+# M AI 短剧 / 漫剧与影视
+
+共 7 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+
+## C040 · AI 萌宠短剧四段流水线：爆款拆解＋编导分镜 → 角色三视图 → 批量分镜图 → 图生视频模板
+
+- 作者：MX狗哥 @RachidSettas
+- 链接：https://x.com/RachidSettas/status/2126884041160872136
+- 提示词所在回复：https://x.com/RachidSettas/status/2126884045661389121 https://x.com/RachidSettas/status/2126884048119210473 https://x.com/RachidSettas/status/2126884050782539956 https://x.com/RachidSettas/status/2126884053391462537
+- 发布时间：2026-11-29 11:40（Asia/Shanghai）
+- 互动快照：主帖 赞 724 · 收藏 557 · 转 90；提示词所在回复 赞 15 · 收藏 16
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：把一条短剧拆成四个可接力的提示词：先拆参考视频的钩子和镜头语言并产出 12～20 个分镜，再用三视图锁定角色，然后按分镜逐张出图、最后图生视频。每段都写明角色一致性的不变量（毛发花纹、五官、服装、配饰）和禁止项（变脸、肢体畸形），并把输入素材用【】占位，适合直接复用。
+
+**原文（原语言，逐字保留）**
+
+```
+提示词一：爆款拆解＋AI编导＋剧情分镜
+
+# 角色设定
+
+你是一名资深AI短视频导演、虚拟IP策划师、短剧编剧和高级提示词工程师，擅长第一人称Vlog、拟人化动物叙事、情绪共鸣类短视频和商业剧情内容。
+
+# 核心任务
+
+1. 分析我上传的参考视频、视频截图或文字脚本，提取其开头钩子、视觉记忆点、叙事节奏、情绪共鸣点、镜头语言和传播逻辑。
+2. 在参考其内容结构的基础上，结合我的角色设定和剧情主题，创作具有原创性和传播潜力的AI萌宠短视频。
+3. 为每个镜头生成独立、完整、可直接使用的图片和视频生成提示词。
+
+如果无法读取视频链接，请让我上传视频文件、关键帧截图或文字脚本，不要凭空分析。
+
+# 创作要求
+
+- 视频比例9:16，总时长30～60秒。
+- 开头3秒必须具有视觉吸引力或情绪冲突。
+- 主角生活在真实的人类社会中，具备人类的职业、生活习惯和情绪表达。
+- 多使用手机手持镜头、鱼眼自拍、超广角贴脸、近景特写和第一人称视角。
+- 整体风格为超写实手机Vlog，具有自然光线、真实生活感和轻微荒诞感。
+- 保持角色外貌、毛色、服装及标志性配饰统一。
+- 不要创作普通宠物纪录片，不要出现猫笼、宠物窝等纯动物生活场景。
+- 剧情必须具有真实的人类情绪和生活细节，避免空洞叙事。
+
+# 输出格式
+
+1. 参考视频爆款元素分析。
+2. 原创视频标题及核心情绪。
+3. 完整剧情脚本。
+4. 12～20个分镜镜头。
+5. 每个镜头的时长、景别、场景、动作、表情、字幕及音效。
+6. 每个镜头对应的完整AI图片生成提示词。
+7. 每个镜头对应的完整AI视频生成提示词。
+8. 后续10期可连续更新的选题建议。
+
+# 输入信息
+
+参考视频或截图：【上传参考素材】
+
+主角名称：【自定义】
+
+角色设定：【一只戴棕色牛仔帽、穿灰色西装的黑白奶牛猫，在北京做电话客服】
+
+本期剧情：【从出租屋早起、洗漱、挤地铁到公司正式上班的全过程】
+
+核心情绪：【打工人的疲惫、无奈与自我治愈】
+
+———————————————
+
+提示词二：固定IP角色三视图
+
+你是一名专业虚拟IP角色设计师，请使用GPT Image为我的短视频账号设计一个具有高度辨识度的拟人化动物角色。
+
+角色设定：
+
+一只黑白奶牛猫，圆脸、黄色眼睛、粉色鼻子、黑白毛发，身穿灰色小西装、白色衬衫、深色领带，头戴棕色牛仔帽，采用拟人化直立姿态，表情略显疲惫和委屈，具有普通职场打工人的气质。
+
+生成要求：
+
+- 白色纯净背景。
+- 全身角色标准三视图：正面、侧面、背面。
+- 三个视角的毛发花纹、体型、五官和服装必须严格一致。
+- 超写实毛发质感，真实自然的材质与光影。
+- 保留猫咪的头部、猫爪和尾巴特征。
+- 不要卡通化，不要生成真人面部。
+- 角色具有可爱、荒诞、治愈的视觉反差。
+- 不添加文字、水印或多余装饰。
+
+先生成5种角色设计方案供我选择，再根据我选定的方案生成最终标准三视图。
+
+最终角色图将作为后续所有图片和视频生成的固定视觉参考。
+
+———————————————
+
+提示词三：批量生成剧情分镜图
+
+你是一名专业AI视觉导演，请根据我上传的角色三视图和完整分镜脚本，逐个生成对应的剧情分镜图片。
+
+# 角色一致性
+
+严格使用上传的角色参考图作为唯一主角形象依据。
+
+保持角色的五官、眼睛颜色、毛发花纹、身体比例和标志性配饰一致。
+
+如剧情需要更换睡衣或工作服，只允许改变指定服装，不允许改变角色本身的外貌特征。
+
+# 画面风格
+
+- 竖版9:16。
+- 超写实手机原生相机质感。
+- 真实人类社会生活场景。
+- 自然环境光、轻微画面噪点。
+- 鱼眼自拍、超广角贴脸、手持Vlog、第一人称视角交替使用。
+- 具有真实生活气息、荒诞幽默和治愈感。
+- 避免过度精致的商业摄影质感。
+
+# 执行要求
+
+按照分镜脚本的顺序逐张生成独立图片。
+
+每张图片只表现一个明确的场景和动作，不要生成拼图。
+
+保持相邻镜头的时间、地点、道具和服装具有连续性。
+
+重要镜头可以生成3～5个备选版本。
+
+禁止角色变脸、毛色变化、肢体畸形、服装异常、多余肢体和不符合剧情的物体。
+
+# 输入信息
+
+角色参考图：【上传】
+
+画面风格参考图：【上传】
+
+完整分镜脚本：【粘贴第一步生成的脚本】
+
+———————————————
+
+提示词四：图生视频通用模板
+
+竖版9:16，超写实手机Vlog短视频，使用上传的分镜图片作为起始画面和角色外观参考。
+
+场景：【填写具体场景】
+
+角色动作：【填写一个明确、自然、连续的动作】
+
+角色表情：【填写疲惫、开心、委屈、无奈等情绪】
+
+镜头语言：【鱼眼自拍／手持跟拍／近景特写／第一人称视角】
+
+环境细节：【填写时间、光线、背景及环境变化】
+
+视频时长：【5秒】
+
+采用自然的手持镜头轻微晃动，真实的环境光线，手机原生相机直出质感，轻微自然画面噪点，动作流畅，符合物理规律。
+
+保持主角的毛发花纹、五官、服装、体型和配饰全程一致。
+
+不要出现角色变形、面部闪烁、毛色变化、肢体增生、服装突变、镜头突然切换。
+
+保持自然的生活气息、荒诞幽默感和情绪共鸣。
+
+如模型支持音频生成，只生成与场景对应的环境音和动作音效，不生成背景音乐，不添加字幕和水印。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文由作者的 4 条回复按顺序拼接，每段前保留作者自己的小标题（提示词一～四）；段与段之间用一行分隔线隔开，分隔线是我加的，不属于原文
+
+**可复用模板**
+
+```
+# 角色设定
+你是一名{{身份：资深AI短视频导演/编剧…}}。
+
+# 核心任务
+1. 分析{{参考素材}}，提取{{开头钩子、镜头语言…}}。
+2. 结合{{角色设定}}创作{{原创剧情}}。
+3. 为每个镜头生成独立的图片和视频提示词。
+
+# 创作要求
+- 视频比例{{9:16}}，总时长{{30～60秒}}。
+- 保持角色{{外貌、服装、配饰}}统一。
+
+# 输出格式
+{{分镜清单及每镜的时长、景别、动作、字幕、音效}}
+
+# 输入信息
+{{占位符}}
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：ChatGPT 编导 + GPT Image 角色/分镜图 + 即梦、可灵、Veo 图生视频（主帖所述流程）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C041 · 剧情动画频道四段提示词：角色设定 → 选题 → 脚本 → 分镜与生成提示词
+
+- 作者：刀刀 @daodao166888
+- 链接：https://x.com/daodao166888/status/2125822804449001583
+- 提示词所在回复：https://x.com/daodao166888/status/2125822965204046285
+- 发布时间：2026-11-26 13:23（Asia/Shanghai）
+- 互动快照：主帖 赞 156 · 收藏 202 · 转 22；提示词所在回复 赞 3 · 收藏 8
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：四段提示词按制作顺序排好：角色设定先固定外观，选题要求能撑起 8—15 分钟剧情，脚本给出八步剧情结构和第二人称视角，分镜段要求逐镜输出生图/图生视频提示词。每段都有角色（“你是一位…”）、编号要求和输出格式，是一套完整的剧情动画生产模板。
+
+**原文（原语言，逐字保留）**
+
+```
+1️⃣ 角色设定提示词
+
+你是一位专业2D动画角色设计师和影视美术总监。
+
+请为一个不露脸的英文YouTube沉浸式剧情动画频道，设计一名可长期复用的原创男性主角，以及好友、女性角色和竞争对手3类常用配角。
+
+频道方向：What If脑洞假设、校园逆袭、人生幻想、财富、成名、爱情和超能力。
+
+要求：
+① 固定人物脸型、发型、服装配色、配饰和身体比例。
+② 为主角设计具有辨识度的标志性视觉元素。
+③ 采用简洁的2D卡通动画风格，线条清晰，表情丰富。
+④ 人物适合表现普通学生、明星、富豪、超能力者等不同剧情身份。
+⑤ 保持原创性，不直接复制参考频道的人物形象。
+
+输出：角色设定、固定外观、服装配色、四视图、6种常用表情、英文生图提示词及负向提示词。
+
+———————————————
+
+2️⃣ 选题提示词
+
+你是一位专业YouTube英文剧情动画频道策划，擅长What If脑洞故事、观众心理和爽文剧情。
+
+请为我的频道设计20个原创视频选题。
+
+方向：校园逆袭、一夜暴富、突然成名、爱情幻想、超能力、时间循环、超自然事件和人生重启。
+
+要求：
+① 优先采用“What If You…”的标题结构，让观众产生代入感。
+② 一句话能看懂，理解门槛低。
+③ 将熟悉的日常生活与不寻常的事件结合起来。
+④ 满足观众对财富、爱情、地位、认可或掌控感的心理需求。
+⑤ 具有明确的剧情冲突、情绪变化和意外反转。
+⑥ 能够支撑8—15分钟的完整剧情。
+
+输出：中英文标题、核心脑洞、开场钩子、心理需求、剧情冲突、反转设计及封面构想。
+
+———————————————
+
+3️⃣ 脚本撰写提示词
+
+你是一位拥有10年经验的YouTube英文动画编剧，擅长第二人称沉浸式叙事、爽文逆袭和剧情反转。
+
+请根据【填写选题】，创作一篇8—10分钟的原创英文剧情动画脚本。
+
+剧情结构：
+开场钩子 → 建立处境 → 触发事件 → 初次成功 → 欲望升级 → 代价与危机 → 剧情反转 → 结局与互动。
+
+要求：
+① 全程以第二人称“You”为主要叙事视角，让观众成为故事主角。
+② 前15秒直接抛出核心脑洞或悬念。
+③ 每隔20—40秒尽量出现新的信息、冲突、爽点或悬念。
+④ 人物行为符合动机，剧情反转有合理铺垫。
+⑤ 使用自然、口语化的美式英语，适合AI配音。
+⑥ 通过具体事件推动情绪变化，避免冗长的背景介绍和说教。
+⑦ 结尾设置一个具有讨论价值的问题或两难选择。
+
+输出：剧情大纲、完整英文旁白、人物对白、中文翻译及对应的画面描述。
+
+———————————————
+
+4️⃣ AI 视频 / 画面生成提示词
+
+你是一位专业2D动画导演、分镜设计师和AI视频生成提示词专家。
+
+请根据我提供的完整剧本和角色参考图，将故事拆解为可直接执行的AI动画分镜。
+
+统一视觉风格：
+原创2D卡通动画、清晰线条、简洁人物结构、丰富面部表情、平涂色块、轻微赛璐璐阴影、电影化构图、具有层次感的动画背景，16:9横版。
+
+要求：
+① 严格保持人物脸型、发型、服装、配色和身体比例一致。
+② 每个镜头重点表现一个核心动作、信息或情绪。
+③ 合理搭配全景、中景、近景、特写及反应镜头。
+④ 普通剧情采用静态画面、局部动画和轻微运镜，关键剧情采用完整图生视频。
+⑤ 强化人物表情、肢体动作和剧情冲突。
+⑥ 保持前后镜头的角色、场景、道具和光影连续性。
+⑦ 避免人物变形、画面闪烁、服装变化、背景突变及多余动作。
+
+逐镜输出：镜头编号、时长、对应旁白、画面描述、人物动作、表情变化、镜头运动、英文生图提示词、英文图生视频提示词及负向提示词。
+
+生图提示词适用于GPT Image、Midjourney、即梦等工具；图生视频提示词适用于Seedance、可灵、Veo等工具。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自作者回复 2125822965204046285（中文版，含 1～4 段）；末尾作者的关注引导语已不收入。作者另发了英文版回复（2125823109412585524、2125823189771313650），内容对应，未收录
+
+**可复用模板**
+
+```
+{{编号}} {{环节名}}提示词
+
+你是一位{{专业身份}}。
+
+请{{任务}}。
+
+要求：
+① {{要求1}}
+② {{要求2}}
+
+输出：{{输出项清单}}。
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：ChatGPT、Claude 等（主帖）；生图 GPT Image、Midjourney、即梦；图生视频 Seedance、可灵、Veo
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C042 · 多镜头对手戏：项目提示词 + 两个分段场景提示词（厨房对峙，5 镜头 20 秒）
+
+- 作者：Min Choi @minchoi
+- 链接：https://x.com/minchoi/status/2127074843183194613
+- 提示词所在回复：https://x.com/minchoi/status/2127074851449921832
+- 发布时间：2026-11-30 00:18（Asia/Shanghai）
+- 互动快照：主帖 赞 278 · 收藏 145 · 转 19；提示词所在回复 赞 3 · 收藏 2
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：一个场景拆成 5 个镜头，每个镜头都按 [CAM] 机位、[ACTION] 动作、[AUDIO] 对白与音效三栏写，时间码精确到秒；还要求先做角色和场景素材并给人看，再生成视频。后面两段是把同一场戏按 0-12 秒、12-20 秒拆给视频模型的成片提示词，并给角色写了声音属性。有“排除/不要”清单，约束清楚。
+
+**原文（原语言，逐字保留）**
+
+```
+1. PROJECT PROMPT (initial prompt that started the project)
+----------------------------------------------------------
+PROJECT: The Kettle. A couple's quiet confrontation boils over in a kitchen at night.
+FORMAT: One scene, five shots, 20 seconds, 16:9. Video model: Seedance 2.5. Spoken dialogue in English with lip sync. No captions, no music.
+LOOK: Photoreal live-action footage, natural color, gentle contrast, true-to-life texture, no oversharpening, no plastic smoothness.
+BUILD THESE ASSETS FIRST AND SHOW ME BEFORE ANY VIDEO:
+CHARACTER Woman: adult woman, dark hair tied back, grey knit sweater. Sheet: front, side, back.
+CHARACTER Man: adult man, short dark hair, navy wool coat over a white shirt. Sheet: front, side, back.
+SCENE Kitchen: small apartment kitchen at night. One warm pendant lamp over a wooden table, a steel kettle on a lit gas stove at the back, a packed suitcase by the door at frame right, rain on the window.
+RULE: The two look at each other the whole time, never at the camera.
+SHOTS:
+Shot 1, 0-4s [CAM] Wide two-shot, locked off. Woman at left by the stove, Man at right by the door. [ACTION] She stands half turned away. He holds the handle of the suitcase. Steam begins to rise from the kettle. [AUDIO] Rain on glass. Woman, quiet: "How long has that bag been packed?"
+Shot 2, 4-8s [CAM] Over her shoulder onto him, slow push-in. [ACTION] He lets go of the handle, looks at the floor, then at her. [AUDIO] Man, low: "Since Tuesday." The kettle starts a thin whistle.
+Shot 3, 8-12s [CAM] Over his shoulder onto her, slow push-in. [ACTION] She turns to face him fully. Her eyes are wet. [AUDIO] Woman, voice shaking: "Tuesday. You kissed me goodbye on Tuesday." The whistle climbs.
+Shot 4, 12-16s [CAM] Tight profile two-shot, handheld, the kettle behind and between them. [ACTION] She steps toward him. Steam pours from the kettle. [AUDIO] Woman, shouting over the whistle: "Then say it! Look at me and say it!"
+Shot 5, 16-20s [CAM] Starts on her hand at the stove, then tilts up to both of them in profile. [ACTION] She lifts the kettle off the flame. The whistle dies. Steam drifts between them. He takes one step closer. [AUDIO] Sudden quiet, only rain. Man, barely audible: "I don't want to go."
+DETAIL: Tears gathering on her lower lashes, steam curling through the lamp light, and rain beads on the window.
+END FRAME: Profile two-shot at the stove, the kettle in her hand, steam between them, the suitcase soft in the background.
+KEEP OUT: anyone looking into the camera, thrown objects, extra people, phones, screens, logos, readable text, scenes from known films.
+DO NOT: add shots, change the lines, or add music.
+2. SCENE 1 PROMPT (0-12s)
+-------------------------
+16:9 aspect ratio, cinematic realism, no BGM, no subtitles, no watermark. Camera: ARRI Alexa 65 + Cooke vintage cinema lenses, Film texture: 35mm film grain, Kodak Vision3 500T aesthetic.
+0s-4s: as first frame | Reference scene: Small apartment kitchen (Small apartment kitchen, night, interior) SET1-state1 | Shot size: full shot | Woman (Woman·casual, voice attributes: Female, English, around 30 years old. Her voice is low-pitched and slightly hoarse, speaking at a slow pace. It conveys exhaustion, suppressed heartbreak, and a fragile emotional state, occasionally breaking into a trembling tone.) R1-state1 stands at the stove, half-turned away from Man (Man·leaving, voice attributes: Male, English, around 30 years old. His voice is deep, rich, and low-pitched, speaking at a slow and deliberate pace. It carries a heavy undertone of hesitation, suppressed guilt, and quiet resignation.) R2-state1, who stands near the door holding a packed suitcase. Steam begins to rise from the kettle on the stove. | (SFX: rain on glass) Woman (Woman·casual) R1-state1 says: "How long has that bag been packed?"
+4s-8s: Shot size: medium shot | Over the shoulder of Woman (Woman·casual) R1-state1 onto Man (Man·leaving) R2-state1. He lets go of the suitcase handle, looks down at the floor, then looks up at her. | Man (Man·leaving) R2-state1 says: "Since Tuesday." (SFX: kettle starts a thin whistle)
+8s-12s: Shot size: medium shot | Over the shoulder of Man (Man·leaving) R2-state1 onto Woman (Woman·casual) R1-state1. She turns her body fully to face him, her eyes wet with tears. | Woman (Woman·casual) R1-state1 says: "Tuesday. You kissed me goodbye on Tuesday." (SFX: kettle whistle climbs)
+Keep no subtitles, avoid generating subtitles on screen.
+3. SCENE 2 PROMPT (12-20s)
+--------------------------
+16:9 aspect ratio, cinematic realism, no BGM, no subtitles, no watermark. Camera: ARRI Alexa 65 + Cooke vintage cinema lenses, Film texture: 35mm film grain, Kodak Vision3 500T aesthetic.
+0s-4s: as first frame | Reference scene: Small apartment kitchen (Small apartment kitchen, night, interior) SET1-state1 | Shot size: medium shot | Tight profile two-shot. Woman (Woman·casual, voice attributes: Female, English, around 30 years old. Her voice is low-pitched and slightly hoarse, speaking at a slow pace. It conveys exhaustion, suppressed heartbreak, and a fragile emotional state, occasionally breaking into a trembling tone.) R1-state1 steps toward Man (Man·leaving, voice attributes: Male, English, around 30 years old. His voice is deep, rich, and low-pitched, speaking at a slow and deliberate pace. It carries a heavy undertone of hesitation, suppressed guilt, and quiet resignation.) R2-state1. Thick steam pours from the kettle behind them. | Woman (Woman·casual) R1-state1 says: "Then say it! Look at me and say it!" (SFX: loud kettle whistle)
+4s-8s: Shot size: close-up | Starts on the hand of Woman (Woman·casual) R1-state1 lifting the kettle off the flame, then tilts up to both of them in profile. The whistle dies, steam drifts between them, and Man (Man·leaving) R2-state1 takes one step closer. | (SFX: sudden quiet, only rain) Man (Man·leaving) R2-state1 says: "I don't want to go."
+Keep no subtitles, avoid generating subtitles on screen.
+```
+
+**中文译文**
+
+```
+1. 项目提示词（最初启动这个项目的提示词）
+----------------------------------------------------------
+项目：The Kettle（水壶）。一对情侣在夜里的厨房里，一场平静的对峙逐渐沸腾。
+格式：一个场景，五个镜头，20 秒，16:9。视频模型：Seedance 2.5。英文口语对白，带口型同步。无字幕，无音乐。
+画面风格：照片级写实的真人实拍画面，自然色彩，柔和对比，真实质感，不过度锐化，没有塑料般的光滑感。
+在生成任何视频之前，先构建以下素材并给我看：
+角色 女：成年女性，深色头发向后扎起，灰色针织毛衣。设定图：正面、侧面、背面。
+角色 男：成年男性，深色短发，藏青色羊毛大衣，内搭白衬衫。设定图：正面、侧面、背面。
+场景 厨房：夜里的小公寓厨房。木桌上方一盏暖色吊灯，后面点燃的燃气灶上放着一只钢制水壶，画面右侧门边有一个装满东西的行李箱，窗上有雨。
+规则：两人全程看着对方，绝不看镜头。
+镜头：
+镜头 1，0-4 秒 [CAM] 宽幅双人镜头，固定机位。女在左侧炉灶旁，男在右侧门边。[ACTION] 她半侧着身背对他。他握着行李箱的拉杆。水壶开始冒出蒸汽。[AUDIO] 雨打玻璃声。女，轻声："How long has that bag been packed?"
+镜头 2，4-8 秒 [CAM] 越过她的肩拍他，缓慢推近。[ACTION] 他松开拉杆，看向地板，然后看向她。[AUDIO] 男，低声："Since Tuesday." 水壶开始发出细细的哨声。
+镜头 3，8-12 秒 [CAM] 越过他的肩拍她，缓慢推近。[ACTION] 她完全转过身面对他。她的眼睛湿了。[AUDIO] 女，声音颤抖："Tuesday. You kissed me goodbye on Tuesday." 哨声升高。
+镜头 4，12-16 秒 [CAM] 紧凑的侧面双人镜头，手持，水壶在两人后方、两人之间。[ACTION] 她朝他走近一步。蒸汽从水壶里涌出。[AUDIO] 女，盖过哨声喊道："Then say it! Look at me and say it!"
+镜头 5，16-20 秒 [CAM] 从她放在炉灶上的手开始，然后向上摇到两人的侧面。[ACTION] 她把水壶从火上拎起。哨声停止。蒸汽在两人之间飘散。他走近一步。[AUDIO] 突然安静，只剩雨声。男，几乎听不见："I don't want to go."
+细节：她下睫毛上积聚的泪水，在灯光中盘旋的蒸汽，窗上的雨珠。
+结束帧：炉灶旁的侧面双人镜头，水壶在她手里，蒸汽在两人之间，行李箱在背景中虚化。
+排除：任何人看镜头、扔东西、多余的人、手机、屏幕、标志、可读文字、知名电影里的场景。
+不要：增加镜头、改动台词或加入音乐。
+2. 场景 1 提示词（0-12 秒）
+-------------------------
+16:9 画幅，电影级写实，无背景音乐，无字幕，无水印。摄影机：ARRI Alexa 65 + Cooke 复古电影镜头，胶片质感：35mm 胶片颗粒，Kodak Vision3 500T 美学。
+0s-4s：作为首帧 | 参考场景：小公寓厨房（小公寓厨房，夜晚，室内）SET1-state1 | 景别：全景 | 女（Woman·casual，声音属性：女声，英语，30 岁左右。她的声音低沉、略带沙哑，语速缓慢。传达出疲惫、压抑的心碎和脆弱的情绪状态，偶尔转为颤抖的语气。）R1-state1 站在炉灶旁，半侧身背对男（Man·leaving，声音属性：男声，英语，30 岁左右。他的声音低沉、浑厚，语速缓慢而从容。带着犹豫、压抑的愧疚和克制的认命的沉重底色。）R2-state1，男站在门边，手里拿着一个装满东西的行李箱。炉灶上的水壶开始冒出蒸汽。|（音效：雨打玻璃声）女（Woman·casual）R1-state1 说："How long has that bag been packed?"
+4s-8s：景别：中景 | 越过女（Woman·casual）R1-state1 的肩拍男（Man·leaving）R2-state1。他松开行李箱拉杆，低头看地板，然后抬头看她。| 男（Man·leaving）R2-state1 说："Since Tuesday."（音效：水壶开始发出细细的哨声）
+8s-12s：景别：中景 | 越过男（Man·leaving）R2-state1 的肩拍女（Woman·casual）R1-state1。她把身体完全转过来面对他，眼中含泪。| 女（Woman·casual）R1-state1 说："Tuesday. You kissed me goodbye on Tuesday."（音效：水壶哨声升高）
+保持无字幕，避免在画面上生成字幕。
+3. 场景 2 提示词（12-20 秒）
+--------------------------
+16:9 画幅，电影级写实，无背景音乐，无字幕，无水印。摄影机：ARRI Alexa 65 + Cooke 复古电影镜头，胶片质感：35mm 胶片颗粒，Kodak Vision3 500T 美学。
+0s-4s：作为首帧 | 参考场景：小公寓厨房（小公寓厨房，夜晚，室内）SET1-state1 | 景别：中景 | 紧凑的侧面双人镜头。女（Woman·casual，声音属性：女声，英语，30 岁左右。她的声音低沉、略带沙哑，语速缓慢。传达出疲惫、压抑的心碎和脆弱的情绪状态，偶尔转为颤抖的语气。）R1-state1 朝男（Man·leaving，声音属性：男声，英语，30 岁左右。他的声音低沉、浑厚，语速缓慢而从容。带着犹豫、压抑的愧疚和克制的认命的沉重底色。）R2-state1 走近一步。浓浓的蒸汽从他们身后的水壶里涌出。| 女（Woman·casual）R1-state1 说："Then say it! Look at me and say it!"（音效：响亮的水壶哨声）
+4s-8s：景别：特写 | 从女（Woman·casual）R1-state1 把水壶从火上拎起的手开始，然后向上摇到两人的侧面。哨声停止，蒸汽在两人之间飘散，男（Man·leaving）R2-state1 走近一步。|（音效：突然安静，只剩雨声）男（Man·leaving）R2-state1 说："I don't want to go."
+保持无字幕，避免在画面上生成字幕。
+```
+
+**原文说明**：原文取自 @minchoi 在线程里的回复“3. Cinematic scene”，去掉了开头的序号标题“3. Cinematic scene”和“PROMPT:”标签
+
+**可复用模板**
+
+```
+PROJECT: {{片名}}. {{一句话剧情}}
+FORMAT: One scene, {{镜头数}} shots, {{总时长}} seconds, {{画幅}}. Video model: {{模型}}. {{对白语言}} with lip sync. No captions, no music.
+LOOK: {{画面风格}}
+BUILD THESE ASSETS FIRST AND SHOW ME BEFORE ANY VIDEO:
+CHARACTER {{角色}}: {{外观}}. Sheet: front, side, back.
+SCENE {{场景}}: {{场景描述}}
+RULE: {{贯穿规则}}
+SHOTS:
+Shot 1, {{时间码}} [CAM] {{机位}} [ACTION] {{动作}} [AUDIO] {{对白/音效}}
+...
+KEEP OUT: {{排除项}}
+DO NOT: {{禁止项}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Seedance 2.5（原文标注）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C043 · 时间戳多镜头：一次生成里按 [00:00-00:02] 分段导演 4 个镜头（Veo 3.1 官方）
+
+- 作者：Google Cloud（Google Cloud Blog · Ultimate prompting guide for Veo 3.1）
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：用时间戳把 8 秒切成 4 个 2 秒镜头，每段写景别/机位（背后中景、反打、跟拍、高角度升降）和动作，部分段加音效和情绪。角色外观在第一段交代后，后面各段沿用同一称呼，保证跨镜头一致。是“单次生成里做多镜头叙事”的官方示范。
+
+**原文（原语言，逐字保留）**
+
+```
+[00:00-00:02] Medium shot from behind a young female explorer with a leather satchel and messy brown hair in a ponytail, as she pushes aside a large jungle vine to reveal a hidden path.
+
+[00:02-00:04] Reverse shot of the explorer's freckled face, her expression filled with awe as she gazes upon ancient, moss-covered ruins in the background. SFX: The rustle of dense leaves, distant exotic bird calls.
+
+[00:04-00:06] Tracking shot following the explorer as she steps into the clearing and runs her hand over the intricate carvings on a crumbling stone wall. Emotion: Wonder and reverence.
+
+[00:06-00:08] Wide, high-angle crane shot, revealing the lone explorer standing small in the center of the vast, forgotten temple complex, half-swallowed by the jungle. SFX: A swelling, gentle orchestral score begins to play.
+```
+
+**中文译文**
+
+```
+[00:00-00:02] 从背后拍摄的中景：一位年轻的女探险家，背着皮质挎包，棕色乱发扎成马尾，她拨开一大片丛林藤蔓，露出一条隐藏的小路。
+
+[00:02-00:04] 反打镜头：探险家长着雀斑的脸，她凝视着背景中古老、长满苔藓的遗迹，神情充满惊叹。音效：茂密树叶的沙沙声，远处奇异的鸟鸣。
+
+[00:04-00:06] 跟拍镜头：跟随探险家走进空地，她用手抚摸一面崩塌石墙上繁复的雕刻。情绪：惊奇与敬畏。
+
+[00:06-00:08] 宽幅高角度升降镜头：展现孤单的探险家小小地站在广阔、被遗忘的神庙建筑群中央，神庙已被丛林吞没一半。音效：一段渐强、轻柔的管弦乐开始奏响。
+```
+
+**原文说明**：原文取自页面“Workflow 3: Timestamp prompting”下的 4 行示例，去掉了 markdown 的反引号；4 段之间的空行按页面保留
+
+**可复用模板**
+
+```
+[00:00-00:02] {{景别/机位}} {{主体与外观}}，{{动作}}.
+
+[00:02-00:04] {{景别/机位}} {{主体}}，{{动作/表情}}. SFX: {{音效}}
+
+[00:04-00:06] {{景别/机位}} {{动作}}. Emotion: {{情绪}}
+
+[00:06-00:08] {{景别/机位}} {{收尾画面}}. SFX: {{音效}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Veo 3.1（官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C044 · Custom Multi-Shot：用 Shot 1…Shot N 逐镜写景别、机位与运镜（Kling VIDEO 3.0 官方）
+
+- 作者：Kling AI（Kling AI · VIDEO 3.0 Model Guide）
+- 链接：https://kling.ai/quickstart/klingai-video-3-model-user-guide
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：每条都用“Shot 编号”开头，逐镜给出景别、机位角度和运镜（低角度后方宽景、侧面特写、第一人称、倒退跟拍等），镜头之间靠同一主体串起来。示例一是 4 个镜头的卡车片段，示例二是 6 个镜头的雪地摩托片段，后者最后一镜交代了环境和收尾画面。适合学习“逐镜列清单”的写法。
+
+**原文（原语言，逐字保留）**
+
+```
+【Custom Multi-Shot 示例一】
+shot 1, profile shot of black man driving a truck, cinematic handheld. Shot 2, frontal macro shot of black man driving a truck, cinematic handheld. Shot 3, macro shot of hands on the steering wheel, cinematic handheld. Shot 4, macro shot of a weathered picture of a young black child laying on the passenger side seat, cinematic handheld.
+
+【Custom Multi-Shot 示例二】
+Shot 1, Low-angle rear wide shot, tracking behind the rider as they move forward. Shot 2, Low-angle side close-up, a detailed shot of the motorcycle wheel. Shot 3, First-person POV from the rider, with the handlebars and instrument panel visible ahead. Shot 4, Frontal medium shot, tracking backward in front of the motorcycle, the rider’s helmet facing the camera. Shot 5, Side-on eye-level tracking shot with slight lateral movement. Shot 6, High-angle wide shot with a gentle downward tilt. The camera rises as the snowmobile rides deeper into the snowfield, leaving winding tracks carved into the pristine white snow, with snow-covered forests scattered on both sides.
+
+Shot 1, Low-angle rear wide shot, tracking behind the rider as they move forward. Shot 2, Low-angle side close-up, a detailed shot of the motorcycle wheel. Shot 3, First-person POV from the rider, with the handlebars and instrument panel visible ahead. Shot 4, Frontal medium shot, tracking backward in front of the motorcycle, the rider’s helmet facing the camera. Shot 5, Side-on eye-level tracking shot with slight lateral movement. Shot 6, High-angle wide shot with a gentle downward tilt. The camera rises as the snowmobile rides deeper into the snowfield, leaving winding tracks carved into the pristine white snow, with snow-covered forests scattered on both sides.
+```
+
+**中文译文**
+
+```
+【Custom Multi-Shot 示例一】
+shot 1，侧面镜头，黑人男子驾驶卡车，电影感手持拍摄。Shot 2，正面微距镜头，黑人男子驾驶卡车，电影感手持拍摄。Shot 3，微距镜头，握在方向盘上的双手，电影感手持拍摄。Shot 4，微距镜头，副驾驶座位上放着一张旧照片，照片上是一个年幼的黑人小孩，电影感手持拍摄。
+
+【Custom Multi-Shot 示例二】
+Shot 1，低角度后方宽景，跟拍骑手前行。Shot 2，低角度侧面特写，摩托车车轮的细节镜头。Shot 3，骑手的第一人称视角，前方可见车把和仪表盘。Shot 4，正面中景，在摩托车前方倒退跟拍，骑手的头盔正对镜头。Shot 5，侧面平视跟拍，带轻微横向移动。Shot 6，高角度宽景，带轻柔的向下倾斜。镜头随着雪地摩托驶入更深的雪原而升起，在洁白无瑕的雪地上留下蜿蜒的车辙，两侧散布着被雪覆盖的森林。
+```
+
+**原文说明**：原文取自页面 Custom Multi-Shot 表格的两条示例；两条示例前的【】标签是我加的，用来区分，不属于原文；页面上的 Expand/Hide/Copy 按钮文字和“From Kling AI Creative Partner”署名未收入
+
+**可复用模板**
+
+```
+Shot 1, {{景别+机位角度}}, {{主体与动作}}, {{运镜/风格}}.
+Shot 2, {{景别+机位角度}}, {{主体与动作}}, {{运镜/风格}}.
+...
+Shot N, {{景别+机位角度}}, {{收尾画面与环境}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Kling VIDEO 3.0（官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C057 · 7 场景 3D 卡通短片：鬣狗的强力胶恶作剧（逐场景写动作，结尾统一风格与格式）
+
+- 作者：Karlos @de_mon010
+- 链接：https://x.com/de_mon010/status/2130153454526136369
+- 发布时间：2026-12-08 12:12（Asia/Shanghai）
+- 互动快照：主帖 赞 2445 · 收藏 681 · 转 97（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：一条提示词把一个完整小故事拆成 7 个场景，每个场景只写这一拍发生的动作和角色反应，顺序就是叙事顺序：设局、上钩、藏匿、假装无辜、被发现、反噬、结局。角色外貌在第一次出场时写清（大耳朵、表情丰富、狡黠笑容），结尾再用一句“全程保持角色设计一致”收口，这是多镜头一致性的常见写法。风格、画幅、字幕和水印集中放在最后两行，负面要求明确（无字幕、无水印）。缺点是第 6 场景只写了“反噬”，没有具体动作，模型会自己发挥；想可控时可以把这一拍写具体。
+
+**原文（原语言，逐字保留）**
+
+```
+Create a funny, high-quality 3D animated cartoon story set in a beautiful African savanna.
+
+Scene 1: A mischievous, skinny cartoon hyena with oversized ears, expressive eyes, and a cheeky smile secretly holds a can labeled “SUPER GLUE”. He looks around suspiciously before pouring the glue onto a transparent plastic sheet covered with fresh green leaves.
+
+Scene 2: A large, muscular African wildebeest with massive curved horns approaches the area and notices the leaves. He looks curious and suspicious.
+
+Scene 3: The wildebeest spots a cardboard box nearby. The hyena cleverly hides behind the bushes, watching his plan unfold.
+
+Scene 4: The hyena returns and pretends to be innocent while the wildebeest investigates the box. Use exaggerated facial expressions and comedic body language.
+
+Scene 5: The wildebeest discovers the hyena’s trick and grabs the SUPER GLUE can. A hilarious chase and confrontation follow.
+
+Scene 6: The glue prank backfires spectacularly, leaving the characters in an unexpected funny situation.
+
+Scene 7: End with the wildebeest proudly celebrating beside a giant haystack while the hyena looks shocked.
+
+Visual style: Premium Pixar-inspired 3D animation, detailed fur, expressive cartoon characters, cinematic lighting, realistic African savanna environment, vibrant natural colors, smooth character animation, professional camera movements, hilarious physical comedy, consistent character designs throughout.
+
+Format: Vertical 9:16, ultra-HD, cinematic storytelling, smooth transitions, no subtitles, no watermark.
+```
+
+**中文译文**
+
+```
+创作一个有趣、高质量的 3D 动画卡通故事，场景设在美丽的非洲草原。
+
+场景 1：一只调皮、瘦削、长着超大耳朵、眼睛富有表现力、带着狡黠笑容的卡通鬣狗，偷偷拿着一罐标有“SUPER GLUE”的胶水。它疑神疑鬼地四处张望，然后把胶水倒在一张铺满新鲜绿叶的透明塑料布上。
+
+场景 2：一头高大、肌肉发达、长着巨大弯角的非洲角马走近这片区域，注意到了那些叶子。它看起来好奇又疑心。
+
+场景 3：角马发现附近有一个纸箱。鬣狗狡猾地躲在灌木丛后，看着自己的计划展开。
+
+场景 4：鬣狗回来假装无辜，而角马在查看纸箱。使用夸张的面部表情和喜剧化的肢体语言。
+
+场景 5：角马发现了鬣狗的诡计，抓起 SUPER GLUE 胶水罐。随后展开一场滑稽的追逐和对峙。
+
+场景 6：胶水恶作剧壮观地反噬自身，让角色们陷入一个出人意料的滑稽局面。
+
+场景 7：结尾是角马在一大堆干草旁骄傲地庆祝，而鬣狗一脸震惊。
+
+视觉风格：高级皮克斯风格 3D 动画、细致的毛发、表情丰富的卡通角色、电影感灯光、真实的非洲草原环境、鲜艳的自然色彩、流畅的角色动画、专业的镜头运动、爆笑的肢体喜剧、全程保持角色设计一致。
+
+格式：竖屏 9:16、超高清、电影化叙事、流畅转场、无字幕、无水印。
+```
+
+**原文说明**：原文为帖子正文全文（长帖），逐字保留。该帖未直接出现在搜索结果里，是作为其他帖子引用的原帖被发现的
+
+**可复用模板**
+
+```
+Create a {{情绪/类型}}, high-quality {{动画风格}} story set in {{场景地点}}.
+
+Scene 1: {{角色 A 外貌}} {{设局动作}}.
+Scene 2: {{角色 B 外貌}} {{接近/发现}}.
+Scene 3: {{角色 A 藏匿/观察}}.
+Scene 4: {{转折前的伪装}}.
+Scene 5: {{被发现与追逐}}.
+Scene 6: {{反转，写清具体动作}}.
+Scene 7: {{结局画面}}.
+
+Visual style: {{风格、灯光、色彩、镜头}}，consistent character designs throughout.
+Format: {{画幅}}, {{清晰度}}, no subtitles, no watermark.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：原帖未写明视频模型；写法适用于支持多场景叙事的视频模型（如一次生成多镜头的模型）
+
+**状态**：已入库（每日采集自动入库：2026-12-11）　**复查日期**：2027-03-11
+
+---
+## C060 · 45 秒一次直出的分秒脚本三套话术：高奢反差广告、借爆款结构量产、节奏拖沓返工
+
+- 作者：momoai @momoai_daily
+- 链接：https://x.com/momoai_daily/status/2130163702636945528
+- 发布时间：2026-12-08 12:52（Asia/Shanghai）
+- 互动快照：主帖 赞 87 · 收藏 102 · 转 9（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：前两套是“让模型写视频提示词”的元提示：先给结构和产品，再要求输出可直接粘贴的分秒脚本，并规定脚本必须包含的部分（故事弧线、按秒拆镜头、台词原句、音乐节点、落版大字）。第二套要求锁定参考图产品外观和模特锚点，对应角色与产品一致性。第三套是返工提示词，针对“单镜头停留太久”这个具体问题，给出可量化的修改：切到 12–16 个镜头、相邻镜头景别不重复、至少 2 次情绪转换、删掉多余小字。一次只改节奏这一件事，是“迭代”这一项的好例子。括号里的【】是作者留的填空位。
+
+**原文（原语言，逐字保留）**
+
+```
+【模板 1：平价白牌实物「拍出高奢溢价反差感」话术】
+我要在 Renoise 上用 HappyWan 模型生成一条【30秒 或 45秒 / 16:9 或 9:16】的 1080P 商用广告大片。
+产品是我上传的实物参考图 @图1：【你的产品，例如：9.9元护手霜 / 家乡农特产 / 平价帆布包】，品牌名定为【XXX】。
+视觉调性参考【巴黎高定暗调大片 / Apple 发布会极简光影风】，制造极强的「平价单品 × 万元高奢质感」反差。
+请直接输出一段可粘贴进 HappyWan 的完整结构化提示词：
+1. 【画风与资产锁定】：锁定电影机胶片质感，严格保持 @图1 的产品外观材质不变形，写死出镜模特的五官穿搭锚点；
+2. 【高密度分秒时间轴】：前 1/3 用微距扫光与半遮挡制造悬念，中段切换大场景展示真实使用状态，结尾高定定版落字；平均 2.5–3.5 秒切一镜，节奏紧凑；
+3. 【原生多语种音画字】：配低沉有质感的【英语/法语/日语】旁白原句、底部准确中文字幕、画面居中极简金句与高级环境拟音配乐。
+
+【模板 2：爆款投流广告 / 漫剧对手戏「借壳换魂量产」话术】
+我想参考【爆款痛点反转广告 / 短剧打脸名场面结构：前10秒日常痛点崩溃 → 中20秒核心产品/主角底牌介入丝滑逆转 → 后15秒爽点对比与行动号召落版】，为【你的产品或漫剧剧组 @主角 @配角 @场景】拍一条 45 秒一次直出的完整剧情片。
+请按 HappyWan 最佳控片格式直接输出 45 秒分秒提示词：
+1. 一两句话写清完整「起-承-转-合」故事弧线，确保 45 秒内有明确冲突和反转，绝不记流水账；
+2. 按秒拆出 12–15 个镜头的景别、运镜和人物表演细节；
+3. 台词直接写出角色说的【普通话/方言/英语/日语】原句，明确第几秒 BGM 骤停或推向高潮，片尾准确生成品牌/剧集落版大字。
+
+【模板 3：一招治好「45 秒节奏拖沓 / 影楼 PPT 味」的返工话术】
+上一版脚本犯了「拿少量单点动作硬撑 45 秒」的问题，单镜头停留太久显得拖沓。
+请按一线商业 TVC 的高密度节奏重构这 45 秒脚本：
+1. 将全片切镜密度拉升到 12–16 个镜头（每 2–3.5 秒硬切一镜），相邻镜头景别绝不重复（微距特写、低机位仰拍、跟拍中景、眼神极特写交替推进）；
+2. 增加至少 2 次明确的空间/光影情绪转换（如：清晨冷调职场 → 午夜暖金晚宴），并在 35–39 秒插入一组卡鼓点的 1 秒快切高潮闪回；
+3. 删掉所有像 PPT 说明书一样的多余小字，每幕最多只留一句极克制的短金句，靠真实物理光影和原生拟音抓眼球。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 X 文章《小白也能上手的 AI 视频工作流！实测 Gemini 4 Neon + Happy Wan，一次性直出45秒电影级成片！》第三节的 3 个代码块，按文章“模板 1、模板 2、模板 3”的顺序和标题排列；每段前的【】标题是文章里的模板名，由我加上。互动达到收藏型门槛（收藏 102 ≥ 100 且收藏/赞 ≈ 1.17 ≥ 0.5）
+
+**可复用模板**
+
+```
+我要在 {{平台}} 用 {{视频模型}} 生成一条【{{时长}} / {{画幅}}】的 {{用途}}。
+{{输入素材，如产品参考图 @图1}}：【{{产品}}】，品牌名定为【{{品牌}}】。
+视觉调性参考【{{风格}}】。
+请直接输出一段可粘贴进 {{视频模型}} 的完整结构化提示词：
+1. 【资产锁定】：{{要保持不变的外观和人物锚点}}
+2. 【分秒时间轴】：{{前中后三段的节奏和切镜密度}}
+3. 【音画字】：{{旁白语言、字幕、落版文字、音效}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　✓迭代
+
+**适用模型**：Gemini 4 Neon 写脚本 + Renoise 上的 HappyWan 生成视频（原文所用）
+
+**状态**：已入库（每日采集自动入库：2026-12-11）　**复查日期**：2027-03-11
+
+---

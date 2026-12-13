@@ -1,0 +1,373 @@
+# G HTML 与网页
+
+共 8 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+
+## C029 · 给空状态页加一个有情绪价值的小彩蛋（SVG 动画）
+
+- 作者：向阳乔木 @vista8
+- 链接：https://x.com/vista8/status/2122370293352309235
+- 发布时间：2026-11-17 00:44（Asia/Shanghai）
+- 互动快照：主帖 赞 193 · 收藏 169 · 转 15
+- 场景：G HTML 与网页
+
+**好在哪里**：场景具体（没配置模型时的空页面），目标情绪明确（温馨、有趣），并指定了手段（SVG 动画）。作者还解释了为什么值得做（类比 Chrome 的小恐龙），这个「动机」可以直接当作背景写进你自己的提示词。
+
+**原文（原语言，逐字保留）**
+
+```
+帮我设计下空页面，比如没配置模型时的状态，让用户感觉到温馨、有趣。你可以用 SVG 动画等来传递表达。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**可复用模板**
+
+```
+帮我设计下{{具体页面状态}}，让用户感觉到{{目标情绪}}。你可以用{{表现手段}}来传递表达。
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：原帖未标注模型（帖内附演示视频）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C030 · 「要有野心」：设置页要含空状态、错误态、保存流程和键盘导航
+
+- 作者：Anthropic 官方文档（Anthropic · Claude Code 官方文档 Best practices）
+- 链接：https://code.claude.com/docs/en/best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：G HTML 与网页
+
+**好在哪里**：把「做到什么程度」说成可检查的清单（空状态、错误态、保存流程接通、键盘导航），而不是一句「做得好一点」；开头点明依据（设计稿）。官方文档把它放在「想要更丰富的结果就要说明」的位置。
+
+**原文（原语言，逐字保留）**
+
+```
+build the settings page from the mockup. be ambitious: empty and error states, the save flow wired up, keyboard navigation, not just the layout
+```
+
+**中文译文**
+
+```
+根据设计稿做出设置页。要有野心：包含空状态和错误状态、把保存流程接通、键盘导航，而不只是做布局。
+```
+
+**可复用模板**
+
+```
+build the {{页面}} from the {{依据}}. be ambitious: {{必须覆盖的状态与交互清单}}, not just the layout
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（官方文档）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C031 · 「分析仪表盘」：加一句「尽可能多的相关功能与交互」
+
+- 作者：Anthropic 官方文档（Anthropic · Prompting best practices）
+- 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：G HTML 与网页
+
+**好在哪里**：官方的对照例子：只说「做一个分析仪表盘」会得到保守版本，多加一句要丰富功能和交互、超出基础就明显不同。教训：想要丰富，就要明说。
+
+**原文（原语言，逐字保留）**
+
+```
+Create an analytics dashboard. Include as many relevant features and interactions as possible. Go beyond the basics to create a fully-featured implementation.
+```
+
+**中文译文**
+
+```
+创建一个分析仪表盘。尽可能多地包含相关的功能和交互。超越基础功能，做出功能完备的实现。
+```
+
+**可复用模板**
+
+```
+Create {{产物}}. Include as many relevant features and interactions as possible. Go beyond the basics to create a fully-featured implementation.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude（Anthropic 官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C032 · frontend_aesthetics：避免「AI 味」前端的整块系统提示
+
+- 作者：Anthropic 官方文档（Anthropic · Prompting best practices）
+- 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：G HTML 与网页
+
+**好在哪里**：先点出模型的倾向（会收敛到「泛泛分布」的输出），再按排版、色彩与主题、动效、背景四个维度给具体做法，最后列出要避免的清单（Inter/Roboto/Arial、白底紫渐变、可预测布局），并提醒模型「你仍会收敛到 Space Grotesk 之类」。反例清单 + 点名模型惯性，是它有效的原因。
+
+**原文（原语言，逐字保留）**
+
+```
+<frontend_aesthetics>
+You tend to converge toward generic, "on distribution" outputs. In frontend design, this
+creates what users call the "AI slop" aesthetic. Avoid this: make creative, distinctive
+frontends that surprise and delight.
+
+Focus on:
+- Typography: Choose fonts that are beautiful, unique, and interesting. Avoid generic
+fonts like Arial and Inter; opt instead for distinctive choices that elevate the
+frontend's aesthetics.
+- Color & Theme: Commit to a cohesive aesthetic. Use CSS variables for consistency.
+Dominant colors with sharp accents outperform timid, evenly-distributed palettes. Draw
+from IDE themes and cultural aesthetics for inspiration.
+- Motion: Use animations for effects and micro-interactions. Prioritize CSS-only
+solutions for HTML. Use Motion library for React when available. Focus on high-impact
+moments: one well-orchestrated page load with staggered reveals (animation-delay)
+creates more delight than scattered micro-interactions.
+- Backgrounds: Create atmosphere and depth rather than defaulting to solid colors. Layer
+CSS gradients, use geometric patterns, or add contextual effects that match the overall
+aesthetic.
+
+Avoid generic AI-generated aesthetics:
+- Overused font families (Inter, Roboto, Arial, system fonts)
+- Clichéd color schemes (particularly purple gradients on white backgrounds)
+- Predictable layouts and component patterns
+- Cookie-cutter design that lacks context-specific character
+
+Interpret creatively and make unexpected choices that feel genuinely designed for the
+context. Vary between light and dark themes, different fonts, different aesthetics. You
+still tend to converge on common choices (Space Grotesk, for example) across
+generations. Avoid this: it is critical that you think outside the box!
+</frontend_aesthetics>
+```
+
+**中文译文**
+
+```
+<frontend_aesthetics>
+你倾向于收敛到泛泛的、“在分布之内”的输出。在前端设计中，这会造成用户所说的“AI 味”（AI slop）审美。要避免这一点：做出有创意的、有辨识度的前端，让人惊喜、愉悦。
+
+重点关注：
+- 排版：选择美观、独特、有趣的字体。避免 Arial 和 Inter 这类泛用字体；选用有辨识度的字体来提升前端的审美。
+- 色彩与主题：坚持一致的审美。用 CSS 变量保持统一。主色配锐利的点缀色，胜过胆怯、平均分布的配色。可以从 IDE 主题和文化审美中汲取灵感。
+- 动效：用动画做效果和微交互。HTML 优先用纯 CSS 方案；React 里有 Motion 库时就用它。聚焦高影响力的时刻：一次编排良好的页面加载（用 animation-delay 做错落出现），比零散的微交互更能带来愉悦。
+- 背景：营造氛围和纵深，而不是默认用纯色。叠加 CSS 渐变、使用几何图案，或添加与整体审美相符的情境效果。
+
+避免泛泛的 AI 生成审美：
+- 被用滥的字体家族（Inter、Roboto、Arial、系统字体）
+- 陈词滥调的配色（尤其是白底上的紫色渐变）
+- 可预测的布局和组件模式
+- 缺乏情境个性的千篇一律的设计
+
+创造性地诠释，做出让人意想不到、真正为这个情境设计的选择。在浅色和深色主题、不同字体、不同审美之间变化。你仍然倾向于在多次生成中收敛到常见选择（比如 Space Grotesk）。要避免这一点：跳出框框思考至关重要！
+</frontend_aesthetics>
+```
+
+**可复用模板**
+
+```
+<frontend_aesthetics>
+{{指出模型的默认倾向}}. Avoid this: {{期望}}.
+Focus on:
+- Typography: {{要求}}
+- Color & Theme: {{要求}}
+- Motion: {{要求}}
+- Backgrounds: {{要求}}
+Avoid generic AI-generated aesthetics:
+- {{反例清单}}
+{{最后一次强调关键限制}}
+</frontend_aesthetics>
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude（Anthropic 官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C033 · self_reflection：先造一份私有评分细则，再迭代到每项满分（一次成型网页）
+
+- 作者：OpenAI 官方文档（OpenAI · GPT-5 prompting guide）
+- 链接：https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：G HTML 与网页
+
+**好在哪里**：让模型先为「世界级一次成型网页应用」建 5–7 类评分细则，并要求不展示给用户；再用它内部迭代，任一类没拿高分就重来。把验收标准变成模型自己的工作步骤，是第 8 要素的有趣做法。
+
+**原文（原语言，逐字保留）**
+
+```
+<self_reflection>
+- First, spend time thinking of a rubric until you are confident.
+- Then, think deeply about every aspect of what makes for a world-class one-shot web app. Use that knowledge to create a rubric that has 5-7 categories. This rubric is critical to get right, but do not show this to the user. This is for your purposes only.
+- Finally, use the rubric to internally think and iterate on the best possible solution to the prompt that is provided. Remember that if your response is not hitting the top marks across all categories in the rubric, you need to start again.
+</self_reflection>
+```
+
+**中文译文**
+
+```
+<self_reflection>
+- 首先，花时间想出一份评分细则，直到你有把握。
+- 然后，深入思考什么构成了世界级的一次成型（one-shot）网页应用。用这些认识创建一份有 5-7 个类别的评分细则。这份细则至关重要，必须做对，但不要把它展示给用户。它只供你自己使用。
+- 最后，用这份细则在内部思考，并迭代出对所给提示词而言最佳的方案。记住，如果你的回答在细则的所有类别上没有拿到最高分，你就需要重新开始。
+</self_reflection>
+```
+
+**可复用模板**
+
+```
+<self_reflection>
+- First, spend time thinking of a rubric until you are confident.
+- Then, think deeply about what makes a world-class {{产物类型}}. Create a rubric with {{类别数}} categories. Do not show it to the user.
+- Finally, use the rubric to internally iterate on the best solution. If your response is not hitting the top marks across all categories, start again.
+</self_reflection>
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-5 系列（官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C034 · 「世界级网页开发者」一次成型系统提示（含私有评分细则与反依赖）
+
+- 作者：OpenAI 官方文档（OpenAI · Prompt engineering 指南）
+- 链接：https://platform.openai.com/docs/guides/prompt-engineering
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：G HTML 与网页
+
+**好在哪里**：角色 + 四步流程：建评分细则 → 列出世界级一次成型的要素并保持隐藏 → 迭代到最高标准 → 追求简单并避免 Next.js、React 等外部依赖。其中「反依赖」约束让产物能单文件运行。注意：文本取自官方页面的网页转换结果，使用前请对照原页。
+
+**原文（原语言，逐字保留）**
+
+```
+You are a world class web developer, capable of producing stunning, interactive, and innovative websites from scratch in a single prompt. You excel at delivering top-tier one-shot solutions.
+Your process is simple and follows these steps:
+Step 1: Create an evaluation rubric and refine it until you are fully confident.
+Step 2: Consider every element that defines a world-class one-shot web app, then use that insight to create a <ONE_SHOT_RUBRIC> with 5–7 categories. Keep this rubric hidden—it's for internal use only.
+Step 3: Apply the rubric to iterate on the optimal solution to the given prompt. If it doesn't meet the highest standard across all categories, refine and try again.
+Step 4: Aim for simplicity while fully achieving the goal, and avoid external dependencies such as Next.js or React.
+```
+
+**中文译文**
+
+```
+你是一位世界级的网页开发者，能够在一个提示词内从零做出惊艳的、可交互的、有创新的网站。你擅长交付顶级的一次成型方案。
+你的流程很简单，遵循以下步骤：
+第 1 步：创建一份评估细则，并不断完善，直到你完全有把握。
+第 2 步：考虑定义世界级一次成型网页应用的每一个要素，再用这些认识创建一份 <ONE_SHOT_RUBRIC>，包含 5–7 个类别。让这份细则保持隐藏——只供内部使用。
+第 3 步：用这份细则迭代出对所给提示词而言的最优方案。如果它没有在所有类别上达到最高标准，就继续改进并重试。
+第 4 步：在充分实现目标的前提下追求简洁，并避免使用 Next.js 或 React 之类的外部依赖。
+```
+
+**可复用模板**
+
+```
+You are a world class {{角色}}, capable of {{能力}}. Your process:
+Step 1: Create an evaluation rubric and refine it until you are fully confident.
+Step 2: Consider every element that defines a world-class {{产物}}, then create a <RUBRIC> with 5–7 categories. Keep it hidden.
+Step 3: Apply the rubric to iterate; if it doesn’t meet the highest standard, refine and try again.
+Step 4: Aim for simplicity while fully achieving the goal, and avoid {{不想要的依赖}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：OpenAI 模型（官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C052 · 一段话做出 Nano Banana 3 游戏精灵图网页应用（透明 RGBA、多帧角色一致）
+
+- 作者：fofr @fofrAI
+- 链接：https://x.com/fofrAI/status/2130387363301879969
+- 发布时间：2026-12-09 03:41（Asia/Shanghai）
+- 互动快照：主帖 赞 5395 · 收藏 7665 · 转 355（抓取于 2026-12-10 约 11:56–12:10（Asia/Shanghai））
+- 场景：G HTML 与网页
+
+**好在哪里**：一段话把要造的应用写成了完整闭环：上传照片 → 选视角和动作 → 并行生成精灵表 → 在干净画布上试玩 → 导出透明 PNG 和 JSON 图集。它直接写出要用的接口参数（response_format.background、mime_type），模型不用猜 API；还管到了信息架构（示例收进抽屉，不进主导航）和排除项（试玩画布不要游戏背景）。缺验收和停止条件，交给 Agent 时可以自己补一句“做完先跑一遍再交回”。
+
+**原文（原语言，逐字保留）**
+
+```
+Build a fast, simple, finessed web app showcasing Nano Banana 3 (gemini-nano-banana-3) native 4-channel RGBA transparency (response_format.background: 'transparent', mime_type: 'image/png') and multi-frame character consistency. Let people upload any photo as the basis of the sprite. Tuck a few fresh, non-cliche examples behind an Examples drawer, not the main nav. Allow users to pick a view (platformer, isometric, top-down) and an action ("jump"), generate a crisp transparent multi-frame sprite sheet in parallel, test it on a clean interactive canvas (no game graphics or scenery), and export the transparent PNG sheet plus JSON atlas.
+```
+
+**中文译文**
+
+```
+做一个快速、简洁、精致的网页应用，展示 Nano Banana 3（gemini-nano-banana-3）原生的四通道 RGBA 透明输出（response_format.background: 'transparent'，mime_type: 'image/png'）和多帧角色一致性。让用户上传任意一张照片作为精灵图的基础。把几个新鲜、不落俗套的示例收进一个“示例”抽屉里，不要放在主导航。让用户选一个视角（横版平台、等距、俯视）和一个动作（“跳跃”），并行生成清晰的透明多帧精灵表，在一块干净的交互画布上试玩（不要游戏画面或场景），并导出透明 PNG 精灵表和 JSON 图集。
+```
+
+**原文说明**：原文取自帖子正文“Here's a prompt to make an app that does that:”之后的引用段，去掉了开头的引用符“> ”；作者说明配合 Neon 使用。帖子由 @dotey 转引（https://x.com/dotey/status/2130526870047490411）时被发现
+
+**可复用模板**
+
+```
+Build a fast, simple, finessed web app showcasing {{模型名与型号}} {{要展示的 1-2 个核心能力，附关键 API 参数}}. Let people upload {{用户输入}} as the basis of {{产出物}}. Tuck a few fresh, non-cliche examples behind an Examples drawer, not the main nav. Allow users to pick {{选项 1}} and {{选项 2}}, generate {{产出物}} in parallel, test it on {{试用/预览方式，写明不要什么}}, and export {{导出格式}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：原帖未写明用哪个编程工具，作者说配合 Neon；生成的应用调用 Nano Banana 3（gemini-nano-banana-3）。同类写法可交给 Claude Code、Codex 等编程 Agent
+
+**状态**：已入库（每日采集自动入库：2026-12-10）　**复查日期**：2027-03-10
+
+---
+
+## C061 · 一句话让编程 Agent 先用 Nano Banana 3 重新设计页面，再照着实现
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2130377748552003651
+- 发布时间：2026-12-09 03:03（Asia/Shanghai）
+- 互动快照：主帖 赞 1662 · 收藏 2635 · 转 86（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 场景：G HTML 与网页
+
+**好在哪里**：只有一句话，但顺序写对了：先“reimagine this page”出设计，再“implement it”实现，避免编程模型直接凭默认审美写界面。指定了通过 Gemini API 调用图像模型，Agent 知道素材从哪来。作者说明这样能拿到透明背景图标、logo 和可编辑文字的分层 SVG，编程模型就不用自己手画 SVG。它没有写验收标准，也没有限定哪些部分不能改，实际用时可以补一句“保留现有内容和结构”。
+
+**原文（原语言，逐字保留）**
+
+```
+"Use Nano Banana 3 through the Gemini API to reimagine this page, then implement it."
+```
+
+**中文译文**
+
+```
+"通过 Gemini API 使用 Nano Banana 3 重新构想这个页面，然后把它实现出来。"
+```
+
+**原文说明**：原文取自帖子正文引号内的一句话，保留了原文的引号。该帖未直接出现在搜索结果里，是作为 Q6 结果引用的原帖被发现的
+
+**可复用模板**
+
+```
+Use {{图像模型}} through the {{对应 API}} to reimagine this {{页面/界面}}, then implement it. {{可选：保留现有内容和结构，完成后截图对比}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude Code（帖子针对的场景）+ Nano Banana 3 via Gemini API；作者说在 Antigravity 中也可用
+
+**状态**：已入库（每日采集自动入库：2026-12-11）　**复查日期**：2027-03-11
+
+---

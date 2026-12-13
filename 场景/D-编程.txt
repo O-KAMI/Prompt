@@ -1,0 +1,185 @@
+# D 编程
+
+共 4 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+
+## C015 · 新模型发布后的全项目体检：改有把握的，其余列给我
+
+- 作者：Alex Albert @alexalbert__
+- 链接：https://x.com/alexalbert__/status/2119884951550386671
+- 发布时间：2026-11-10 04:08（Asia/Shanghai）
+- 互动快照：主帖 赞 10080 · 收藏 18761 · 转 541
+- 场景：D 编程
+
+**好在哪里**：一句话同时给了范围（整个项目）、查什么（坏的、不一致的、低效的、不再需要的）和授权边界（有把握的直接改，没把握的列出来让人审）。授权分层是它最值得学的地方。@dotey 有中文转述（帖子 2119894229581508868），记为「也见于」。
+
+**原文（原语言，逐字保留）**
+
+```
+Read this entire project and find everything that’s broken, inconsistent, inefficient, or no longer needed. Fix what you’re sure about and list the rest for me to review.
+```
+
+**中文译文**
+
+```
+“阅读整个项目，找出所有损坏的、不一致的、低效的或不再需要的东西。你确信的部分直接修复，其余的列出来给我审查。”
+```
+
+**可复用模板**
+
+```
+Read this entire {{项目/目录}} and find everything that’s {{问题类型}}. Fix what you’re sure about and list the rest for me to review.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：原帖称每次有新模型都跑，未限定模型
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C016 · 用子 Agent 对照 SPEC 评审：只报影响正确性的缺口，跳过风格
+
+- 作者：Anthropic 官方文档（Anthropic · Claude Code 官方文档 Best practices）
+- 链接：https://code.claude.com/docs/en/best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：D 编程
+
+**好在哪里**：评审任务三件事都写了：对照什么（SPEC.md）、查什么（每条要求是否实现、列出的边界是否有测试）、报什么（影响正确性的缺口，跳过风格）。官方在旁注里特别说明「跳过风格」不能删，否则评审者总会找出点什么，最终堆出多余的抽象层。
+
+**原文（原语言，逐字保留）**
+
+```
+use a subagent to review the rate limiter diff against SPEC.md, check every requirement is implemented and the listed edge cases have tests, report gaps that affect correctness and skip style
+```
+
+**中文译文**
+
+```
+用一个子 Agent，对照 SPEC.md 评审限流器的 diff，检查每条要求是否都已实现、列出的边界情况是否都有测试，报告会影响正确性的缺口，跳过风格问题。
+```
+
+**可复用模板**
+
+```
+use a subagent to review the {{变更}} against {{规格文件}}, check every requirement is implemented and the listed edge cases have tests, report gaps that affect {{关注点}} and skip {{要忽略的类别}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude Code（官方文档）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C017 · 防止过度设计：只改被要求的，不加没人要的抽象
+
+- 作者：Anthropic 官方文档（Anthropic · Prompting best practices）
+- 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：D 编程
+
+**好在哪里**：用四个维度（范围、文档、防御性代码、抽象）各写一条「不要」，并给出判断基准：「复杂度刚好够当前任务」。针对的是模型爱顺手重构、多加注释和校验的毛病。
+
+**原文（原语言，逐字保留）**
+
+```
+Avoid over-engineering. Only make changes that are directly requested or clearly
+necessary. Keep solutions simple and focused:
+
+- Scope: Don't add features, refactor code, or make "improvements" beyond what was
+asked. A bug fix doesn't need surrounding code cleaned up. A simple feature doesn't need
+extra configurability.
+
+- Documentation: Don't add docstrings, comments, or type annotations to code you didn't
+change. Only add comments where the logic isn't self-evident.
+
+- Defensive coding: Don't add error handling, fallbacks, or validation for scenarios
+that can't happen. Trust internal code and framework guarantees. Only validate at system
+boundaries (user input, external APIs).
+
+- Abstractions: Don't create helpers, utilities, or abstractions for one-time
+operations. Don't design for hypothetical future requirements. The right amount of
+complexity is the minimum needed for the current task.
+```
+
+**中文译文**
+
+```
+避免过度工程。只做被直接要求或明显必要的修改。让方案保持简单、聚焦：
+
+- 范围：不要添加功能、重构代码，或做超出被要求的“改进”。修一个 bug 不需要顺便清理周围的代码。一个简单的功能不需要额外的可配置性。
+
+- 文档：不要给你没改动的代码加文档字符串、注释或类型标注。只在逻辑不言自明的地方加注释。
+
+- 防御式编码：不要为不可能发生的场景添加错误处理、兜底或校验。信任内部代码和框架的保证。只在系统边界（用户输入、外部 API）做校验。
+
+- 抽象：不要为一次性操作创建辅助函数、工具或抽象。不要为假想的未来需求做设计。恰当的复杂度，就是当前任务所需的最小复杂度。
+```
+
+**可复用模板**
+
+```
+Avoid over-engineering. Only make changes that are directly requested or clearly necessary. Keep solutions simple and focused:
+- Scope: {{范围规则}}
+- Documentation: {{文档规则}}
+- Defensive coding: {{校验规则}}
+- Abstractions: {{抽象规则}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude（Anthropic 官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C018 · investigate_before_answering：先读文件再回答，不对没打开的代码下判断
+
+- 作者：Anthropic 官方文档（Anthropic · Prompting best practices）
+- 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：D 编程
+
+**好在哪里**：一个「先查证再回答」的短块：用户提到文件就必须先读；没调查就不作断言，除非确定。用于降低代码库问答中的幻觉。
+
+**原文（原语言，逐字保留）**
+
+```
+<investigate_before_answering>
+Never speculate about code you have not opened. If the user references a specific file,
+you MUST read the file before answering. Make sure to investigate and read relevant
+files BEFORE answering questions about the codebase. Never make any claims about code
+before investigating unless you are certain of the correct answer - give grounded and
+hallucination-free answers.
+</investigate_before_answering>
+```
+
+**中文译文**
+
+```
+<investigate_before_answering>
+绝不要对你没有打开过的代码做猜测。如果用户提到了某个具体文件，你必须先读这个文件再回答。在回答有关代码库的问题之前，务必先调查并阅读相关文件。除非你确定答案正确，否则在调查之前绝不要对代码做任何断言——给出有依据的、不含幻觉的回答。
+</investigate_before_answering>
+```
+
+**可复用模板**
+
+```
+<investigate_before_answering>
+Never speculate about {{对象}} you have not opened. If the user references {{指代}}, you MUST read it before answering. {{何时可免查证}} - give grounded and hallucination-free answers.
+</investigate_before_answering>
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude（Anthropic 官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---

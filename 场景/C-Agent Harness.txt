@@ -1,0 +1,406 @@
+# C Agent Harness
+
+共 7 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+
+## C009 · 审计 Agent 指令文字：能变成代码的就别写成文字，再用消融实验定去留
+
+- 作者：lauren @poteto
+- 链接：https://x.com/poteto/status/2128593148456898836
+- 提示词所在回复：https://x.com/poteto/status/2128595523787431957
+- 发布时间：2026-12-04 04:52（Asia/Shanghai）
+- 互动快照：主帖 赞 8918 · 收藏 8443 · 转 411；提示词所在回复 赞 23197 · 收藏 58750
+- 场景：C Agent Harness
+
+**好在哪里**：目标一句话给全（审计并替换，再证明哪些文字值得占上下文）；用三分类标准（复述代码/可机器强制/需要判断）把「删多少」变成可执行；第 3 步预先登记淘汰规则、盲评、查泄漏，验收标准在动手前就定好；第 4 步要求把反复失败变成测试而不是新文字。覆盖九要素中的目标、约束、输出、验收、迭代。
+
+**原文（原语言，逐字保留）**
+
+```
+Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
+
+1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:
+   - Restates code or types (delete)
+   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)
+   - Irreducible judgment call (candidate to keep, only if concise)
+
+2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.
+
+3. Run a blinded ablation eval before keeping any remaining instructions/skills:
+   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.
+   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).
+   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:
+     - A: full current instructions/skills
+     - B: domain-only instructions
+     - C: minimal root instructions only (0 skills/extra docs)
+   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).
+   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
+
+4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
+```
+
+**中文译文**
+
+```
+审计这个仓库里所有写给 Agent 看的非结构化文字（AGENTS.md、skills、cursor rules、架构/规格类 markdown 文档），尽可能用可执行的代码、类型、lint 和测试来替换它们。然后用实验证明：哪些文字真的配得上占用上下文窗口。
+
+1. 盘点：列出每个文档、规则和 skill 文件及其字节数，把每条论断归入：
+   - 只是复述代码或类型（删除）
+   - 可被机器强制执行（改成 linter、编译器检查、类型化 API 或测试，然后删掉文字说明）
+   - 无法化简的判断题（候选保留，且必须简短）
+
+2. 精简并强制执行：先把可强制执行的规则搬进 CI/lint/测试，删掉失效的文字，把根指令缩到只剩自动检查抓不到的内容。
+
+3. 在保留任何剩余指令/skill 之前，先跑一次盲测消融评估：
+   - 从本仓库挑 1 到 2 个有客观评分标准和压力测试的真实任务。
+   - 运行前预先登记淘汰规则（例如：除非较大的文字集合的中位数比较小的高出至少 2 分，否则丢掉较大的）。
+   - 在干净的提交上，每种条件各跑 3 次相互隔离的全新重复，各提交之间只有被测文字不同：
+     - A：完整的现有指令/skills
+     - B：只含领域指令
+     - C：只含最小根指令（0 个 skill/额外文档）
+   - 审计转录，检查泄漏（确认哪些文件真的被打开过，而不是只躺在系统提示里）。
+   - 只对盲化后的 diff 和构建产物评分（去掉分支名、SHA 和备注），由另一个评审模型加自动探针测试完成。
+
+4. 汇报评分卡：哪些文档/skill 从未被打开，多余文字在哪里有害或有益；删除所有没通过预先登记淘汰规则的内容。把反复出现的失败模式变成测试或 lint，而不是新的文字。
+```
+
+**可复用模板**
+
+```
+Audit all unstructured agent-facing text in {{仓库/范围}} and replace as much as possible with executable code, types, lints and tests. Then prove empirically what text earns its context window.
+1. Inventory: list every {{文件类型}}, its size, and classify each claim (restates code → delete / mechanically enforceable → convert then delete / judgment call → keep if concise).
+2. Prune and enforce.
+3. Before keeping what remains, run a blinded ablation: {{1-2 个有客观评分的任务}}; pre-register the prune rule ({{阈值}}); {{N}} isolated replicates per condition ({{条件 A/B/C}}); audit transcripts for leaks; grade blinded.
+4. Report a scorecard; delete whatever fails the rule; turn recurring failures into tests, not prose.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：原帖未标注模型；面向 Claude Code / Codex 类编码 Agent
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C010 · 找出 CLAUDE.md/AGENTS.md 里过期的规则，并把「不能破例」的规则改成 hook
+
+- 作者：Limestone Digital @LimestoneHQ
+- 链接：https://x.com/LimestoneHQ/status/2119808229236699466
+- 提示词所在回复：https://x.com/LimestoneHQ/status/2119808265903395164
+- 发布时间：2026-11-09 23:04（Asia/Shanghai）
+- 互动快照：主帖 赞 1565 · 收藏 3357 · 转 69；提示词所在回复 赞 109 · 收藏 477
+- 场景：C Agent Harness
+
+**好在哪里**：用 XML 标签把任务、查找范围、检查方法、hook 建议、输出格式分开；检查步骤要求引用证据、只标会改变行为的矛盾，并让一个全新子 Agent 当裁判复核每条引用；输出是表格并「等我同意再动」。配套帖指出一句话的修复（代码与文档冲突时以代码为准并指出）。原帖作者是咨询公司，后面带获客链接，只取提示词本身。
+
+**原文（原语言，逐字保留）**
+
+```
+<task>
+Find the stale lines in this repo's agent instruction files, and the rules that must never break but only live in prose. Change nothing until I approve.
+</task>
+
+<find>
+List every instruction file: every CLAUDE.md, including the local and imported ones, .claude/rules, every AGENTS.md and its override file, Cursor rules in .cursor/rules and Copilot instructions under .github, plus my user-level files in ~/.claude and ~/.codex.
+</find>
+
+<check>
+- For each rule or convention, search the code for evidence. Mark it followed (cite 2 examples), contradicted (cite the file and line where the code does otherwise, with a count), or unverifiable.
+- Only flag contradictions that change behavior: logging, error handling, data access, APIs, tests. Skip naming nits.
+- Start a fresh subagent (not a fork) as the judge. It re-opens every cited line and drops any claim it can't confirm.
+</check>
+
+<hooks>
+List the rules that must never break: secrets, destructive commands, protected paths, tests before "done". For each, draft what enforces it in Claude Code: a deny rule for commands and protected paths, a PreToolUse hook for secret scans, a Stop hook for tests before "done". Show each as a diff to the project settings. A deny rule or hook runs as code on every matching call. A line in CLAUDE.md is context the model can skip.
+</hooks>
+
+<output>
+A table: rule, status, evidence, proposed edit. Then the hook diffs. Then the precedence sentence if my user-level file doesn't have one. Stop and wait for my yes.
+</output>
+```
+
+**中文译文**
+
+```
+<task>
+找出这个仓库里 Agent 指令文件中过期的行，以及那些「绝不能破坏、却只存在于文字里」的规则。在我批准之前不要改任何东西。
+</task>
+
+<find>
+列出所有指令文件：每一个 CLAUDE.md（包括本地的和被引入的）、.claude/rules、每一个 AGENTS.md 及其覆盖文件、.cursor/rules 里的 Cursor 规则和 .github 下的 Copilot 指令，以及我放在 ~/.claude 和 ~/.codex 里的用户级文件。
+</find>
+
+<check>
+- 对每条规则或约定，在代码里搜索证据。标记为：遵守了（引用 2 个例子）、被违背了（给出代码另有做法的文件和行号，并附次数）、或无法验证。
+- 只标记会改变行为的矛盾：日志、错误处理、数据访问、API、测试。跳过命名上的吹毛求疵。
+- 启动一个全新的子 Agent（不是 fork）当裁判。它重新打开每一处被引用的行，丢掉所有它无法确认的结论。
+</check>
+
+<hooks>
+列出必须永不破坏的规则：密钥、破坏性命令、受保护路径、「完成」之前必须跑测试。对每一条，起草在 Claude Code 里用什么来强制执行：对命令和受保护路径用 deny 规则，对密钥扫描用 PreToolUse hook，对「完成前跑测试」用 Stop hook。把每一条都写成对项目设置的 diff。deny 规则或 hook 会在每次匹配的调用上作为代码运行。CLAUDE.md 里的一行只是模型可以跳过的上下文。
+</hooks>
+
+<output>
+一张表：规则、状态、证据、建议的修改。然后是 hook 的 diff。然后，如果我的用户级文件里还没有优先级那句话，就给出那句话。停下来，等我说同意。
+</output>
+```
+
+**可复用模板**
+
+```
+<task>
+Find the stale lines in {{指令文件}} and the rules that must never break but only live in prose. Change nothing until I approve.
+</task>
+<find>List every instruction file: {{文件清单}}.</find>
+<check>
+- For each rule, search the code for evidence; mark followed (cite 2) / contradicted (file, line, count) / unverifiable.
+- Only flag contradictions that change behavior: {{关注类别}}.
+- Start a fresh subagent as judge to re-open every cited line and drop unconfirmable claims.
+</check>
+<hooks>List must-never-break rules and draft the enforcing {{deny 规则/hook}} as diffs.</hooks>
+<output>A table: rule, status, evidence, proposed edit. Then the diffs. Stop and wait for my yes.</output>
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（含 /doctor prompt-audit、plan 模式）；帖内称也适用 Codex
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C011 · 对照论文复查项目里的 CLAUDE.md/AGENTS.md（只出建议，先不改）
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2124880659889938848
+- 发布时间：2026-11-23 23:00（Asia/Shanghai）
+- 互动快照：主帖 赞 150 · 收藏 216 · 转 7
+- 场景：C Agent Harness
+
+**好在哪里**：逐条要求「引用原指令、说明影响、给最小修改」，把涉及安全、权限边界、减少验证的提议单独列出由人决定，并以「先展示建议、先别改」收口。核心是把可能降低安全的改动隔离出来。注意：帖子里的统计数字来自转述的论文，本库未核实，只收提示词。
+
+**原文（原语言，逐字保留）**
+
+```
+"Read this paper and review my project's CLAUDE.md and AGENTS.md against the existing code. Identify instructions the code no longer follows.
+
+For each issue, quote the original instruction, explain its potential impact, and suggest the smallest change needed. List any proposals involving safety, permission boundaries, or reduced verification separately for me to decide. Show me the recommendations first. Don't modify anything yet."
+```
+
+**中文译文**
+
+```
+“阅读这篇论文，并对照现有代码审查我项目的 CLAUDE.md 和 AGENTS.md。找出代码已经不再遵守的指令。
+
+对每个问题，引用原始指令，解释它的潜在影响，并给出所需的最小修改。凡涉及安全、权限边界或减少验证的提议，请单独列出，由我来决定。先把建议展示给我。暂时不要修改任何东西。”
+```
+
+**可复用模板**
+
+```
+“Read {{论文/文档链接}} and review my project’s {{指令文件}} against the existing code. Identify instructions the code no longer follows.
+For each issue, quote the original instruction, explain its potential impact, and suggest the smallest change needed. List any proposals involving safety, permission boundaries, or reduced verification separately for me to decide. Show me the recommendations first. Don’t modify anything yet.”
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code / Codex
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C012 · 建一个只负责进度看板的子 Agent，并在 CLAUDE.md 里加触发规则
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2120141188304965959
+- 发布时间：2026-11-10 21:07（Asia/Shanghai）
+- 互动快照：主帖 赞 391 · 收藏 880 · 转 23
+- 场景：C Agent Harness
+
+**好在哪里**：一次交代了子 Agent 的名字、模型、权限范围（只能读写 .dashboard/ 和自己的记忆）、先问我的风格偏好并存入记忆、看板显示哪四类信息、触发条件（超过 5 步或 30 分钟的任务），并要求「先展示改动内容、用 10 岁小孩听得懂的话讲一遍流程、我确认前不写任何东西」。权限最小化加确认闸门是亮点。
+
+**原文（原语言，逐字保留）**
+
+```
+"Set up a subagent that only builds progress dashboards:
+
+1. Create dashboard-builder in ~/.claude/agents: model: opus, effort: medium, memory: user. Preload the design skills I have installed (for example impeccable). It can only read and write the .dashboard/ folder and its own memory.
+2. Ask me now what style I like: dark or light, dense or airy, and one accent color. Save my answer to its memory so it follows it every time. It picks the panels for the current task; no template.
+3. The dashboard is one HTML file showing tasks and their status, questions waiting for me with the default action, the latest deliverables, and anything stuck. Use the real clock for every time. It opens with a double-click and refreshes itself every 10 seconds.
+4. Add a rule to ~/.claude/CLAUDE.md: for any task with more than 5 steps or that should take longer than 30 minutes, have dashboard-builder set up the dashboard before starting; update it after every step; when you need a decision from me, add it to the questions list and keep going with the default; anything that can't be undone, like deleting or publishing, waits for my answer.
+
+Show me the contents of the files you'll create or change, then explain the whole flow in words a 10-year-old could follow. Don't write anything until I confirm."
+```
+
+**中文译文**
+
+```
+“搭一个只负责生成进度看板的子 Agent：
+
+1. 在 ~/.claude/agents 里创建 dashboard-builder：model: opus，effort: medium，memory: user。预加载我已安装的设计类 skill（例如 impeccable）。它只能读写 .dashboard/ 文件夹和它自己的记忆。
+2. 现在就问我喜欢什么风格：深色还是浅色、紧凑还是宽松、以及一种强调色。把我的回答存进它的记忆，让它每次都照做。它为当前任务挑选面板；不用模板。
+3. 看板是一个 HTML 文件，显示任务及其状态、等我回答的问题及默认动作、最新交付物、以及任何卡住的事项。所有时间都用真实时钟。双击即可打开，每 10 秒自动刷新。
+4. 在 ~/.claude/CLAUDE.md 里加一条规则：对于任何超过 5 步或预计超过 30 分钟的任务，开始前让 dashboard-builder 先建好看板；每一步之后更新它；需要我做决定时，把它加进问题列表并按默认动作继续；任何无法撤销的事，比如删除或发布，必须等我回答。
+
+先给我看你将创建或修改的文件内容，然后用一个 10 岁小孩能听懂的话解释整个流程。在我确认之前不要写任何东西。”
+```
+
+**可复用模板**
+
+```
+“Set up a subagent that only {{单一职责}}:
+1. Create {{名字}} in {{位置}}: model: {{模型}}, effort: {{强度}}, memory: {{范围}}. It can only read and write {{允许的目录}}.
+2. Ask me now what {{偏好}} I like and save the answer to its memory.
+3. {{产出物的内容和刷新方式}}.
+4. Add a rule to {{规则文件}}: for any task with more than {{N}} steps, have it {{触发动作}}; anything that can’t be undone waits for my answer.
+Show me the contents of the files you’ll create or change, then explain the whole flow in words a 10-year-old could follow. Don’t write anything until I confirm.”
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：帖内指 Claude Code + Opus 子 Agent；原帖提到的模型名称本库未核实
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C013 · /loop 每 15 分钟盯 CI：红了就拉日志、修、推送
+
+- 作者：Anthropic 官方文档（Anthropic · Claude Code 官方文档 Best practices）
+- 链接：https://code.claude.com/docs/en/best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：C Agent Harness
+
+**好在哪里**：周期（15m）、检查对象（CI）、条件（红了）、动作链（拉失败任务日志 → 修 → 推送）一句话写完。注意：「推送」是对外可见动作，用之前要配合权限和分支保护；官方文档在后文也强调无人值守前要先限定它能碰什么。
+
+**原文（原语言，逐字保留）**
+
+```
+/loop 15m check CI on this branch, and if it's red pull the failing job's log, fix it and push
+```
+
+**中文译文**
+
+```
+/loop 15m 检查这个分支上的 CI，如果是红的，就拉取失败任务的日志，修复并推送。
+```
+
+**可复用模板**
+
+```
+/loop {{间隔}} check {{对象}}, and if {{条件}}, {{动作链}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（官方文档）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C014 · 并行工具调用：无依赖的调用并行，有依赖的绝不并行
+
+- 作者：Anthropic 官方文档（Anthropic · Prompting best practices）
+- 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- 发布时间：读取于 2026-12-09，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 场景：C Agent Harness
+
+**好在哪里**：先给规则，再给例子（读 3 个文件就并行 3 次），再给反向边界（有依赖就串行、绝不使用占位符或猜参数）。「正反两面都写」是约束要素的好范例。
+
+**原文（原语言，逐字保留）**
+
+```
+<use_parallel_tool_calls>
+If you intend to call multiple tools and there are no dependencies between the tool
+calls, make all of the independent tool calls in parallel. Prioritize calling tools
+simultaneously whenever the actions can be done in parallel rather than sequentially.
+For example, when reading 3 files, run 3 tool calls in parallel to read all 3 files into
+context at the same time. Maximize use of parallel tool calls where possible to increase
+speed and efficiency. However, if some tool calls depend on previous calls to inform
+dependent values like the parameters, do NOT call these tools in parallel and instead
+call them sequentially. Never use placeholders or guess missing parameters in tool
+calls.
+</use_parallel_tool_calls>
+```
+
+**中文译文**
+
+```
+<use_parallel_tool_calls>
+如果你打算调用多个工具，且这些工具调用之间没有依赖关系，就把所有相互独立的工具调用并行发出。凡是可以并行而不是串行完成的动作，优先同时调用工具。例如，读取 3 个文件时，并行发出 3 个工具调用，同时把 3 个文件读入上下文。尽可能最大化并行工具调用，以提高速度和效率。但是，如果某些工具调用依赖之前调用的结果来确定参数等取值，就不要并行调用这些工具，而是按顺序调用。工具调用中绝不要使用占位符或猜测缺失的参数。
+</use_parallel_tool_calls>
+```
+
+**可复用模板**
+
+```
+<use_parallel_tool_calls>
+If you intend to call multiple tools and there are no dependencies between the tool calls, {{并行规则}}. For example, {{例子}}. However, if some tool calls depend on previous calls, {{串行规则}}. Never {{禁止事项}}.
+</use_parallel_tool_calls>
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　✓示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude（Anthropic 官方指南）
+
+**状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C064 · 写进 AGENTS.md 的三条 Agent 行为规则：被质疑不盲从、遇阻换路继续、长任务定时汇报（引自 OpenAI GPT-6.3 Astra 指南）
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2131539538401255699
+- 发布时间：2026-12-12 08:00（Asia/Shanghai）
+- 互动快照：主帖 赞 351 · 收藏 598 · 转 23（抓取于 2026-12-12 约 12:01–12:06（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：三条规则各对准一种常见的 Agent 失败：被质疑就让步、遇到障碍就停、长任务中失联。每条都写清触发条件、该怎么做和例外（用户指示、政策、真实技术依赖），属于九要素里的“约束”和“停止条件”，可以原样贴进 AGENTS.md / CLAUDE.md。
+
+**原文（原语言，逐字保留）**
+
+```
+On pushback:
+"When the user challenges your work, evaluate the feedback on its merits. If your reasoning still holds, defend it. If you're unsure, investigate further. If you were wrong, acknowledge the specific mistake and correct it."
+
+On blockers:
+"If your chosen approach creates an obstacle causing you to stop or pause work, change your approach within the task scope and continue unless the user's instructions, an applicable policy, or a genuine technical dependency independently requires that condition."
+
+On long runs:
+"During ongoing work, aim to send a brief commentary update roughly every 60 seconds. Send the update at a natural time after the step you are working on. Then carry on with the task."
+```
+
+**中文译文**
+
+```
+关于被质疑：
+“当用户质疑你的工作时，就反馈本身的是非来评估。如果你的推理仍然成立，就为它辩护。如果不确定，就进一步调查。如果你错了，就承认具体的错误并改正。”
+
+关于阻碍：
+“如果你选择的方法造成了让你停下或暂停工作的障碍，就在任务范围内换一种方法并继续，除非用户的指示、适用的政策或真实的技术依赖本身独立地要求满足那个条件。”
+
+关于长时间运行：
+“在持续工作期间，尽量大约每 60 秒发送一次简短的进展说明。在完成手头步骤后的自然时机发送更新。然后继续任务。”
+```
+
+**原文说明**：三条规则是 Vox 帖中引用的英文原文（保留帖内 On pushback / On blockers / On long runs 小标题）；作者称出自 OpenAI 官方 GPT-6.3 Astra 指南的 Prompting best practices 一节，链接在作者自己的回复里。尚未与官方页面逐字核对，留给周日官方来源读取时核对。
+
+**可复用模板**
+
+```
+## 协作规则
+- 被质疑时：按反馈本身的是非评估。推理仍成立就{坚持并说明理由}；不确定就{进一步调查：查哪些文件 / 跑哪些检查}；错了就指出具体错误并改正。
+- 遇到阻碍时：在任务范围内换一种方法继续，除非{用户指示 / 适用政策 / 真实技术依赖}独立要求停下；确需停下时{按什么格式汇报}。
+- 长任务中：大约每 {60} 秒在完成当前步骤后的自然时机发一条简短进展（{写什么}），然后继续。
+```
+
+**九要素清单**：–目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra / Codex（出处）；Claude Code 等读 AGENTS.md / CLAUDE.md 的编程 Agent 通用
+
+**状态**：已入库（每日采集自动入库：2026-12-12）　**复查日期**：2027-03-12
+
+---

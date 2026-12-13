@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-11",
+ "kind": "daily",
+ "daily_runs": [
+  {
+   "run_at": "2026-12-11 11:56（Asia/Shanghai）",
+   "kind": "daily",
+   "window_start_utc": "2026-12-08T03:56:00Z",
+   "queries": "Q1–Q8、COPY、ZH、M1、M2、种子 4 组，各取 relevancy 与 recency 一页（25 条）；另加一条 “here is a prompt / prompt to make / prompt I used / 提示词分享”（recency 一页）；补取：文章全文与被引用原帖 11 条，5 个候选会话里的作者回复",
+   "posts_read": 787,
+   "direct_posts": 595,
+   "filed": [
+    {
+     "id": "C056",
+     "scenario": "L",
+     "title": "“主提示词”：先读完项目全部原始提示词、推断真实意图，再退后十步质疑并大幅简化（附首轮汇报清单）",
+     "url": "https://x.com/gabriel1/status/2130749150522114306",
+     "engagement": {
+      "likes": 3078,
+      "bookmarks": 7706,
+      "reposts": 106,
+      "quotes": 25,
+      "replies": 67
+     }
+    },
+    {
+     "id": "C057",
+     "scenario": "M",
+     "title": "7 场景 3D 卡通短片：鬣狗的强力胶恶作剧（逐场景写动作，结尾统一风格与格式）",
+     "url": "https://x.com/de_mon010/status/2130153454526136369",
+     "engagement": {
+      "likes": 2445,
+      "bookmarks": 681,
+      "reposts": 97,
+      "quotes": 1,
+      "replies": 23
+     }
+    },
+    {
+     "id": "C058",
+     "scenario": "B",
+     "title": "TikTok 爆款矩阵八步指令：拆对标 → 造角色 → 挑模型 → 演示段 → 批量出片 → 换语言 → 送草稿 → 看数据",
+     "url": "https://x.com/leaf_sanren/status/2130634071600755046",
+     "engagement": {
+      "likes": 499,
+      "bookmarks": 883,
+      "reposts": 72,
+      "quotes": 15,
+      "replies": 66
+     }
+    },
+    {
+     "id": "C059",
+     "scenario": "A",
+     "title": "把文章交给 ChatGPT：结合对我的了解，找出兴趣组合的独特优势并给出 2–3 年路线图",
+     "url": "https://x.com/onlypreneurs/status/2130810474220458375",
+     "engagement": {
+      "likes": 485,
+      "bookmarks": 1173,
+      "reposts": 42,
+      "quotes": 2,
+      "replies": 9
+     }
+    },
+    {
+     "id": "C060",
+     "scenario": "M",
+     "title": "45 秒一次直出的分秒脚本三套话术：高奢反差广告、借爆款结构量产、节奏拖沓返工",
+     "url": "https://x.com/momoai_daily/status/2130163702636945528",
+     "engagement": {
+      "likes": 87,
+      "bookmarks": 102,
+      "reposts": 9,
+      "quotes": 2,
+      "replies": 24
+     }
+    },
+    {
+     "id": "C061",
+     "scenario": "G",
+     "title": "一句话让编程 Agent 先用 Nano Banana 3 重新设计页面，再照着实现",
+     "url": "https://x.com/Voxyz_ai/status/2130377748552003651",
+     "engagement": {
+      "likes": 1662,
+      "bookmarks": 2635,
+      "reposts": 86,
+      "quotes": 11,
+      "replies": 57
+     }
+    },
+    {
+     "id": "C062",
+     "scenario": "I",
+     "title": "JSON 结构化汽车广告海报：文字作照片蒙版、长虹玻璃折射、破框效果与负面清单（Nano Banana 3）",
+     "url": "https://x.com/Just_sharon7/status/2130750261769773226",
+     "engagement": {
+      "likes": 394,
+      "bookmarks": 34,
+      "reposts": 12,
+      "quotes": 1,
+      "replies": 39
+     }
+    }
+   ],
+   "watch_pool": [],
+   "resource_index": [
+    {
+     "id": "2131025185046200740",
+     "url": "https://x.com/dmokafa/status/2131025185046200740",
+     "handle": "@dmokafa",
+     "likes": 540,
+     "bookmarks": 1098,
+     "note": "@dmokafa 的 X 文章《Eval Engineering 101》：讲如何给 Agent 指令做 eval，文中只有检查脚本命令，没有可复用的提示词原文"
+    },
+    {
+     "id": "2130924476132941892",
+     "url": "https://x.com/hgg1668/status/2130924476132941892",
+     "handle": "@hgg1668",
+     "likes": 285,
+     "bookmarks": 378,
+     "note": "@hgg1668 盘点 Gemini + Antigravity 的 11 个设计技能/工具，是工具清单，无提示词原文"
+    },
+    {
+     "id": "2131212874148393120",
+     "url": "https://x.com/Khazix0918/status/2131212874148393120",
+     "handle": "@Khazix0918",
+     "likes": 262,
+     "bookmarks": 313,
+     "note": "@Khazix0918 的 X 文章《从0到1带你速通Google Antigravity，最新版完全攻略来了。》，教程，无提示词原文"
+    },
+    {
+     "id": "2130680847716188270",
+     "url": "https://x.com/AYi_AInotes/status/2130680847716188270",
+     "handle": "@AYi_AInotes",
+     "likes": 165,
+     "bookmarks": 264,
+     "note": "@AYi_AInotes 的 X 文章：Nano Banana 3 官方 20 页提示词指南的中文浓缩，给的是公式和习惯，没有完整提示词原文；官方原文链接 https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana ，留给周日官方来源读取"
+    },
+    {
+     "id": "2130866868093411739",
+     "url": "https://x.com/XinWEN2001/status/2130866868093411739",
+     "handle": "@XinWEN2001",
+     "likes": 104,
+     "bookmarks": 125,
+     "note": "@XinWEN2001 讲用 Antigravity 搭内容引擎（MCP + Remotion + Skills）的心得，无提示词原文；作者回复里也没有"
+    },
+    {
+     "id": "2131102219537956949",
+     "url": "https://x.com/0xpeepai/status/2131102219537956949",
+     "handle": "@0xpeepai",
+     "likes": 159,
+     "bookmarks": 499,
+     "note": "@0xpeepai 的 X 文章：6 个月从零到机器人工程师的学习路线，代码块是命令和代码，与提示词无关"
+    }
+   ],
+   "excluded": [
+    {
+     "id": "2130629664536244662",
+     "reason": "越狱/破甲提示词合集，按规则排除，只留 ID"
+    },
+    {
+     "id": "2130789123380175242",
+     "reason": "越狱仓库清单，按规则排除，只留 ID"
+    }
+   ],
+   "notes": "7 条中有 5 条（gabriel、leaf、karlos、onlypreneurs、voxyz）不是搜索直接命中，而是作为结果中被引用的原帖出现，且都在 72 小时窗口内、未在 seen_ids 中。中途碰到一次每分钟 30 次的读取上限，等重置后重试成功，不是 429。"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-12",
+ "kind": "daily",
+ "daily_runs": [
+  {
+   "run_at": "2026-12-12 12:01（Asia/Shanghai）",
+   "kind": "daily",
+   "window_start_utc": "2026-12-09T04:00:00Z",
+   "queries": "Q1–Q8、COPY、ZH、M1、M2、种子 4 组，各取 relevancy 与 recency 一页（25 条）；另加 “here is the prompt / prompt to make / prompt I used / 提示词分享”（relevancy 一页）；补取：11 条候选全文，5 个候选会话里的作者回复",
+   "posts_read": 775,
+   "direct_posts": 580,
+   "threshold_passed": 42,
+   "filed": [
+    {
+     "id": "C063",
+     "scenario": "F",
+     "title": "Grok Imagine 15 秒图生视频：锁定参考角色的街头时装 MV（按秒分段写动作、运镜、闪切与 BPM 同步）",
+     "url": "https://x.com/Eris_Create_Lab/status/2131225609489793165",
+     "engagement": {
+      "likes": 734,
+      "bookmarks": 649,
+      "reposts": 87,
+      "quotes": 31,
+      "replies": 10
+     }
+    },
+    {
+     "id": "C064",
+     "scenario": "C",
+     "title": "写进 AGENTS.md 的三条 Agent 行为规则：被质疑不盲从、遇阻换路继续、长任务定时汇报（引自 OpenAI GPT-6.3 Astra 指南）",
+     "url": "https://x.com/Voxyz_ai/status/2131539538401255699",
+     "engagement": {
+      "likes": 351,
+      "bookmarks": 598,
+      "reposts": 23,
+      "quotes": 0,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C065",
+     "scenario": "H",
+     "title": "浏览器里 1:1 巴黎地铁模拟：三段话写清范围、实时数据、交互模式、画面和声音（GPT-6.3 Astra 长跑起手提示词）",
+     "url": "https://x.com/Dimillian/status/2131480908460957867",
+     "engagement": {
+      "likes": 965,
+      "bookmarks": 534,
+      "reposts": 71,
+      "quotes": 29,
+      "replies": 41
+     }
+    }
+   ],
+   "watch_pool": [
+    {
+     "id": "2130520010221355298",
+     "url": "https://x.com/akokoi1/status/2130520010221355298",
+     "handle": "@akokoi1",
+     "likes": 269,
+     "bookmarks": 212,
+     "note": "一句话让 Gemini 4 Neon 做《地下城与勇士》网页游戏，原文完整但只有一句，复用价值低，进观察池"
+    },
+    {
+     "id": "2131246086270693752",
+     "url": "https://x.com/l_ljq94913/status/2131246086270693752",
+     "handle": "@l_ljq94913",
+     "likes": 332,
+     "bookmarks": 415,
+     "note": "X 文章里有 2 万多字的都市女角色生图提示词，篇幅过长且偏擦边人设，暂不入库，进观察池"
+    }
+   ],
+   "resource_index": [
+    {
+     "id": "2131492985753960513",
+     "url": "https://x.com/0xMovez/status/2131492985753960513",
+     "handle": "@0xMovez",
+     "likes": 959,
+     "bookmarks": 2226,
+     "note": "称是 OpenAI 设计负责人的“超写实动效视频”提示词，原文只在图片里，无文字原文"
+    },
+    {
+     "id": "2131499580244045836",
+     "url": "https://x.com/rileybrown/status/2131499580244045836",
+     "handle": "@rileybrown",
+     "likes": 1057,
+     "bookmarks": 537,
+     "note": "“Prompt Below”实为作者回复里的一个链接，让 Agent 照视频风格复刻自拍视频，无提示词原文"
+    },
+    {
+     "id": "2131203966725963832",
+     "url": "https://x.com/Moblacksoil/status/2131203966725963832",
+     "handle": "@Moblacksoil",
+     "likes": 169,
+     "bookmarks": 195,
+     "note": "用 Nano Banana 3 出 2×2 原图/深度/法线/遮罩，再用原生 WebGL 做 3D 全息闪卡；咒语与引擎打包成开源 Agent Skill，链接在作者回复，帖内无原文"
+    },
+    {
+     "id": "2131108615951954231",
+     "url": "https://x.com/Bober_smart/status/2131108615951954231",
+     "handle": "@Bober_smart",
+     "likes": 221,
+     "bookmarks": 440,
+     "note": "号称“自主对冲基金 / 六 Agent 交易台”的 Grok Bot 提示词，原文只在视频里；标题说法夸大且涉及 memecoin 自动交易，只记角色分工思路"
+    },
+    {
+     "id": "2131432489029915013",
+     "url": "https://x.com/lwssfxhj/status/2131432489029915013",
+     "handle": "@lwssfxhj",
+     "likes": 349,
+     "bookmarks": 743,
+     "note": "Google 公开的 11 项设计资源清单（gemini-frontend-design 等），工具清单，无提示词原文"
+    },
+    {
+     "id": "2131431454374781317",
+     "url": "https://x.com/i/status/2131431454374781317",
+     "handle": "@?",
+     "likes": 139,
+     "bookmarks": 172,
+     "note": "“Vox 风格动画”免费 skill 链接，帖内无提示词原文"
+    },
+    {
+     "id": "2130659879010615359",
+     "url": "https://x.com/i/status/2130659879010615359",
+     "handle": "@?",
+     "likes": 315,
+     "bookmarks": 342,
+     "note": "Nano Banana 3 做 360° 全景的技巧，只有一句指令片段“360 degree equirectangular panorama, seamless left and right edges”，不算完整提示词"
+    }
+   ],
+   "excluded": [
+    {
+     "id": "2130936929885839673",
+     "reason": "讲用提示词注入反制攻击者（含破坏性命令），攻击向，按规则排除，只留 ID"
+    },
+    {
+     "id": "2131283516042227779",
+     "reason": "体育赛事博彩预测类，与本库定位不符，只留 ID"
+    }
+   ],
+   "notes": "当天高互动帖大多是 GPT-6.3 Astra 发布的成品演示，绝大多数没有提示词原文。C063、C065 主帖是作为被引用原帖出现，均在 72 小时窗口内、未在 seen_ids 中。未遇到 429。C064 的三条规则称出自 OpenAI 官方 GPT-6.3 Astra 指南，周日读取官方来源时核对原文。"
+  }
+ ]
+}
