@@ -3145,5 +3145,1108 @@
   "review_date": "2027-03-12",
   "filed_at": "2026-12-12",
   "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+ },
+ {
+  "id": "C066",
+  "key": "greg_memory_files",
+  "title": "把指南交给 Agent：让它问我 25 个问题，再建 7 个记忆文件、第一个 skill 和 10 个用例的 eval",
+  "scenario": "C",
+  "scenario_name": "Agent Harness",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/gregisenberg/status/2129944612173398437",
+   "author": "GREG ISENBERG",
+   "handle": "@gregisenberg",
+   "post_time_cst": "2026-12-07 22:22",
+   "engagement_main": {
+    "likes": 4436,
+    "bookmarks": 15109,
+    "reposts": 306,
+    "quotes": 51,
+    "replies": 300
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "把一次性的“帮我配置”改成有步骤的搭建流程：先读指南，再反向采访 25 个问题，交付物写明（7 个记忆文件、第一个 skill、带 10 个测试用例的 eval），并要求一步一步来、每步等我回答。缺的是每一步的验收标准。",
+  "prompt_original": "Read this guide. Ask me 25 questions, build my 7 memory files, my first skill & an eval with 10 test cases. Go 1 step at a time & wait for my answer",
+  "prompt_zh": "读这份指南。问我 25 个问题，建好我的 7 个记忆文件、第一个 skill，以及一个带 10 个测试用例的 eval。一步一步来，等我回答。",
+  "original_note": "原文取自帖子正文 Then say: 之后引号内的一句话，去掉了外层引号；帖子引用的那篇指南本身不是提示词。",
+  "template": "Read this guide. Ask me {{N}} questions, build my {{记忆文件清单}}, my first skill & an eval with {{M}} test cases. Go 1 step at a time & wait for my answer",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": false,
+   "输入材料": true,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": true,
+   "迭代": true
+  },
+  "models": "原帖写明可用于 Claude、Grok、Gemini、ChatGPT 的 Agent",
+  "tags": [
+   "反向采访",
+   "记忆文件",
+   "skill",
+   "eval",
+   "分步确认"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C067",
+  "key": "eianlu_seedance_miniature",
+  "title": "Seedance 首尾帧：移轴微缩模型长成真实阿尔卑斯湖景（按秒写时间线、锁住同一物体同一朝向）",
+  "scenario": "F",
+  "scenario_name": "AI 视频模型",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/EianLu/status/2129928160615801086",
+   "author": "Eian",
+   "handle": "@EianLu",
+   "post_time_cst": "2026-12-07 21:17",
+   "engagement_main": {
+    "likes": 30,
+    "bookmarks": 30,
+    "reposts": 8,
+    "quotes": 1,
+    "replies": 11
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "首尾帧模式下把中间过程写死：先描述首帧和尾帧，再规定“从头到尾都是同样的东西，设计一样，朝向也一样”，镜头只做一个平稳动作（推近并下降），时间线按 0.0–1.0、1.0–4.5、4.5–6.0 秒分段写画面变化，最后用限制清单限定人数、动物、不要变形和不要文字水印。",
+  "prompt_original": "一个连续镜头，不剪切。首帧是一个真实的手工移轴微缩模型，用微距拍摄：一小块阿尔卑斯湖边的地，浮在空的桃米色背景上，上面有一栋木屋、一棵高大的松树、一个木码头、一条小划艇和一小片青绿色的湖水。尾帧是同一个地方，长成了真实尺度的阿尔卑斯湖，正是黄金时刻。从首帧到尾帧，世界围着木屋向外长出来。木屋、松树、码头和划艇从头到尾都是同样的东西，设计一样，朝向也一样。\n\n镜头：一个平稳的动作。从首帧的高处视角稍微推近，同时一直往下降，降到尾帧那个贴着湖面的低视角，然后慢慢停住。木屋在画面里变大，移到左边三分之一。不环绕，不晃动，不跳变焦。\n\n时间线：\n\n0.0–1.0 秒：浮空的模型保持原样。两只天鹅在小片水面上游，水面轻轻起波纹。镜头开始往前推。\n1.0–4.5 秒：清澈的青绿色湖水从模型右下边缘漫出来，在空背景上向外铺开，映着暖金色的光，直到变成一片铺满画面的宽阔湖面。湖对岸，一片深绿色的松林和一个木屋小村从金色的雾里柔和地浮现，小村里有一座白色教堂尖塔。它们后面，雪山从雾里升起来。空的桃米色背景变成暖金色的天空，右上方有一轮低低的太阳在发光。\n4.5–6.0 秒：推近慢慢停住，停在贴着湖面的低角度。一个人划着木独木舟，从湖中间轻轻往左划过去，身后拖出一道柔和的水痕。两只天鹅继续在码头附近游。右边水面上闪着阳光。画面底边横着几块虚焦的长青苔的石头。\n从头到尾：一个人坐在码头尽头，一个人站在木屋的阳台上，两个人都只有很少、很自然的动作。天上的两只小鸟飞出画面上方。\n\n画面：从真实的微缩模型摄影变成真实的风景。黄金时刻的光从右边来，被照亮的面是暖色的，影子又长又柔。蜂蜜色的木头，白色的石头，青绿色的湖水清澈见底。画面干净、饱和，没有颗粒。移轴浅景深，前景和远处都是虚的。每个人都要自然、比例正常。\n\n限制：不要文字，不要标志，不要水印，不要字幕。不要现代的东西。只有远处的山顶有雪。只有三个人：码头上的人、阳台上的人、独木舟上的人，不要多出来的人。除了两只天鹅和两只小鸟，不要别的动物。不要让木屋、松树、码头或划艇变形或被换掉。",
+  "prompt_zh": "",
+  "zh_note": "原文为中文，无需翻译",
+  "original_note": "原文取自帖子正文“视频生成提示词可以参考这个：”之后到结尾的整段，中文原文。",
+  "template": "一个连续镜头，不剪切。首帧是{{首帧画面}}。尾帧是{{尾帧画面}}。从首帧到尾帧，{{变化方式}}。{{关键物体}}从头到尾都是同样的东西，设计一样，朝向也一样。\n\n镜头：一个平稳的动作。{{运镜}}。不环绕，不晃动，不跳变焦。\n\n时间线：\n{{按秒分段写画面变化}}\n\n画面：{{光影、材质、色彩、景深}}\n\n限制：不要文字，不要标志，不要水印，不要字幕。{{其他不要出现的内容}}",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": true,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "Seedance 首尾帧模式（原帖）",
+  "tags": [
+   "首尾帧",
+   "按秒时间线",
+   "一致性约束",
+   "单一运镜"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C068",
+  "key": "greg_decisions_api",
+  "title": "让 Agent 用 Gemini Decisions API 批量给文件回答是/否问题（先跑 20 个文件、先报成本）+ 找出每周重复检查的 5 件事",
+  "scenario": "B",
+  "scenario_name": "Agent 委派",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/gregisenberg/status/2130296613776048313",
+   "author": "GREG ISENBERG",
+   "handle": "@gregisenberg",
+   "post_time_cst": "2026-12-08 21:41",
+   "engagement_main": {
+    "likes": 1545,
+    "bookmarks": 2578,
+    "reposts": 97,
+    "quotes": 18,
+    "replies": 144
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "把批量判断交给只回答固定选项的决策模型：指定输入（一个文件夹的视频、录音、照片或 PDF）、问题数量和形式（10 个是/否问题）、输出（表格）和不确定项的处理（标出来让我核对），并用“先跑 20 个文件，先给我看成本”设了成本闸门。帖子末尾第二条提示词用来先找出自己每周重复检查的工作。宝玉的转贴给出了中文版和相册、发票、客服录音等用法。",
+  "prompt_original": "I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first.\n\nLook at the work I do every week. Find 5 tasks where I'm checking the same thing over and over, and show me how the Gemini Decisions API could do each one for me.",
+  "prompt_zh": "我有一个文件夹的 [视频、通话录音、照片或 PDF]。用 Gemini Decisions API 对每个文件回答这 10 个是/否问题：[你的问题]。把答案放进表格，拿不准的标出来让我核对。先跑 20 个文件，先给我看成本。\n\n看看我每周做的工作。找出 5 件我反复在检查同一件事的任务，告诉我 Gemini Decisions API 怎样分别替我完成。",
+  "original_note": "原文取自帖子正文两处引号内的提示词：Give your AI agent this: 之后的一段，以及帖尾 One more prompt before you go 之后的一段；两段之间的空行是我加的分隔，引号已去掉。",
+  "template": "I have a folder of {{文件类型}}. Use the Gemini Decisions API to answer these {{N}} yes or no questions about every file: {{问题列表}}. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with {{M}} files and show me the cost first.",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": true,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": true,
+   "迭代": false
+  },
+  "models": "交给能操作文件的 Agent（宝玉提到 Claude Code、Codex）；调用 Gemini Decisions API（gemini-decision-1）",
+  "tags": [
+   "批量判断",
+   "决策模型",
+   "成本闸门",
+   "表格输出"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）",
+  "also_seen": [
+   "https://x.com/dotey/status/2130395451685851206"
+  ]
+ },
+ {
+  "id": "C069",
+  "key": "james406_delusional",
+  "title": "「有点妄想」的提示词：james hawkins 版（100x faster + 三条玩笑式目标）",
+  "scenario": "B",
+  "scenario_name": "Agent 委派",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/james406/status/2129970560419446914",
+   "author": "james hawkins",
+   "handle": "@james406",
+   "post_time_cst": "2026-12-08 00:05",
+   "engagement_main": {
+    "likes": 1731,
+    "bookmarks": 259,
+    "reposts": 77,
+    "quotes": 19,
+    "replies": 73
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "与库中 C002（poteto 版）开头同一句 “your prompts should feel a little delusional”，但例子不同：这里只有第一条 “make this 100x faster” 是可执行目标，后三条是玩笑式的夸张目标。可作为 C002 的变体或补充来源；按 LiFaFa 2026-12-13 的要求，从早报补录为单独条目。",
+  "prompt_original": "your prompts should feel a little delusional\n\n- make this 100x faster \n- make all my competitors pivot to farming\n- build uber for dogs where dogs are the drivers\n- solve a math theorem so my wife will think i'm really smart",
+  "prompt_zh": "你的提示词应该有点“妄想”\n\n- 让它快 100 倍\n- 让我所有的竞争对手都改行去种地\n- 做一个狗狗版 Uber，由狗来开车\n- 证明一个数学定理，好让我老婆觉得我特别聪明",
+  "original_note": "原文为帖子全文。",
+  "template": "{{一个夸张但可验证的极端目标}}",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": false,
+   "输入材料": false,
+   "示例": true,
+   "输出格式": false,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "原帖未标注模型",
+  "tags": [
+   "目标设定",
+   "妄想式目标",
+   "短提示",
+   "C002 变体"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C070",
+  "key": "philschmid_opt_loop",
+  "title": "性能优化循环模板：先跑基准记录基线，每次改动后重跑，只保留有量化提升且测试通过的改动",
+  "scenario": "D",
+  "scenario_name": "编程",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/_philschmid/status/2128516609539231818",
+   "author": "Philipp Schmid",
+   "handle": "@_philschmid",
+   "post_time_cst": "2026-12-03 23:48",
+   "engagement_main": {
+    "likes": 148,
+    "bookmarks": 231,
+    "reposts": 5,
+    "quotes": 2,
+    "replies": 7
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": true,
+   "prompt_post_url": "https://x.com/_philschmid/status/2128516609539231818"
+  },
+  "why_good": "把“优化一下”变成可验证的循环：先写明优化目标（延迟、吞吐、构建时间、包体积、成本），改动前跑指定的基准命令记录基线，每次改动后重跑，只保留指标确有提升、并且通过测试、没有视觉或功能回退的改动。验收方式写在提示词里。",
+  "prompt_original": "Optimize [target: latency / throughput / build time / bundle size / cost] for [repo or system].\n\nRun [exact benchmark command] before making changes and record the baseline. Run it again after every change. Only keep changes that measurably improve the metric and pass [test command] with zero visual or functional regressions.",
+  "prompt_zh": "优化 [目标：延迟 / 吞吐量 / 构建时间 / 包体积 / 成本]，对象是 [仓库或系统]。\n\n改动之前先运行 [具体的基准命令] 并记录基线。每次改动之后再运行一次。只保留能让该指标有可测量提升、并且通过 [测试命令]、没有任何视觉或功能回退的改动。",
+  "original_note": "原文取自回复正文 Here is the prompt template I use …: 之后引号内的模板，去掉了外层引号。",
+  "template": "Optimize [target: {{优化指标}}] for [repo or system].\n\nRun [exact benchmark command] before making changes and record the baseline. Run it again after every change. Only keep changes that measurably improve the metric and pass [test command] with zero visual or functional regressions.",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": false,
+   "示例": false,
+   "输出格式": false,
+   "验收与停止条件": true,
+   "迭代": true
+  },
+  "models": "Gemini 4 Neon（作者所用）；作者说可配合 Google Antigravity 的 /goal 或 /swarm",
+  "tags": [
+   "性能优化",
+   "基准测试",
+   "只保留有效改动"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C071",
+  "key": "saccc_video_to_game",
+  "title": "Video to Game 三段参考提示词：路线参考视频 → 按视频搭 3D 场景并同机位对照 → 固定机位动作视频供动捕",
+  "scenario": "H",
+  "scenario_name": "游戏与互动",
+  "source": {
+   "type": "X 文章",
+   "url": "https://x.com/Saccc_c/status/2130119428226568567",
+   "author": "Sac",
+   "handle": "@Saccc_c",
+   "post_time_cst": "2026-12-08 09:57",
+   "engagement_main": {
+    "likes": 346,
+    "bookmarks": 509,
+    "reposts": 39,
+    "quotes": 12,
+    "replies": 30
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "三段提示词分别对应流水线的三步。路线视频要求一镜到底、追尾跟拍、按关键帧顺序、不硬切；场景搭建要求先抽帧、再搭场景，并“每轮完成后在同机位自动截图，与视频原帧并排对比，按偏差逐项修正”，把验收做成自动对照；动作视频限定固定机位、素色背景、全身入画、禁止慢动作和剪辑，方便动捕识别骨骼。",
+  "prompt_original": "【1 生成路线参考视频】\n参考上传的路线关键帧和角色图，生成一段 35 秒、一镜到底的追尾视角滑板视频。镜头保持在主角身后稳定跟拍，按关键帧顺序一路下冲穿梭，保持自然光照与平滑运镜，不做硬切。\n\n【2 根据视频搭建 3D 游戏场景】\n请根据参考视频搭建 3D 游戏场景。先对视频抽帧整理出各关键路段的场景参考图，再结合平面图在 Three.js 中搭建路线和追尾机位，并用 Blender 脚本逐段复刻场景资产。每轮完成后在同机位自动截图，与视频原帧并排对比，按偏差逐项修正。\n\n【3 生成动作视频（以普通跳为例）】\n写实风格视频，正常原速，三脚架固定机位不移动。广角全身侧面镜头，一名成年滑板手在浅灰色素墙和平整水泥地上从左向右滑行，全身和滑板全程在画面内，头顶留足空白。动作依次为平滑滑入、下蹲蓄力、拍板起跳带起滑板、空中收腿、屈膝落地并滑出，滑板全程不翻转，禁止慢动作、剪辑和卡通比例。",
+  "prompt_zh": "",
+  "zh_note": "原文为中文，无需翻译",
+  "original_note": "原文取自 X 文章《开源一套用视频制作可玩 3D 游戏的全流程》中三段“参考提示词”；每段前的【】标签是我加的，不属于原文。提示词库资源索引（2026-12-09）曾把此文记为“无提示词代码块”，但文章正文里有这三段提示词。",
+  "template": "参考上传的{{参考图}}，生成一段 {{时长}} 秒、一镜到底的{{视角}}视频。镜头{{运镜}}，按{{顺序}}推进，保持自然光照与平滑运镜，不做硬切。\n\n请根据参考视频搭建 3D 游戏场景。先对视频抽帧整理出各关键路段的场景参考图，再结合平面图在 {{引擎}} 中搭建路线和机位，并用 {{建模工具}} 脚本逐段复刻场景资产。每轮完成后在同机位自动截图，与视频原帧并排对比，按偏差逐项修正。",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": true,
+   "示例": false,
+   "输出格式": false,
+   "验收与停止条件": true,
+   "迭代": true
+  },
+  "models": "Renoise（GPT Image 2.6、HappyWan）、GPT 6.2 Astra、Blender、Three.js、RGB MoCap（原文所用）",
+  "tags": [
+   "游戏制作",
+   "参考视频",
+   "同机位对照",
+   "动作捕捉"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C072",
+  "key": "poteto_way_faster",
+  "title": "一句话催 Agent 提速：“we need to go way faster … impress me”",
+  "scenario": "B",
+  "scenario_name": "Agent 委派",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/poteto/status/2130563337302004007",
+   "author": "lauren",
+   "handle": "@poteto",
+   "post_time_cst": "2026-12-09 15:20",
+   "engagement_main": {
+    "likes": 13119,
+    "bookmarks": 2821,
+    "reposts": 527,
+    "quotes": 171,
+    "replies": 615
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "口语化的短句，用重复的 “way” 和 “impress me” 施压，逼 Agent 换思路而不是小修小补；和 C002 的“100x faster”是同一思路的另一种说法。缺点是没有任何约束和验收，最好配合测试使用。",
+  "prompt_original": "we need to go way faster. way, way, way, way, way, way faster. impress me. i believe in u big dawg",
+  "prompt_zh": "我们得快得多，快很多很多很多很多。让我惊艳一下，我相信你，老大。",
+  "original_note": "原文取自帖子正文引号内的一句话，去掉了外层引号。",
+  "template": "we need to go way faster. way, way, way, way, way, way faster. impress me. {{不能破坏的底线}}",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": false,
+   "输入材料": false,
+   "示例": false,
+   "输出格式": false,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "原帖未标注模型",
+  "tags": [
+   "提速",
+   "短提示",
+   "口语化"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C073",
+  "key": "fofr_sprite_spectrogram",
+  "title": "Nano Banana 3 一张图同时出 9 帧精灵动画和与动作对齐的音频频谱图（由 Neon 写成）",
+  "scenario": "I",
+  "scenario_name": "图像与图表",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/fofrAI/status/2130742061485711704",
+   "author": "fofr",
+   "handle": "@fofrAI",
+   "post_time_cst": "2026-12-10 03:11",
+   "engagement_main": {
+    "likes": 4935,
+    "bookmarks": 4721,
+    "reposts": 277,
+    "quotes": 119,
+    "replies": 159
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": true,
+   "prompt_post_url": "https://x.com/fofrAI/status/2130742065646682340",
+   "prompt_post_time_cst": "2026-12-10 03:11",
+   "engagement_prompt_post": {
+    "likes": 576,
+    "bookmarks": 1039,
+    "reposts": 23,
+    "quotes": 5,
+    "replies": 8
+   }
+  },
+  "why_good": "把“时间”编码进一张静态图：上 75% 是 3×3 的 9 帧精灵表，逐帧写明动作和时间占比；下 25% 是全宽 STFT 频谱图，横轴时间与 9 帧严格对齐，纵轴对数频率 250 Hz–9600 Hz，并用 Inferno/Magma 色标规定响度对应的颜色。透明背景、网格、留白、禁止出现的元素都写成硬性规定，负面清单单独列出。",
+  "prompt_original": "Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:\n\nTOP 75% (EXACT 1:1 SQUARE SPRITE SHEET ON TRUE TRANSPARENT BACKGROUND):\nA vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest, perched steadily on a small mossy pixel woodland twig with two tiny green leaves.\nArrange exactly 9 sequential animation frames in a strict 3x3 grid of 9 equal invisible square cells, reading left-to-right, top-to-bottom (Row 1: Frames 1, 2, 3; Row 2: Frames 4, 5, 6; Row 3: Frames 7, 8, 9). Crisp 16-bit SNES/GBA pixel art with clean dark pixel outlines, sharp unblurred pixel clusters, rich retro colors, consistent sprite scale, fixed camera viewpoint, and identical invisible ground/anchor level across all 9 frames so the animation loops smoothly without jitter. Keep generous empty transparent margin (at least 15% padding on all four sides) inside every cell so sparks, wings, splashes, flames, or lightning never touch or cross cell boundaries. Zero grid lines, zero cell borders, zero divider rules, zero frame numbers, zero text, zero comic sound words, and zero floating musical note icons anywhere.\n\nFrame-by-frame motion:\n- Frame 1 (top-left, 0-11% time): Cardinal perched quietly in crisp side profile, beak closed, feathers smooth.\n- Frame 2 (top-center, 11-22%): Cardinal puffs its chest slightly and tilts its head upward, preparing to sing, beak still closed.\n- Frame 3 (top-right, 22-33%): First whistled note—beak opens wide, throat puffed, wings lifted slightly.\n- Frame 4 (mid-left, 33-44%): Brief breath between notes—beak nearly closed, tail dipping lightly.\n- Frame 5 (mid-center, 44-56%): Second higher soaring note—beak wide open tilted skyward, wings fluttering excitedly.\n- Frame 6 (mid-right, 56-67%): Quick transition pause—wings tucking half-way in, head leveling.\n- Frame 7 (bottom-left, 67-78%): Third sweeping trill note—beak open wide, crest tall, gentle wing flutter.\n- Frame 8 (bottom-center, 78-89%): Beak snapping shut, wings folding neatly against body.\n- Frame 9 (bottom-right, 89-100%): Cardinal perched calmly and silently back in resting pose.\n\nBOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM):\nThe bottom 25% of the canvas is a seamless, full-width edge-to-edge pure #000000 solid black rectangular scientific STFT audio spectrogram plot (single continuous uninterrupted time-frequency image from the left edge to the right edge, NOT split into 9 boxes). Horizontal X-axis = linear time synchronized strictly to the 9 sprite frames from Frame 1 at the far left edge (0%) to Frame 9 at the far right edge (100%). Vertical Y-axis = logarithmic frequency from 250 Hz at the bottom edge to 9600 Hz at the top edge of the spectrogram strip. Render acoustic energy strictly in a scientific Inferno/Magma heat palette where pure #000000 black = silence, deep violet/indigo = very quiet, magenta/crimson = soft, bright orange = moderate, and glowing pale yellow-white = loudest peak. Keep silent regions pure #000000 black.\n\nExact time-frequency acoustic content aligned to Frames 1 through 9:\n- Far left (0-22%, Frames 1-2) and far right (78-100%, Frames 8-9): Pure #000000 black silence.\n- Three distinct separated melodic whistled bird-call phrases across 22-78% (Frames 3, 5, and 7) separated by narrow pure-black breath gaps at ~36-42% and ~58-64%:\n  1. First phrase (23-36%): Bright yellow-white smoothly down-sweeping then rising arched whistle fundamental ribbon between 1.5 kHz and 2.8 kHz.\n  2. Second phrase (43-57%): Bright glowing arched whistle fundamental sweeping cleanly from 1.8 kHz up to 3.8 kHz and curving gently down.\n  3. Third phrase (64-77%): Crisp two-part arched whistle fundamental curving smoothly between 1.2 kHz and 3.2 kHz.\n- Directly above each of the three bright fundamental curves, draw crisp fainter parallel orange-to-magenta 2nd harmonic and deep-violet 3rd harmonic overtone ribbons tracing the exact same smooth frequency contour against pure #000000 black silence. Zero background noise and zero musical note symbols.\n\nSTRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM:\nNO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.",
+  "prompt_zh": "在透明背景上、带真正透明的 alpha 通道进行隔离（不要白色背景、不要棋盘格图案、精灵后面不要实心底色）。创建一张 3:4 竖版合成图，包含两个紧密同步的区域：\n\n上方 75%（在真正透明背景上的精确 1:1 正方形精灵图）：\n一只鲜艳深红色的北美红雀，脸上有醒目的黑色面罩，头顶有尖尖的冠羽，稳稳地停在一根长着苔藓的像素风林地细枝上，枝上有两片小绿叶。\n把恰好 9 个连续动画帧排成严格的 3×3 网格，由 9 个大小相同的隐形正方形格子组成，按从左到右、从上到下的顺序阅读（第 1 行：第 1、2、3 帧；第 2 行：第 4、5、6 帧；第 3 行：第 7、8、9 帧）。清晰的 16 位 SNES/GBA 像素画风，干净的深色像素描边，锐利不模糊的像素块，丰富的复古色彩，精灵比例一致，固定的镜头视角，9 帧的隐形地面/锚点高度完全一致，让动画能平滑循环、不抖动。每个格子内四边都保留充足的透明空白（至少 15% 的边距），让火花、翅膀、水花、火焰或闪电永远不会碰到或越过格子边界。任何地方都不要网格线、格子边框、分隔线、帧编号、文字、漫画拟声词和漂浮的音符图标。\n\n逐帧动作：\n- 第 1 帧（左上，0-11% 时间）：红雀以清晰的侧面安静地停着，喙闭合，羽毛平整。\n- 第 2 帧（上中，11-22%）：红雀微微鼓起胸脯，抬头向上，准备鸣叫，喙仍然闭合。\n- 第 3 帧（右上，22-33%）：第一个哨音——喙大张，喉部鼓起，翅膀微微抬起。\n- 第 4 帧（中左，33-44%）：音符之间短暂换气——喙几乎闭合，尾巴轻轻下垂。\n- 第 5 帧（正中，44-56%）：第二个更高、更悠扬的音——喙大张并朝天倾斜，翅膀兴奋地扑动。\n- 第 6 帧（中右，56-67%）：快速过渡停顿——翅膀收拢一半，头回到水平。\n- 第 7 帧（左下，67-78%）：第三个绵长的颤音——喙大张，冠羽竖起，翅膀轻柔扑动。\n- 第 8 帧（下中，78-89%）：喙迅速合上，翅膀整齐地收拢贴在身体两侧。\n- 第 9 帧（右下，89-100%）：红雀平静、安静地回到休息姿势。\n\n下方 25%（全宽 3:1、纯黑的 STFT 音频频谱图）：\n画布下方 25% 是一张无缝、全宽、从左边缘到右边缘的纯 #000000 黑色矩形科学 STFT 音频频谱图（从左边缘到右边缘是一张连续不间断的时间-频率图像，不要拆成 9 个格子）。横轴 X = 与 9 个精灵帧严格同步的线性时间，从最左边缘的第 1 帧（0%）到最右边缘的第 9 帧（100%）。纵轴 Y = 对数频率，从频谱条底边的 250 Hz 到顶边的 9600 Hz。只用科学的 Inferno/Magma 热力色板渲染声音能量：纯 #000000 黑色 = 静音，深紫/靛蓝 = 非常安静，品红/深红 = 轻声，亮橙色 = 中等，发光的淡黄白色 = 最响的峰值。静音区域保持纯 #000000 黑色。\n\n与第 1 到第 9 帧对齐的精确时间-频率声音内容：\n- 最左侧（0-22%，第 1-2 帧）和最右侧（78-100%，第 8-9 帧）：纯 #000000 黑色静音。\n- 在 22-78%（第 3、5、7 帧）之间有三段彼此分开的旋律性哨音鸟鸣，之间由约 36-42% 和 58-64% 处的窄纯黑换气间隙隔开：\n  1. 第一段（23-36%）：一条亮黄白色、先平滑下滑再上扬的拱形哨音基频带，位于 1.5 kHz 到 2.8 kHz 之间。\n  2. 第二段（43-57%）：一条明亮发光的拱形哨音基频，从 1.8 kHz 平滑上扫到 3.8 kHz，再缓缓向下弯曲。\n  3. 第三段（64-77%）：一条清晰的两段式拱形哨音基频，在 1.2 kHz 到 3.2 kHz 之间平滑弯曲。\n- 在三条明亮基频曲线的正上方，画出清晰但更淡、与之平行的橙色到品红 2 次谐波和深紫 3 次谐波泛音带，沿着完全相同的平滑频率轮廓，衬在纯 #000000 黑色静音上。不要背景噪音，不要音符符号。\n\n频谱图与接缝的严格禁止项：\n不要坐标轴，不要 L 形边框线，不要刻度，不要网格线，不要基线横条，精灵区和频谱图之间不要水平边框或分隔线，不要面板分隔线，不要文字标签，不要频率或时间说明，不要色标条，不要波形线，频谱图内任何地方都不要音符图标。",
+  "original_note": "原文取自作者线程第二帖（回复）正文 “Prompt written by Neon:” 之后的全文，去掉了该标签行。",
+  "template": "Isolated on a transparent background with a true transparent alpha channel. Create a single 3:4 vertical composite image containing two tightly synchronized zones:\n\nTOP 75% (SPRITE SHEET): {{主体描述}}. Arrange exactly 9 sequential animation frames in a strict 3x3 grid. {{画风与一致性要求}}\n\nFrame-by-frame motion:\n{{逐帧动作与时间占比}}\n\nBOTTOM 25% (STFT AUDIO SPECTROGRAM): {{频谱图规格：时间轴与帧对齐、频率范围、色标}}\n\nExact time-frequency acoustic content aligned to Frames 1 through 9:\n{{按时间段写声音内容}}\n\nSTRICT PROHIBITIONS: {{不要出现的元素}}",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": false,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "Nano Banana 3（图像模型）；提示词由 Gemini 4 Neon 写成（作者说明）",
+  "tags": [
+   "精灵图",
+   "频谱图",
+   "逐帧描述",
+   "负面清单",
+   "透明背景"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C074",
+  "key": "amelia_session_naming",
+  "title": "会话命名规则：按「核心任务/最终产出 + 关键对象」命名，不用输入动作词",
+  "scenario": "L",
+  "scenario_name": "系统提示词与元提示",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/ameliax111/status/2131023010601836917",
+   "author": "Ameliayu 余一",
+   "handle": "@ameliax111",
+   "post_time_cst": "2026-12-10 21:47",
+   "engagement_main": {
+    "likes": 17,
+    "bookmarks": 12,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 7
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "针对“按第一句话起标题、看不出产出”的问题，给出命名格式（核心任务/最终产出 + 关键对象，约 10–20 字）和反例，并规定何时重命名、手动标题不覆盖、任务转向时先确认。适合写进自定义指令或规则文件。互动很低（赞 17、收藏 12）。",
+  "prompt_original": "会话命名按「核心任务/最终产出 + 关键对象」概括（约 10-20 字），不用「识别图片内容」「分析 Notion 页面」「讲解页面内容」等输入动作词作标题。当新会话的真实任务目标或最终产出明确时，触发一次重命名当前会话。若我已手动指定标题，则不覆盖。如果任务中途明显转向新产出也触发改名，但是需要先向我确认。",
+  "prompt_zh": "",
+  "zh_note": "原文为中文，无需翻译",
+  "original_note": "原文取自帖子正文“（直接给到ai就行）：”之后的最后一段，中文原文。",
+  "template": "会话命名按「{{命名格式}}」概括（约 {{字数}} 字），不用{{反例}}等输入动作词作标题。当新会话的真实任务目标或最终产出明确时，触发一次重命名当前会话。若我已手动指定标题，则不覆盖。如果任务中途明显转向新产出也触发改名，但是需要先向我确认。",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": false,
+   "示例": true,
+   "输出格式": true,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "原帖未标注，作者说“直接给到ai就行”",
+  "tags": [
+   "命名规则",
+   "自定义指令",
+   "会话管理"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C075",
+  "key": "fofr_hidden_word",
+  "title": "Nano Banana 3 把单词藏进建筑和场景：难发现、发现后无法忽视",
+  "scenario": "I",
+  "scenario_name": "图像与图表",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/fofrAI/status/2131027783585239199",
+   "author": "fofr",
+   "handle": "@fofrAI",
+   "post_time_cst": "2026-12-10 22:06",
+   "engagement_main": {
+    "likes": 1116,
+    "bookmarks": 417,
+    "reposts": 41,
+    "quotes": 16,
+    "replies": 37
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "很短的模板，先描述效果（嵌入隐藏单词，难以发现，一旦发现就无法忽视），再给三个可替换位置：单词、字体、建筑风格，方便批量变体。",
+  "prompt_original": "make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word \"nano banana\", use [font], set it in [architecture style]",
+  "prompt_zh": "做一张嵌入隐藏单词的照片，让这个词很难被看见，直到你发现它，然后你就再也无法忽视它。使用单词 \"nano banana\"，使用 [字体]，把它放进 [建筑风格] 里。",
+  "original_note": "原文取自帖子正文引用行（以 “> ” 开头），去掉了引用符；帖尾图片链接未收入。",
+  "template": "make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word \"{{单词}}\", use [font], set it in [architecture style]",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": false,
+   "示例": false,
+   "输出格式": false,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "Nano Banana 3（原帖）",
+  "tags": [
+   "藏字",
+   "图像模板",
+   "可替换变量"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C076",
+  "key": "philschmid_side_by_side",
+  "title": "生成 N 个版本，并做一个不带标签的并排比较小应用来投票和留言",
+  "scenario": "B",
+  "scenario_name": "Agent 委派",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/_philschmid/status/2131239567093305809",
+   "author": "Philipp Schmid",
+   "handle": "@_philschmid",
+   "post_time_cst": "2026-12-11 12:08",
+   "engagement_main": {
+    "likes": 593,
+    "bookmarks": 641,
+    "reposts": 15,
+    "quotes": 11,
+    "replies": 73
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": true,
+   "prompt_post_url": "https://x.com/_philschmid/status/2131239570696270190",
+   "prompt_post_time_cst": "2026-12-11 12:08",
+   "engagement_prompt_post": {
+    "likes": 71,
+    "bookmarks": 83,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 3
+   }
+  },
+  "why_good": "用并排比较代替反复说“再做好一点”：让模型一次生成 N 个不同版本，再做一个不显示标签的本地比较应用，附快速标签和评论框。把主观评价变成可比较的选择，反馈更具体。",
+  "prompt_original": "Generate [N] different versions of [task] and build a tiny local app where i can compare them side by side without labels. Add quick tags, a comment box for additional feedback.",
+  "prompt_zh": "生成 [N] 个不同版本的 [任务]，并做一个很小的本地应用，让我在不显示标签的情况下并排比较它们。加上快速标签，以及一个用于补充反馈的评论框。",
+  "original_note": "原文取自作者回复正文引号内的一句话，去掉了外层引号。",
+  "template": "Generate [N] different versions of [task] and build a tiny local app where i can compare them side by side without labels. Add quick tags, a comment box for additional feedback.",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": false,
+   "输入材料": false,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": false,
+   "迭代": true
+  },
+  "models": "Gemini 4 Neon（作者所用）",
+  "tags": [
+   "并排比较",
+   "多版本",
+   "偏好投票"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C077",
+  "key": "eianlu_story_skill",
+  "title": "把一篇写故事的长文提炼成可复用的写故事 Skill（四步，每步写清输入、输出和检查标准）",
+  "scenario": "A",
+  "scenario_name": "通用与写作",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/EianLu/status/2131327326440874065",
+   "author": "Eian",
+   "handle": "@EianLu",
+   "post_time_cst": "2026-12-11 17:56",
+   "engagement_main": {
+    "likes": 69,
+    "bookmarks": 88,
+    "reposts": 4,
+    "quotes": 0,
+    "replies": 6
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "把“读过一篇好文章”变成可复用流程：规定 Skill 的四个步骤（灵感定位、故事六要素搭骨架、剧本医生挑刺、去 AI 味写作），并要求每一步写清输入、输出和检查标准，最后说明以后怎么用（丢一个点子进来，按 Skill 写成故事）。",
+  "prompt_original": "读完这篇文章，把里面的方法提炼成一个可复用的写故事 Skill：包括灵感定位、故事六要素搭骨架、剧本医生挑刺、去 AI 味写作四个步骤，每一步写清输入、输出和检查标准。以后我只要丢一个点子进来，你就按这个 Skill 一步步帮我把它写成故事。",
+  "prompt_zh": "",
+  "zh_note": "原文为中文，无需翻译",
+  "original_note": "原文取自帖子正文“提示词：”之后的一段，中文原文；需要把那篇写故事的长文一起交给 Agent。",
+  "template": "读完这篇文章，把里面的方法提炼成一个可复用的{{用途}} Skill：包括{{步骤 1}}、{{步骤 2}}、{{步骤 3}}、{{步骤 4}}四个步骤，每一步写清输入、输出和检查标准。以后我只要{{输入}}，你就按这个 Skill 一步步帮我{{产出}}。",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": false,
+   "输入材料": true,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": true,
+   "迭代": false
+  },
+  "models": "原帖未标注，面向 AI Agent",
+  "tags": [
+   "文章转 Skill",
+   "写作",
+   "检查标准"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C078",
+  "key": "kalasoo_pixel_principles",
+  "title": "用 AI 做好像素风游戏的八个原则：每条附可交给 Agent 的 Prompt，外加一份用数字写的总需求",
+  "scenario": "H",
+  "scenario_name": "游戏与互动",
+  "source": {
+   "type": "X 文章",
+   "url": "https://x.com/kalasoo/status/2131305734633841081",
+   "author": "Ming Yin",
+   "handle": "@kalasoo",
+   "post_time_cst": "2026-12-11 16:30",
+   "engagement_main": {
+    "likes": 532,
+    "bookmarks": 1072,
+    "reposts": 94,
+    "quotes": 17,
+    "replies": 38
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "把像素画的规矩写成可检查的数字和禁令：统一网格（640×360）、只按整数倍放大、一套 32–48 色调色板、光从左上方来、分层视差、逐帧动画不旋转拉伸、生成图先对齐网格。原则八把全部要求汇总成一份可直接复制的需求，并列出不要的元素（CRT 扫描线、霓虹雨等）。",
+  "prompt_original": "【原则一】\n游戏画面按 640×360 的尺寸来画，所有角色、地面、特效和文字都画在这个尺寸上。地面图块 32×32，主角大约 64 像素高。放大只能是整数倍（2 倍、3 倍），不要 1.5 倍这种。文字统一用一个像素字体。生成的图片里不要带字。\n\n【原则二】\n画面要一直清晰锐利，不能发糊：整个游戏先画在 640×360 的小画面上，再按整数倍放大铺满屏幕，屏幕多出来的地方就多显示一些世界，不要拉伸变形。镜头跟着主角走的时候要顺滑，不能一格一格地抖。游戏在 60 帧和 120 帧的手机上，速度和手感要一样。\n\n【原则三】\n整个游戏（包括界面和特效）只用一套 32 到 48 种颜色的调色板，可以从 Lospec 上挑一套。每种材质从暗到亮准备 4 到 6 个颜色：暗的往紫色偏，亮的往黄色偏，不要只是把同一个颜色调暗调亮。受伤闪白、淡出、变色，也只用这套调色板里的颜色。\n\n【原则四（画出来的光）】\n所有素材的光都从左上方照过来。明暗用几块干净的平涂色块来画，不要渐变，也不要从中心往外一圈圈变暗的“枕头”。角色不要描一圈死黑的边：受光那侧的边浅一些，背光那侧深一些。火把和灯照亮的地方，画成两三圈颜色一圈比一圈暗的光圈，不要用半透明的黄色圆圈。最后把截图转成黑白看一下：主角、敌人和危险的东西，光看明暗也要一眼分得出来。\n\n【原则四（算出来的光，需要 WebGL）】\n我想要会变化的光：火把会照亮周围的墙，灯一灭房间就暗下来，主光从左上方来。光的明暗分成几级清楚的台阶，不要平滑的渐变，最后画面上所有的颜色都要落回调色板里。\n\n【原则五】\n把场景分成几层：天空不动；远山移动得最慢，颜色最淡；近一点的树林快一些；主角所在的那一层最清楚、对比最强；最前面可以偶尔飘过几片深色的树叶或柱子，但不能挡住平台、梯子和敌人。血条和分数固定在屏幕上，镜头晃动的时候它们不跟着晃。\n\n【原则六】\n动作用一帧一帧画出来的动画，不要在代码里把图片旋转、拉伸来假装在动。走路和跑步 6 到 8 帧，关键的姿势多停一会儿，比如挥剑收尾的那一下。受伤时闪一下白。火花和粒子是小方块，一格一格地移动、一级一级地变暗，不要半透明地淡出。站着不动的角色和花草也要有一点点动静，比如呼吸、眨眼、被风吹动。\n\n【原则七】\n每张图都用同一句风格描述和同一张参考图来生成，光都从同一个方向来。图放进游戏之前，先修成真正的像素画：对齐到网格，每格只有一种颜色，颜色减到游戏的调色板里，边缘不要半透明。所有角色做好之后，先按游戏里的大小并排给我看一眼。\n\n【原则八：可直接复制的需求】\n画面： 640×360，只按整数倍放大，屏幕多出来的地方多显示一些世界。大小： 地面图块 32×32，主角 64 像素高，所有素材都按这个比例来画。颜色： 一套 32 到 48 色的调色板（点名 Lospec 上的一套，或者直接列出来）；每种材质 4 到 6 个颜色，暗部偏紫、亮部偏黄；除此之外不出现别的颜色。光： 都从左上方来；平涂色块，不要渐变，不要“枕头”；灯光画成两三圈光圈。边线： 角色受光一侧的边浅、背光一侧的边深；背景不描黑边。图层： 天空、远景、近景、主角层、前景，越远移动越慢、颜色越淡；前景稀疏，不挡路。动作： 一帧一帧的动画，走路 6 到 8 帧；不旋转、不拉伸图片；粒子一格一格地动。文字： 一个像素字体，按整数倍显示。不要： CRT 扫描线、合成波日落、霓虹雨、发光蘑菇、什么都描一圈黑边。",
+  "prompt_zh": "",
+  "zh_note": "原文为中文，无需翻译",
+  "original_note": "原文取自 X 文章《如何用 AI 做好真正的像素风游戏》中各原则下“和 Agent 这样写 Prompts：”之后的段落，以及原则八“下面是一份可以直接复制的需求：”之后的需求段；每段前的【】标签是我加的，不属于原文。",
+  "template": "画面： {{分辨率}}，只按整数倍放大。大小： 地面图块 {{图块尺寸}}，主角 {{高度}} 像素高。颜色： 一套 {{颜色数}} 色的调色板；每种材质 {{N}} 个颜色，暗部偏紫、亮部偏黄。光： 都从{{方向}}来；平涂色块，不要渐变。图层： {{分层与视差}}。动作： 一帧一帧的动画，不旋转、不拉伸图片。文字： 一个像素字体，按整数倍显示。不要： {{不要的元素}}。",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": false,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": true,
+   "迭代": false
+  },
+  "models": "交给编程 Agent（文章提到 Claude Code、Codex、Cursor 等）",
+  "tags": [
+   "像素风",
+   "游戏美术",
+   "数字写需求",
+   "负面清单"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C079",
+  "key": "eianlu_rules_audit",
+  "title": "GPT-6.3 Astra 规则体检与迁移：只读盘点 → 逐条诊断 → 必须保留项 → 先报告、等「执行」再备份修改",
+  "scenario": "C",
+  "scenario_name": "Agent Harness",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/EianLu/status/2131627484479438968",
+   "author": "Eian",
+   "handle": "@EianLu",
+   "post_time_cst": "2026-12-12 13:49",
+   "engagement_main": {
+    "likes": 4427,
+    "bookmarks": 6438,
+    "reposts": 464,
+    "quotes": 54,
+    "replies": 183
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "针对换到更强模型后旧规则拖慢 Agent 的问题，分四步：第一步只读盘点所有规则来源；第二步逐条判断是在补旧模型短板还是表达真实需求，并列出 8 类问题；第三步写明必须保留的安全和权限边界、业务硬约束和个人偏好，拿不准的先问；第四步先出报告和 diff，等回复“执行”后先备份再改，并给出完成标准。和库中 C009、C010、C011 同类（审计规则文件），但侧重点是为新模型精简旧规则。",
+  "prompt_original": "【GPT-6.3 Astra 规则体检与迁移】\n\n你现在运行在 GPT-6.3 Astra 上。我积累的全局规则、skills 和记忆里，有很多是为了弥补旧模型的短板写的。放到更强的模型上，它们反而会拖慢你、限制你。请帮我做一次完整的体检和迁移。\n\n第一步：盘点（这一步只读，不改动任何东西）\n找出所有会影响你行为的东西，列出路径或位置：\n- 规则文件：全局和各项目的 AGENTS.md / AGENTS.override.md，以及 CLAUDE.md、.cursorrules 等同类文件\n- Skills：所有 skills 目录下的 SKILL.md 和它们引用的子文档\n- 配置：写死的模型 ID、reasoning / mode、service_tier 等参数\n- 自定义指令、记忆、项目说明（你改不了的也要列出来）\n- 其他：MCP 和工具配置、提示词模板、hooks、自动化脚本里的 prompt\n\n第二步：逐条诊断\n对每条规则都问一句：它是在补旧模型的短板，还是在表达我真实的需求？重点找这几类：\n1. 过时的强制步骤：比如\"每次修改前先读完 A/B/C 文档\"\"每次都要跑全部测试\"。改成按情境引用，比如\"改 schema 时看 database.md\"\n2. 过度刹车：比如\"任何操作都先问我\"\"第一版写完就停下等我审核\"。这会让新模型过早停工。改成写清楚\"做到什么程度算完成\"\n3. 一步步的操作菜谱：删掉，只留下目标、约束和完成标准\n4. 模糊的 skill 触发：比如\"处理数据库相关工作\"，改成明确的时机，比如\"新增或修改 migration 时使用\"。SKILL.md 主文件只做路由，细节放进子文档按需读取\n5. 6.3 已经原生具备的能力：比如\"视频先截帧、音频先转录再分析\"这类绕路规则\n6. 冲突和重复：互相矛盾、重复叠加、优先级不清的规则要合并。并明确写上\"我当前的指令优先于 skill 里的指令\"\n7. 过期配置：模型 ID 还指向 gpt-6.2-astra；6.3 不支持的 Pro mode；\"ultrafast\" 档位（改成 \"fast\" 或删掉）\n8. 情绪化写法：全大写、\"绝对不要\"\"否则后果严重\"这类恐吓式措辞，改成平静、说明原因的表述\n\n第三步：这些必须保留\n- 安全和权限边界：密钥和凭证、删除、付款、对外发布、不可逆操作前的确认\n- 业务硬约束：输出格式、命名规范、设计规范、品牌风格、下游系统依赖的约定\n- 我明确表达过的个人偏好（语言、语气、篇幅等）\n- 拿不准的标记出来问我，不要自己删\n\n第四步：输出与执行\n1. 先给我一份报告：每个文件标出「保留 / 精简 / 改写 / 删除」，各附一句理由；改写的部分给出 diff\n2. 等我回复\"执行\"后，先把原文件备份（命名为 *.bak-6.2 或放进 _backup 目录），再动手修改\n3. 你没法直接修改的（如 ChatGPT 自定义指令、记忆），给我一份可以直接粘贴的新版本\n4. 删减风格类规则时尽量分批，方便我在同样的任务上对比效果\n5. 最后汇总：改了哪些文件、删了多少条规则、哪些地方还需要我人工确认\n\n完成标准：所有规则来源都已审过，每处改动都有备份，我能一眼看懂每处改动的原因。",
+  "prompt_zh": "",
+  "zh_note": "原文为中文，无需翻译",
+  "original_note": "原文取自帖子正文，从“【GPT-6.3 Astra 规则体检与迁移】”到“……每处改动的原因。”，中文原文；帖子前后的介绍语未收入。",
+  "template": "【{{模型名}} 规则体检与迁移】\n\n你现在运行在 {{模型名}} 上。……\n\n第一步：盘点（这一步只读，不改动任何东西）\n{{规则来源清单}}\n\n第二步：逐条诊断\n{{诊断维度}}\n\n第三步：这些必须保留\n{{必须保留项}}\n\n第四步：输出与执行\n先给报告，等我回复\"执行\"后再备份并修改。\n\n完成标准：{{完成标准}}",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": true,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": true,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": true,
+   "迭代": false
+  },
+  "models": "Codex（早报说明）运行 GPT-6.3 Astra；其他模型需替换开头模型名",
+  "tags": [
+   "规则审计",
+   "模型迁移",
+   "先报告后执行",
+   "备份"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）",
+  "also_seen": [
+   "https://x.com/miles_mazy/status/2131683989115068455"
+  ]
+ },
+ {
+  "id": "C080",
+  "key": "tibo_time_constraints",
+  "title": "用时间约束控制 GPT-6.3 Astra 的投入程度：要快就说 2 分钟，要精就给 20 分钟",
+  "scenario": "B",
+  "scenario_name": "Agent 委派",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/thsottiaux/status/2131634402371518654",
+   "author": "Tibo",
+   "handle": "@thsottiaux",
+   "post_time_cst": "2026-12-12 14:17",
+   "engagement_main": {
+    "likes": 21441,
+    "bookmarks": 2750,
+    "reposts": 795,
+    "quotes": 402,
+    "replies": 1288
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "两句很短的话，用时间预算告诉模型这次要快还是要精，不用重新描述质量要求。属于控制投入程度的短指令，本身不含任务内容，需要和具体任务一起发。",
+  "prompt_original": "Quick, I need this in 2 mins\nYou can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished",
+  "prompt_zh": "快点，我 2 分钟内就要这个。\n这个你可以花 20 分钟，没关系，不急，我希望它非常精致。",
+  "original_note": "原文取自帖子正文引号内的两句话，去掉了外层引号；两句之间的换行是我加的分隔。",
+  "template": "Quick, I need this in {{N}} mins\n/\nYou can take {{N}} mins on this, no problem it's not urgent and I prefer it to be very polished",
+  "anatomy": {
+   "目标": false,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": false,
+   "示例": false,
+   "输出格式": false,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "GPT-6.3 Astra（原帖）",
+  "tags": [
+   "时间约束",
+   "投入程度",
+   "短提示"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C081",
+  "key": "khazix_qingming_blender",
+  "title": "用 Blender 照片级重建《清明上河图》三维世界：无人物但有生活痕迹、真实三维空间、持续模式多子 Agent 迭代",
+  "scenario": "E",
+  "scenario_name": "代码生成视频",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/dotey/status/2131605797725495331",
+   "author": "宝玉",
+   "handle": "@dotey",
+   "post_time_cst": "2026-12-12 12:23",
+   "engagement_main": {
+    "likes": 585,
+    "bookmarks": 768,
+    "reposts": 92,
+    "quotes": 8,
+    "replies": 64
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "要求“深入研究原画全部细节”并列出会影响还原的要素；用“不出现人物但保留生活痕迹”反向要求环境细节；明确“必须建立在真实三维空间之上，不要依赖只服务于单一镜头的假透视”；指定持续模式和多个子 Agent 从历史还原、建筑、材质、光照、镜头等角度挑毛病；交付物写明工程、视频和每轮迭代记录。原作者是卡兹克，宝玉转贴推荐。",
+  "prompt_original": "使用 Blender，以照片级真实的质量，将张择端的《清明上河图》重建为一个完整、可信、可从不同机位拍摄的三维世界。深入研究原画全部细节，以及北宋时期的建筑、城市规划、桥梁、船舶、商铺、道路、水系、器物、材料与市井环境，尽可能精确地还原虹桥、汴河、两岸街市、船只和整体城市空间结构。场景中不需要出现任何人物，但必须保留强烈的生活痕迹与刚刚有人活动过的证据，例如开着门的店铺、摆放好的货物、停靠和轻微晃动的船只、被风吹动的旗帜与布料、使用过的器物、灯光、烟火痕迹以及丰富的环境细节。制作一段 60 秒的 4K 电影级漫游视频，充分追求建筑建模、材质、水面、木材、石材、瓦片、布料、自然光、空气透视、反射、折射、环境动态和镜头语言的真实感。整个场景必须建立在真实三维空间之上，不要依赖只服务于单一镜头的假透视或二维拼接。请充分利用持续模式与多个子 Agent，自主研究、建模、渲染、审查、比较、修改并反复迭代，让不同子 Agent 从历史还原、建筑结构、材质、光照、环境动态、镜头语言和整体真实感等角度批评当前结果，找出所有暴露 CG 感的破绽，并持续改进，直到最终效果仿佛真的有人带着现代电影摄影机穿越回了北宋拍下这段影像。最终交付完整的 Blender 工程、最终视频，以及每轮迭代的关键改进记录。",
+  "prompt_zh": "",
+  "zh_note": "原文为中文，无需翻译",
+  "original_note": "原文取自宝玉转贴正文引号“”内的提示词，去掉了外层引号；原作者为 @Khazix0918（成果视频 https://x.com/Khazix0918/status/2131535183144996911 ，该帖未附提示词）。",
+  "template": "使用 Blender，以照片级真实的质量，将{{作品}}重建为一个完整、可信、可从不同机位拍摄的三维世界。深入研究{{研究对象}}。场景中不需要出现任何人物，但必须保留强烈的生活痕迹与刚刚有人活动过的证据，例如{{生活痕迹举例}}。制作一段 {{时长}} 秒的 {{分辨率}} 电影级漫游视频，充分追求{{真实感要素}}。整个场景必须建立在真实三维空间之上，不要依赖只服务于单一镜头的假透视或二维拼接。请充分利用持续模式与多个子 Agent，自主研究、建模、渲染、审查、比较、修改并反复迭代，让不同子 Agent 从{{评审角度}}批评当前结果，找出所有暴露 CG 感的破绽，并持续改进，直到{{目标效果}}。最终交付{{交付物}}。",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": true,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": true,
+   "迭代": true
+  },
+  "models": "GPT-6.3 Astra + Blender，持续模式（原作者卡兹克所述）",
+  "tags": [
+   "Blender",
+   "三维重建",
+   "子 Agent 评审",
+   "持续模式",
+   "交付物"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C082",
+  "key": "khazix_100x_blender",
+  "title": "「100 倍」优化 Blender 建模与渲染：允许质疑协同架构、技术选型和工作本身是否必要",
+  "scenario": "D",
+  "scenario_name": "编程",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/Khazix0918/status/2131732895127794016",
+   "author": "数字生命卡兹克",
+   "handle": "@Khazix0918",
+   "post_time_cst": "2026-12-12 20:48",
+   "engagement_main": {
+    "likes": 456,
+    "bookmarks": 475,
+    "reposts": 40,
+    "quotes": 12,
+    "replies": 52
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "在 C002 的“100 倍”思路上加了约束和授权：要求保证质量，允许质疑现有协同架构、技术选型和实现方式，甚至思考某些工作是否还有必要，并要求“基于真实的代码和最近的运行数据”寻找性能极限，避免空谈。",
+  "prompt_original": "我现在感觉我们用blender建模和渲染速度太慢了，我们是本机跟另一台5080的电脑一起协同的。有没有办法在保证质量的前提下，把我们的建模速度、渲染速度提升100倍，我们渲染最终的质量提升100倍，成本降低100倍。允许质疑所有现有的协同架构、技术选型和实现方式，甚至可以思考某些工作本身是否还有存在的必要。基于真实的代码和最近的运行数据，寻找这个系统真正的性能极限。",
+  "prompt_zh": "",
+  "zh_note": "原文为中文，无需翻译",
+  "original_note": "原文取自帖子正文“你就可以说一句：”之后引号“”内的提示词，去掉了外层引号。与库中 C002 同属“100 倍”思路，但正文不同。",
+  "template": "我现在感觉我们用{{工具}}{{工作}}速度太慢了，我们是{{硬件与协同方式}}。有没有办法在保证质量的前提下，把我们的{{指标 1}}、{{指标 2}}提升100倍，{{指标 3}}提升100倍，成本降低100倍。允许质疑所有现有的协同架构、技术选型和实现方式，甚至可以思考某些工作本身是否还有存在的必要。基于真实的代码和最近的运行数据，寻找这个系统真正的性能极限。",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": true,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": true,
+   "示例": false,
+   "输出格式": false,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "GPT-6.3 Astra + Blender（原帖）",
+  "tags": [
+   "性能优化",
+   "100 倍",
+   "质疑架构",
+   "基于真实数据"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C083",
+  "key": "poteto_rageprompt",
+  "title": "poteto 的游戏开发「rageprompt」：并行 5 版择优、机器人集群找 bug、不变式证明、bug 变性质测试",
+  "scenario": "H",
+  "scenario_name": "游戏与互动",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/poteto/status/2131783153215766591",
+   "author": "lauren",
+   "handle": "@poteto",
+   "post_time_cst": "2026-12-13 00:08",
+   "engagement_main": {
+    "likes": 9501,
+    "bookmarks": 5051,
+    "reposts": 401,
+    "quotes": 147,
+    "replies": 477
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "语气夸张，内容是一套 Agent 集群工作法：并行做 5 个版本留最好的；派大量无头机器人把地图玩坏并把崩溃存成回放种子；找出退化策略；找出隐含不变式并证明或给反例；把每个 bug 变成永久性质测试；压测后精简代码；要求实际启动游戏验证。末尾附游戏设计术语清单，便于给集群下指令。其中“删一半代码”“性质测试”“隐含不变量”与 C002 的例子重合。",
+  "prompt_original": "rageprompt like a super overlord\n\n• spawn a fuckton of agents to megacook 5 different versions of the game in parallel. keep the best and delete the others\n• mass swarm 10,000 headless bots to grief the map until they clip through walls, dupe loot, or crash the server. save every crash as a replay seed and don't stop until all 10,000 pass\n• swarm it hard: have bots play 1,000 matches like the most disgusting rats imaginable. find every degenerate strategy and patch out the boring ones\n• effort max. find every implicit invariant in the loot and extraction loop (no dupes, no softlocks, no clipping out of bounds). prove them or hand me a counterexample. make no mistakes\n• turn every scuffed bug into a permanent property test so the next swarm can never reintroduce it\n• spawn 200 exploding cars downtown, profile until it holds 120fps, then delete half the codebase without breaking anything\n• stop telling me \"it works.\" i buy tokens for you to know what the problem is. boot the game, verify it empirically, and get everybody back to work before i get really mad\n\nsome words to yell at the swarm:\n\n• favor the shooter\n• bullet magnetism\n• hit confirmation\n• sound occlusion\n• audio prioritization\n• silhouette readability\n• air strafing\n• momentum preservation\n• coyote time\n• input buffering\n• the 40 second rule (for open world games)\n• visual weenies\n• sightlines\n• weight transfer\n• drift forgiveness\n• active ragdolls\n• systemic interactions\n• diegetic UI\n• audio ducking\n• loot gradient\n• variable ratio rewards\n• pity timer\n• economy sink\n• encumbrance\n• rubber banding\n• oneshot protection\n• AI director\n• invisible tutorial",
+  "prompt_zh": "像超级霸主一样的 rageprompt\n\n• 派出一大群 Agent，并行拼命做出 5 个不同版本的游戏。留下最好的，删掉其他的\n• 大规模派出 10,000 个无头机器人去地图上捣乱，直到它们穿墙、刷物品或让服务器崩溃。把每次崩溃存成回放种子，直到 10,000 个全部通过才停\n• 狠狠地集群测试：让机器人像最讨厌的老鼠一样打 1,000 局。找出每一种退化策略，把无聊的那些修掉\n• 全力以赴。找出战利品与撤离循环里每一个隐含的不变式（不能刷物品、不能软锁、不能穿出边界）。证明它们，或者给我一个反例。不许出错\n• 把每一个糟糕的 bug 都变成永久的性质测试，让下一轮集群永远无法再次引入它\n• 在市中心生成 200 辆爆炸的汽车，做性能分析直到稳定 120fps，然后在不破坏任何东西的前提下删掉一半代码\n• 别再跟我说“能跑”。我花钱买 token 是让你知道问题在哪。启动游戏，用实证验证，然后让所有人回去干活，不然我可要真生气了\n\n可以用来对集群喊的词：\n\n• 偏向射手\n• 子弹吸附\n• 命中确认\n• 声音遮挡\n• 音频优先级\n• 剪影可读性\n• 空中转向\n• 动量保持\n• 土狼时间\n• 输入缓冲\n• 40 秒法则（开放世界游戏）\n• 视觉引导物（visual weenies）\n• 视线\n• 重量转移\n• 漂移宽容\n• 主动布娃娃\n• 系统性交互\n• 叙事内 UI\n• 音频闪避\n• 战利品梯度\n• 可变比率奖励\n• 保底机制\n• 经济回收\n• 负重\n• 橡皮筋机制\n• 防秒杀保护\n• AI 导演\n• 隐形教程",
+  "original_note": "原文为帖子全文。中文译文参考了早报的对照并补全术语清单，部分术语译名为意译。",
+  "template": "rageprompt like a super overlord\n\n• spawn a fuckton of agents to megacook {{N}} different versions of {{项目}} in parallel. keep the best and delete the others\n• mass swarm {{M}} headless bots to grief {{测试对象}} until they {{失败现象}}. save every crash as a replay seed and don't stop until all {{M}} pass\n• find every implicit invariant in {{核心循环}}. prove them or hand me a counterexample.\n• turn every scuffed bug into a permanent property test\n• profile until it holds {{目标帧率}}, then delete half the codebase without breaking anything\n• boot {{项目}}, verify it empirically",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": false,
+   "示例": true,
+   "输出格式": false,
+   "验收与停止条件": true,
+   "迭代": true
+  },
+  "models": "原帖未标注模型",
+  "tags": [
+   "游戏开发",
+   "Agent 集群",
+   "性质测试",
+   "自动化测试",
+   "并行多版本"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C084",
+  "key": "dkundel_forest_renderer",
+  "title": "单条提示词：6 小时预算从零用 C++ 或 Rust 写 GPU 渲染器，渲染车内视角穿过森林的 40 秒片段",
+  "scenario": "E",
+  "scenario_name": "代码生成视频",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/dkundel/status/2131537806073684464",
+   "author": "dominik kundel",
+   "handle": "@dkundel",
+   "post_time_cst": "2026-12-12 07:53",
+   "engagement_main": {
+    "likes": 1289,
+    "bookmarks": 1004,
+    "reposts": 100,
+    "quotes": 30,
+    "replies": 64
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "一段话写清内容（40 秒、车内驾驶视角、稀疏森林、左侧低垂的夕阳）、画面要求（照片级、电影感、正确反射、变形宽银幕镜头光晕）、实现方式（自己用 C++ 或 Rust 写 GPU 渲染器）和时间预算（6 小时，做到最好）。",
+  "prompt_original": "Can you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.",
+  "prompt_zh": "你能渲染一段 40 秒的穿过稀疏森林的片段吗？从车内、司机的视角拍摄。夕阳从左侧低垂。场景应当照片级真实、有电影感，带有正确的反射和变形宽银幕镜头产生的光晕。尽量让景色令人叹为观止。用 C++ 或 Rust 自己写一个自定义渲染器，在 GPU 上渲染。在这件事上花 6 小时，做出你能达到的最好结果。",
+  "original_note": "原文取自帖子正文 “👇 Full prompt 👇” 之后的一段。",
+  "template": "Can you render a {{时长}} clip of {{内容}} shot from {{视角}}. {{光线}}. The scene should be photorealistic and cinematic with {{画面要求}}. Make the scenery as awe inspiring as possible. Create your own custom renderer in {{语言}} to render on GPUs. Work on this for {{时间预算}} to get the best possible result you can achieve.",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": false,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "GPT-6.3 Astra，Persistent 模式，6 小时预算（原帖）",
+  "tags": [
+   "自写渲染器",
+   "时间预算",
+   "持续模式",
+   "照片级"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C085",
+  "key": "aimikoda_armor_assembly",
+  "title": "HappyWan 角色盔甲组装长镜头：以冲击为核心的 45 秒一镜到底变身",
+  "scenario": "F",
+  "scenario_name": "AI 视频模型",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/aimikoda/status/2131835172991443284",
+   "author": "Kōda",
+   "handle": "@aimikoda",
+   "post_time_cst": "2026-12-13 03:34",
+   "engagement_main": {
+    "likes": 275,
+    "bookmarks": 185,
+    "reposts": 18,
+    "quotes": 2,
+    "replies": 21
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "先锁定参考图为角色身份和最终外观的唯一依据；把“冲击”定为全片原则，逐段写部件如何高速飞入、碰撞、带动身体反应；镜头被同一股力量影响，并规定冲击瞬间的镜头反应；写清升级节奏、结尾姿势，最后用一长串负面清单排除剪辑、慢动作、漂浮组装、损伤、文字、标志和背景音乐。",
+  "prompt_original": "Use @[character ref] as the exact and only reference for the character's identity and final appearance. Preserve the face, hairstyle, body proportions, costume, armor, accessories, materials, colors and overall visual style exactly.\n\nCreate an explosive cinematic character assembly sequence in a seamless, minimal three-dimensional space.\n\nThe character begins wearing only a simple, fitted, opaque base garment. All outer clothing, armor, footwear and accessories are initially absent.\n\nCostume and armor components enter from outside the frame at tremendous velocity, violently colliding with their corresponding body regions and instantly locking into their exact final positions. Every attachment must feel like a powerful physical collision, never a gentle placement or floating magical transformation.\n\nMake IMPACT the central principle of the entire sequence.\n\nEvery collision transfers visible kinetic energy into the character's body. A chest component slams into place and drives the torso backward. A shoulder plate strikes and violently rotates the upper body. A forearm component impacts and redirects the entire arm. Leg armor hits with enough force to disrupt the character's stance, forcing an immediate corrective step. Heavy components produce stronger full-body recoil.\n\nThe character actively absorbs, redirects and exploits these forces. Each impact becomes the beginning of the next physical movement. Sudden recoils transform into aggressive body turns, explosive steps, sharp gestures, powerful stomps and dramatic changes in posture. The character appears exceptionally powerful, maintaining control despite the tremendous incoming momentum.\n\nUse sharp acceleration, abrupt physical stops, forceful directional changes, exaggerated follow-through and explosive recovery movements. Avoid soft, graceful or overly smooth choreography. Every movement must have weight, intention and aggression.\n\nThe camera behaves as if physically affected by the same kinetic forces. Race alongside incoming armor components at extreme speed. Follow their trajectories directly into the collision. At the exact moment of contact, execute a violent impact jolt, abrupt camera roll, instantaneous perspective shift or explosive recoil.\n\nImmediately recover from each impact through aggressive reframing, high-speed counter-orbits, worm's-eye rises, overhead dives, crash zooms, rapid pullbacks and tight corkscrew trajectories. Camera impacts must be brief, directional and precisely synchronized with physical collisions, never continuous random shaking.\n\nUse extreme close-ups of components approaching the body at tremendous speed, followed by violent attachment and immediate full-body reveals that communicate the resulting force. Skim across armor surfaces, whip around rotating limbs and aggressively change elevation as the character absorbs incoming impacts.\n\nEvery collision produces a distinct audiovisual impact signature: single-frame impact accents, directional shockwaves, compressed air bursts, material-appropriate sparks, sharp motion smears, secondary vibration, metallic resonance and deep percussive sound effects.\n\nHard armor components slam together with thunderous mechanical impacts. Flexible costume sections strike, violently unfurl, wrap around the body and snap tight. Straps whip into position. Buckles close with explosive precision. Fabric and hair react to every sudden acceleration and collision.\n\nProgressively escalate from individual heavy impacts to rapid combinations of simultaneous attachments. Components arrive from opposing directions, striking different body regions in rapid succession. The character is driven through a continuous chain of forceful rotations, recoils, recoveries and powerful poses.\n\nNever allow the character to stand passively while components attach. The entire assembly must feel like a physical struggle against tremendous kinetic forces that the character gradually transforms into absolute control.\n\nEvery attached component remains securely integrated into the final costume. Preserve exact design, placement, proportions and materials. Impacts never injure the character or damage the costume.\n\nBuild toward a relentless final barrage. The remaining components converge at extreme velocity from multiple directions, producing a rapid chain of increasingly powerful collisions. The character absorbs the accumulated momentum through an explosive full-body rotation.\n\nThe final major armor component strikes with the strongest impact of the entire sequence. The character forcefully plants their feet, releasing a massive directional shockwave as the camera violently recoils, dives toward ground level and accelerates into a dramatic low-angle counter-orbit.\n\nIf the reference includes a weapon, it arrives at extreme velocity. The character catches it with a powerful physical recoil that transitions directly into the final pose.\n\nFinish with an overwhelming power pose. Strong grounded stance, commanding silhouette, intense expression and direct eye contact. The camera slams into its final hero composition with a sharp, decisive stop. Residual vibration, drifting particles and settling fabric communicate the tremendous energy of the completed transformation.\n\nOne continuous, uninterrupted 45-second shot. Explosive physical choreography, aggressive impact-driven camera movement, extreme kinetic energy, heavy collision dynamics, precise audiovisual synchronization and relentless escalation.\n\nNo cuts, no slow motion, no gentle attachments, no floating assembly, no passive mannequin behavior, no magical materialization, no teleportation, no continuous random camera shake, no costume damage, no injuries, no duplicated components, no broken anatomy, no redesign, no text, no logos and no background music.",
+  "prompt_zh": "以 @[角色参考] 作为角色身份和最终外观的精确且唯一的参考。严格保留面部、发型、身体比例、服装、盔甲、配饰、材质、颜色和整体视觉风格。\n\n在一个无缝、简洁的三维空间中，创作一段爆发力十足的电影感角色组装序列。\n\n角色一开始只穿一件简单、贴身、不透明的打底衣。所有外衣、盔甲、鞋履和配饰最初都不在身上。\n\n服装和盔甲部件以极高速度从画面外飞入，猛烈撞击对应的身体部位，并立刻锁定在最终位置。每一次附着都必须像强有力的物理碰撞，而不是轻柔的放置或漂浮的魔法变身。\n\n把“冲击”作为整个序列的核心原则。\n\n每一次碰撞都把可见的动能传入角色的身体。胸甲部件猛地撞上就位，把躯干向后推。肩甲撞上，让上半身剧烈旋转。前臂部件撞击，改变整条手臂的方向。腿甲撞击的力量足以打乱角色的站姿，迫使它立刻迈出一步调整。重的部件会产生更强的全身后坐。\n\n角色主动吸收、引导并利用这些力量。每一次撞击都成为下一个身体动作的起点。突然的后坐转化为凌厉的转身、爆发式的步伐、干脆的手势、有力的跺脚和姿态的大幅变化。角色显得异常强大，在巨大的来袭动量面前依然保持掌控。\n\n使用急剧加速、突然的物理停顿、有力的方向变换、夸张的动作延续和爆发式的恢复动作。避免柔软、优雅或过于平滑的编排。每个动作都必须有重量、有意图、有攻击性。\n\n镜头表现得像被同样的动能实际作用。以极高速度与飞来的盔甲部件并排疾驰，沿着它们的轨迹一直跟到碰撞处。在接触的瞬间，做出剧烈的撞击抖动、突然的镜头翻滚、瞬间的透视切换或爆发式后撤。\n\n每次撞击后立刻通过凌厉的重新构图、高速反向环绕、贴地仰拍上升、俯冲下压、急推变焦、快速拉远和紧凑的螺旋轨迹恢复。镜头的撞击反应必须短促、有方向，并与物理碰撞精确同步，绝不能是持续的随机晃动。\n\n用极近特写拍部件以极高速度逼近身体，随后是猛烈的附着，以及立刻切出的全身画面，传达撞击产生的力量。掠过盔甲表面，绕着旋转的肢体甩镜，在角色承受来袭撞击时大幅改变高度。\n\n每次碰撞都产生独特的视听冲击特征：单帧的撞击强调、有方向的冲击波、压缩空气爆发、与材质相符的火花、锐利的运动拖影、二次震动、金属共鸣和低沉的打击音效。\n\n坚硬的盔甲部件以雷鸣般的机械撞击声猛地合在一起。柔软的服装部分撞上身体，猛烈展开，缠绕身体并啪地收紧。绑带甩到位。搭扣以爆发般的精准扣合。布料和头发对每一次突然加速和碰撞都有反应。\n\n从单个重击逐步升级到多个部件同时附着的快速连击。部件从相对的方向飞来，快速接连撞击不同的身体部位。角色被推着经历一连串有力的旋转、后坐、恢复和强有力的姿势。\n\n绝不让角色在部件附着时被动站着。整个组装过程必须像一场与巨大动能的身体搏斗，而角色逐渐把这股力量转化为绝对的掌控。\n\n每个已附着的部件都牢固地成为最终服装的一部分。保持精确的设计、位置、比例和材质。撞击绝不会伤到角色或损坏服装。\n\n推向一场毫不松懈的最终连击。剩下的部件从多个方向以极高速度汇聚，产生一连串越来越强的快速碰撞。角色通过一次爆发式的全身旋转吸收累积的动量。\n\n最后一件主要盔甲部件以整个序列中最强的撞击击中。角色有力地站稳双脚，释放出巨大的定向冲击波，同时镜头剧烈后撤、俯冲到地面高度，并加速进入一段戏剧性的低角度反向环绕。\n\n如果参考图中有武器，它以极高速度飞来。角色接住它，伴随一次有力的身体后坐，并直接过渡到最终姿势。\n\n以压倒性的力量姿势收尾：稳固扎实的站姿、气势逼人的剪影、强烈的表情和直视镜头的眼神。镜头猛地冲进最终的英雄构图，干脆利落地停下。残余的震动、飘散的粒子和逐渐平复的布料，传达出这场变身完成后蕴含的巨大能量。\n\n一个连续、不间断的 45 秒镜头。爆发式的身体编排、凌厉的冲击驱动镜头运动、极强的动能、厚重的碰撞动态、精确的视听同步和毫不松懈的升级。\n\n不要剪辑，不要慢动作，不要轻柔附着，不要漂浮组装，不要被动的人体模型式行为，不要魔法般凭空出现，不要瞬移，不要持续的随机镜头晃动，不要服装损坏，不要受伤，不要重复部件，不要肢体结构错误，不要重新设计，不要文字，不要标志，不要背景音乐。",
+  "original_note": "原文取自帖子正文 “Prompt:” 之后的全文。",
+  "template": "{{参考图}} as the exact and only reference for the character's identity and final appearance. Preserve {{需保持一致的特征}} exactly.\n\nCreate an explosive cinematic character assembly sequence in {{场景}}.\n\nMake IMPACT the central principle of the entire sequence.\n\n{{部件如何飞入、碰撞与身体反应}}\n\n{{镜头语言}}\n\nOne continuous, uninterrupted {{时长}} shot.\n\nNo cuts, no slow motion, {{其他负面清单}}",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": true,
+   "输入材料": true,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "HappyWan（原帖）；作者说最适合穿盔甲的角色",
+  "tags": [
+   "角色一致性",
+   "一镜到底",
+   "变身",
+   "负面清单",
+   "镜头语言"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
+ },
+ {
+  "id": "C086",
+  "key": "dotey_lie_detector",
+  "title": "视频「测谎」演示：从面部表情、肢体语言、声音判断说谎或说真话，并在视频上叠加实时分析仪表（GPT-6.3 Astra）",
+  "scenario": "A",
+  "scenario_name": "通用与写作",
+  "source": {
+   "type": "X 帖子",
+   "url": "https://x.com/dotey/status/2131604945707397377",
+   "author": "宝玉",
+   "handle": "@dotey",
+   "post_time_cst": "2026-12-12 12:19",
+   "engagement_main": {
+    "likes": 499,
+    "bookmarks": 356,
+    "reposts": 49,
+    "quotes": 19,
+    "replies": 98
+   },
+   "engagement_fetched": "2026-12-13 约 10:50（Asia/Shanghai）",
+   "prompt_in_reply": false
+  },
+  "why_good": "一句话同时给出分析依据（面部表情、肢体语言、声音三个信号）和输出形式（直接在视频上叠加实时分析仪表），适合演示多模态模型对视频的理解能力。早报提醒：测谎用法没有可靠依据，适合当演示看，不宜当真。",
+  "prompt_original": "帮我从面部表情、肢体语言、声音分析他是在说谎还是说真话，直接在视频上加上实时分析仪表",
+  "prompt_zh": "",
+  "zh_note": "原文为中文，无需翻译",
+  "original_note": "原文取自帖子正文「试试用 GPT 6.3 Astra 测谎，提示词：」之后的一行，中文原文；帖尾的视频链接和引用的 @aimikoda 帖子链接未收入。该帖引用 @aimikoda 的测谎尝试（https://x.com/aimikoda/status/2131560823101546625）。",
+  "template": "帮我从{{信号 1}}、{{信号 2}}、{{信号 3}}分析{{对象}}的{{要判断的状态}}，直接在视频上加上{{叠加的可视化}}",
+  "anatomy": {
+   "目标": true,
+   "背景与动机": false,
+   "角色": false,
+   "指令与约束": false,
+   "输入材料": true,
+   "示例": false,
+   "输出格式": true,
+   "验收与停止条件": false,
+   "迭代": false
+  },
+  "models": "GPT-6.3 Astra（原帖所用，原生音视频理解）",
+  "tags": [
+   "视频理解",
+   "多模态分析",
+   "画面叠加",
+   "演示"
+  ],
+  "status": "已入库",
+  "first_seen": "2026-12-13",
+  "review_date": "2027-03-13",
+  "filed_at": "2026-12-13",
+  "filed_by": "从早报周报补录（LiFaFa 2026-12-13 要求）"
  }
 ]

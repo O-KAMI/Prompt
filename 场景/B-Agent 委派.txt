@@ -1,6 +1,6 @@
 # B Agent 委派
 
-共 11 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 16 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C002 · 「有点妄想」的目标：把 Agent 的野心拉高
 
@@ -633,5 +633,209 @@ Finish with {{交付物：设置表}}.
 **适用模型**：Claude Code + ChatCut（原文所用）；作者提到也可在 Codex、Antigravity、Cursor 等对话里调用
 
 **状态**：已入库（每日采集自动入库：2026-12-11）　**复查日期**：2027-03-11
+
+---
+
+## C068 · 让 Agent 用 Gemini Decisions API 批量给文件回答是/否问题（先跑 20 个文件、先报成本）+ 找出每周重复检查的 5 件事
+
+- 作者：GREG ISENBERG @gregisenberg
+- 链接：https://x.com/gregisenberg/status/2130296613776048313
+- 发布时间：2026-12-08 21:41（Asia/Shanghai）
+- 互动快照：主帖 赞 1545 · 收藏 2578 · 转 97（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：B Agent 委派
+
+**好在哪里**：把批量判断交给只回答固定选项的决策模型：指定输入（一个文件夹的视频、录音、照片或 PDF）、问题数量和形式（10 个是/否问题）、输出（表格）和不确定项的处理（标出来让我核对），并用“先跑 20 个文件，先给我看成本”设了成本闸门。帖子末尾第二条提示词用来先找出自己每周重复检查的工作。宝玉的转贴给出了中文版和相册、发票、客服录音等用法。
+
+**原文（原语言，逐字保留）**
+
+```
+I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first.
+
+Look at the work I do every week. Find 5 tasks where I'm checking the same thing over and over, and show me how the Gemini Decisions API could do each one for me.
+```
+
+**中文译文**
+
+```
+我有一个文件夹的 [视频、通话录音、照片或 PDF]。用 Gemini Decisions API 对每个文件回答这 10 个是/否问题：[你的问题]。把答案放进表格，拿不准的标出来让我核对。先跑 20 个文件，先给我看成本。
+
+看看我每周做的工作。找出 5 件我反复在检查同一件事的任务，告诉我 Gemini Decisions API 怎样分别替我完成。
+```
+
+**原文说明**：原文取自帖子正文两处引号内的提示词：Give your AI agent this: 之后的一段，以及帖尾 One more prompt before you go 之后的一段；两段之间的空行是我加的分隔，引号已去掉。
+
+**可复用模板**
+
+```
+I have a folder of {{文件类型}}. Use the Gemini Decisions API to answer these {{N}} yes or no questions about every file: {{问题列表}}. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with {{M}} files and show me the cost first.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：交给能操作文件的 Agent（宝玉提到 Claude Code、Codex）；调用 Gemini Decisions API（gemini-decision-1）
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C069 · 「有点妄想」的提示词：james hawkins 版（100x faster + 三条玩笑式目标）
+
+- 作者：james hawkins @james406
+- 链接：https://x.com/james406/status/2129970560419446914
+- 发布时间：2026-12-08 00:05（Asia/Shanghai）
+- 互动快照：主帖 赞 1731 · 收藏 259 · 转 77（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：B Agent 委派
+
+**好在哪里**：与库中 C002（poteto 版）开头同一句 “your prompts should feel a little delusional”，但例子不同：这里只有第一条 “make this 100x faster” 是可执行目标，后三条是玩笑式的夸张目标。可作为 C002 的变体或补充来源；按 LiFaFa 2026-12-13 的要求，从早报补录为单独条目。
+
+**原文（原语言，逐字保留）**
+
+```
+your prompts should feel a little delusional
+
+- make this 100x faster 
+- make all my competitors pivot to farming
+- build uber for dogs where dogs are the drivers
+- solve a math theorem so my wife will think i'm really smart
+```
+
+**中文译文**
+
+```
+你的提示词应该有点“妄想”
+
+- 让它快 100 倍
+- 让我所有的竞争对手都改行去种地
+- 做一个狗狗版 Uber，由狗来开车
+- 证明一个数学定理，好让我老婆觉得我特别聪明
+```
+
+**原文说明**：原文为帖子全文。
+
+**可复用模板**
+
+```
+{{一个夸张但可验证的极端目标}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　–输入材料　✓示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：原帖未标注模型
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C072 · 一句话催 Agent 提速：“we need to go way faster … impress me”
+
+- 作者：lauren @poteto
+- 链接：https://x.com/poteto/status/2130563337302004007
+- 发布时间：2026-12-09 15:20（Asia/Shanghai）
+- 互动快照：主帖 赞 13119 · 收藏 2821 · 转 527（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：B Agent 委派
+
+**好在哪里**：口语化的短句，用重复的 “way” 和 “impress me” 施压，逼 Agent 换思路而不是小修小补；和 C002 的“100x faster”是同一思路的另一种说法。缺点是没有任何约束和验收，最好配合测试使用。
+
+**原文（原语言，逐字保留）**
+
+```
+we need to go way faster. way, way, way, way, way, way faster. impress me. i believe in u big dawg
+```
+
+**中文译文**
+
+```
+我们得快得多，快很多很多很多很多。让我惊艳一下，我相信你，老大。
+```
+
+**原文说明**：原文取自帖子正文引号内的一句话，去掉了外层引号。
+
+**可复用模板**
+
+```
+we need to go way faster. way, way, way, way, way, way faster. impress me. {{不能破坏的底线}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：原帖未标注模型
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C076 · 生成 N 个版本，并做一个不带标签的并排比较小应用来投票和留言
+
+- 作者：Philipp Schmid @_philschmid
+- 链接：https://x.com/_philschmid/status/2131239567093305809
+- 发布时间：2026-12-11 12:08（Asia/Shanghai）
+- 互动快照：主帖 赞 593 · 收藏 641 · 转 15（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：B Agent 委派
+
+**好在哪里**：用并排比较代替反复说“再做好一点”：让模型一次生成 N 个不同版本，再做一个不显示标签的本地比较应用，附快速标签和评论框。把主观评价变成可比较的选择，反馈更具体。
+
+**原文（原语言，逐字保留）**
+
+```
+Generate [N] different versions of [task] and build a tiny local app where i can compare them side by side without labels. Add quick tags, a comment box for additional feedback.
+```
+
+**中文译文**
+
+```
+生成 [N] 个不同版本的 [任务]，并做一个很小的本地应用，让我在不显示标签的情况下并排比较它们。加上快速标签，以及一个用于补充反馈的评论框。
+```
+
+**原文说明**：原文取自作者回复正文引号内的一句话，去掉了外层引号。
+
+**可复用模板**
+
+```
+Generate [N] different versions of [task] and build a tiny local app where i can compare them side by side without labels. Add quick tags, a comment box for additional feedback.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　✓迭代
+
+**适用模型**：Gemini 4 Neon（作者所用）
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C080 · 用时间约束控制 GPT-6.3 Astra 的投入程度：要快就说 2 分钟，要精就给 20 分钟
+
+- 作者：Tibo @thsottiaux
+- 链接：https://x.com/thsottiaux/status/2131634402371518654
+- 发布时间：2026-12-12 14:17（Asia/Shanghai）
+- 互动快照：主帖 赞 21441 · 收藏 2750 · 转 795（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：B Agent 委派
+
+**好在哪里**：两句很短的话，用时间预算告诉模型这次要快还是要精，不用重新描述质量要求。属于控制投入程度的短指令，本身不含任务内容，需要和具体任务一起发。
+
+**原文（原语言，逐字保留）**
+
+```
+Quick, I need this in 2 mins
+You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished
+```
+
+**中文译文**
+
+```
+快点，我 2 分钟内就要这个。
+这个你可以花 20 分钟，没关系，不急，我希望它非常精致。
+```
+
+**原文说明**：原文取自帖子正文引号内的两句话，去掉了外层引号；两句之间的换行是我加的分隔。
+
+**可复用模板**
+
+```
+Quick, I need this in {{N}} mins
+/
+You can take {{N}} mins on this, no problem it's not urgent and I prefer it to be very polished
+```
+
+**九要素清单**：–目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（原帖）
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
 
 ---

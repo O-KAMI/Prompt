@@ -1,6 +1,6 @@
 # F AI 视频模型
 
-共 4 条 · 状态：已入库
+共 6 条 · 状态：已入库
 
 ## C049 · 15 秒日漫动作片：按秒切 9 段的单条视频提示词（Grok Imagine）
 
@@ -664,5 +664,194 @@ Experimental Electro, Hyperpop, Glitch Hop, Industrial Bass, Breakbeat.
 **适用模型**：Grok Imagine（原文所用，图生视频，1 张角色参考图）；结构也适用于 Kling、Seedance、Veo 等图生视频模型
 
 **状态**：已入库（每日采集自动入库：2026-12-12）　**复查日期**：2027-03-12
+
+---
+
+## C067 · Seedance 首尾帧：移轴微缩模型长成真实阿尔卑斯湖景（按秒写时间线、锁住同一物体同一朝向）
+
+- 作者：Eian @EianLu
+- 链接：https://x.com/EianLu/status/2129928160615801086
+- 发布时间：2026-12-07 21:17（Asia/Shanghai）
+- 互动快照：主帖 赞 30 · 收藏 30 · 转 8（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：F AI 视频模型
+
+**好在哪里**：首尾帧模式下把中间过程写死：先描述首帧和尾帧，再规定“从头到尾都是同样的东西，设计一样，朝向也一样”，镜头只做一个平稳动作（推近并下降），时间线按 0.0–1.0、1.0–4.5、4.5–6.0 秒分段写画面变化，最后用限制清单限定人数、动物、不要变形和不要文字水印。
+
+**原文（原语言，逐字保留）**
+
+```
+一个连续镜头，不剪切。首帧是一个真实的手工移轴微缩模型，用微距拍摄：一小块阿尔卑斯湖边的地，浮在空的桃米色背景上，上面有一栋木屋、一棵高大的松树、一个木码头、一条小划艇和一小片青绿色的湖水。尾帧是同一个地方，长成了真实尺度的阿尔卑斯湖，正是黄金时刻。从首帧到尾帧，世界围着木屋向外长出来。木屋、松树、码头和划艇从头到尾都是同样的东西，设计一样，朝向也一样。
+
+镜头：一个平稳的动作。从首帧的高处视角稍微推近，同时一直往下降，降到尾帧那个贴着湖面的低视角，然后慢慢停住。木屋在画面里变大，移到左边三分之一。不环绕，不晃动，不跳变焦。
+
+时间线：
+
+0.0–1.0 秒：浮空的模型保持原样。两只天鹅在小片水面上游，水面轻轻起波纹。镜头开始往前推。
+1.0–4.5 秒：清澈的青绿色湖水从模型右下边缘漫出来，在空背景上向外铺开，映着暖金色的光，直到变成一片铺满画面的宽阔湖面。湖对岸，一片深绿色的松林和一个木屋小村从金色的雾里柔和地浮现，小村里有一座白色教堂尖塔。它们后面，雪山从雾里升起来。空的桃米色背景变成暖金色的天空，右上方有一轮低低的太阳在发光。
+4.5–6.0 秒：推近慢慢停住，停在贴着湖面的低角度。一个人划着木独木舟，从湖中间轻轻往左划过去，身后拖出一道柔和的水痕。两只天鹅继续在码头附近游。右边水面上闪着阳光。画面底边横着几块虚焦的长青苔的石头。
+从头到尾：一个人坐在码头尽头，一个人站在木屋的阳台上，两个人都只有很少、很自然的动作。天上的两只小鸟飞出画面上方。
+
+画面：从真实的微缩模型摄影变成真实的风景。黄金时刻的光从右边来，被照亮的面是暖色的，影子又长又柔。蜂蜜色的木头，白色的石头，青绿色的湖水清澈见底。画面干净、饱和，没有颗粒。移轴浅景深，前景和远处都是虚的。每个人都要自然、比例正常。
+
+限制：不要文字，不要标志，不要水印，不要字幕。不要现代的东西。只有远处的山顶有雪。只有三个人：码头上的人、阳台上的人、独木舟上的人，不要多出来的人。除了两只天鹅和两只小鸟，不要别的动物。不要让木屋、松树、码头或划艇变形或被换掉。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自帖子正文“视频生成提示词可以参考这个：”之后到结尾的整段，中文原文。
+
+**可复用模板**
+
+```
+一个连续镜头，不剪切。首帧是{{首帧画面}}。尾帧是{{尾帧画面}}。从首帧到尾帧，{{变化方式}}。{{关键物体}}从头到尾都是同样的东西，设计一样，朝向也一样。
+
+镜头：一个平稳的动作。{{运镜}}。不环绕，不晃动，不跳变焦。
+
+时间线：
+{{按秒分段写画面变化}}
+
+画面：{{光影、材质、色彩、景深}}
+
+限制：不要文字，不要标志，不要水印，不要字幕。{{其他不要出现的内容}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Seedance 首尾帧模式（原帖）
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C085 · HappyWan 角色盔甲组装长镜头：以冲击为核心的 45 秒一镜到底变身
+
+- 作者：Kōda @aimikoda
+- 链接：https://x.com/aimikoda/status/2131835172991443284
+- 发布时间：2026-12-13 03:34（Asia/Shanghai）
+- 互动快照：主帖 赞 275 · 收藏 185 · 转 18（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：F AI 视频模型
+
+**好在哪里**：先锁定参考图为角色身份和最终外观的唯一依据；把“冲击”定为全片原则，逐段写部件如何高速飞入、碰撞、带动身体反应；镜头被同一股力量影响，并规定冲击瞬间的镜头反应；写清升级节奏、结尾姿势，最后用一长串负面清单排除剪辑、慢动作、漂浮组装、损伤、文字、标志和背景音乐。
+
+**原文（原语言，逐字保留）**
+
+```
+Use @[character ref] as the exact and only reference for the character's identity and final appearance. Preserve the face, hairstyle, body proportions, costume, armor, accessories, materials, colors and overall visual style exactly.
+
+Create an explosive cinematic character assembly sequence in a seamless, minimal three-dimensional space.
+
+The character begins wearing only a simple, fitted, opaque base garment. All outer clothing, armor, footwear and accessories are initially absent.
+
+Costume and armor components enter from outside the frame at tremendous velocity, violently colliding with their corresponding body regions and instantly locking into their exact final positions. Every attachment must feel like a powerful physical collision, never a gentle placement or floating magical transformation.
+
+Make IMPACT the central principle of the entire sequence.
+
+Every collision transfers visible kinetic energy into the character's body. A chest component slams into place and drives the torso backward. A shoulder plate strikes and violently rotates the upper body. A forearm component impacts and redirects the entire arm. Leg armor hits with enough force to disrupt the character's stance, forcing an immediate corrective step. Heavy components produce stronger full-body recoil.
+
+The character actively absorbs, redirects and exploits these forces. Each impact becomes the beginning of the next physical movement. Sudden recoils transform into aggressive body turns, explosive steps, sharp gestures, powerful stomps and dramatic changes in posture. The character appears exceptionally powerful, maintaining control despite the tremendous incoming momentum.
+
+Use sharp acceleration, abrupt physical stops, forceful directional changes, exaggerated follow-through and explosive recovery movements. Avoid soft, graceful or overly smooth choreography. Every movement must have weight, intention and aggression.
+
+The camera behaves as if physically affected by the same kinetic forces. Race alongside incoming armor components at extreme speed. Follow their trajectories directly into the collision. At the exact moment of contact, execute a violent impact jolt, abrupt camera roll, instantaneous perspective shift or explosive recoil.
+
+Immediately recover from each impact through aggressive reframing, high-speed counter-orbits, worm's-eye rises, overhead dives, crash zooms, rapid pullbacks and tight corkscrew trajectories. Camera impacts must be brief, directional and precisely synchronized with physical collisions, never continuous random shaking.
+
+Use extreme close-ups of components approaching the body at tremendous speed, followed by violent attachment and immediate full-body reveals that communicate the resulting force. Skim across armor surfaces, whip around rotating limbs and aggressively change elevation as the character absorbs incoming impacts.
+
+Every collision produces a distinct audiovisual impact signature: single-frame impact accents, directional shockwaves, compressed air bursts, material-appropriate sparks, sharp motion smears, secondary vibration, metallic resonance and deep percussive sound effects.
+
+Hard armor components slam together with thunderous mechanical impacts. Flexible costume sections strike, violently unfurl, wrap around the body and snap tight. Straps whip into position. Buckles close with explosive precision. Fabric and hair react to every sudden acceleration and collision.
+
+Progressively escalate from individual heavy impacts to rapid combinations of simultaneous attachments. Components arrive from opposing directions, striking different body regions in rapid succession. The character is driven through a continuous chain of forceful rotations, recoils, recoveries and powerful poses.
+
+Never allow the character to stand passively while components attach. The entire assembly must feel like a physical struggle against tremendous kinetic forces that the character gradually transforms into absolute control.
+
+Every attached component remains securely integrated into the final costume. Preserve exact design, placement, proportions and materials. Impacts never injure the character or damage the costume.
+
+Build toward a relentless final barrage. The remaining components converge at extreme velocity from multiple directions, producing a rapid chain of increasingly powerful collisions. The character absorbs the accumulated momentum through an explosive full-body rotation.
+
+The final major armor component strikes with the strongest impact of the entire sequence. The character forcefully plants their feet, releasing a massive directional shockwave as the camera violently recoils, dives toward ground level and accelerates into a dramatic low-angle counter-orbit.
+
+If the reference includes a weapon, it arrives at extreme velocity. The character catches it with a powerful physical recoil that transitions directly into the final pose.
+
+Finish with an overwhelming power pose. Strong grounded stance, commanding silhouette, intense expression and direct eye contact. The camera slams into its final hero composition with a sharp, decisive stop. Residual vibration, drifting particles and settling fabric communicate the tremendous energy of the completed transformation.
+
+One continuous, uninterrupted 45-second shot. Explosive physical choreography, aggressive impact-driven camera movement, extreme kinetic energy, heavy collision dynamics, precise audiovisual synchronization and relentless escalation.
+
+No cuts, no slow motion, no gentle attachments, no floating assembly, no passive mannequin behavior, no magical materialization, no teleportation, no continuous random camera shake, no costume damage, no injuries, no duplicated components, no broken anatomy, no redesign, no text, no logos and no background music.
+```
+
+**中文译文**
+
+```
+以 @[角色参考] 作为角色身份和最终外观的精确且唯一的参考。严格保留面部、发型、身体比例、服装、盔甲、配饰、材质、颜色和整体视觉风格。
+
+在一个无缝、简洁的三维空间中，创作一段爆发力十足的电影感角色组装序列。
+
+角色一开始只穿一件简单、贴身、不透明的打底衣。所有外衣、盔甲、鞋履和配饰最初都不在身上。
+
+服装和盔甲部件以极高速度从画面外飞入，猛烈撞击对应的身体部位，并立刻锁定在最终位置。每一次附着都必须像强有力的物理碰撞，而不是轻柔的放置或漂浮的魔法变身。
+
+把“冲击”作为整个序列的核心原则。
+
+每一次碰撞都把可见的动能传入角色的身体。胸甲部件猛地撞上就位，把躯干向后推。肩甲撞上，让上半身剧烈旋转。前臂部件撞击，改变整条手臂的方向。腿甲撞击的力量足以打乱角色的站姿，迫使它立刻迈出一步调整。重的部件会产生更强的全身后坐。
+
+角色主动吸收、引导并利用这些力量。每一次撞击都成为下一个身体动作的起点。突然的后坐转化为凌厉的转身、爆发式的步伐、干脆的手势、有力的跺脚和姿态的大幅变化。角色显得异常强大，在巨大的来袭动量面前依然保持掌控。
+
+使用急剧加速、突然的物理停顿、有力的方向变换、夸张的动作延续和爆发式的恢复动作。避免柔软、优雅或过于平滑的编排。每个动作都必须有重量、有意图、有攻击性。
+
+镜头表现得像被同样的动能实际作用。以极高速度与飞来的盔甲部件并排疾驰，沿着它们的轨迹一直跟到碰撞处。在接触的瞬间，做出剧烈的撞击抖动、突然的镜头翻滚、瞬间的透视切换或爆发式后撤。
+
+每次撞击后立刻通过凌厉的重新构图、高速反向环绕、贴地仰拍上升、俯冲下压、急推变焦、快速拉远和紧凑的螺旋轨迹恢复。镜头的撞击反应必须短促、有方向，并与物理碰撞精确同步，绝不能是持续的随机晃动。
+
+用极近特写拍部件以极高速度逼近身体，随后是猛烈的附着，以及立刻切出的全身画面，传达撞击产生的力量。掠过盔甲表面，绕着旋转的肢体甩镜，在角色承受来袭撞击时大幅改变高度。
+
+每次碰撞都产生独特的视听冲击特征：单帧的撞击强调、有方向的冲击波、压缩空气爆发、与材质相符的火花、锐利的运动拖影、二次震动、金属共鸣和低沉的打击音效。
+
+坚硬的盔甲部件以雷鸣般的机械撞击声猛地合在一起。柔软的服装部分撞上身体，猛烈展开，缠绕身体并啪地收紧。绑带甩到位。搭扣以爆发般的精准扣合。布料和头发对每一次突然加速和碰撞都有反应。
+
+从单个重击逐步升级到多个部件同时附着的快速连击。部件从相对的方向飞来，快速接连撞击不同的身体部位。角色被推着经历一连串有力的旋转、后坐、恢复和强有力的姿势。
+
+绝不让角色在部件附着时被动站着。整个组装过程必须像一场与巨大动能的身体搏斗，而角色逐渐把这股力量转化为绝对的掌控。
+
+每个已附着的部件都牢固地成为最终服装的一部分。保持精确的设计、位置、比例和材质。撞击绝不会伤到角色或损坏服装。
+
+推向一场毫不松懈的最终连击。剩下的部件从多个方向以极高速度汇聚，产生一连串越来越强的快速碰撞。角色通过一次爆发式的全身旋转吸收累积的动量。
+
+最后一件主要盔甲部件以整个序列中最强的撞击击中。角色有力地站稳双脚，释放出巨大的定向冲击波，同时镜头剧烈后撤、俯冲到地面高度，并加速进入一段戏剧性的低角度反向环绕。
+
+如果参考图中有武器，它以极高速度飞来。角色接住它，伴随一次有力的身体后坐，并直接过渡到最终姿势。
+
+以压倒性的力量姿势收尾：稳固扎实的站姿、气势逼人的剪影、强烈的表情和直视镜头的眼神。镜头猛地冲进最终的英雄构图，干脆利落地停下。残余的震动、飘散的粒子和逐渐平复的布料，传达出这场变身完成后蕴含的巨大能量。
+
+一个连续、不间断的 45 秒镜头。爆发式的身体编排、凌厉的冲击驱动镜头运动、极强的动能、厚重的碰撞动态、精确的视听同步和毫不松懈的升级。
+
+不要剪辑，不要慢动作，不要轻柔附着，不要漂浮组装，不要被动的人体模型式行为，不要魔法般凭空出现，不要瞬移，不要持续的随机镜头晃动，不要服装损坏，不要受伤，不要重复部件，不要肢体结构错误，不要重新设计，不要文字，不要标志，不要背景音乐。
+```
+
+**原文说明**：原文取自帖子正文 “Prompt:” 之后的全文。
+
+**可复用模板**
+
+```
+{{参考图}} as the exact and only reference for the character's identity and final appearance. Preserve {{需保持一致的特征}} exactly.
+
+Create an explosive cinematic character assembly sequence in {{场景}}.
+
+Make IMPACT the central principle of the entire sequence.
+
+{{部件如何飞入、碰撞与身体反应}}
+
+{{镜头语言}}
+
+One continuous, uninterrupted {{时长}} shot.
+
+No cuts, no slow motion, {{其他负面清单}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：HappyWan（原帖）；作者说最适合穿盔甲的角色
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
 
 ---

@@ -1,6 +1,6 @@
 # D 编程
 
-共 4 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 6 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C015 · 新模型发布后的全项目体检：改有把握的，其余列给我
 
@@ -181,5 +181,82 @@ Never speculate about {{对象}} you have not opened. If the user references {{�
 **适用模型**：Claude（Anthropic 官方指南）
 
 **状态**：已入库（批准：2026-12-09，LiFaFa）　**复查日期**：2027-03-09
+
+---
+
+## C070 · 性能优化循环模板：先跑基准记录基线，每次改动后重跑，只保留有量化提升且测试通过的改动
+
+- 作者：Philipp Schmid @_philschmid
+- 链接：https://x.com/_philschmid/status/2128516609539231818
+- 发布时间：2026-12-03 23:48（Asia/Shanghai）
+- 互动快照：主帖 赞 148 · 收藏 231 · 转 5（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：D 编程
+
+**好在哪里**：把“优化一下”变成可验证的循环：先写明优化目标（延迟、吞吐、构建时间、包体积、成本），改动前跑指定的基准命令记录基线，每次改动后重跑，只保留指标确有提升、并且通过测试、没有视觉或功能回退的改动。验收方式写在提示词里。
+
+**原文（原语言，逐字保留）**
+
+```
+Optimize [target: latency / throughput / build time / bundle size / cost] for [repo or system].
+
+Run [exact benchmark command] before making changes and record the baseline. Run it again after every change. Only keep changes that measurably improve the metric and pass [test command] with zero visual or functional regressions.
+```
+
+**中文译文**
+
+```
+优化 [目标：延迟 / 吞吐量 / 构建时间 / 包体积 / 成本]，对象是 [仓库或系统]。
+
+改动之前先运行 [具体的基准命令] 并记录基线。每次改动之后再运行一次。只保留能让该指标有可测量提升、并且通过 [测试命令]、没有任何视觉或功能回退的改动。
+```
+
+**原文说明**：原文取自回复正文 Here is the prompt template I use …: 之后引号内的模板，去掉了外层引号。
+
+**可复用模板**
+
+```
+Optimize [target: {{优化指标}}] for [repo or system].
+
+Run [exact benchmark command] before making changes and record the baseline. Run it again after every change. Only keep changes that measurably improve the metric and pass [test command] with zero visual or functional regressions.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：Gemini 4 Neon（作者所用）；作者说可配合 Google Antigravity 的 /goal 或 /swarm
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C082 · 「100 倍」优化 Blender 建模与渲染：允许质疑协同架构、技术选型和工作本身是否必要
+
+- 作者：数字生命卡兹克 @Khazix0918
+- 链接：https://x.com/Khazix0918/status/2131732895127794016
+- 发布时间：2026-12-12 20:48（Asia/Shanghai）
+- 互动快照：主帖 赞 456 · 收藏 475 · 转 40（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：D 编程
+
+**好在哪里**：在 C002 的“100 倍”思路上加了约束和授权：要求保证质量，允许质疑现有协同架构、技术选型和实现方式，甚至思考某些工作是否还有必要，并要求“基于真实的代码和最近的运行数据”寻找性能极限，避免空谈。
+
+**原文（原语言，逐字保留）**
+
+```
+我现在感觉我们用blender建模和渲染速度太慢了，我们是本机跟另一台5080的电脑一起协同的。有没有办法在保证质量的前提下，把我们的建模速度、渲染速度提升100倍，我们渲染最终的质量提升100倍，成本降低100倍。允许质疑所有现有的协同架构、技术选型和实现方式，甚至可以思考某些工作本身是否还有存在的必要。基于真实的代码和最近的运行数据，寻找这个系统真正的性能极限。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自帖子正文“你就可以说一句：”之后引号“”内的提示词，去掉了外层引号。与库中 C002 同属“100 倍”思路，但正文不同。
+
+**可复用模板**
+
+```
+我现在感觉我们用{{工具}}{{工作}}速度太慢了，我们是{{硬件与协同方式}}。有没有办法在保证质量的前提下，把我们的{{指标 1}}、{{指标 2}}提升100倍，{{指标 3}}提升100倍，成本降低100倍。允许质疑所有现有的协同架构、技术选型和实现方式，甚至可以思考某些工作本身是否还有存在的必要。基于真实的代码和最近的运行数据，寻找这个系统真正的性能极限。
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra + Blender（原帖）
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
 
 ---

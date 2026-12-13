@@ -1,6 +1,6 @@
 # H 游戏与互动
 
-共 3 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 6 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C035 · 扮演新手玩家试玩前 60 秒，找出最可能流失的时刻并修最严重的 3 个
 
@@ -179,5 +179,228 @@ And it should sound like the Métro, too. I want to hear the doors close, the mo
 **适用模型**：GPT-6.3 Astra（原文所用，persistent 长跑模式）；其他能长时间自主运行的编程 Agent
 
 **状态**：已入库（每日采集自动入库：2026-12-12）　**复查日期**：2027-03-12
+
+---
+
+## C071 · Video to Game 三段参考提示词：路线参考视频 → 按视频搭 3D 场景并同机位对照 → 固定机位动作视频供动捕
+
+- 作者：Sac @Saccc_c
+- 链接：https://x.com/Saccc_c/status/2130119428226568567
+- 发布时间：2026-12-08 09:57（Asia/Shanghai）
+- 互动快照：主帖 赞 346 · 收藏 509 · 转 39（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：H 游戏与互动
+
+**好在哪里**：三段提示词分别对应流水线的三步。路线视频要求一镜到底、追尾跟拍、按关键帧顺序、不硬切；场景搭建要求先抽帧、再搭场景，并“每轮完成后在同机位自动截图，与视频原帧并排对比，按偏差逐项修正”，把验收做成自动对照；动作视频限定固定机位、素色背景、全身入画、禁止慢动作和剪辑，方便动捕识别骨骼。
+
+**原文（原语言，逐字保留）**
+
+```
+【1 生成路线参考视频】
+参考上传的路线关键帧和角色图，生成一段 35 秒、一镜到底的追尾视角滑板视频。镜头保持在主角身后稳定跟拍，按关键帧顺序一路下冲穿梭，保持自然光照与平滑运镜，不做硬切。
+
+【2 根据视频搭建 3D 游戏场景】
+请根据参考视频搭建 3D 游戏场景。先对视频抽帧整理出各关键路段的场景参考图，再结合平面图在 Three.js 中搭建路线和追尾机位，并用 Blender 脚本逐段复刻场景资产。每轮完成后在同机位自动截图，与视频原帧并排对比，按偏差逐项修正。
+
+【3 生成动作视频（以普通跳为例）】
+写实风格视频，正常原速，三脚架固定机位不移动。广角全身侧面镜头，一名成年滑板手在浅灰色素墙和平整水泥地上从左向右滑行，全身和滑板全程在画面内，头顶留足空白。动作依次为平滑滑入、下蹲蓄力、拍板起跳带起滑板、空中收腿、屈膝落地并滑出，滑板全程不翻转，禁止慢动作、剪辑和卡通比例。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 X 文章《开源一套用视频制作可玩 3D 游戏的全流程》中三段“参考提示词”；每段前的【】标签是我加的，不属于原文。提示词库资源索引（2026-12-09）曾把此文记为“无提示词代码块”，但文章正文里有这三段提示词。
+
+**可复用模板**
+
+```
+参考上传的{{参考图}}，生成一段 {{时长}} 秒、一镜到底的{{视角}}视频。镜头{{运镜}}，按{{顺序}}推进，保持自然光照与平滑运镜，不做硬切。
+
+请根据参考视频搭建 3D 游戏场景。先对视频抽帧整理出各关键路段的场景参考图，再结合平面图在 {{引擎}} 中搭建路线和机位，并用 {{建模工具}} 脚本逐段复刻场景资产。每轮完成后在同机位自动截图，与视频原帧并排对比，按偏差逐项修正。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：Renoise（GPT Image 2.6、HappyWan）、GPT 6.2 Astra、Blender、Three.js、RGB MoCap（原文所用）
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C078 · 用 AI 做好像素风游戏的八个原则：每条附可交给 Agent 的 Prompt，外加一份用数字写的总需求
+
+- 作者：Ming Yin @kalasoo
+- 链接：https://x.com/kalasoo/status/2131305734633841081
+- 发布时间：2026-12-11 16:30（Asia/Shanghai）
+- 互动快照：主帖 赞 532 · 收藏 1072 · 转 94（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：H 游戏与互动
+
+**好在哪里**：把像素画的规矩写成可检查的数字和禁令：统一网格（640×360）、只按整数倍放大、一套 32–48 色调色板、光从左上方来、分层视差、逐帧动画不旋转拉伸、生成图先对齐网格。原则八把全部要求汇总成一份可直接复制的需求，并列出不要的元素（CRT 扫描线、霓虹雨等）。
+
+**原文（原语言，逐字保留）**
+
+```
+【原则一】
+游戏画面按 640×360 的尺寸来画，所有角色、地面、特效和文字都画在这个尺寸上。地面图块 32×32，主角大约 64 像素高。放大只能是整数倍（2 倍、3 倍），不要 1.5 倍这种。文字统一用一个像素字体。生成的图片里不要带字。
+
+【原则二】
+画面要一直清晰锐利，不能发糊：整个游戏先画在 640×360 的小画面上，再按整数倍放大铺满屏幕，屏幕多出来的地方就多显示一些世界，不要拉伸变形。镜头跟着主角走的时候要顺滑，不能一格一格地抖。游戏在 60 帧和 120 帧的手机上，速度和手感要一样。
+
+【原则三】
+整个游戏（包括界面和特效）只用一套 32 到 48 种颜色的调色板，可以从 Lospec 上挑一套。每种材质从暗到亮准备 4 到 6 个颜色：暗的往紫色偏，亮的往黄色偏，不要只是把同一个颜色调暗调亮。受伤闪白、淡出、变色，也只用这套调色板里的颜色。
+
+【原则四（画出来的光）】
+所有素材的光都从左上方照过来。明暗用几块干净的平涂色块来画，不要渐变，也不要从中心往外一圈圈变暗的“枕头”。角色不要描一圈死黑的边：受光那侧的边浅一些，背光那侧深一些。火把和灯照亮的地方，画成两三圈颜色一圈比一圈暗的光圈，不要用半透明的黄色圆圈。最后把截图转成黑白看一下：主角、敌人和危险的东西，光看明暗也要一眼分得出来。
+
+【原则四（算出来的光，需要 WebGL）】
+我想要会变化的光：火把会照亮周围的墙，灯一灭房间就暗下来，主光从左上方来。光的明暗分成几级清楚的台阶，不要平滑的渐变，最后画面上所有的颜色都要落回调色板里。
+
+【原则五】
+把场景分成几层：天空不动；远山移动得最慢，颜色最淡；近一点的树林快一些；主角所在的那一层最清楚、对比最强；最前面可以偶尔飘过几片深色的树叶或柱子，但不能挡住平台、梯子和敌人。血条和分数固定在屏幕上，镜头晃动的时候它们不跟着晃。
+
+【原则六】
+动作用一帧一帧画出来的动画，不要在代码里把图片旋转、拉伸来假装在动。走路和跑步 6 到 8 帧，关键的姿势多停一会儿，比如挥剑收尾的那一下。受伤时闪一下白。火花和粒子是小方块，一格一格地移动、一级一级地变暗，不要半透明地淡出。站着不动的角色和花草也要有一点点动静，比如呼吸、眨眼、被风吹动。
+
+【原则七】
+每张图都用同一句风格描述和同一张参考图来生成，光都从同一个方向来。图放进游戏之前，先修成真正的像素画：对齐到网格，每格只有一种颜色，颜色减到游戏的调色板里，边缘不要半透明。所有角色做好之后，先按游戏里的大小并排给我看一眼。
+
+【原则八：可直接复制的需求】
+画面： 640×360，只按整数倍放大，屏幕多出来的地方多显示一些世界。大小： 地面图块 32×32，主角 64 像素高，所有素材都按这个比例来画。颜色： 一套 32 到 48 色的调色板（点名 Lospec 上的一套，或者直接列出来）；每种材质 4 到 6 个颜色，暗部偏紫、亮部偏黄；除此之外不出现别的颜色。光： 都从左上方来；平涂色块，不要渐变，不要“枕头”；灯光画成两三圈光圈。边线： 角色受光一侧的边浅、背光一侧的边深；背景不描黑边。图层： 天空、远景、近景、主角层、前景，越远移动越慢、颜色越淡；前景稀疏，不挡路。动作： 一帧一帧的动画，走路 6 到 8 帧；不旋转、不拉伸图片；粒子一格一格地动。文字： 一个像素字体，按整数倍显示。不要： CRT 扫描线、合成波日落、霓虹雨、发光蘑菇、什么都描一圈黑边。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 X 文章《如何用 AI 做好真正的像素风游戏》中各原则下“和 Agent 这样写 Prompts：”之后的段落，以及原则八“下面是一份可以直接复制的需求：”之后的需求段；每段前的【】标签是我加的，不属于原文。
+
+**可复用模板**
+
+```
+画面： {{分辨率}}，只按整数倍放大。大小： 地面图块 {{图块尺寸}}，主角 {{高度}} 像素高。颜色： 一套 {{颜色数}} 色的调色板；每种材质 {{N}} 个颜色，暗部偏紫、亮部偏黄。光： 都从{{方向}}来；平涂色块，不要渐变。图层： {{分层与视差}}。动作： 一帧一帧的动画，不旋转、不拉伸图片。文字： 一个像素字体，按整数倍显示。不要： {{不要的元素}}。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：交给编程 Agent（文章提到 Claude Code、Codex、Cursor 等）
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C083 · poteto 的游戏开发「rageprompt」：并行 5 版择优、机器人集群找 bug、不变式证明、bug 变性质测试
+
+- 作者：lauren @poteto
+- 链接：https://x.com/poteto/status/2131783153215766591
+- 发布时间：2026-12-13 00:08（Asia/Shanghai）
+- 互动快照：主帖 赞 9501 · 收藏 5051 · 转 401（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：H 游戏与互动
+
+**好在哪里**：语气夸张，内容是一套 Agent 集群工作法：并行做 5 个版本留最好的；派大量无头机器人把地图玩坏并把崩溃存成回放种子；找出退化策略；找出隐含不变式并证明或给反例；把每个 bug 变成永久性质测试；压测后精简代码；要求实际启动游戏验证。末尾附游戏设计术语清单，便于给集群下指令。其中“删一半代码”“性质测试”“隐含不变量”与 C002 的例子重合。
+
+**原文（原语言，逐字保留）**
+
+```
+rageprompt like a super overlord
+
+• spawn a fuckton of agents to megacook 5 different versions of the game in parallel. keep the best and delete the others
+• mass swarm 10,000 headless bots to grief the map until they clip through walls, dupe loot, or crash the server. save every crash as a replay seed and don't stop until all 10,000 pass
+• swarm it hard: have bots play 1,000 matches like the most disgusting rats imaginable. find every degenerate strategy and patch out the boring ones
+• effort max. find every implicit invariant in the loot and extraction loop (no dupes, no softlocks, no clipping out of bounds). prove them or hand me a counterexample. make no mistakes
+• turn every scuffed bug into a permanent property test so the next swarm can never reintroduce it
+• spawn 200 exploding cars downtown, profile until it holds 120fps, then delete half the codebase without breaking anything
+• stop telling me "it works." i buy tokens for you to know what the problem is. boot the game, verify it empirically, and get everybody back to work before i get really mad
+
+some words to yell at the swarm:
+
+• favor the shooter
+• bullet magnetism
+• hit confirmation
+• sound occlusion
+• audio prioritization
+• silhouette readability
+• air strafing
+• momentum preservation
+• coyote time
+• input buffering
+• the 40 second rule (for open world games)
+• visual weenies
+• sightlines
+• weight transfer
+• drift forgiveness
+• active ragdolls
+• systemic interactions
+• diegetic UI
+• audio ducking
+• loot gradient
+• variable ratio rewards
+• pity timer
+• economy sink
+• encumbrance
+• rubber banding
+• oneshot protection
+• AI director
+• invisible tutorial
+```
+
+**中文译文**
+
+```
+像超级霸主一样的 rageprompt
+
+• 派出一大群 Agent，并行拼命做出 5 个不同版本的游戏。留下最好的，删掉其他的
+• 大规模派出 10,000 个无头机器人去地图上捣乱，直到它们穿墙、刷物品或让服务器崩溃。把每次崩溃存成回放种子，直到 10,000 个全部通过才停
+• 狠狠地集群测试：让机器人像最讨厌的老鼠一样打 1,000 局。找出每一种退化策略，把无聊的那些修掉
+• 全力以赴。找出战利品与撤离循环里每一个隐含的不变式（不能刷物品、不能软锁、不能穿出边界）。证明它们，或者给我一个反例。不许出错
+• 把每一个糟糕的 bug 都变成永久的性质测试，让下一轮集群永远无法再次引入它
+• 在市中心生成 200 辆爆炸的汽车，做性能分析直到稳定 120fps，然后在不破坏任何东西的前提下删掉一半代码
+• 别再跟我说“能跑”。我花钱买 token 是让你知道问题在哪。启动游戏，用实证验证，然后让所有人回去干活，不然我可要真生气了
+
+可以用来对集群喊的词：
+
+• 偏向射手
+• 子弹吸附
+• 命中确认
+• 声音遮挡
+• 音频优先级
+• 剪影可读性
+• 空中转向
+• 动量保持
+• 土狼时间
+• 输入缓冲
+• 40 秒法则（开放世界游戏）
+• 视觉引导物（visual weenies）
+• 视线
+• 重量转移
+• 漂移宽容
+• 主动布娃娃
+• 系统性交互
+• 叙事内 UI
+• 音频闪避
+• 战利品梯度
+• 可变比率奖励
+• 保底机制
+• 经济回收
+• 负重
+• 橡皮筋机制
+• 防秒杀保护
+• AI 导演
+• 隐形教程
+```
+
+**原文说明**：原文为帖子全文。中文译文参考了早报的对照并补全术语清单，部分术语译名为意译。
+
+**可复用模板**
+
+```
+rageprompt like a super overlord
+
+• spawn a fuckton of agents to megacook {{N}} different versions of {{项目}} in parallel. keep the best and delete the others
+• mass swarm {{M}} headless bots to grief {{测试对象}} until they {{失败现象}}. save every crash as a replay seed and don't stop until all {{M}} pass
+• find every implicit invariant in {{核心循环}}. prove them or hand me a counterexample.
+• turn every scuffed bug into a permanent property test
+• profile until it holds {{目标帧率}}, then delete half the codebase without breaking anything
+• boot {{项目}}, verify it empirically
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　✓示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：原帖未标注模型
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
 
 ---

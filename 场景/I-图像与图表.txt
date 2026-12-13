@@ -1,6 +1,6 @@
 # I 图像与图表
 
-共 4 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 6 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C036 · AI 视频前置：人物三视图 + 产品 360° 参考图，避免反复烧额度
 
@@ -688,5 +688,150 @@ Important: {{放在最后的禁止项：No photorealism, no text, no logos, no w
 **适用模型**：Nano Banana 3（原文所用，发布于 ElevenCreative）
 
 **状态**：已入库（每日采集自动入库：2026-12-11）　**复查日期**：2027-03-11
+
+---
+
+## C073 · Nano Banana 3 一张图同时出 9 帧精灵动画和与动作对齐的音频频谱图（由 Neon 写成）
+
+- 作者：fofr @fofrAI
+- 链接：https://x.com/fofrAI/status/2130742061485711704
+- 发布时间：2026-12-10 03:11（Asia/Shanghai）
+- 互动快照：主帖 赞 4935 · 收藏 4721 · 转 277（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：I 图像与图表
+
+**好在哪里**：把“时间”编码进一张静态图：上 75% 是 3×3 的 9 帧精灵表，逐帧写明动作和时间占比；下 25% 是全宽 STFT 频谱图，横轴时间与 9 帧严格对齐，纵轴对数频率 250 Hz–9600 Hz，并用 Inferno/Magma 色标规定响度对应的颜色。透明背景、网格、留白、禁止出现的元素都写成硬性规定，负面清单单独列出。
+
+**原文（原语言，逐字保留）**
+
+```
+Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:
+
+TOP 75% (EXACT 1:1 SQUARE SPRITE SHEET ON TRUE TRANSPARENT BACKGROUND):
+A vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest, perched steadily on a small mossy pixel woodland twig with two tiny green leaves.
+Arrange exactly 9 sequential animation frames in a strict 3x3 grid of 9 equal invisible square cells, reading left-to-right, top-to-bottom (Row 1: Frames 1, 2, 3; Row 2: Frames 4, 5, 6; Row 3: Frames 7, 8, 9). Crisp 16-bit SNES/GBA pixel art with clean dark pixel outlines, sharp unblurred pixel clusters, rich retro colors, consistent sprite scale, fixed camera viewpoint, and identical invisible ground/anchor level across all 9 frames so the animation loops smoothly without jitter. Keep generous empty transparent margin (at least 15% padding on all four sides) inside every cell so sparks, wings, splashes, flames, or lightning never touch or cross cell boundaries. Zero grid lines, zero cell borders, zero divider rules, zero frame numbers, zero text, zero comic sound words, and zero floating musical note icons anywhere.
+
+Frame-by-frame motion:
+- Frame 1 (top-left, 0-11% time): Cardinal perched quietly in crisp side profile, beak closed, feathers smooth.
+- Frame 2 (top-center, 11-22%): Cardinal puffs its chest slightly and tilts its head upward, preparing to sing, beak still closed.
+- Frame 3 (top-right, 22-33%): First whistled note—beak opens wide, throat puffed, wings lifted slightly.
+- Frame 4 (mid-left, 33-44%): Brief breath between notes—beak nearly closed, tail dipping lightly.
+- Frame 5 (mid-center, 44-56%): Second higher soaring note—beak wide open tilted skyward, wings fluttering excitedly.
+- Frame 6 (mid-right, 56-67%): Quick transition pause—wings tucking half-way in, head leveling.
+- Frame 7 (bottom-left, 67-78%): Third sweeping trill note—beak open wide, crest tall, gentle wing flutter.
+- Frame 8 (bottom-center, 78-89%): Beak snapping shut, wings folding neatly against body.
+- Frame 9 (bottom-right, 89-100%): Cardinal perched calmly and silently back in resting pose.
+
+BOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM):
+The bottom 25% of the canvas is a seamless, full-width edge-to-edge pure #000000 solid black rectangular scientific STFT audio spectrogram plot (single continuous uninterrupted time-frequency image from the left edge to the right edge, NOT split into 9 boxes). Horizontal X-axis = linear time synchronized strictly to the 9 sprite frames from Frame 1 at the far left edge (0%) to Frame 9 at the far right edge (100%). Vertical Y-axis = logarithmic frequency from 250 Hz at the bottom edge to 9600 Hz at the top edge of the spectrogram strip. Render acoustic energy strictly in a scientific Inferno/Magma heat palette where pure #000000 black = silence, deep violet/indigo = very quiet, magenta/crimson = soft, bright orange = moderate, and glowing pale yellow-white = loudest peak. Keep silent regions pure #000000 black.
+
+Exact time-frequency acoustic content aligned to Frames 1 through 9:
+- Far left (0-22%, Frames 1-2) and far right (78-100%, Frames 8-9): Pure #000000 black silence.
+- Three distinct separated melodic whistled bird-call phrases across 22-78% (Frames 3, 5, and 7) separated by narrow pure-black breath gaps at ~36-42% and ~58-64%:
+  1. First phrase (23-36%): Bright yellow-white smoothly down-sweeping then rising arched whistle fundamental ribbon between 1.5 kHz and 2.8 kHz.
+  2. Second phrase (43-57%): Bright glowing arched whistle fundamental sweeping cleanly from 1.8 kHz up to 3.8 kHz and curving gently down.
+  3. Third phrase (64-77%): Crisp two-part arched whistle fundamental curving smoothly between 1.2 kHz and 3.2 kHz.
+- Directly above each of the three bright fundamental curves, draw crisp fainter parallel orange-to-magenta 2nd harmonic and deep-violet 3rd harmonic overtone ribbons tracing the exact same smooth frequency contour against pure #000000 black silence. Zero background noise and zero musical note symbols.
+
+STRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM:
+NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.
+```
+
+**中文译文**
+
+```
+在透明背景上、带真正透明的 alpha 通道进行隔离（不要白色背景、不要棋盘格图案、精灵后面不要实心底色）。创建一张 3:4 竖版合成图，包含两个紧密同步的区域：
+
+上方 75%（在真正透明背景上的精确 1:1 正方形精灵图）：
+一只鲜艳深红色的北美红雀，脸上有醒目的黑色面罩，头顶有尖尖的冠羽，稳稳地停在一根长着苔藓的像素风林地细枝上，枝上有两片小绿叶。
+把恰好 9 个连续动画帧排成严格的 3×3 网格，由 9 个大小相同的隐形正方形格子组成，按从左到右、从上到下的顺序阅读（第 1 行：第 1、2、3 帧；第 2 行：第 4、5、6 帧；第 3 行：第 7、8、9 帧）。清晰的 16 位 SNES/GBA 像素画风，干净的深色像素描边，锐利不模糊的像素块，丰富的复古色彩，精灵比例一致，固定的镜头视角，9 帧的隐形地面/锚点高度完全一致，让动画能平滑循环、不抖动。每个格子内四边都保留充足的透明空白（至少 15% 的边距），让火花、翅膀、水花、火焰或闪电永远不会碰到或越过格子边界。任何地方都不要网格线、格子边框、分隔线、帧编号、文字、漫画拟声词和漂浮的音符图标。
+
+逐帧动作：
+- 第 1 帧（左上，0-11% 时间）：红雀以清晰的侧面安静地停着，喙闭合，羽毛平整。
+- 第 2 帧（上中，11-22%）：红雀微微鼓起胸脯，抬头向上，准备鸣叫，喙仍然闭合。
+- 第 3 帧（右上，22-33%）：第一个哨音——喙大张，喉部鼓起，翅膀微微抬起。
+- 第 4 帧（中左，33-44%）：音符之间短暂换气——喙几乎闭合，尾巴轻轻下垂。
+- 第 5 帧（正中，44-56%）：第二个更高、更悠扬的音——喙大张并朝天倾斜，翅膀兴奋地扑动。
+- 第 6 帧（中右，56-67%）：快速过渡停顿——翅膀收拢一半，头回到水平。
+- 第 7 帧（左下，67-78%）：第三个绵长的颤音——喙大张，冠羽竖起，翅膀轻柔扑动。
+- 第 8 帧（下中，78-89%）：喙迅速合上，翅膀整齐地收拢贴在身体两侧。
+- 第 9 帧（右下，89-100%）：红雀平静、安静地回到休息姿势。
+
+下方 25%（全宽 3:1、纯黑的 STFT 音频频谱图）：
+画布下方 25% 是一张无缝、全宽、从左边缘到右边缘的纯 #000000 黑色矩形科学 STFT 音频频谱图（从左边缘到右边缘是一张连续不间断的时间-频率图像，不要拆成 9 个格子）。横轴 X = 与 9 个精灵帧严格同步的线性时间，从最左边缘的第 1 帧（0%）到最右边缘的第 9 帧（100%）。纵轴 Y = 对数频率，从频谱条底边的 250 Hz 到顶边的 9600 Hz。只用科学的 Inferno/Magma 热力色板渲染声音能量：纯 #000000 黑色 = 静音，深紫/靛蓝 = 非常安静，品红/深红 = 轻声，亮橙色 = 中等，发光的淡黄白色 = 最响的峰值。静音区域保持纯 #000000 黑色。
+
+与第 1 到第 9 帧对齐的精确时间-频率声音内容：
+- 最左侧（0-22%，第 1-2 帧）和最右侧（78-100%，第 8-9 帧）：纯 #000000 黑色静音。
+- 在 22-78%（第 3、5、7 帧）之间有三段彼此分开的旋律性哨音鸟鸣，之间由约 36-42% 和 58-64% 处的窄纯黑换气间隙隔开：
+  1. 第一段（23-36%）：一条亮黄白色、先平滑下滑再上扬的拱形哨音基频带，位于 1.5 kHz 到 2.8 kHz 之间。
+  2. 第二段（43-57%）：一条明亮发光的拱形哨音基频，从 1.8 kHz 平滑上扫到 3.8 kHz，再缓缓向下弯曲。
+  3. 第三段（64-77%）：一条清晰的两段式拱形哨音基频，在 1.2 kHz 到 3.2 kHz 之间平滑弯曲。
+- 在三条明亮基频曲线的正上方，画出清晰但更淡、与之平行的橙色到品红 2 次谐波和深紫 3 次谐波泛音带，沿着完全相同的平滑频率轮廓，衬在纯 #000000 黑色静音上。不要背景噪音，不要音符符号。
+
+频谱图与接缝的严格禁止项：
+不要坐标轴，不要 L 形边框线，不要刻度，不要网格线，不要基线横条，精灵区和频谱图之间不要水平边框或分隔线，不要面板分隔线，不要文字标签，不要频率或时间说明，不要色标条，不要波形线，频谱图内任何地方都不要音符图标。
+```
+
+**原文说明**：原文取自作者线程第二帖（回复）正文 “Prompt written by Neon:” 之后的全文，去掉了该标签行。
+
+**可复用模板**
+
+```
+Isolated on a transparent background with a true transparent alpha channel. Create a single 3:4 vertical composite image containing two tightly synchronized zones:
+
+TOP 75% (SPRITE SHEET): {{主体描述}}. Arrange exactly 9 sequential animation frames in a strict 3x3 grid. {{画风与一致性要求}}
+
+Frame-by-frame motion:
+{{逐帧动作与时间占比}}
+
+BOTTOM 25% (STFT AUDIO SPECTROGRAM): {{频谱图规格：时间轴与帧对齐、频率范围、色标}}
+
+Exact time-frequency acoustic content aligned to Frames 1 through 9:
+{{按时间段写声音内容}}
+
+STRICT PROHIBITIONS: {{不要出现的元素}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（图像模型）；提示词由 Gemini 4 Neon 写成（作者说明）
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C075 · Nano Banana 3 把单词藏进建筑和场景：难发现、发现后无法忽视
+
+- 作者：fofr @fofrAI
+- 链接：https://x.com/fofrAI/status/2131027783585239199
+- 发布时间：2026-12-10 22:06（Asia/Shanghai）
+- 互动快照：主帖 赞 1116 · 收藏 417 · 转 41（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 场景：I 图像与图表
+
+**好在哪里**：很短的模板，先描述效果（嵌入隐藏单词，难以发现，一旦发现就无法忽视），再给三个可替换位置：单词、字体、建筑风格，方便批量变体。
+
+**原文（原语言，逐字保留）**
+
+```
+make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word "nano banana", use [font], set it in [architecture style]
+```
+
+**中文译文**
+
+```
+做一张嵌入隐藏单词的照片，让这个词很难被看见，直到你发现它，然后你就再也无法忽视它。使用单词 "nano banana"，使用 [字体]，把它放进 [建筑风格] 里。
+```
+
+**原文说明**：原文取自帖子正文引用行（以 “> ” 开头），去掉了引用符；帖尾图片链接未收入。
+
+**可复用模板**
+
+```
+make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word "{{单词}}", use [font], set it in [architecture style]
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（原帖）
+
+**状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
 
 ---
