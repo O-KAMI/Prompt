@@ -8,6 +8,7 @@
 - 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：本机 curl 被重定向到地区不可用页（claude.com/app-unavailable-in-region），属本机出口限制；网页读取工具能读到正文，页面仍在
 - 场景：K 安全与数据安全
 
 **好在哪里**：先给原则（考虑可逆性和影响），再分三类列出必须确认的动作（破坏性、难以撤销、他人可见），最后堵住常见捷径（不要用 --no-verify 绕过检查、不要丢弃陌生文件）。是「何时停下来问人」这个要素的标准写法，对安全运维类 Agent 尤其适用。
@@ -68,6 +69,7 @@ When encountering obstacles, do not use {{危险捷径}} as a shortcut.
 - 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：本机 curl 被重定向到地区不可用页（claude.com/app-unavailable-in-region），属本机出口限制；网页读取工具能读到正文，页面仍在
 - 场景：K 安全与数据安全
 
 **好在哪里**：把数据最小化（只用后四位）、资金动作必须由人放行、「说做过检查必须有本次会话的工具结果为证」、不得以他人名义发送未经本人看过的消息，写成一组可检查的硬规则。偏数据安全与合规，适合你关注的方向，但篇幅长，使用时按岗位裁剪。

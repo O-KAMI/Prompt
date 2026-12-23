@@ -1,0 +1,1004 @@
+{
+ "date": "2026-12-18",
+ "kind": "daily",
+ "daily_runs": [
+  {
+   "run_at": "2026-12-18 每日采集（Asia/Shanghai）",
+   "kind": "daily",
+   "window_start_utc": "2026-12-15T03:50:00Z",
+   "queries": "Q1–Q8、COPY、ZH、M1、M2、种子 4 组（含 @Voxyz_ai、@fofrAI、@gregisenberg），各取 relevancy 与 recency 一页（25 条）；补取：get_posts_by_ids、作者回复与会话查询、早报与周报原帖",
+   "filed": [
+    {
+     "id": "C287",
+     "scenario": "C",
+     "title": "从长会话中沉淀 Skill：回顾全过程，写清流程、试错后定下的参数与偏好、判断与处理方式、失败做法和项目约定，要求新会话只读这个 Skill 也能做出同样质量的结果",
+     "url": "https://x.com/dotey/status/2133377437467554103",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 268,
+      "bookmarks": 398,
+      "reposts": 31,
+      "quotes": 12,
+      "replies": 92
+     },
+     "report_source": "X 早报 2026-12-18「提示词与命令」收录；X 周报 2026-12-12 至 12-18 提及（补录；赞 268、收藏 398）",
+     "entry": {
+      "id": "C287",
+      "key": "dotey_skill",
+      "title": "从长会话中沉淀 Skill：回顾全过程，写清流程、试错后定下的参数与偏好、判断与处理方式、失败做法和项目约定，要求新会话只读这个 Skill 也能做出同样质量的结果",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/dotey/status/2133377437467554103",
+       "author": "宝玉",
+       "handle": "@dotey",
+       "post_time_cst": "2026-12-17 09:43",
+       "engagement_main": {
+        "likes": 268,
+        "bookmarks": 398,
+        "reposts": 31,
+        "quotes": 12,
+        "replies": 92
+       },
+       "engagement_fetched": "2026-12-18 约 11:54–12:20（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条把长会话里积累的隐性经验固化成 Skill 的元提示词。它列出五个重点部分：完整流程和关键步骤、反复试错后定下的参数边界和偏好、遇到不同情况时的判断与处理并附本次例子、失败过的做法和被纠正的方向及原因、项目特有的约定和规则。最后一句要求“一个没看过这个会话的新会话，只读这个 Skill，用同样的输入也能做出同样质量的视频”，逼模型补上会话里不用说也懂的隐含信息，这是作者特别强调的关键。把“做视频”换成自己的任务类型即可套用。",
+      "prompt_original": "回顾这个会话里做视频的全过程，尤其是刚才这个满意的视频，把经验整理成一个视频制作 Skill。重点写清楚这几部分：\n\n- 完整的制作流程和关键步骤\n- 反复试错后定下来的参数、边界和偏好\n- 遇到不同情况时怎么判断、怎么处理，最好附上本次的具体例子\n- 失败过的做法和我纠正过的方向，以及为什么不行\n- 这个项目特有的约定和规则\n\n要求：一个没看过这个会话的新会话，只读这个 Skill，用同样的输入也能做出同样质量的视频。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @dotey 帖子中“提示词参考如下：”之后以引用格式（每行以“>”开头）给出的提示词，中文原文，逐字保留，去掉了每行开头的引用符号“>”。X 早报 2026-12-18「提示词与命令」收录，X 周报 2026-12-12 至 12-18 也提到。",
+      "template": "回顾这个会话里做[{{任务类型}}]的全过程，尤其是刚才这个满意的[{{成果}}]，把经验整理成一个[{{任务类型}}] Skill。重点写清楚这几部分：\n\n- 完整的制作流程和关键步骤\n- 反复试错后定下来的参数、边界和偏好\n- 遇到不同情况时怎么判断、怎么处理，最好附上本次的具体例子\n- 失败过的做法和我纠正过的方向，以及为什么不行\n- 这个项目特有的约定和规则\n\n要求：一个没看过这个会话的新会话，只读这个 Skill，用同样的输入也能做出同样质量的[{{成果}}]。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "通用（作者用于代码做视频的 Skill）",
+      "tags": [
+       "Skill",
+       "经验沉淀",
+       "长会话",
+       "上下文",
+       "元提示"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-18",
+      "review_date": "2027-03-18",
+      "filed_at": "2026-12-18",
+      "filed_by": "每日采集·早报/周报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报或周报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-18「提示词与命令」收录；X 周报 2026-12-12 至 12-18 提及（补录；赞 268、收藏 398）"
+     }
+    },
+    {
+     "id": "C288",
+     "scenario": "F",
+     "title": "Muse Video 2 参考图锁脸：长相发型妆容服装全部照参考图，10 秒一镜到底按秒分段写镜头，甩镜转场不许推迟，全程只有一个人物，附负面词",
+     "url": "https://x.com/Lonely__MH/status/2133468463574528289",
+     "prompt_page_url": "https://x.com/Lonely__MH/status/2133468467932381640",
+     "engagement": {
+      "likes": 215,
+      "bookmarks": 202,
+      "reposts": 18,
+      "quotes": 2,
+      "replies": 31
+     },
+     "report_source": "X 早报 2026-12-18「提示词与命令」收录（补录；赞 215、收藏 202）",
+     "entry": {
+      "id": "C288",
+      "key": "lonely_ref",
+      "title": "Muse Video 2 参考图锁脸：长相发型妆容服装全部照参考图，10 秒一镜到底按秒分段写镜头，甩镜转场不许推迟，全程只有一个人物，附负面词",
+      "scenario": "F",
+      "scenario_name": "AI 视频模型",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Lonely__MH/status/2133468463574528289",
+       "author": "Lonely",
+       "handle": "@Lonely__MH",
+       "post_time_cst": "2026-12-17 15:44",
+       "engagement_main": {
+        "likes": 215,
+        "bookmarks": 202,
+        "reposts": 18,
+        "quotes": 2,
+        "replies": 31
+       },
+       "engagement_fetched": "2026-12-18 约 11:54–12:20（Asia/Shanghai）",
+       "prompt_in_reply": true,
+       "prompt_page_url": "https://x.com/Lonely__MH/status/2133468467932381640",
+       "engagement_prompt_reply": {
+        "likes": 25,
+        "bookmarks": 35,
+        "reposts": 1,
+        "quotes": 0,
+        "replies": 0
+       },
+       "engagement_note": "互动快照为主帖（演示帖）；提示词所在的作者回复赞 25、收藏 35"
+      },
+      "why_good": "一条用参考图锁定人物一致性的单镜头视频提示词。开头就把长相、发型、妆容、服装全部绑定到参考图，并禁止额外妆容、换脸和改脸型；然后按 0–2s、2–3s、3–5s、5–10s 分段写镜头角度、动作和转场，特别说明 360° 甩镜时旋转的只是镜头和背景、人物保持同一人连续转过去，避免转场变成换人；再规定手持感、景深、皮肤质感和唯一人物，最后给出画幅帧率和一串负面词（复制人、双人、重影、换脸等）。",
+      "prompt_original": "一张参考图定人：长相、发型、妆容、服装全部照参考图来，不额外添加妆容细节，不换脸、不改脸型。场景：海边木栈道，日落前金色逆光，海面波光、栏杆与远处灯塔虚化成背景。10 秒一镜到底、绝不切镜：0–2s 低角度仰拍，沿栈道边走边摆；2–3s 卡在音乐重拍上甩手机 360° 旋转转场，带强运动模糊且不许推迟——旋转的只是镜头和背景，人物始终是同一个人、同一个身体连续转过去；3–5s 侧面跟拍与低角度仰拍交替；5–10s 转前置自拍，微笑拨头发，最后看向镜头收尾。全程手持轻微晃动、真实手机抓拍感、浅景深；皮肤保留毛孔与自然油光、不磨皮，海风吹动发丝和衣摆。全程画面里有且只有一个人物。卡点音乐，甩镜瞬间卡重拍。9:16、30fps。负面词：复制人、双人、重影、换脸、服装变化、甩镜推迟、手指错乱、硬切、水印、字幕。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @Lonely__MH 在自己演示帖评论区的回复（“提示词：”之后），中文原文，逐字保留。互动快照记的是演示主帖 https://x.com/Lonely__MH/status/2133468463574528289 （赞 215、收藏 202），回复本身赞 25、收藏 35。X 早报 2026-12-18「提示词与命令」收录。",
+      "template": "一张参考图定人：长相、发型、妆容、服装全部照参考图来，不额外添加妆容细节，不换脸、不改脸型。场景：[{{场景与光线}}]。10 秒一镜到底、绝不切镜：0–2s [{{镜头与动作}}]；2–3s [{{转场}}]；3–5s [{{镜头}}]；5–10s [{{结尾动作}}]。全程手持轻微晃动、真实手机抓拍感、浅景深；皮肤保留毛孔与自然油光、不磨皮。全程画面里有且只有一个人物。9:16、30fps。负面词：复制人、双人、重影、换脸、服装变化、手指错乱、硬切、水印、字幕。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Muse Video 2（作者所述）",
+      "tags": [
+       "参考图",
+       "人物一致性",
+       "锁脸",
+       "一镜到底",
+       "负面词",
+       "竖屏"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-18",
+      "review_date": "2027-03-18",
+      "filed_at": "2026-12-18",
+      "filed_by": "每日采集·早报/周报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报或周报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-18「提示词与命令」收录（补录；赞 215、收藏 202）"
+     }
+    },
+    {
+     "id": "C289",
+     "scenario": "C",
+     "title": "Map friction：让 Agent 沿用户路径找出卡住的规则、限制和缺失工具，逐条引用证据，保留保护安全隐私资金的规则，画成离线 HTML 地图并给出优先改进路线",
+     "url": "https://x.com/Voxyz_ai/status/2133590543422918993",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 36,
+      "bookmarks": 55,
+      "reposts": 2,
+      "quotes": 0,
+      "replies": 0
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C289",
+      "key": "voxyz_map",
+      "title": "Map friction：让 Agent 沿用户路径找出卡住的规则、限制和缺失工具，逐条引用证据，保留保护安全隐私资金的规则，画成离线 HTML 地图并给出优先改进路线",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Voxyz_ai/status/2133590543422918993",
+       "author": "Vox",
+       "handle": "@Voxyz_ai",
+       "post_time_cst": "2026-12-17 23:50",
+       "engagement_main": {
+        "likes": 36,
+        "bookmarks": 55,
+        "reposts": 2,
+        "quotes": 0,
+        "replies": 0
+       },
+       "engagement_fetched": "2026-12-18 约 11:54–12:20（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条让 Agent 审查自身工作环境并可视化阻碍的提示词。它先指定用最新模型的最高推理强度，并要求把模型和强度写在地图上；然后沿“谁想做什么”的路径找等待、猜测、重复和卡住的地方，每个阻碍都要说明拖慢了哪个目标并就地引用来源，区分看到的和推断的；专门要求把保护安全、隐私或资金的审批和规则标为“保留”，绝不建议削弱；输出限定为可离线的自包含 HTML，目标作目的地、阻碍放在发生处；最后给出优先改进路线，并声明浏览路线不等于批准、只写地图不改工作。完成标准可检查：每个阻碍关联目标并有证据、不联网、敏感信息标“仅限内部”。",
+      "prompt_original": "Map friction\n\nMap <the part you name, e.g. my agent setup>. With none, take the obvious focus from the conversation, or ask \"Which part should I map?\"\n\n1. Run on the strongest model\n\nRun it on the newest model at its highest reasoning effort; as of December 2026 that is GPT-6.3 Astra on max. If a newer model is out, use that. Write the model and effort on the map.\n\n2. Walk the path\n\nStart with who is trying to do what. Follow the usual path to the goal, branching only where a side path could change the advice. Where do they wait, guess, repeat work or get stuck? Look for rules, restrictions, awkward steps, assumptions and missing tools, including the agent's own instructions, permissions and tools when they sit on the path. For each blocker, say how it slows a specific goal and cite the source right there (file:line, a short quote, a screen or a log entry). Keep what you saw apart from what you infer, and leave unknowns open.\n\n3. Keep what protects\n\nMark approvals and rules that protect safety, privacy or money as Keep. Never suggest removing or weakening them. Unlocking one means cutting the avoidable work around it, such as gathering the evidence for an approval in one place.\n\n4. Draw the map\n\nMake one self-contained HTML map that works offline. Save it where the project keeps its outputs; otherwise in a local folder that is never published or deployed. Let the focus set the depth, size and look. Make goals the destinations. Put each blocker where it happens along the way and draw a path to every goal it slows. Selecting a place shows its evidence and impact. If the first view reads like a report or grouped lists, redraw it so a reader can trace the journey at a glance.\n\n5. Rub the lamp\n\nEnd the map with a short \"Rub the lamp\" route through the places worth tackling first. At each stop, propose one small change and say how to tell whether it helped. Exploring the route approves nothing. Write only the map and leave the work untouched.\n\nDone when\n\nCheck the file itself: every blocker links to a goal and cites its evidence, and nothing loads from the network. Name any visual check you could not do. Leave secrets out; if the page holds local paths, usernames or private numbers, label it Internal only. Return the file's path without opening a browser.",
+      "prompt_zh": "绘制摩擦地图\n\n绘制<你指定的部分，例如“我的 Agent 配置”>。如果没有指定，就从对话中选取显而易见的重点，或者询问“要绘制哪一部分？”\n\n1. 用最强的模型运行\n\n用最新的模型、以它最高的推理强度来运行；截至 2026 年 12 月，这是 GPT-6.3 Astra 的 max。如果已经有更新的模型，就用那个。把所用的模型和推理强度写在地图上。\n\n2. 沿着路径走一遍\n\n先弄清是谁想做什么。沿着通往目标的常规路径走，只在某条支路可能改变建议时才分叉。他们在哪里等待、猜测、重复劳动或卡住？寻找规则、限制、别扭的步骤、假设和缺失的工具，如果 Agent 自身的指令、权限和工具位于这条路径上，也要包括在内。对每个阻碍，说明它如何拖慢某个具体目标，并就地引用来源（文件:行号、一句简短引文、一张截图或一条日志）。把你看到的和你推断的分开，未知之处保持开放。\n\n3. 保留起保护作用的东西\n\n把保护安全、隐私或资金的审批和规则标记为“保留”。绝不建议移除或削弱它们。解锁这类阻碍，意味着削减它周围可以避免的工作，例如把审批所需的证据集中到一处。\n\n4. 绘制地图\n\n制作一个可离线使用的自包含 HTML 地图。把它保存在项目存放产出的位置；否则保存在一个绝不发布或部署的本地文件夹中。由重点决定深度、大小和外观。把目标作为目的地。把每个阻碍放在它发生的位置，并画出通往它拖慢的每个目标的路径。选中某个地点时显示它的证据和影响。如果第一眼看上去像一份报告或分组列表，就重新绘制，让读者一眼就能顺着这段旅程看下去。\n\n5. 摩擦神灯\n\n在地图末尾加一条简短的“摩擦神灯”路线，经过最值得优先处理的地点。在每一站，提出一个小改动，并说明如何判断它是否有帮助。浏览这条路线不代表批准任何事情。只写地图，不改动实际工作。\n\n完成标准\n\n检查文件本身：每个阻碍都关联到一个目标并引用了证据，且没有任何内容从网络加载。指出你无法完成的任何视觉检查。不要包含机密；如果页面含有本地路径、用户名或私人数字，就标注“仅限内部”。返回文件路径，不要打开浏览器。",
+      "original_note": "原文取自 @Voxyz_ai 帖子“𝗳𝘂𝗹𝗹 𝗽𝗿𝗼𝗺𝗽𝘁 ↓”之后、到“𝗼𝗻𝗲 𝗺𝗼𝗿𝗲 𝘁𝗵𝗶𝗻𝗴”之前的内容，英文原文，逐字保留。帖子引用了同一作者的审计提示词帖（已入库 C266），本条是不同的提示词。",
+      "template": "Map friction\n\nMap <{{要绘制的部分，例如 my agent setup}}>. With none, take the obvious focus from the conversation, or ask \"Which part should I map?\"\n\n1. Run on the strongest model\n...\n2. Walk the path\n...\n3. Keep what protects\n...\n4. Draw the map\n...\n5. Rub the lamp\n...\nDone when\nCheck the file itself: every blocker links to a goal and cites its evidence, and nothing loads from the network. ...",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra / Codex（帖子所述）",
+      "tags": [
+       "摩擦地图",
+       "阻碍审计",
+       "证据引用",
+       "HTML 地图",
+       "保留安全规则",
+       "skill"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-18",
+      "review_date": "2027-03-18",
+      "filed_at": "2026-12-18",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C290",
+     "scenario": "F",
+     "title": "Kling 4.5 以两张分镜图为首尾帧生成 45 秒手绘 2D 打斗：72 个关键姿势，写明视觉特征、FPV 式镜头、按秒分段的动作与冲击画面切换，以及声音",
+     "url": "https://x.com/Yun_HDY/status/2133541561375817912",
+     "prompt_page_url": "https://x.com/Yun_HDY/status/2133541565742428224",
+     "engagement": {
+      "likes": 940,
+      "bookmarks": 1006,
+      "reposts": 70,
+      "quotes": 11,
+      "replies": 15
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C290",
+      "key": "yun_monster",
+      "title": "Kling 4.5 以两张分镜图为首尾帧生成 45 秒手绘 2D 打斗：72 个关键姿势，写明视觉特征、FPV 式镜头、按秒分段的动作与冲击画面切换，以及声音",
+      "scenario": "F",
+      "scenario_name": "AI 视频模型",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Yun_HDY/status/2133541561375817912",
+       "author": "Yun",
+       "handle": "@Yun_HDY",
+       "post_time_cst": "2026-12-17 20:35",
+       "engagement_main": {
+        "likes": 940,
+        "bookmarks": 1006,
+        "reposts": 70,
+        "quotes": 11,
+        "replies": 15
+       },
+       "engagement_fetched": "2026-12-18 约 11:54–12:20（Asia/Shanghai）",
+       "prompt_in_reply": true,
+       "prompt_page_url": "https://x.com/Yun_HDY/status/2133541565742428224",
+       "engagement_prompt_reply": {
+        "likes": 28,
+        "bookmarks": 53,
+        "reposts": 2,
+        "quotes": 0,
+        "replies": 0
+       }
+      },
+      "why_good": "一条把分镜图转成连续动作视频的视频模型提示词。它先规定两张分镜图分别对应 00–22 秒和 22–45 秒、各 36 个姿势，阅读顺序为从左到右六列六行，并把 72 幅画定义为关键姿势，让模型据此补全动作；视觉特征部分写清画风、色彩、场景和两个角色的外形与体型差；镜头部分把摄影机设定为“无所畏惧的 FPV 特技飞行员”，说明追逐、冲过头、甩镜等运动方式；动作按 00–07s 到 37–45s 分段，写明每一拍的攻防、方位和画面风格切换（单色撞击画面、石墨笔触、航拍恢复色彩），并精确到 41.65s、43.25s；最后列出声音元素。",
+      "prompt_original": "MONSTER RUMBLE — 45-second original hand-drawn 2D action animation. Animate the illustrated choreography as a single immersive full-screen 16:9 fight. The Start frame storyboard contains 36 sequential poses for 00–22s. The End frame storyboard contains 36 sequential poses for 22–45s. Read each sheet left to right, six columns and six rows. Treat all 72 drawings as animation key poses. Expand each pose into an individual full-screen world with fluid connecting action. Begin immediately in close combat and finish in a distant view of the devastated arena.\n\n[VISUAL IDENTITY]\nRaw expressive hand-drawn action animation, broken black ink contours, overlapping pencil construction, powerful gesture poses, dry-brush colour masses, extreme foreshortening. Burning orange sunset, coral clouds, golden fractured stone, indigo spectator stands, monumental stone pillars around a circular arena. Accumulate damage throughout the fight. Dust, cloth and falling rubble retain their momentum. Kai is a compact athletic adult human, spiky ivory hair, sharp focused eyes, bare torso, loose white martial arts trousers, bare feet, long crimson waist sash. Calm, precise, understated expression, clearly drawn eyes, nose and mouth. Brutus is a gigantic muscular upright brown rhinoceros fighter, three times Kai's height, massive shoulders, enormous fists, one curved ivory nasal horn, broad muzzle, fierce eyes and crimson waist cloth. He moves with shocking speed and enormous weight. Maintain recognizable faces and consistent proportions.\n\n[ACTION & CAMERA]\nDense continuous exchanges in a small number of long connected tracking shots. Every action creates an immediate physical response. Attacks overlap, guards redirect force, bodies compress before launching, cloth follows through. Violent acceleration alternating with abrupt stops, stretched action poses, hard contact and brief impact holds. Camera behaves like a fearless FPV stunt pilot inside the fight: chase at ground level, react a fraction late, overshoot, whip around and accelerate to catch up. Let huge fists and falling stones sweep across the foreground. Use carefully timed viewpoint changes for recognition, danger and decisive contact. Emphasize readable body mechanics and dramatic changes of scale.\n\n[00–07s]\nOpen inches from Kai as Brutus's huge right fist misses his face. Kai leans away, ducks the incoming left hook and dives inside. A right body blow flows directly into a left rib hook. Brutus absorbs both and drives his knee upward into Kai's crossed forearms, launching him. Chase the rising Kai. Brutus throws a straight at him midair. Kai plants both soles on the advancing knuckles, compresses his knees, springs off and twists into a spinning heel kick. Brutus blocks beside his jaw. Kai rebounds sideways.\n\n[07–14s]\nKai touches down, turns sharply and accelerates around Brutus's blind side. Track his feet, then rise behind the giant. Kai lands a right fist against the left ribs, ducks a backward elbow, sprints around the back and kicks the opposite flank. Brutus swings through empty air. Suddenly he stops chasing and anticipates the pattern. Kai repeats his low entry toward the left ribs. Brutus catches Kai's right forearm in his open left hand. Violent stop; the crimson sash and dust continue past them.\n\n[14–22s]\nBrutus hoists Kai by that arm, pivots and slams him into stone. A brief black, ivory and crimson impact drawing. Maintaining the grip, Brutus sprints while dragging Kai through the slabs, carving a trench. Kai braces with his free hand. Brutus plants a foot, rotates and releases Kai toward a massive pillar. Kai crashes through its center. Fly through the opening behind him as the column collapses. Brutus launches past the camera, overtakes airborne Kai and joins both fists overhead. A downward hammer strike drives Kai vertically toward the floor. Plunge after him.\n\n[22–31s]\nKai hits the ground, creating a circular crater. Brutus lands beside him and punches down through the dust. Sound drops away. Reveal Kai crouching, stopping the giant right fist with his left palm. Stone chips fall in the stillness. He slowly stands beneath the pressure, lifts his head and smiles faintly for the first time. His toes grip fractured stone. Kai redirects the fist outward, slips inside and explodes upward with a right uppercut. Black pencil and white paper, crimson sash accent at contact. Colour returns as Brutus lifts completely off the ground. Kai pursues.\n\n[31–37s]\nKai throws a left straight in the air. Brutus deflects it and counters with a right elbow. Kai arches away and kicks off his chest with both feet. Both land and immediately launch again. Kai parries a right straight, punches the body, blocks a left hook and converts the skid into a spinning back kick. Brutus blocks. Their right fists collide head-on in a stark monochrome impact drawing. The ground splits radially. Brutus skids left, Kai right.\n\n[37–45s]\nQuiet breathing. Brutus opens his left hand to repeat the earlier catch. Kai lowers his shoulder. Both charge at 39s. Kai deliberately repeats the same right-hand entry, then retracts it just before the fingers close. Slip under the empty grasp, plant the lead foot, rotate through the hips and drive the decisive right punch into the solar plexus at 41.65s. Switch to raw graphite and crimson, invert the silhouettes, dissolve into white. At 43.25s restore sunset colour in a vast aerial view. Brutus lands on the distant left, Kai lowers his fist at center-right. A delayed circular shockwave tears through the ruined arena. Hold the aftermath.\n\n[SOUND]\nsharp air displacement, cloth snaps, heavy body impacts, cracking stone, falling rubble, breath, sudden quiet and thunderous final impact.",
+      "prompt_zh": "MONSTER RUMBLE — 45 秒原创手绘 2D 动作动画。把图示的动作编排做成一场沉浸式的全屏 16:9 打斗。起始帧分镜图包含 00–22 秒的 36 个连续姿势。结束帧分镜图包含 22–45 秒的 36 个连续姿势。每张图从左到右阅读，六列六行。把全部 72 幅画当作动画关键姿势。把每个姿势扩展成一个独立的全屏世界，并用流畅的衔接动作连接。一开始就进入近身搏斗，最后以被摧毁的竞技场的远景结束。\n\n[视觉特征]\n原始、富有表现力的手绘动作动画，断裂的黑色墨线轮廓，重叠的铅笔构稿线，有力的动态姿势，干刷色块，极端的透视缩短。炽热的橙色日落、珊瑚色云朵、金色的碎裂石块、靛蓝色的观众席、环绕圆形竞技场的巨大石柱。打斗过程中伤害不断累积。尘土、衣物和坠落的碎石保持其运动惯性。Kai 是一名身材紧凑、健壮的成年人类，象牙白的刺猬头，锐利专注的眼睛，赤裸上身，宽松的白色武术裤，赤脚，系着长长的深红色腰带。神情平静、精准、内敛，眼睛、鼻子和嘴清晰可辨。Brutus 是一头巨大、肌肉发达、直立的棕色犀牛斗士，身高是 Kai 的三倍，肩膀宽厚，拳头巨大，鼻上有一只弯曲的象牙色角，口鼻宽阔，眼神凶狠，系着深红色腰布。它的动作快得惊人，同时分量极重。保持可辨认的面部和一致的比例。\n\n[动作与镜头]\n在少数几个连续的长跟拍镜头中进行密集、不间断的交锋。每个动作都会立刻引发身体上的反应。攻击相互重叠，防守改变力的方向，身体在发力前先压缩，衣物随之甩动。猛烈的加速与突然的停顿交替，拉伸的动作姿势，猛烈的撞击和短暂的冲击定格。镜头像一位无所畏惧的 FPV 特技飞行员置身打斗之中：贴地追逐，反应慢半拍，冲过头，猛地转身再加速追上。让巨大的拳头和坠落的石块从前景扫过。在需要识别、制造危险和决定性接触的时刻，使用精心把握时机的视角切换。强调清晰可读的身体力学和戏剧性的尺度变化。\n\n[00–07 秒]\n从距 Kai 几英寸处开场，此时 Brutus 巨大的右拳擦过他的脸。Kai 侧身躲开，低头避过随之而来的左勾拳，俯身冲进内线。一记右拳击腹直接接一记左勾拳打肋。Brutus 硬扛下两拳，抬膝顶向 Kai 交叉的前臂，把他击飞。追逐上升中的 Kai。Brutus 朝半空中的他打出一记直拳。Kai 双脚踩在迎面而来的指节上，屈膝压缩，借力弹起，转身旋出一记回旋后踢。Brutus 在下颌旁挡住。Kai 向侧面反弹开。\n\n[07–14 秒]\nKai 落地，急转身，加速绕到 Brutus 的盲侧。跟拍他的脚，然后升到巨人背后。Kai 右拳击中左侧肋骨，低头躲过一记后肘，绕到背后冲刺，踢向另一侧腰腹。Brutus 挥空。突然，它停止追击，预判了这个套路。Kai 再次低身切入，攻向左侧肋骨。Brutus 张开左手抓住 Kai 的右前臂。猛然停住；深红腰带和尘土继续向前掠过他们。\n\n[14–22 秒]\nBrutus 抓着那条手臂把 Kai 拎起来，转身把他砸向石头。一个短暂的黑、象牙白和深红的撞击画面。它保持抓握，一边冲刺一边拖着 Kai 碾过石板，犁出一道沟。Kai 用空着的手撑住。Brutus 站定一只脚，旋转，把 Kai 甩向一根巨大的石柱。Kai 撞穿石柱中部。跟在他身后飞过那个缺口，柱子随之坍塌。Brutus 从镜头旁跃过，追上腾空的 Kai，双手握拳举过头顶。一记向下的锤击把 Kai 竖直砸向地面。跟着他俯冲下去。\n\n[22–31 秒]\nKai 砸到地面，形成一个圆形弹坑。Brutus 落在他旁边，穿过尘土向下挥拳。声音消失。画面显出 Kai 蹲着，用左掌挡住巨人的右拳。寂静中石屑落下。他在压力下缓缓站起，抬起头，第一次露出淡淡的微笑。他的脚趾抠住碎裂的石头。Kai 把拳头向外拨开，闪身进入内线，向上爆发一记右勾拳。黑铅笔与白纸，接触处点缀深红腰带。Brutus 整个被打离地面时色彩恢复。Kai 追击。\n\n[31–37 秒]\nKai 在空中打出一记左直拳。Brutus 挡开并回以一记右肘。Kai 向后仰身避开，双脚蹬在它胸口借力弹开。两人落地后立刻再次跃起。Kai 挡开一记右直拳，击打躯干，挡住一记左勾拳，并把滑行转化为一记回旋背踢。Brutus 挡住。两人的右拳正面相撞，形成一幅鲜明的单色撞击画面。地面呈放射状裂开。Brutus 向左滑开，Kai 向右滑开。\n\n[37–45 秒]\n平静的呼吸。Brutus 张开左手，重复之前的抓握。Kai 压低肩膀。双方在 39 秒时同时冲锋。Kai 故意重复同样的右手切入，然后在手指合拢之前收回。他从落空的抓握下方滑过，站稳前脚，以髋部带动旋转，在 41.65 秒把决定性的右拳打进心窝。切换为原始石墨笔触和深红色，反转剪影，溶入白色。43.25 秒时在广阔的航拍视角中恢复日落色彩。Brutus 落在远处左侧，Kai 在中右侧放下拳头。一道延迟的环形冲击波撕裂被毁的竞技场。定格在事后的场面。\n\n[声音]\n尖锐的破空声、衣物的抽打声、沉重的身体撞击声、石头碎裂声、坠落的碎石声、呼吸声、突然的寂静和雷鸣般的最后一击。",
+      "original_note": "原文取自 @Yun_HDY 在自己主帖下的回复（“full prompt used in kling 4.5 (2 storyboard sheets as start & end frames):”之后），英文原文，逐字保留。来源链接指向该回复；互动快照记主帖。",
+      "template": "[{{标题}}] — {{时长}}-second original hand-drawn 2D action animation. ... The Start frame storyboard contains {{N}} sequential poses for {{时间段}}. The End frame storyboard contains {{N}} sequential poses for {{时间段}}. Read each sheet left to right, {{列}} columns and {{行}} rows. Treat all {{总数}} drawings as animation key poses. ...\n\n[VISUAL IDENTITY]\n...\n\n[ACTION & CAMERA]\n...\n\n[00–07s]\n...\n\n[SOUND]\n...",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Kling 4.5（作者回复所述；主帖提到用 GPT-6.3 Astra 在 cozyclay 中制作分镜）",
+      "tags": [
+       "分镜图",
+       "首尾帧",
+       "动作场面",
+       "打斗",
+       "手绘动画",
+       "按秒分段",
+       "FPV 镜头"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-18",
+      "review_date": "2027-03-18",
+      "filed_at": "2026-12-18",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C291",
+     "scenario": "F",
+     "title": "Muse Video 2 超写实 UGC 护发油视频（印度女生版）：固定手机机位、生活化卧室、真实皮肤细节，按 5–6 秒时间戳写动作和台词，加真人小失误和手机收音",
+     "url": "https://x.com/mukuarchives/status/2133423510684930343",
+     "prompt_page_url": "https://x.com/mukuarchives/status/2133555505939554796",
+     "engagement": {
+      "likes": 1150,
+      "bookmarks": 1729,
+      "reposts": 64,
+      "quotes": 19,
+      "replies": 56
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C291",
+      "key": "muku_ugc1",
+      "title": "Muse Video 2 超写实 UGC 护发油视频（印度女生版）：固定手机机位、生活化卧室、真实皮肤细节，按 5–6 秒时间戳写动作和台词，加真人小失误和手机收音",
+      "scenario": "F",
+      "scenario_name": "AI 视频模型",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/mukuarchives/status/2133423510684930343",
+       "author": "muku",
+       "handle": "@mukuarchives",
+       "post_time_cst": "2026-12-17 12:46",
+       "engagement_main": {
+        "likes": 1150,
+        "bookmarks": 1729,
+        "reposts": 64,
+        "quotes": 19,
+        "replies": 56
+       },
+       "engagement_fetched": "2026-12-18 约 11:54–12:20（Asia/Shanghai）",
+       "prompt_in_reply": true,
+       "prompt_page_url": "https://x.com/mukuarchives/status/2133555505939554796",
+       "engagement_prompt_reply": {
+        "likes": 32,
+        "bookmarks": 136,
+        "reposts": 2,
+        "quotes": 1,
+        "replies": 1
+       }
+      },
+      "why_good": "一条按“真人拿手机自拍”的逻辑写的 UGC 视频提示词。它先固定机位（支在梳妆台、胸口高度、基本静止）并声明“不是广告”；场景写生活化的卧室和手机画质特征（轻微锐化、平淡 HDR、噪点、压缩），避免画面过于干净而暴露 AI；人物描述强调真实皮肤质感、几乎不化妆和发尾毛躁；脚本按 0-6s 到 28.5-30s 分段，每段写动作和带引号的原话；再加入叼发夹说话、碰倒水瓶等小失误和眨眼、呼吸等真人细节；音频限定只有人声和环境声、不要音乐。作者在 X 文章中把这套结构归纳为机位、场景、人物、脚本、瑕疵、音频六部分。",
+      "prompt_original": "Vertical 9:16 ultra-realistic UGC video, 30 seconds, filmed on a phone propped up on a dresser at chest height, completely static except tiny wobbles when she bumps the dresser. Looks like a real TikTok from a normal household girl, not an ad.\n\nSetting: a modest, lived-in Indian middle-class bedroom in the afternoon. A ceiling fan turns steadily overhead, its moving shadow flickering softly across the wall and her face. Faded floral curtains move slightly in the fan breeze. Clothes on a chair, a steel water bottle, a small wooden table to her side. Warm natural daylight from a window, slightly overexposed. Phone-camera quality: mild sharpening, flat HDR, slight noise, a little compression.\n\nHer: a really beautiful young woman in her early 20s, warm brown skin with real texture, visible pores, a few tiny bumps on her forehead, natural shine on her nose. Big dark expressive eyes, thick natural brows, full lips. Almost no makeup, just kajal and lip balm. Long thick dark wavy hair, a little frizzy at the ends. She wears a loose faded mustard cotton kurti top and a thin black hair tie on her wrist.\n\n0-6s: She is mid-action as the clip starts, both hands up, gathering her hair into a messy high ponytail, a hair clip held between her teeth. She talks around it, casual and a bit annoyed: \"Okay, so humidity has declared war on my hair.\" She takes the clip out of her mouth and laughs. \"Like personally. It's personal now.\"\n\n6-12s: She keeps twisting and fixing her hair with both hands, looking between the camera and her reflection off-screen. \"I've tried everything. Mom's coconut oil, the expensive serum my cousin swore by... my hair just looks at them and says no.\"\n\n12-17s: She drops her hair, turns and reaches to the side table without looking, knocks the water bottle, catches it, mutters \"sorry, sorry\", then picks up a small amber glass bottle of hair oil with a plain unbranded white label and holds it up near her face toward the lens. \"Then my friend gave me this, and I was like, ugh, another one.\"\n\n17-24s: She unscrews the dropper, puts a few drops in her palm, rubs her hands together and runs them through the lengths of her hair, scrunching the ends. She tilts her head, shakes her hair out in the fan breeze, the strands catch the light, soft and frizz-free. Her eyebrows go up. \"Wait. Wait wait. Look at that. It's just... chilling. It's behaving.\" She laughs genuinely.\n\n24-28.5s: She leans toward the camera, lowers her voice like a secret, TikTok style: \"Don't tell my cousin. She's gonna be so mad.\" She smiles, does a small wave: \"Okay, bye bye!\"\n\n28.5-30s: She reaches toward the phone to stop recording, pauses mid-reach, looks off to the side as if someone called her name, says \"haan, coming!\", and the video cuts off abruptly mid-motion.\n\nHuman details: natural blinking, small breaths between lines, uneven pacing, little hesitations, hair strands falling across her face, eyes flicking to her reflection, a quick lip press before speaking. Lip movement matches speech exactly.\n\nAudio: her voice only, recorded on a phone mic in a small room with slight echo. Ceiling fan whir throughout, faint street noise and a distant pressure-cooker whistle outside, the soft clink of the bottle. No music.",
+      "prompt_zh": "竖屏 9:16 超写实 UGC 视频，30 秒，用一部支在梳妆台上、与胸口同高的手机拍摄，除了她碰到梳妆台时的轻微晃动外完全静止。看起来像一个普通家庭女孩拍的真实 TikTok，而不是广告。\n\n场景：午后一间朴素、有生活痕迹的印度中产卧室。头顶的吊扇持续转动，它移动的影子柔和地在墙上和她脸上闪动。褪色的碎花窗帘在吊扇的风中轻微摆动。椅子上放着衣服，一个钢制水瓶，她旁边有一张小木桌。窗户透进温暖的自然日光，略微过曝。手机拍摄画质：轻微锐化、平淡的 HDR、轻微噪点、一点压缩。\n\n她：一位二十出头、非常漂亮的年轻女性，温暖的棕色皮肤有真实质感，毛孔可见，额头上有几颗小凸起，鼻头有自然的油光。又大又深邃、富有表现力的眼睛，浓密的自然眉毛，饱满的嘴唇。几乎不化妆，只有眼线和润唇膏。浓密的深色长卷发，发尾略有毛躁。她穿着一件宽松、褪色的芥末黄棉质库尔蒂上衣，手腕上戴着一根细黑色发圈。\n\n0-6 秒：视频一开始她就处于动作中途，双手举起，把头发拢成一个凌乱的高马尾，嘴里叼着一个发夹。她含着发夹说话，随意又有点烦躁：“Okay, so humidity has declared war on my hair.”她把发夹从嘴里拿出来，笑了。“Like personally. It's personal now.”\n\n6-12 秒：她继续用双手拧着、整理头发，目光在镜头和画面外的镜子之间来回。“I've tried everything. Mom's coconut oil, the expensive serum my cousin swore by... my hair just looks at them and says no.”\n\n12-17 秒：她放下头发，转身不看就伸手去够旁边的小桌，碰倒了水瓶，又接住，嘟囔着“sorry, sorry”，然后拿起一小瓶琥珀色玻璃瓶装的护发油，瓶子上贴着朴素的无品牌白色标签，举到脸旁对着镜头。“Then my friend gave me this, and I was like, ugh, another one.”\n\n17-24 秒：她拧开滴管，滴几滴在掌心，双手搓开，抹过头发的发梢部分，揉搓发尾。她歪着头，在吊扇的风中甩开头发，发丝映着光，柔软、不毛躁。她眉毛一挑。“Wait. Wait wait. Look at that. It's just... chilling. It's behaving.”她由衷地笑了。\n\n24-28.5 秒：她凑近镜头，像说秘密一样压低声音，TikTok 风格：“Don't tell my cousin. She's gonna be so mad.”她笑着，小幅度挥手：“Okay, bye bye!”\n\n28.5-30 秒：她伸手去够手机想停止录制，伸到一半停住，像是有人叫她名字一样看向旁边，说“haan, coming!”，视频在动作中途突然切断。\n\n真人细节：自然眨眼，句子之间的轻微呼吸，不均匀的节奏，小小的迟疑，发丝落到脸上，眼睛瞟向镜子，开口前快速抿一下嘴唇。口型与说话完全同步。\n\n音频：只有她的声音，用手机麦克风在小房间里录制，带轻微回声。吊扇的呼呼声贯穿始终，隐约的街道噪音，外面远处的压力锅哨声，瓶子轻轻的碰撞声。没有音乐。",
+      "original_note": "原文取自 @mukuarchives 在自己主帖下的回复 中“PROMPT 1:”之后、“PROMPT 2:”之前的内容，英文原文，逐字保留。同一段文字也出现在作者的 X 文章《how to make hyper realistic AI UGC Ads with Muse Video 2 (guide for NOOBS)》代码块中。互动快照记主帖。",
+      "template": "Vertical 9:16 ultra-realistic UGC video, 30 seconds, filmed on a phone propped up on a dresser at chest height, completely static except tiny wobbles when she bumps the dresser. Looks like a real TikTok from a normal household girl, not an ad.\n\nSetting: {{场景与光线、手机画质特征}}\n\nHer: {{人物外形、皮肤质感、妆容、发型、服装}}\n\n0-6s: {{动作与台词}}\n...\n28.5-30s: {{结尾}}\n\nHuman details: natural blinking, small breaths between lines, uneven pacing, little hesitations, ... Lip movement matches speech exactly.\n\nAudio: her voice only, recorded on a phone mic in a small room with slight echo. {{环境声}}. No music.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": true,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Muse Video 2（作者所述）",
+      "tags": [
+       "UGC",
+       "真人感",
+       "时间戳脚本",
+       "手机画质",
+       "环境声",
+       "竖屏"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-18",
+      "review_date": "2027-03-18",
+      "filed_at": "2026-12-18",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C292",
+     "scenario": "F",
+     "title": "Muse Video 2 超写实 UGC 护发油视频（中国女生版）：同一套六段结构换人物与房间，要求与真实居家 TikTok 无法区分，不要美颜、磨皮和塑料感",
+     "url": "https://x.com/mukuarchives/status/2133423510684930343",
+     "prompt_page_url": "https://x.com/mukuarchives/status/2133555505939554796",
+     "engagement": {
+      "likes": 1150,
+      "bookmarks": 1729,
+      "reposts": 64,
+      "quotes": 19,
+      "replies": 56
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C292",
+      "key": "muku_ugc2",
+      "title": "Muse Video 2 超写实 UGC 护发油视频（中国女生版）：同一套六段结构换人物与房间，要求与真实居家 TikTok 无法区分，不要美颜、磨皮和塑料感",
+      "scenario": "F",
+      "scenario_name": "AI 视频模型",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/mukuarchives/status/2133423510684930343",
+       "author": "muku",
+       "handle": "@mukuarchives",
+       "post_time_cst": "2026-12-17 12:46",
+       "engagement_main": {
+        "likes": 1150,
+        "bookmarks": 1729,
+        "reposts": 64,
+        "quotes": 19,
+        "replies": 56
+       },
+       "engagement_fetched": "2026-12-18 约 11:54–12:20（Asia/Shanghai）",
+       "prompt_in_reply": true,
+       "prompt_page_url": "https://x.com/mukuarchives/status/2133555505939554796",
+       "engagement_prompt_reply": {
+        "likes": 32,
+        "bookmarks": 136,
+        "reposts": 2,
+        "quotes": 1,
+        "replies": 1
+       }
+      },
+      "why_good": "与上一条同一结构的第二个版本，便于对照“换人物和场景、保留脚本与时间戳”的改法。作者只改了房间、人物和少量措辞，台词和时间点保持一致；人物部分更细地写了皮肤质感（毛孔、自然泛红、小痣、额头光泽）和淡妆；“真人细节”一段额外加入“不要美颜滤镜、不要磨皮、不要塑料感”，直接针对 AI 常见的过度修饰。",
+      "prompt_original": "Vertical 9:16 ultra-realistic UGC video, 30 seconds, filmed on an iPhone propped up on a dresser at chest height, static except tiny wobbles when she bumps the dresser. It must look like a genuine TikTok filmed at home, indistinguishable from real footage, not an ad and not AI.\n\nSetting: a small, lived-in apartment bedroom in the afternoon. A ceiling fan turns steadily overhead, its moving shadow flickering softly across the wall and her face. Sheer white curtains drift in the fan breeze. A cardigan thrown over a chair, a glass of water, a small wooden side table next to her with a few skincare bottles. Soft warm daylight from a window, slightly overexposed. True phone-camera quality: mild sharpening, flat HDR, slight noise in the shadows, light compression, natural colors.\n\nHer: a strikingly beautiful Chinese woman in her early 20s with a soft, delicate face, high cheekbones, clear fair skin with real texture (visible pores, faint natural redness on the cheeks and nose, a tiny mole near her jaw, slight shine on the forehead). Large dark almond eyes with natural lashes, soft straight brows, full pink lips. Barely-there makeup: just lip balm and a hint of blush. Long, thick, glossy black hair, slightly wavy and a little frizzy at the ends. She wears an oversized soft cream cotton t-shirt, a thin black hair tie on her wrist.\n\n0-6s: She is mid-action as the clip starts, both hands up gathering her hair into a messy high ponytail, a claw clip held between her teeth. She talks around it, casual and a bit annoyed: \"Okay, so humidity has declared war on my hair.\" She takes the clip out of her mouth and laughs. \"Like, personally. It's personal now.\"\n\n6-12s: She keeps twisting and fixing her hair with both hands, glancing between the camera and her reflection off-screen. \"I've tried everything. My mom's rice water, the expensive serum my cousin swore by... my hair just looks at them and says no.\"\n\n12-17s: She drops her hair, turns and reaches to the side table without looking, knocks the water glass, catches it, mutters \"sorry, sorry\", then picks up a small amber glass bottle of hair oil with a plain unbranded white label and holds it up near her face toward the lens. \"Then my friend gave me this, and I was like... ugh, another one.\"\n\n17-24s: She unscrews the dropper, puts a few drops in her palm, rubs her hands together and runs them through the lengths of her hair, scrunching the ends. She tilts her head and shakes her hair out in the fan breeze; the strands catch the light, soft, glossy and frizz-free. Her eyebrows go up. \"Wait. Wait wait. Look at that. It's just... chilling. It's behaving.\" She laughs genuinely.\n\n24-28.5s: She leans toward the camera and lowers her voice like a secret, TikTok style: \"Don't tell my cousin. She's gonna be so mad.\" She smiles and does a small wave: \"Okay, bye bye!\"\n\n28.5-30s: She reaches toward the phone to stop recording, pauses mid-reach, looks off to the side as if someone called her, says \"coming!\", and the video cuts off abruptly mid-motion.\n\nHuman details: natural blinking, small breaths between lines, uneven conversational pacing, little hesitations, hair strands falling across her face, eyes flicking to her reflection, a quick lip press before speaking. Lip movement matches speech exactly. No beauty filter, no airbrushed skin, no plastic look.\n\nAudio: her voice only, recorded on a phone mic in a small room with slight echo. Ceiling fan whir throughout, faint traffic outside, the soft clink of the glass and bottle. No music.",
+      "prompt_zh": "竖屏 9:16 超写实 UGC 视频，30 秒，用一部支在梳妆台上、与胸口同高的 iPhone 拍摄，除了她碰到梳妆台时的轻微晃动外保持静止。必须看起来像在家里拍的真实 TikTok，与真实画面无法区分，不是广告，也不是 AI。\n\n场景：午后一间小而有生活痕迹的公寓卧室。头顶的吊扇持续转动，它移动的影子柔和地在墙上和她脸上闪动。白色纱帘在吊扇的风中飘动。一件开衫搭在椅子上，一杯水，她旁边有一张小木边几，上面放着几瓶护肤品。窗户透进柔和温暖的日光，略微过曝。真实的手机拍摄画质：轻微锐化、平淡的 HDR、阴影中的轻微噪点、轻度压缩、自然的色彩。\n\n她：一位二十出头、非常漂亮的中国女性，脸庞柔和精致，颧骨较高，白皙清透的皮肤有真实质感（毛孔可见，脸颊和鼻子有淡淡的自然泛红，下颌附近有一颗小痣，额头略有光泽）。大大的深色杏眼，自然的睫毛，柔和的平眉，饱满的粉色嘴唇。几乎看不出的淡妆：只有润唇膏和一点腮红。浓密亮泽的黑色长发，略带波浪，发尾有点毛躁。她穿着一件宽松柔软的奶油色棉质 T 恤，手腕上戴着一根细黑色发圈。\n\n0-6 秒：视频一开始她就处于动作中途，双手举起，把头发拢成一个凌乱的高马尾，嘴里叼着一个抓夹。她含着抓夹说话，随意又有点烦躁：“Okay, so humidity has declared war on my hair.”她把抓夹从嘴里拿出来，笑了。“Like, personally. It's personal now.”\n\n6-12 秒：她继续用双手拧着、整理头发，目光在镜头和画面外的镜子之间来回。“I've tried everything. My mom's rice water, the expensive serum my cousin swore by... my hair just looks at them and says no.”\n\n12-17 秒：她放下头发，转身不看就伸手去够旁边的小桌，碰倒了水杯，又接住，嘟囔着“sorry, sorry”，然后拿起一小瓶琥珀色玻璃瓶装的护发油，瓶子上贴着朴素的无品牌白色标签，举到脸旁对着镜头。“Then my friend gave me this, and I was like... ugh, another one.”\n\n17-24 秒：她拧开滴管，滴几滴在掌心，双手搓开，抹过头发的发梢部分，揉搓发尾。她歪着头，在吊扇的风中甩开头发；发丝映着光，柔软、亮泽、不毛躁。她眉毛一挑。“Wait. Wait wait. Look at that. It's just... chilling. It's behaving.”她由衷地笑了。\n\n24-28.5 秒：她凑近镜头，像说秘密一样压低声音，TikTok 风格：“Don't tell my cousin. She's gonna be so mad.”她笑着，小幅度挥手：“Okay, bye bye!”\n\n28.5-30 秒：她伸手去够手机想停止录制，伸到一半停住，像是有人叫她一样看向旁边，说“coming!”，视频在动作中途突然切断。\n\n真人细节：自然眨眼，句子之间的轻微呼吸，不均匀的对话节奏，小小的迟疑，发丝落到脸上，眼睛瞟向镜子，开口前快速抿一下嘴唇。口型与说话完全同步。不要美颜滤镜，不要磨皮，不要塑料感。\n\n音频：只有她的声音，用手机麦克风在小房间里录制，带轻微回声。吊扇的呼呼声贯穿始终，外面隐约的车流声，玻璃杯和瓶子轻轻的碰撞声。没有音乐。",
+      "original_note": "原文取自 @mukuarchives 在自己主帖下的回复中“PROMPT 2:”之后的内容，英文原文，逐字保留。同一段文字也出现在作者的 X 文章代码块中。互动快照记主帖。",
+      "template": "Vertical 9:16 ultra-realistic UGC video, 30 seconds, filmed on an iPhone propped up on a dresser at chest height, static except tiny wobbles when she bumps the dresser. It must look like a genuine TikTok filmed at home, indistinguishable from real footage, not an ad and not AI.\n\nSetting: {{场景}}\n\nHer: {{人物}}\n\n{{按时间戳的动作与台词，沿用第一版}}\n\nHuman details: ... No beauty filter, no airbrushed skin, no plastic look.\n\nAudio: ... No music.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": true,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Muse Video 2（作者所述）",
+      "tags": [
+       "UGC",
+       "真人感",
+       "时间戳脚本",
+       "变体",
+       "反美颜",
+       "竖屏"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-18",
+      "review_date": "2027-03-18",
+      "filed_at": "2026-12-18",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C293",
+     "scenario": "M",
+     "title": "Seedance 2.5 皮克斯风格 3D 母女短片：从清晨起床、出门、厨房帮忙到女儿送玫瑰和卡片安慰疲惫的母亲，结尾统一视觉风格与竖屏格式",
+     "url": "https://x.com/Zarnab_with_Ai/status/2129175607296843964",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 4471,
+      "bookmarks": 828,
+      "reposts": 145,
+      "quotes": 8,
+      "replies": 41
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C293",
+      "key": "zarnab_mother",
+      "title": "Seedance 2.5 皮克斯风格 3D 母女短片：从清晨起床、出门、厨房帮忙到女儿送玫瑰和卡片安慰疲惫的母亲，结尾统一视觉风格与竖屏格式",
+      "scenario": "M",
+      "scenario_name": "AI 短剧 / 漫剧与影视",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Zarnab_with_Ai/status/2129175607296843964",
+       "author": "Zarnab Ai",
+       "handle": "@Zarnab_with_Ai",
+       "post_time_cst": "2026-12-05 19:26",
+       "engagement_main": {
+        "likes": 4471,
+        "bookmarks": 828,
+        "reposts": 145,
+        "quotes": 8,
+        "replies": 41
+       },
+       "engagement_fetched": "2026-12-18 约 11:54–12:20（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条按时间顺序推进的多场景叙事短片提示词。它先用一句话定下题材和情感基调，再按“故事开始—接着—场景转换—后来”推进：清晨卧室叫醒、穿衣准备、出门、厨房一起做饭，最后是女儿拿着玫瑰和写着“I LOVE MOM”的卡片安慰疲惫的母亲，情节有起伏和情感落点；人物外形（卷发、发髻、格子裙、蝴蝶结）在叙述中反复交代，有助于保持一致；结尾用“Visual Style”和“Format”两段统一画风、光线、画幅，并要求全程角色外观一致。",
+      "prompt_original": " \nCreate a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughter.\n\nThe story begins in a cozy pink bedroom during the early morning. A cute little toddler with curly brown hair is sitting on her pink bed, yawning and rubbing her sleepy eyes. Her mother, a beautiful young woman with long, voluminous reddish-brown curly hair tied in a messy bun, gently wakes her up.\n\nThe mother lovingly helps her daughter get dressed, puts on her shoes and socks, and prepares a small yellow backpack for her. The little girl looks adorable in her red-and-white checkered dress with white bows in her curly hair.\n\nNext, the mother takes her daughter through the hallway toward the front door. A father stands nearby holding a coffee mug and smartphone, smiling as they leave for the day.\n\nThe scene transitions to a beautiful, warm kitchen with cream-colored cabinets, wooden countertops, indoor plants, soft golden lighting, and a cozy family atmosphere.\n\nThe mother prepares fresh food while her little daughter happily helps her by holding a small green bowl and collecting cherry tomatoes. They share sweet smiles and playful moments together.\n\nLater, the mother sits alone on a wooden kitchen chair, looking tired and emotional, resting her face in her hands. Her little daughter quietly approaches her, holding a beautiful red rose and a handmade card that says \"I LOVE MOM.\"\n\nThe little girl gently hugs her mother. The mother smiles emotionally, embraces her daughter tightly, and kisses her lovingly.\n\nVisual Style: High-quality Pixar-inspired 3D animation, adorable expressive characters, realistic curly hair, detailed facial expressions, cinematic camera movements, warm golden lighting, beautiful cozy interiors, soft shadows, vibrant yet natural colors, emotional storytelling, smooth character animation, professional animated movie quality.\n\nFormat: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the entire video.",
+      "prompt_zh": "创作一部温馨感人的电影感 3D 动画短片，讲述一位慈爱的母亲和她可爱的小女儿。\n\n故事开始于清晨一间舒适的粉色卧室。一个长着棕色卷发的可爱小女孩坐在她的粉色床上，打着哈欠，揉着惺忪的睡眼。她的母亲是一位美丽的年轻女性，留着浓密蓬松的红棕色长卷发，随意地盘成发髻，她温柔地叫醒女儿。\n\n母亲充满爱意地帮女儿穿好衣服、穿上鞋袜，并为她准备一个黄色小背包。小女孩穿着红白格子连衣裙，卷发上系着白色蝴蝶结，十分可爱。\n\n接着，母亲带着女儿穿过走廊走向前门。父亲站在附近，手里拿着咖啡杯和智能手机，微笑着目送她们出门。\n\n场景转换到一间漂亮、温暖的厨房，有奶油色橱柜、木质台面、室内植物、柔和的金色光线和温馨的家庭氛围。\n\n母亲准备新鲜食物，小女儿开心地帮忙，手里拿着一个绿色小碗，收集小番茄。她们相视甜笑，一起嬉闹。\n\n后来，母亲独自坐在厨房的木椅上，显得疲惫而情绪低落，双手捂着脸。小女儿悄悄走近她，手里拿着一朵漂亮的红玫瑰和一张写着“I LOVE MOM”的手工卡片。\n\n小女孩轻轻抱住母亲。母亲感动地微笑，紧紧抱住女儿，并充满爱意地亲吻她。\n\n视觉风格：高质量皮克斯风格 3D 动画，可爱而富有表现力的角色，逼真的卷发，细腻的面部表情，电影感的镜头运动，温暖的金色光线，漂亮舒适的室内环境，柔和的阴影，鲜艳而自然的色彩，情感化的叙事，流畅的角色动画，专业动画电影品质。\n\n格式：竖屏 9:16，电影感叙事，平滑转场，整段视频中角色外观保持一致。",
+      "original_note": "原文取自 @Zarnab_with_Ai 帖子“Prompt 👇”之后的全部内容，英文原文，逐字保留。该帖发布于 2026-12-05，是今天搜索结果中被引用的帖子，互动过门槛且不在 seen_ids 中。",
+      "template": "Create a heartwarming cinematic 3D animated short film about {{主角关系}}.\n\nThe story begins in {{场景}}. {{开场动作}}\n\nNext, {{情节推进}}\n\nThe scene transitions to {{新场景}}.\n\nLater, {{情感转折}}\n\nVisual Style: High-quality Pixar-inspired 3D animation, ... consistent character appearance ...\n\nFormat: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the entire video.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Seedance 2.5（帖子所述）",
+      "tags": [
+       "3D 动画",
+       "皮克斯风格",
+       "母女",
+       "多场景叙事",
+       "角色一致",
+       "竖屏"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-18",
+      "review_date": "2027-03-18",
+      "filed_at": "2026-12-18",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C294",
+     "scenario": "M",
+     "title": "Seedance 2.5 皮克斯风格 3D 家庭故事：先写一家三口的角色一致性，再按 SCENE 1–11 加最终场景逐场写日常片段，末尾列出要避免的问题",
+     "url": "https://x.com/Zarnab_with_Ai/status/2125782953456545895",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 833,
+      "bookmarks": 206,
+      "reposts": 88,
+      "quotes": 9,
+      "replies": 67
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C294",
+      "key": "zarnab_family",
+      "title": "Seedance 2.5 皮克斯风格 3D 家庭故事：先写一家三口的角色一致性，再按 SCENE 1–11 加最终场景逐场写日常片段，末尾列出要避免的问题",
+      "scenario": "M",
+      "scenario_name": "AI 短剧 / 漫剧与影视",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Zarnab_with_Ai/status/2125782953456545895",
+       "author": "Zarnab Ai",
+       "handle": "@Zarnab_with_Ai",
+       "post_time_cst": "2026-11-26 10:45",
+       "engagement_main": {
+        "likes": 833,
+        "bookmarks": 206,
+        "reposts": 88,
+        "quotes": 9,
+        "replies": 67
+       },
+       "engagement_fetched": "2026-12-18 约 11:54–12:20（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条分场景编号的家庭叙事提示词。开头单独设“CHARACTER CONSISTENCY”段，写清一家三口的外形并要求全程保持面部、发型、比例和设计一致；正文用 SCENE 1 到 SCENE 11 加最终场景，每场一个小标题和一两句画面描述，覆盖早餐、团聚、玩耍、成长、散步等日常片段，最后以全家围桌的镜头收束；“VISUAL STYLE”段统一画质；末尾“IMPORTANT”列出要避免的问题：面部变化、手部变形、服装不一致、角色重复，并要求场景之间自然衔接。",
+      "prompt_original": " \nCreate a beautiful, heartwarming, cinematic 3D animated family story in a high-quality Pixar-inspired animation style, vertical 9:16 format.\n\nCHARACTER CONSISTENCY:\nA beautiful blonde mother with expressive blue eyes, a loving father with short brown hair, and their adorable little blonde daughter with big blue eyes. Maintain identical facial features, hairstyles, body proportions, and character designs throughout every scene.\n\nSCENE 1 – MOM'S MORNING ROUTINE\nThe mother is preparing breakfast in a beautiful, sunlit modern kitchen. She mixes ingredients in a bowl, cooks delicious food, and enjoys a peaceful morning. Warm sunlight streams through large windows.\n\nSCENE 2 – A FAMILY MOMENT\nThe mother walks through the cozy living room. The front door opens and the father arrives home. They greet each other with warm smiles and loving expressions.\n\nSCENE 3 – PLAYTIME CHAOS\nTheir little daughter plays enthusiastically with colorful toys in the living room. Toys are scattered everywhere. The parents watch her with amused expressions.\n\nSCENE 4 – MOTHER AND DAUGHTER\nThe mother lovingly helps her daughter get dressed and fixes her hair. Show adorable interactions, gentle smiles, and emotional family bonding.\n\nSCENE 5 – HAPPY BREAKFAST\nThe little girl sits at the kitchen table eating delicious pancakes with fruit. Show a beautiful close-up of her adorable expressions and excitement.\n\nSCENE 6 – FAMILY EVENING\nThe entire family sits together on the living room floor, playing with colorful toys and enjoying quality time. Warm nighttime lighting creates a cozy atmosphere.\n\nSCENE 7 – GROCERY SHOPPING\nThe father takes the daughter shopping at a modern supermarket. He pushes a shopping cart filled with groceries while the little girl happily explores the store.\n\nSCENE 8 – BATH TIME\nShow a sweet family moment near a beautiful indoor swimming pool. The father lovingly helps the little girl enjoy the water.\n\nSCENE 9 – GROWING UP\nShow the daughter as she grows older, with the same recognizable facial features. Beautiful close-up portrait shots, natural expressions, and emotional storytelling.\n\nSCENE 10 – FAMILY WALK\nThe mother, father, and little daughter walk together through a beautiful green park during golden hour. They hold hands and smile happily.\n\nSCENE 11 – COOKING TOGETHER\nShow delicious food being prepared in the kitchen, close-up shots of cooking, stirring a pot, and a beautifully arranged family dinner.\n\nFINAL SCENE – BEAUTIFUL FAMILY MEMORIES\nThe family sits together around a dining table, sharing food, smiling, and enjoying a peaceful moment. End with a heartwarming cinematic shot of the family together.\n\nVISUAL STYLE:\nHigh-end 3D animated movie quality, ultra-detailed characters, expressive faces, realistic fabric textures, beautiful environments, soft cinematic lighting, natural body movements, smooth camera transitions, depth of field, vibrant yet warm colors, emotional storytelling, and consistent character appearances.\n\nIMPORTANT: Every scene must flow naturally into the next. Keep the same characters throughout the entire video. Avoid facial changes, distorted hands, inconsistent clothing, and character duplication. Make the result look like a professional animated family movie.",
+      "prompt_zh": "创作一个美丽、温馨、有电影感的 3D 动画家庭故事，采用高质量的皮克斯风格动画，竖屏 9:16 格式。\n\n角色一致性：\n一位美丽的金发母亲，有一双富有表现力的蓝眼睛；一位慈爱的父亲，留着棕色短发；以及他们可爱的金发小女儿，有一双大大的蓝眼睛。在每个场景中都保持完全相同的面部特征、发型、身体比例和角色设计。\n\n场景 1 – 妈妈的晨间日常\n母亲正在一间漂亮、阳光充足的现代厨房里准备早餐。她在碗里搅拌食材，烹饪美味的食物，享受宁静的早晨。温暖的阳光从大窗户照进来。\n\n场景 2 – 家人团聚时刻\n母亲走过舒适的客厅。前门打开，父亲回到家。他们带着温暖的笑容和充满爱意的表情互相问候。\n\n场景 3 – 玩耍时的混乱\n他们的小女儿在客厅里兴致勃勃地玩着彩色玩具。玩具散落得到处都是。父母带着被逗乐的表情看着她。\n\n场景 4 – 母女时光\n母亲充满爱意地帮女儿穿衣服、整理头发。展现可爱的互动、温柔的微笑和感人的家庭亲情。\n\n场景 5 – 快乐的早餐\n小女孩坐在厨房餐桌旁，吃着美味的水果松饼。用漂亮的特写展现她可爱的表情和兴奋。\n\n场景 6 – 家庭夜晚\n全家人一起坐在客厅地板上，玩着彩色玩具，享受共处的时光。温暖的夜间灯光营造出舒适的氛围。\n\n场景 7 – 买菜\n父亲带女儿去一家现代超市购物。他推着装满食品杂货的购物车，小女孩开心地在店里探索。\n\n场景 8 – 洗澡时间\n在一个漂亮的室内游泳池旁展现温馨的家庭时刻。父亲充满爱意地帮助小女孩在水中玩耍。\n\n场景 9 – 成长\n展现女儿逐渐长大的过程，保持相同的、可辨认的面部特征。漂亮的特写肖像镜头、自然的表情和情感化的叙事。\n\n场景 10 – 家庭散步\n母亲、父亲和小女儿在黄金时刻一起走过一座漂亮的绿色公园。他们手牵着手，开心地笑着。\n\n场景 11 – 一起做饭\n展现厨房里准备美食的过程、烹饪和搅拌锅子的特写镜头，以及一桌摆放精美的家庭晚餐。\n\n最后一个场景 – 美好的家庭回忆\n全家人围坐在餐桌旁，分享食物，微笑着，享受宁静的时刻。以一家人在一起的温馨电影感镜头结束。\n\n视觉风格：\n高端 3D 动画电影品质，超精细的角色，富有表现力的面孔，逼真的织物纹理，漂亮的环境，柔和的电影感灯光，自然的身体动作，流畅的镜头转场，景深，鲜艳而温暖的色彩，情感化的叙事，以及一致的角色外观。\n\n重要：每个场景都必须自然地过渡到下一个场景。整段视频中保持相同的角色。避免面部变化、手部变形、服装不一致和角色重复。让成品看起来像一部专业的动画家庭电影。",
+      "original_note": "原文取自 @Zarnab_with_Ai 帖子“Prompt 👇”之后的全部内容，英文原文，逐字保留。该帖发布于 2026-11-26，是今天搜索结果中被引用的帖子，互动过门槛且不在 seen_ids 中。",
+      "template": "Create a beautiful, heartwarming, cinematic 3D animated family story in a high-quality Pixar-inspired animation style, vertical 9:16 format.\n\nCHARACTER CONSISTENCY:\n{{角色外形}}. Maintain identical facial features, hairstyles, body proportions, and character designs throughout every scene.\n\nSCENE 1 – {{场景名}}\n{{画面描述}}\n...\nFINAL SCENE – {{结尾}}\n...\n\nVISUAL STYLE:\n...\n\nIMPORTANT: Every scene must flow naturally into the next. Keep the same characters throughout the entire video. Avoid facial changes, distorted hands, inconsistent clothing, and character duplication. ...",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Seedance 2.5（帖子所述）",
+      "tags": [
+       "3D 动画",
+       "皮克斯风格",
+       "家庭",
+       "分场景",
+       "角色一致",
+       "负面约束"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-18",
+      "review_date": "2027-03-18",
+      "filed_at": "2026-12-18",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C295",
+     "scenario": "I",
+     "title": "JSON 结构化人物图提示词：按面部几何、皮肤、眼睛、眉毛、鼻子、嘴唇、头发、妆容逐项写人物，要求保留参考图面部几何，再写服装、构图、光线、手机摄影参数和负面词",
+     "url": "https://x.com/SophieNavarrett/status/2133506129997226418",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 88,
+      "bookmarks": 110,
+      "reposts": 3,
+      "quotes": 2,
+      "replies": 2
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C295",
+      "key": "sophie_json",
+      "title": "JSON 结构化人物图提示词：按面部几何、皮肤、眼睛、眉毛、鼻子、嘴唇、头发、妆容逐项写人物，要求保留参考图面部几何，再写服装、构图、光线、手机摄影参数和负面词",
+      "scenario": "I",
+      "scenario_name": "图像与图表",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/SophieNavarrett/status/2133506129997226418",
+       "author": "Sophie",
+       "handle": "@SophieNavarrett",
+       "post_time_cst": "2026-12-17 18:14",
+       "engagement_main": {
+        "likes": 88,
+        "bookmarks": 110,
+        "reposts": 3,
+        "quotes": 2,
+        "replies": 2
+       },
+       "engagement_fetched": "2026-12-18 约 11:54–12:20（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条用 JSON 分区描述人物的图像提示词。人物部分先声明保留参考图的精确面部几何、不重新设计或美化，再把脸型、皮肤、眼睛、眉毛、鼻子、嘴唇、头发、妆容拆成细项逐一描述，颗粒度很细；皮肤部分写明“既不过分光滑也不人为粗糙”，并注明不修图；服装、构图、光线、摄影分别成组，摄影参数指定普通手机后置、等效 26mm、关闭后期、调色、美颜和磨皮，服务于真实随拍感；最后给出 28 条负面词，集中排除 AI 网红脸、五官变形、肤色异常和过度修饰。",
+      "prompt_original": "{\n  \"subject\": {\n    \"gender\": \"female\",\n    \"age\": 25,\n    \"identity\": \"preserve the exact facial geometry of the original reference without redesigning or beautifying the face\",\n    \"facial_geometry\": {\n      \"face_shape\": \"soft oval face, widest across the upper cheeks, gradually narrowing toward the chin\",\n      \"forehead\": \"relatively broad smooth forehead with a rounded hairline\",\n      \"temples\": \"softly rounded temples\",\n      \"cheeks\": \"subtle natural cheek fullness without hollow areas\",\n      \"cheekbones\": \"soft lateral cheekbone definition\",\n      \"jaw\": \"gently tapered jaw with rounded contours\",\n      \"chin\": \"small rounded chin without pointed or angular features\",\n      \"midface\": \"balanced compact facial proportions\",\n      \"facial_asymmetry\": \"subtle authentic human asymmetry\"\n    },\n    \"skin\": {\n      \"base_color\": \"light natural ivory beige\",\n      \"undertone\": \"neutral cool pink\",\n      \"cheeks\": \"subtle muted pink coloration\",\n      \"texture\": \"fine authentic human skin texture visible at normal photographic distance\",\n      \"freckles\": \"a few barely visible scattered freckles\",\n      \"complexion\": \"healthy naturally even skin with realistic tonal transitions\",\n      \"highlights\": \"soft diffuse natural skin reflections\",\n      \"retouching\": \"none\",\n      \"important\": \"neither excessively smooth nor artificially rough, neither porcelain white nor heavily tanned\"\n    },\n    \"eyes\": {\n      \"color\": \"muted light grey-green\",\n      \"shape\": \"horizontally elongated almond-shaped eyes\",\n      \"size\": \"naturally medium-large\",\n      \"upper_eyelids\": \"visible delicate eyelid creases\",\n      \"outer_corners\": \"slightly elevated outer corners\",\n      \"lower_eyelids\": \"soft natural contours without pronounced eye bags\",\n      \"eyelashes\": \"defined dark upper lashes with delicate lower lashes\",\n      \"expression\": \"relaxed eyelids, calm direct gaze\"\n    },\n    \"eyebrows\": {\n      \"color\": \"natural medium brown\",\n      \"shape\": \"mostly straight with a gentle outer arch\",\n      \"thickness\": \"medium\",\n      \"texture\": \"natural individual hairs\",\n      \"position\": \"relatively close to the upper eyelids\"\n    },\n    \"nose\": {\n      \"bridge\": \"delicate narrow straight bridge\",\n      \"length\": \"moderately short\",\n      \"tip\": \"soft rounded tip with subtle upward rotation\",\n      \"alar_width\": \"narrow natural nose base\",\n      \"nostrils\": \"small and softly defined\",\n      \"contouring\": \"none\"\n    },\n    \"mouth\": {\n      \"width\": \"moderately narrow relative to the cheekbones\",\n      \"upper_lip\": \"naturally prominent central volume with a soft Cupid's bow\",\n      \"lower_lip\": \"full rounded lower lip\",\n      \"projection\": \"subtle forward lip projection\",\n      \"corners\": \"relaxed slightly downward mouth corners\",\n      \"color\": \"natural muted rosy pink\",\n      \"texture\": \"delicate natural lip lines\",\n      \"expression\": \"closed lips with a subtle pout, no smile\"\n    },\n    \"hair\": {\n      \"color\": \"deep neutral chestnut brown\",\n      \"roots\": \"dark brown\",\n      \"parting\": \"clean center part\",\n      \"style\": \"controlled loose S-shaped waves\",\n      \"volume\": \"moderate natural volume\",\n      \"length\": \"long hair extending below the chest\",\n      \"placement\": \"most hair falling over one shoulder\",\n      \"accessories\": \"two small silver oval hair clips\"\n    },\n    \"makeup\": {\n      \"style\": \"subtle elegant evening makeup\",\n      \"skin\": \"lightweight natural base\",\n      \"eyes\": \"fine black lash definition\",\n      \"cheeks\": \"very subtle cool pink blush\",\n      \"lips\": \"soft muted rose pink lip tint\",\n      \"contour\": \"none\"\n    }\n  },\n  \"outfit\": {\n    \"dress\": \"deep raspberry crimson corset mini dress\",\n    \"material\": \"structured matte satin\",\n    \"bodice\": \"fitted structured corset with visible curved seams\",\n    \"neckline\": \"soft sweetheart neckline\",\n    \"shoulder\": \"single asymmetric thin strap\",\n    \"decorations\": \"small sculptural pointed fabric flowers distributed along one side\",\n    \"skirt\": \"dense voluminous sculptural satin ruffles\",\n    \"jewelry\": \"ornate silver crystal necklace with a small pearl pendant\"\n  },\n  \"composition\": {\n    \"aspect_ratio\": \"9:16\",\n    \"framing\": \"head to upper thighs with generous space above the head\",\n    \"camera_position\": \"straight frontal view\",\n    \"pose\": \"standing upright with both arms loosely extended outward\",\n    \"movement\": \"slight natural hand motion blur\",\n    \"background\": \"warm beige hotel interior with a sofa, cushions and dark abstract painting\"\n  },\n  \"lighting\": {\n    \"style\": \"ordinary warm indoor ceiling lighting\",\n    \"face\": \"soft neutral frontal ambient light\",\n    \"background\": \"warm golden beige\",\n    \"shadows\": \"soft realistic facial shadows\",\n    \"exposure\": \"natural slightly subdued smartphone exposure\",\n    \"white_balance\": \"neutral skin with warm surroundings\"\n  },\n  \"photography\": {\n    \"device\": \"ordinary smartphone rear camera\",\n    \"lens\": \"26mm equivalent\",\n    \"style\": \"casual social media photograph\",\n    \"quality\": \"natural photographic detail with subtle sensor noise\",\n    \"sharpness\": \"moderate natural sharpness\",\n    \"post_processing\": \"none\",\n    \"color_grading\": \"none\",\n    \"beauty_filter\": false,\n    \"skin_smoothing\": false\n  },\n  \"negative_prompt\": [\n    \"generic AI influencer face\",\n    \"different person\",\n    \"elongated face\",\n    \"pointed chin\",\n    \"hollow cheeks\",\n    \"sharp jawline\",\n    \"oversized round eyes\",\n    \"excessively thick eyebrows\",\n    \"arched eyebrows\",\n    \"long nose\",\n    \"wide nose\",\n    \"thin lips\",\n    \"dark lipstick\",\n    \"smiling expression\",\n    \"orange skin\",\n    \"chalk-white skin\",\n    \"grey skin\",\n    \"heavy freckles\",\n    \"exaggerated skin pores\",\n    \"artificial skin imperfections\",\n    \"plastic skin\",\n    \"waxy face\",\n    \"excessive hair volume\",\n    \"studio beauty lighting\",\n    \"cinematic color grading\",\n    \"HDR\",\n    \"digital retouching\",\n    \"CGI\"\n  ]\n}",
+      "prompt_zh": "{\n  \"subject\": {\n    \"gender\": \"女性\",\n    \"age\": 25,\n    \"identity\": \"保留原始参考图的精确面部几何结构，不重新设计或美化面部\",\n    \"facial_geometry\": {\n      \"face_shape\": \"柔和的鹅蛋脸，上脸颊处最宽，向下巴逐渐收窄\",\n      \"forehead\": \"相对宽阔平滑的额头，发际线圆润\",\n      \"temples\": \"柔和圆润的太阳穴\",\n      \"cheeks\": \"自然、轻微的脸颊饱满度，没有凹陷\",\n      \"cheekbones\": \"侧面颧骨轮廓柔和\",\n      \"jaw\": \"线条柔和下收的下颌，轮廓圆润\",\n      \"chin\": \"小而圆润的下巴，没有尖或棱角分明的特征\",\n      \"midface\": \"均衡紧凑的面部比例\",\n      \"facial_asymmetry\": \"轻微、真实的人类面部不对称\"\n    },\n    \"skin\": {\n      \"base_color\": \"浅淡自然的象牙米色\",\n      \"undertone\": \"中性偏冷的粉色\",\n      \"cheeks\": \"淡淡的柔和粉色\",\n      \"texture\": \"在正常拍摄距离下可见的细腻真实人类皮肤纹理\",\n      \"freckles\": \"几颗几乎看不见的零星雀斑\",\n      \"complexion\": \"健康、自然均匀的肤色，色调过渡真实\",\n      \"highlights\": \"柔和、漫射的自然皮肤反光\",\n      \"retouching\": \"无\",\n      \"important\": \"既不过分光滑也不人为粗糙，既不是瓷白也不是重度晒黑\"\n    },\n    \"eyes\": {\n      \"color\": \"柔和的浅灰绿色\",\n      \"shape\": \"横向拉长的杏眼\",\n      \"size\": \"自然的中等偏大\",\n      \"upper_eyelids\": \"可见的细腻上眼睑褶皱\",\n      \"outer_corners\": \"外眼角略微上扬\",\n      \"lower_eyelids\": \"柔和自然的轮廓，没有明显的眼袋\",\n      \"eyelashes\": \"清晰的深色上睫毛，下睫毛纤细\",\n      \"expression\": \"眼睑放松，平静地直视\"\n    },\n    \"eyebrows\": {\n      \"color\": \"自然的中棕色\",\n      \"shape\": \"基本平直，外侧略带弧度\",\n      \"thickness\": \"中等\",\n      \"texture\": \"自然的一根根眉毛\",\n      \"position\": \"相对靠近上眼睑\"\n    },\n    \"nose\": {\n      \"bridge\": \"纤细、窄而直的鼻梁\",\n      \"length\": \"中等偏短\",\n      \"tip\": \"柔和圆润的鼻尖，略微上翘\",\n      \"alar_width\": \"窄而自然的鼻翼基部\",\n      \"nostrils\": \"小而轮廓柔和\",\n      \"contouring\": \"无\"\n    },\n    \"mouth\": {\n      \"width\": \"相对于颧骨中等偏窄\",\n      \"upper_lip\": \"中央自然饱满，带柔和的唇峰\",\n      \"lower_lip\": \"饱满圆润的下唇\",\n      \"projection\": \"嘴唇轻微向前突出\",\n      \"corners\": \"放松、略微向下的嘴角\",\n      \"color\": \"自然柔和的玫瑰粉\",\n      \"texture\": \"细腻自然的唇纹\",\n      \"expression\": \"双唇闭合，略带嘟嘴，不笑\"\n    },\n    \"hair\": {\n      \"color\": \"深而中性的栗棕色\",\n      \"roots\": \"深棕色\",\n      \"parting\": \"干净的中分\",\n      \"style\": \"受控的松散 S 形波浪\",\n      \"volume\": \"中等的自然蓬松度\",\n      \"length\": \"长发，垂到胸部以下\",\n      \"placement\": \"大部分头发垂在一侧肩膀上\",\n      \"accessories\": \"两个小巧的银色椭圆形发夹\"\n    },\n    \"makeup\": {\n      \"style\": \"淡雅精致的晚妆\",\n      \"skin\": \"轻薄自然的底妆\",\n      \"eyes\": \"细细的黑色睫毛勾勒\",\n      \"cheeks\": \"非常淡的冷粉色腮红\",\n      \"lips\": \"柔和低饱和的玫瑰粉唇彩\",\n      \"contour\": \"无\"\n    }\n  },\n  \"outfit\": {\n    \"dress\": \"深树莓红的束腰迷你连衣裙\",\n    \"material\": \"挺括的哑光缎面\",\n    \"bodice\": \"合身挺括的束腰上衣，可见弧形缝线\",\n    \"neckline\": \"柔和的心形领口\",\n    \"shoulder\": \"单侧不对称细肩带\",\n    \"decorations\": \"沿一侧分布的小型立体尖角布艺花朵\",\n    \"skirt\": \"密集、蓬松、立体的缎面荷叶边\",\n    \"jewelry\": \"华丽的银色水晶项链，配一颗小珍珠吊坠\"\n  },\n  \"composition\": {\n    \"aspect_ratio\": \"9:16\",\n    \"framing\": \"从头部到大腿上部，头顶上方留有充足空间\",\n    \"camera_position\": \"正面平视\",\n    \"pose\": \"直立站姿，双臂放松地向两侧伸展\",\n    \"movement\": \"轻微自然的手部运动模糊\",\n    \"background\": \"温暖米色的酒店室内，有沙发、靠垫和深色抽象画\"\n  },\n  \"lighting\": {\n    \"style\": \"普通的暖色室内顶灯照明\",\n    \"face\": \"柔和、中性的正面环境光\",\n    \"background\": \"温暖的金米色\",\n    \"shadows\": \"柔和真实的面部阴影\",\n    \"exposure\": \"自然、略微压暗的智能手机曝光\",\n    \"white_balance\": \"肤色中性，周围环境偏暖\"\n  },\n  \"photography\": {\n    \"device\": \"普通智能手机后置摄像头\",\n    \"lens\": \"等效 26mm\",\n    \"style\": \"随手拍的社交媒体照片\",\n    \"quality\": \"自然的摄影细节，带轻微传感器噪点\",\n    \"sharpness\": \"中等的自然锐度\",\n    \"post_processing\": \"无\",\n    \"color_grading\": \"无\",\n    \"beauty_filter\": false,\n    \"skin_smoothing\": false\n  },\n  \"negative_prompt\": [\n    \"千篇一律的 AI 网红脸\",\n    \"不同的人\",\n    \"拉长的脸\",\n    \"尖下巴\",\n    \"凹陷的脸颊\",\n    \"锐利的下颌线\",\n    \"过大的圆眼睛\",\n    \"过粗的眉毛\",\n    \"拱形眉\",\n    \"长鼻子\",\n    \"宽鼻子\",\n    \"薄嘴唇\",\n    \"深色口红\",\n    \"微笑表情\",\n    \"橙色皮肤\",\n    \"粉笔白的皮肤\",\n    \"灰色皮肤\",\n    \"浓重的雀斑\",\n    \"夸张的皮肤毛孔\",\n    \"人为的皮肤瑕疵\",\n    \"塑料皮肤\",\n    \"蜡质面孔\",\n    \"过度蓬松的头发\",\n    \"影棚美妆灯光\",\n    \"电影感调色\",\n    \"HDR\",\n    \"数字修图\",\n    \"CGI\"\n  ]\n}",
+      "original_note": "原文取自 @SophieNavarrett 帖子“JSON prompt here:”之后的 JSON 代码，英文原文，逐字保留。",
+      "template": "{\n  \"subject\": {\n    \"identity\": \"preserve the exact facial geometry of the original reference without redesigning or beautifying the face\",\n    \"facial_geometry\": { ... },\n    \"skin\": { ... },\n    \"eyes\": { ... },\n    ...\n  },\n  \"outfit\": { ... },\n  \"composition\": { \"aspect_ratio\": \"9:16\", ... },\n  \"lighting\": { ... },\n  \"photography\": { \"beauty_filter\": false, \"skin_smoothing\": false },\n  \"negative_prompt\": [ ... ]\n}",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "GPT Images 2.5（帖子所述）",
+      "tags": [
+       "JSON",
+       "结构化提示词",
+       "人物一致性",
+       "参考图",
+       "负面词",
+       "手机随拍"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-18",
+      "review_date": "2027-03-18",
+      "filed_at": "2026-12-18",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C296",
+     "scenario": "B",
+     "title": "让编码 Agent 用 360° 环绕视频重建带纹理的 3D 头像胸像：限定只用 HumanOrbit 重建部分，分六步准备环境、采样视角、重建、生成引导图、转移到几何、验证交付",
+     "url": "https://x.com/alexfredo87/status/2133458006109040979",
+     "prompt_page_url": "https://pastebin.com/LkfckCFN",
+     "engagement": {
+      "likes": 677,
+      "bookmarks": 1120,
+      "reposts": 51,
+      "quotes": 7,
+      "replies": 33
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C296",
+      "key": "alexfredo_3d",
+      "title": "让编码 Agent 用 360° 环绕视频重建带纹理的 3D 头像胸像：限定只用 HumanOrbit 重建部分，分六步准备环境、采样视角、重建、生成引导图、转移到几何、验证交付",
+      "scenario": "B",
+      "scenario_name": "Agent 委派",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/alexfredo87/status/2133458006109040979",
+       "author": "Alex",
+       "handle": "@alexfredo87",
+       "post_time_cst": "2026-12-17 15:03",
+       "engagement_main": {
+        "likes": 677,
+        "bookmarks": 1120,
+        "reposts": 51,
+        "quotes": 7,
+        "replies": 33
+       },
+       "engagement_fetched": "2026-12-18 约 11:54–12:20（Asia/Shanghai）",
+       "prompt_in_reply": false,
+       "prompt_page_url": "https://pastebin.com/LkfckCFN"
+      },
+      "why_good": "一条把完整 3D 重建流程交给编码 Agent 执行的长任务委派提示词。开头明确输入（附带的环绕视频）、执行者角色和交付目标，并限定只用 HumanOrbit 的重建部分，禁止重新生成环绕视频或下载视频生成组件；六步依次是准备隔离环境并给出参考版本、准备真实观测（约 36 个均匀视角、蒙版、目录结构）、重建基础表面（列出具体脚本和参数）、用 ImageGen 生成面部、耳朵、头发的法线与深度引导图（附可直接使用的编辑指令）、把贴图转移到真实几何（配准、积分、频段分离、位移）、验证并交付。多处写明失败时的处理：显存不足先减批次再减视角、缺少能力就完成可行阶段并保存续做所需文件、绝不声称未执行的验证；还要求区分观测与推断、保留各阶段版本。",
+      "prompt_original": "Use the 360° turntable video attached to this message to build and deliver a high-detail, textured 3D head and bust. Work as a coding agent with access to the files, a terminal, GPU tools and ImageGen image editing. Execute the pipeline, inspect the actual renders, correct defects and give me the finished files. Use the attached video as the only required creative input. Find it automatically. If it shows a full person, keep the full visible subject and apply the portrait refinements locally.\n\nUse ONLY the “3D Human Reconstruction” section of HumanOrbit\nhttps://github.com/otiek/HumanOrbit#3d-human-reconstruction\n\nThe input already contains the orbit. Never run orbit generation, generate replacement angles, install the video-generation stack or download Wan, orbit LoRAs or LightX2V. Do not run full_script.sh. Use ImageGen only for the local technical map edits and any necessary texture repair described below. Keep the source video intact. Use a new project directory, cache each stage and preserve separate base, face-HD and final-HD versions.\n\n1. Prepare the reconstruction environment\n\nInspect the OS, CUDA GPU, VRAM, RAM, disk space, Python, compiler and Blender. Use an isolated environment. Read the upstream reconstruction scripts and their loaders. For reproducibility, prefer HumanOrbit commit 7671e47ae1156ca442d467d9068230fc7044e7a1. The relevant folders are vggt, NormalCrafter and continuous-remeshing. Inspect requirements_recon.txt and use compatible versions of PyTorch, nvdiffrast, PyCOLMAP, PyMeshLab, FFmpeg and the other reconstruction dependencies.\n\nThe reference run used a 16 GB NVIDIA GPU on Windows, Python 3.11, PyTorch 2.8.0 with CUDA 12.8, torchvision 0.23.0, PyCOLMAP 3.11.1 and Blender 4.5. Adapt the build to this machine. If torch-scatter cannot be installed, implement its required reductions using equivalent native PyTorch operations and verify the results. Fetch the necessary reconstruction weights from the official sources.\n\nhttps://huggingface.co/facebook/VGGT-1B\nhttps://huggingface.co/facebook/VGGSfM\nhttps://huggingface.co/Yanrui95/NormalCrafter\n\nIf a reference code ZIP accompanies this prompt, use its scripts and installation notes as implementation examples. Otherwise write the necessary adapters and refinement scripts yourself from these instructions. Recompute all paths, frame IDs, cameras, crop boxes, landmarks, visibility tests, masks and displacement scales for this video. Never copy coordinates, appearance or hairstyles from another portrait.\n\n2. Prepare real observations\n\nInspect the whole clip. Select one consistent revolution of a mostly static subject. A stationary camera and a rotating subject are also valid. A panoramic video shot from one fixed viewpoint may lack the parallax needed for this task. Report missing coverage honestly.\n\nStart with approximately 36 sharp views distributed evenly by angle, excluding a duplicated last frame. Choose the best frontal view as index zero and preserve cyclic order. Remove blurred frames, shape changes and duplicates while keeping both profiles and the back. Save original frame indices. Extract consistent foreground masks using chroma key or background subtraction when suitable, otherwise use temporally consistent segmentation. Preserve ears, hair, thin strands, accessories and shoulders. Inspect a contact sheet of RGB frames and masks. Use one shared square crop around the union of masks with about 10% margin. Record all resize transforms.\n\nFor the upstream file loaders, prepare this layout under a dedicated absolute dataset root with one subject subfolder. All images and masks must have matching zero-based numeric names such as 000.png. The video below must contain exactly the same sampled views, dimensions and order.\n\n<root>/<subject>/orbit/images_original/\n<root>/<subject>/orbit/images_segmented/\n<root>/<subject>/orbit/masks/\n<root>/<subject>/orbit/results_original.mp4\n\nUse original RGB, white-background masked RGB, and binary masks with white foreground respectively. Verify that no loader silently changes frame count, frame rate or indexing. Direct lossless array adapters are also suitable. Pass the dataset root to the upstream entry points, running each from its own directory.\n\n3. Reconstruct the base surface\n\nUse these upstream stages or call their underlying components through memory-efficient adapters.\n\n• vggt/run_vggt_colmap_ba_uniform.py --input_dir <root>\n  Estimate intrinsics, poses, relative depth and confidence with VGGT at 518 × 518. Refine uniformly sampled tracks using VGGSfM and robust PyCOLMAP bundle adjustment. Check camera order, orbit coverage, reprojection errors and silhouette overlays. Retain the exact source IDs of registered views throughout.\n\n• NormalCrafter/run_directory.py --input-dir <root>\n  Estimate consistent camera-space normals from the sampled RGB frames. Keep lossless arrays or PNGs before video compression when possible. Restore crop offsets. Validate axis signs against a visible profile. Convert normals to world space with the calibrated rotations and the appropriate camera convention.\n\n• continuous-remeshing/reconstruct_mesh.py --input_dir <root>\n  Fuse reliable oriented points, initialize with screened Poisson reconstruction and use HumanOrbit continuous remeshing with nvdiffrast to fit the visible normals and silhouettes. Check winding. Start near 100–110 iterations and inspect progress. Close unintended holes and the cut base of a bust, remove isolated debris, preserve genuine openings and refine surface detail against the views again. Save this base mesh.\n\nRun GPU-heavy stages in separate processes. For limited VRAM, use supported mixed precision, load only required model components and offload between stages. Reference settings include NormalCrafter windows of 10 frames with step 6 and decode chunks of 3, plus rotating optimization batches of up to 12 views. Reduce batches first, then reduce views toward 24 if necessary. Keep coverage around the entire head.\n\nUnwrap with xatlas or equivalent. Bake a 3072 × 3072 or higher color atlas from the original RGB views using depth-tested visibility, viewing angle, sharpness and distance from mask boundaries. Prefer the sharp frontal view for the central face. Pad UV islands and inspect seams. Save a textured base GLB before adding detail.\n\n4. Create local ImageGen guides\n\nThis is a custom refinement stage after HumanOrbit. Render matched RGB, camera-space normal, linear camera-depth, mask and visibility passes from the base mesh. Retain floating-point depths and the exact camera and crop transforms. Use a calibrated frontal close-up for the face. Then use both profiles, the back, an overhead projection and extra views of long hair where relevant. The overhead view is a rendering of the mesh. Flag any area unseen by the video as inferred.\n\nUse ImageGen in reference-image edit mode. Inspect the input crops and generated outputs. Make the following edits yourself within this task. Adapt the wording to the actual subject. Keep normal and depth images separate for the face. For paired regions, a precisely aligned 2 × 2 atlas with normals above corresponding depths is acceptable if registration is verified. Save every accepted guide and exact edit prompt.\n\nFACE NORMAL EDIT — Supply the rendered normal crop and the aligned color reference.\n\n“Refine image 1 as a technical camera-space normal map. Image 2 specifies the identity and exact feature positions. Preserve crop, pose, proportions, expression, asymmetry and smooth underlying gradients. Define visible eyelid margins and folds, eye corners, nose wings, nostril rims, philtrum, lip contours and fine lip grooves. Keep eyeballs smooth. No painted pupils, makeup, skin color, lighting, shadows, text or outlines. Encode RGB as XYZ with positive X right, positive Y up and positive Z toward the camera. A front-facing normal is RGB 128,128,255. Return only the aligned normal map.”\n\nFACE DEPTH EDIT — Supply the rendered linear depth crop, matching RGB and accepted normal guide.\n\n“Refine the grayscale axial depth in image 1. Match the exact feature positions of image 2 and the fine relief of image 3. Preserve the broad depth gradients, expression, silhouette and framing. Define the same eyelid folds, nostril openings and lip volumes where visible. Nearer surfaces are brighter, farther surfaces darker. Preserve the background mask. No shading, ambient occlusion, outlines, albedo, iris patterns or text. Return only a smooth grayscale depth pass.”\n\nSave and inspect the face-HD geometry after applying section 5. Use it as the new reference for the following regions. Protect the central face from subsequent edits.\n\nEAR EDIT — Use separate left and right profile crops. Supply corresponding geometry passes and RGB references. Repeat the normal and depth edits with this regional instruction.\n\n“Preserve this ear's orientation, proportions, attachment, occlusion and accessories. Define the rolled helix, branching antihelix, recessed concha, tragus, notch and soft lobule where supported by the reference. Keep natural cartilage thickness. Do not mirror the opposite ear or invent hidden anatomy. Match the two technical passes exactly.”\n\nHAIR EDIT — Use both profiles, back, crown and isolated long locks from several directions as applicable. Repeat the normal and depth edits with this regional instruction.\n\n“Preserve the exact hairstyle, outer silhouette, hairline, part, accessories and visible direction of the locks. Sculpt broad flowing groups first, then narrower tapered ridges and grooves following the real strand flow. Match raised ridges and recessed grooves across both maps. Keep skin, ears and clothing unchanged. Avoid random noise, repeated comb patterns, highlights and new accessories.”\n\nIf the crown or another region truly lacks color coverage, first try other real frames. For remaining gaps, use a separate masked ImageGen color repair. Ask it to extend only the surrounding color and strand flow into the missing region. Reproject only the feathered repair into the UV atlas. Preserve all supported texture and label inferred areas.\n\n5. Transfer the maps into actual geometry\n\nImageGen guides can drift and have no reliable metric scale. Use the calibrated base as the authority for identity, silhouette and overall volume. Follow this procedure for the face first, then for both ears and the full hairstyle.\n\na. Register each generated pass back to its original projection using landmarks and edge correspondences. Inspect overlays at the eyelids, nostrils, lips, ear rims, hair part and ties. Correct small shifts with a regularized thin-plate spline or equivalent warp anchored at crop borders. Reorient normals for any coordinate changes and renormalize them. Reject inconsistent guides or regenerate tighter crops. Keep the original geometry in unreliable regions.\n\nb. Decode normals as normalize(2 × RGB / 255 − 1). In a local orthographic crop with image rows increasing downward and height positive toward the camera, compute slopes p = −nx / max(nz, 0.48) and q = ny / max(nz, 0.48). Integrate them by masked Poisson least squares or a regularized Fourier solver to obtain a height field. Use perspective-correct slopes or locally orthographic reprojection for perspective cameras. Apply the same calculation to the base normals.\n\nc. Remove low frequencies from both signals. Let B(h) = Gaussian(h, small sigma) − Gaussian(h, large sigma). Start with sigmas near 1–2 and 10–25 pixels on a roughly 500–900 pixel crop and scale with resolution. Fit the generated depth to the local base depth range using robust statistics, keeping the near-bright sign. Convert both signals to compatible local units. Start with a conservative blend of B(guided height) − B(base height) and B(guided depth) − B(base depth). Favor details supported by both. Feather masks, downweight grazing angles and reject background and occlusion boundaries. Soft-limit the result with a bounded function such as tanh and tune it against neutral renders.\n\nd. Adaptively subdivide around the eyes, lips, nostrils, ear folds and hair grooves. Split shared geometry edges consistently across UV seams. A few million triangles may be useful for a detailed bust if resources permit. Sample displacement only at visible vertices using a depth-buffer test. For a frontal perspective face, move vertices along the calibrated camera rays to preserve projection. For each ear, use the corresponding profile direction. Fuse hair views as a normalized weighted average using visibility, mask confidence and max(0, normal · direction_to_camera)^4, then displace along smoothed surface normals. Convert pixel heights to mesh units using the local camera scale. Do not accumulate the same relief multiple times.\n\ne. Preserve the face-HD coordinates outside the new ear and hair masks. Check for spikes, flipped triangles and self-intersections. Reduce displacement and smooth locally where needed. Recompute final normals and depth from the edited mesh. The new folds and locks must remain visible with all textures and material normal maps disabled.\n\n6. Verify and deliver\n\nReload the exported models. Check finite coordinates, orientation, UVs, textures, unintended openings, non-manifold edges and self-intersections. Account for duplicate vertices at GLB UV seams during topology checks. Inspect the front, each profile, back and crown. Compare both ears, face and hair before and after with identical cameras and neutral clay lighting. Check that the central face stayed fixed during ear and hair refinement. Correct issues and retest. Report measured results, remaining defects and inferred surfaces. Treat physical scale as unknown unless a real measurement is supplied.\n\nDeliver organized, clearly named files and direct links to the best outputs.\n\n• Self-contained textured GLB, vertex-colored PLY, UV color PNG and an editable Blender scene with packed texture if Blender is available.\n• Base, face-HD and final-HD meshes in the same coordinate frame.\n• Textured turntable contact sheet and untextured before/after comparisons.\n• Final camera-space normal PNGs and 16-bit depth PNGs for front, both sides, back and top, with camera parameters and depth ranges. Keep generated guides separate from these final measurements of the mesh.\n• Reusable scripts, settings, accepted ImageGen instructions, frame list and a short validation report.\n\nUse the actual available tools. If a capability is missing, finish every feasible stage, identify the exact limitation and save the intermediate files and commands needed to resume. Never claim an edit, export or verification that was not performed. Reply in the user's language.",
+      "prompt_zh": "使用本条消息附带的 360° 转台视频，构建并交付一个高细节、带纹理的 3D 头部和胸像。以编码 Agent 的身份工作，可以访问文件、终端、GPU 工具和 ImageGen 图像编辑。执行整条流水线，检查实际渲染结果，修正缺陷，并把完成的文件交给我。把附带的视频作为唯一必需的创意输入。自动找到它。如果视频显示的是全身人物，就保留完整的可见主体，并在局部应用肖像细化。\n\n只使用 HumanOrbit 的“3D Human Reconstruction”部分\nhttps://github.com/otiek/HumanOrbit#3d-human-reconstruction\n\n输入中已经包含环绕视角。绝不运行环绕视频生成，不生成替代角度，不安装视频生成相关组件，也不下载 Wan、环绕 LoRA 或 LightX2V。不要运行 full_script.sh。ImageGen 只用于下文所述的局部技术贴图编辑以及必要的纹理修复。保持源视频不变。使用新的项目目录，缓存每个阶段，并分别保留 base、face-HD 和 final-HD 版本。\n\n1. 准备重建环境\n\n检查操作系统、CUDA GPU、显存、内存、磁盘空间、Python、编译器和 Blender。使用隔离的环境。阅读上游重建脚本及其加载器。为保证可复现，优先使用 HumanOrbit 提交 7671e47ae1156ca442d467d9068230fc7044e7a1。相关文件夹是 vggt、NormalCrafter 和 continuous-remeshing。查看 requirements_recon.txt，并使用兼容版本的 PyTorch、nvdiffrast、PyCOLMAP、PyMeshLab、FFmpeg 及其他重建依赖。\n\n参考运行使用的是 Windows 上的 16 GB NVIDIA GPU、Python 3.11、PyTorch 2.8.0 + CUDA 12.8、torchvision 0.23.0、PyCOLMAP 3.11.1 和 Blender 4.5。根据这台机器调整构建。如果无法安装 torch-scatter，就用等效的原生 PyTorch 运算实现它所需的归约，并验证结果。从官方来源获取所需的重建权重。\n\nhttps://huggingface.co/facebook/VGGT-1B\nhttps://huggingface.co/facebook/VGGSfM\nhttps://huggingface.co/Yanrui95/NormalCrafter\n\n如果本提示词附带参考代码 ZIP，就把它的脚本和安装说明作为实现示例。否则根据这些说明自行编写所需的适配和细化脚本。针对这个视频重新计算所有路径、帧 ID、相机、裁剪框、关键点、可见性测试、蒙版和位移比例。绝不从其他肖像复制坐标、外观或发型。\n\n2. 准备真实观测\n\n检查整段视频。选取主体基本静止的一段完整、连贯的旋转。相机固定、主体旋转的情况也可以。从单一固定视点拍摄的全景视频可能缺少本任务所需的视差。如实报告缺失的覆盖范围。\n\n先选取约 36 个按角度均匀分布的清晰视角，排除重复的最后一帧。选择最佳正面视角作为索引零，并保持循环顺序。去除模糊帧、形状变化和重复帧，同时保留两个侧面和背面。保存原始帧索引。在合适时用色度键或背景减除提取一致的前景蒙版，否则使用时间上一致的分割。保留耳朵、头发、细发丝、配饰和肩膀。检查 RGB 帧和蒙版的拼版图。围绕所有蒙版的并集使用一个共享的方形裁剪，留约 10% 边距。记录所有缩放变换。\n\n为了适配上游文件加载器，在一个专用的绝对数据集根目录下按以下结构准备数据，每个主体一个子文件夹。所有图像和蒙版必须使用一致的、从零开始的数字文件名，例如 000.png。下面的视频必须包含完全相同的采样视角、尺寸和顺序。\n\n<root>/<subject>/orbit/images_original/\n<root>/<subject>/orbit/images_segmented/\n<root>/<subject>/orbit/masks/\n<root>/<subject>/orbit/results_original.mp4\n\n分别使用原始 RGB、白色背景的蒙版 RGB，以及前景为白色的二值蒙版。确认没有加载器悄悄改变帧数、帧率或索引。直接使用无损数组的适配器也可以。把数据集根目录传给上游入口，每个入口都在它自己的目录中运行。\n\n3. 重建基础表面\n\n使用以下上游阶段，或通过节省内存的适配器调用其底层组件。\n\n• vggt/run_vggt_colmap_ba_uniform.py --input_dir <root>\n  用 VGGT 在 518 × 518 分辨率下估计内参、位姿、相对深度和置信度。用 VGGSfM 和稳健的 PyCOLMAP 光束法平差细化均匀采样的轨迹。检查相机顺序、环绕覆盖、重投影误差和轮廓叠加。全程保留已注册视角的准确源 ID。\n\n• NormalCrafter/run_directory.py --input-dir <root>\n  从采样的 RGB 帧估计一致的相机空间法线。尽可能在视频压缩之前保留无损数组或 PNG。恢复裁剪偏移。对照可见的侧面验证坐标轴符号。用标定好的旋转和相应的相机约定把法线转换到世界空间。\n\n• continuous-remeshing/reconstruct_mesh.py --input_dir <root>\n  融合可靠的带方向点，用 screened Poisson 重建初始化，并用 HumanOrbit 基于 nvdiffrast 的连续重网格化来拟合可见的法线和轮廓。检查绕序。从约 100–110 次迭代开始，并检查进度。封闭意外的孔洞以及胸像底部的切口，去除孤立的碎片，保留真实存在的开口，并再次对照各视角细化表面细节。保存这个基础网格。\n\n把 GPU 密集的阶段放在独立进程中运行。显存有限时，使用支持的混合精度，只加载所需的模型组件，并在阶段之间卸载。参考设置包括 NormalCrafter 的 10 帧窗口、步长 6、解码块 3，以及最多 12 个视角的轮换优化批次。先减小批次，必要时再把视角数减少到 24 左右。保持对整个头部的覆盖。\n\n用 xatlas 或等效工具展开 UV。利用深度测试的可见性、视角、清晰度和到蒙版边界的距离，从原始 RGB 视角烘焙 3072 × 3072 或更高分辨率的颜色图集。面部中央优先使用清晰的正面视角。为 UV 岛留出填充，并检查接缝。在添加细节之前保存带纹理的基础 GLB。\n\n4. 创建局部 ImageGen 引导图\n\n这是 HumanOrbit 之后的自定义细化阶段。从基础网格渲染相互匹配的 RGB、相机空间法线、线性相机深度、蒙版和可见性通道。保留浮点深度以及精确的相机和裁剪变换。面部使用标定好的正面特写。然后根据需要使用两个侧面、背面、俯视投影以及长发的额外视角。俯视图是网格的渲染结果。把视频中未见的任何区域标记为推断。\n\n以参考图编辑模式使用 ImageGen。检查输入裁剪和生成的输出。在本任务中自行完成以下编辑。根据实际主体调整措辞。面部的法线图和深度图分开保存。对于成对区域，如果已验证对齐，也可以使用精确对齐的 2 × 2 图集，法线在上、对应的深度在下。保存每一张被采纳的引导图和准确的编辑提示词。\n\n面部法线编辑 — 提供渲染的法线裁剪和已对齐的彩色参考。\n\n“把图像 1 细化为技术性的相机空间法线图。图像 2 指定身份和精确的五官位置。保持裁剪、姿势、比例、表情、不对称性和平滑的底层渐变。刻画可见的眼睑边缘和褶皱、眼角、鼻翼、鼻孔边缘、人中、嘴唇轮廓和细小的唇纹。保持眼球平滑。不要画瞳孔、妆容、肤色、光照、阴影、文字或轮廓线。RGB 编码为 XYZ，正 X 向右，正 Y 向上，正 Z 朝向相机。朝向正前方的法线为 RGB 128,128,255。只返回对齐后的法线图。”\n\n面部深度编辑 — 提供渲染的线性深度裁剪、匹配的 RGB 和已采纳的法线引导图。\n\n“细化图像 1 中的灰度轴向深度。匹配图像 2 的精确五官位置和图像 3 的精细起伏。保持整体深度渐变、表情、轮廓和构图。在可见处刻画同样的眼睑褶皱、鼻孔开口和嘴唇体积。较近的表面更亮，较远的表面更暗。保留背景蒙版。不要阴影、环境光遮蔽、轮廓线、反照率、虹膜纹理或文字。只返回一张平滑的灰度深度图。”\n\n应用第 5 节之后，保存并检查 face-HD 几何。把它作为后续区域的新参考。保护面部中央不受后续编辑影响。\n\n耳朵编辑 — 分别使用左右侧面裁剪。提供对应的几何通道和 RGB 参考。用这条区域指令重复法线和深度编辑。\n\n“保持这只耳朵的朝向、比例、连接处、遮挡和配饰。在参考图支持的地方刻画卷曲的耳轮、分叉的对耳轮、凹陷的耳甲、耳屏、切迹和柔软的耳垂。保持自然的软骨厚度。不要镜像另一只耳朵，也不要臆造被遮挡的结构。让两张技术图精确匹配。”\n\n头发编辑 — 根据需要使用两个侧面、背面、头顶以及从多个方向截取的独立长发束。用这条区域指令重复法线和深度编辑。\n\n“保持精确的发型、外轮廓、发际线、分缝、配饰和可见的发束走向。先塑造宽大流动的发组，再沿着真实的发丝走向塑造更窄、渐细的凸脊和凹槽。让两张图中的凸起脊线和凹陷沟槽相互匹配。保持皮肤、耳朵和衣物不变。避免随机噪声、重复的梳齿纹理、高光和新的配饰。”\n\n如果头顶或其他区域确实缺少颜色覆盖，先尝试其他真实帧。对剩余的缺口，使用单独的、带蒙版的 ImageGen 颜色修复。让它只把周围的颜色和发丝走向延伸到缺失区域。只把羽化后的修复结果重新投影到 UV 图集中。保留所有有依据的纹理，并标出推断的区域。\n\n5. 把贴图转移到真实几何中\n\nImageGen 引导图可能发生漂移，也没有可靠的度量尺度。以标定好的基础模型作为身份、轮廓和整体体积的权威依据。先对面部执行以下步骤，然后对两只耳朵和整个发型执行。\n\na. 利用关键点和边缘对应关系，把每个生成的通道重新配准回它原来的投影。在眼睑、鼻孔、嘴唇、耳缘、头发分缝和发绳处检查叠加效果。用正则化的薄板样条或等效的、锚定在裁剪边界上的变形修正小的偏移。对任何坐标变化重新定向法线并重新归一化。丢弃不一致的引导图，或用更紧的裁剪重新生成。在不可靠的区域保留原始几何。\n\nb. 把法线解码为 normalize(2 × RGB / 255 − 1)。在局部正交裁剪中，图像行向下递增，高度以朝向相机为正，计算斜率 p = −nx / max(nz, 0.48) 和 q = ny / max(nz, 0.48)。用带蒙版的泊松最小二乘或正则化傅里叶求解器对它们积分，得到高度场。对透视相机使用透视校正的斜率或局部正交重投影。对基础法线应用同样的计算。\n\nc. 从两个信号中去除低频。令 B(h) = Gaussian(h, small sigma) − Gaussian(h, large sigma)。在约 500–900 像素的裁剪上，sigma 从约 1–2 和 10–25 像素开始，并随分辨率缩放。用稳健统计把生成的深度拟合到局部基础深度范围，保持“近处更亮”的符号。把两个信号转换到兼容的局部单位。从 B(guided height) − B(base height) 与 B(guided depth) − B(base depth) 的保守混合开始。优先采用两者都支持的细节。对蒙版做羽化，降低掠射角的权重，并剔除背景和遮挡边界。用 tanh 之类的有界函数对结果做软限制，并对照中性渲染进行调参。\n\nd. 在眼睛、嘴唇、鼻孔、耳朵褶皱和头发沟槽周围自适应细分。跨 UV 接缝一致地分割共享的几何边。如果资源允许，细致的胸像可以使用几百万个三角形。用深度缓冲测试，只在可见顶点上采样位移。对于正面透视的面部，沿标定的相机光线移动顶点以保持投影。对每只耳朵，使用对应的侧面方向。用可见性、蒙版置信度和 max(0, normal · direction_to_camera)^4 把头发视角融合为归一化加权平均，然后沿平滑后的表面法线进行位移。用局部相机尺度把像素高度转换为网格单位。不要重复累积同一处起伏。\n\ne. 在新的耳朵和头发蒙版之外，保留 face-HD 的坐标。检查尖刺、翻转的三角形和自相交。必要时减小位移并做局部平滑。根据编辑后的网格重新计算最终法线和深度。即使关闭所有纹理和材质法线贴图，新的褶皱和发束也必须仍然可见。\n\n6. 验证并交付\n\n重新加载导出的模型。检查坐标是否有限、朝向、UV、纹理、意外开口、非流形边和自相交。拓扑检查时要考虑 GLB UV 接缝处的重复顶点。检查正面、两个侧面、背面和头顶。用相同的相机和中性黏土光照，比较细化前后的两只耳朵、面部和头发。确认在耳朵和头发细化期间面部中央保持不变。修正问题并重新测试。报告测量结果、剩余缺陷和推断出的表面。除非提供了真实测量值，否则把物理尺度视为未知。\n\n交付组织有序、命名清晰的文件，以及指向最佳输出的直接链接。\n\n• 自包含的带纹理 GLB、带顶点颜色的 PLY、UV 颜色 PNG，以及在有 Blender 时带打包纹理的可编辑 Blender 场景。\n• 处于同一坐标系的 base、face-HD 和 final-HD 网格。\n• 带纹理的转台拼版图，以及无纹理的前后对比。\n• 正面、两侧、背面和顶部的最终相机空间法线 PNG 和 16 位深度 PNG，附相机参数和深度范围。把生成的引导图与这些对网格的最终测量结果分开保存。\n• 可复用的脚本、设置、被采纳的 ImageGen 指令、帧列表和一份简短的验证报告。\n\n使用实际可用的工具。如果缺少某项能力，就完成所有可行的阶段，指出具体限制，并保存继续所需的中间文件和命令。绝不声称完成了并未执行的编辑、导出或验证。用用户的语言回复。",
+      "original_note": "原文取自 @alexfredo87 帖子中链接的 pastebin（https://pastebin.com/LkfckCFN）正文，“Prompt :”之后的全部内容，英文原文，逐字保留（按脚本抓取，未经手改）。",
+      "template": "Use the {{输入}} attached to this message to build and deliver {{交付物}}. Work as a coding agent with access to the files, a terminal, GPU tools and ImageGen image editing. ...\n\n1. Prepare the reconstruction environment\n...\n2. Prepare real observations\n...\n3. Reconstruct the base surface\n...\n4. Create local ImageGen guides\n...\n5. Transfer the maps into actual geometry\n...\n6. Verify and deliver\n...\n\nUse the actual available tools. If a capability is missing, finish every feasible stage, identify the exact limitation and save the intermediate files and commands needed to resume. Never claim an edit, export or verification that was not performed. Reply in the user's language.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": true,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": true,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra / Codex（帖子所述，Very High reasoning）",
+      "tags": [
+       "3D 重建",
+       "环绕视频",
+       "HumanOrbit",
+       "长任务",
+       "分阶段",
+       "验证交付",
+       "失败处理"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-18",
+      "review_date": "2027-03-18",
+      "filed_at": "2026-12-18",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    }
+   ],
+   "watch_pool": [
+    {
+     "id": "2133412554131341334",
+     "handle": "@Sairah_0",
+     "note": "GPT Image 2 编辑海报提示词，原文完整（上半部写实照片、下半部编辑设计海报，含排版层级与风格），赞 132、收藏 75，未达普通门槛，进观察池",
+     "likes": 132,
+     "bookmarks": 75,
+     "url": "https://x.com/Sairah_0/status/2133412554131341334"
+    },
+    {
+     "id": "2133155420080603223",
+     "handle": "@dycwjb5992363",
+     "note": "即梦视频提示词：六视角头部设定参考图生成单人头部 360 度顺时针环绕，原文完整，赞 27、收藏 28，未达门槛，进观察池",
+     "likes": 27,
+     "bookmarks": 28,
+     "url": "https://x.com/dycwjb5992363/status/2133155420080603223"
+    },
+    {
+     "id": "2133687666772500847",
+     "handle": "@nateberkopec",
+     "note": "在 Mac 上评估可运行本地模型的一句话提示词，原文完整但很短，赞 20、收藏 32，未达门槛，进观察池",
+     "likes": 20,
+     "bookmarks": 32,
+     "url": "https://x.com/nateberkopec/status/2133687666772500847"
+    }
+   ],
+   "resource_index": [
+    {
+     "id": "2133677663692947473",
+     "handle": "@ClaudeDevs",
+     "note": "Claude Code 团队发布的长会话工作方式与仓库设置深度文章链接，无提示词原文",
+     "likes": 8469,
+     "bookmarks": 14927,
+     "url": "https://x.com/ClaudeDevs/status/2133677663692947473"
+    },
+    {
+     "id": "2131733742292963674",
+     "handle": "@0xjmori",
+     "note": "X 文章《Your agent doesn't need a smarter model》，讲解 harness、loop、graph 三层，文章代码块是说明性片段，未作为完整提示词入库",
+     "likes": 1163,
+     "bookmarks": 4938,
+     "url": "https://x.com/0xjmori/status/2131733742292963674"
+    },
+    {
+     "id": "2133665154470683001",
+     "handle": "@eladgil",
+     "note": "X 文章《AI 10X acceleration in 2027》，观点文章，无提示词原文",
+     "likes": 2930,
+     "bookmarks": 3788,
+     "url": "https://x.com/eladgil/status/2133665154470683001"
+    },
+    {
+     "id": "2133621869232160816",
+     "handle": "@skalskip92",
+     "note": "用 Astra 6.3 根据钥匙照片在 Blender 重建并 3D 打印，成品展示，无提示词原文",
+     "likes": 5448,
+     "bookmarks": 2357,
+     "url": "https://x.com/skalskip92/status/2133621869232160816"
+    },
+    {
+     "id": "2133652528470298663",
+     "handle": "@EarthModded",
+     "note": "Earth (Modded) 用大量 Agent 构建银河系 1:1 复刻，项目展示，无提示词原文",
+     "likes": 3225,
+     "bookmarks": 2329,
+     "url": "https://x.com/EarthModded/status/2133652528470298663"
+    },
+    {
+     "id": "2133611052323541323",
+     "handle": "@Y0urDumble",
+     "note": "17 个免费 GitHub 仓库清单（3D、动画、游戏、音效），链接汇总，无提示词原文",
+     "likes": 658,
+     "bookmarks": 1012,
+     "url": "https://x.com/Y0urDumble/status/2133611052323541323"
+    },
+    {
+     "id": "2133563036283588998",
+     "handle": "@flxrnc",
+     "note": "21 个 GitHub 仓库清单（动效、视频、3D），链接汇总，无提示词原文",
+     "likes": 393,
+     "bookmarks": 715,
+     "url": "https://x.com/flxrnc/status/2133563036283588998"
+    },
+    {
+     "id": "2133650350259536348",
+     "handle": "@renproton",
+     "note": "20 个免费 GitHub 仓库清单（动画、3D、视频），链接汇总，无提示词原文",
+     "likes": 303,
+     "bookmarks": 363,
+     "url": "https://x.com/renproton/status/2133650350259536348"
+    },
+    {
+     "id": "2133427203987902833",
+     "handle": "@Lonely__MH",
+     "note": "“Muse Token 永动机”安装与配置免费模型的步骤，属安装指令，且涉及配置 API Key，记资源索引",
+     "likes": 597,
+     "bookmarks": 963,
+     "url": "https://x.com/Lonely__MH/status/2133427203987902833"
+    },
+    {
+     "id": "2129914942266753532",
+     "handle": "@TBJorry",
+     "note": "韩文帖，介绍 AI 视频制作技能 121 个的免费合集，合集介绍，无提示词原文",
+     "likes": 314,
+     "bookmarks": 775,
+     "url": "https://x.com/TBJorry/status/2129914942266753532"
+    },
+    {
+     "id": "2133590275226534247",
+     "handle": "@lilililiMozi",
+     "note": "介绍开源 Skill Pathfinder（64 个领域思维框架），skill 介绍，无提示词原文",
+     "likes": 493,
+     "bookmarks": 631,
+     "url": "https://x.com/lilililiMozi/status/2133590275226534247"
+    },
+    {
+     "id": "2133473158682366271",
+     "handle": "@GaryLee1314",
+     "note": "X 文章《如何用 Muse 制作一条高质量长视频》，教程给出提示词固定公式（方法说明），未逐条给出可直接复用的完整成片提示词，记资源索引",
+     "likes": 288,
+     "bookmarks": 463,
+     "url": "https://x.com/GaryLee1314/status/2133473158682366271"
+    },
+    {
+     "id": "2132648926906097676",
+     "handle": "@PixVerse",
+     "note": "PixVerse V7 发布帖，产品发布，无提示词原文",
+     "likes": 1102,
+     "bookmarks": 453,
+     "url": "https://x.com/PixVerse/status/2132648926906097676"
+    },
+    {
+     "id": "2133750027042406746",
+     "handle": "@gregisenberg",
+     "note": "分享一个免费的 AEO GitHub skill，skill 介绍，无提示词原文",
+     "likes": 138,
+     "bookmarks": 231,
+     "url": "https://x.com/gregisenberg/status/2133750027042406746"
+    },
+    {
+     "id": "2133573956385034353",
+     "handle": "@dfeinition",
+     "note": "Anthropic 员工自我介绍帖，无提示词原文",
+     "likes": 1161,
+     "bookmarks": 216,
+     "url": "https://x.com/dfeinition/status/2133573956385034353"
+    },
+    {
+     "id": "2126340270337761735",
+     "handle": "@TheMoneyBadger_",
+     "note": "韩文 AI 视频制作术语整理，术语表，无提示词原文",
+     "likes": 94,
+     "bookmarks": 181,
+     "url": "https://x.com/TheMoneyBadger_/status/2126340270337761735"
+    },
+    {
+     "id": "2131986262957404267",
+     "handle": "@Timojoy713",
+     "note": "X 文章《用 AI 赚钱的 10 种方法》，代码块为简短提示，赚钱方法合集，未入库",
+     "likes": 87,
+     "bookmarks": 124,
+     "url": "https://x.com/Timojoy713/status/2131986262957404267"
+    },
+    {
+     "id": "2133032386518736907",
+     "handle": "@xiaohu",
+     "note": "介绍 Hugging Face Diffusers.js 浏览器端生成，工具介绍，无提示词原文",
+     "likes": 69,
+     "bookmarks": 109,
+     "url": "https://x.com/xiaohu/status/2133032386518736907"
+    },
+    {
+     "id": "2132213042884620625",
+     "handle": "@N01ennn",
+     "note": "X 文章《GPT-6.3 Astra: From 0 to 100%》，课程推广文章，今日未逐条拆分入库",
+     "likes": 90,
+     "bookmarks": 101,
+     "url": "https://x.com/N01ennn/status/2132213042884620625"
+    },
+    {
+     "id": "2133227700328550854",
+     "handle": "@ctnzr",
+     "note": "签署开放模型公开信，观点帖，无提示词原文",
+     "likes": 887,
+     "bookmarks": 41,
+     "url": "https://x.com/ctnzr/status/2133227700328550854"
+    },
+    {
+     "id": "2133249490949914831",
+     "handle": "@zdk003zdk",
+     "note": "X 文章《可灵 4.5 Preview｜如何实现多参？2D 打戏怎么设计？如何过版权？》，含多段提示词代码块，其中讲二创角色如何改写描述以通过版权审核；今日未拆分入库，记资源索引",
+     "likes": 459,
+     "bookmarks": 813,
+     "url": "https://x.com/zdk003zdk/status/2133249490949914831"
+    },
+    {
+     "id": "2133586074102612196",
+     "handle": "@ajambrosino",
+     "note": "X 早报 2026-12-18「提示词与命令」收录：在自定义指令里规定 Codex 如何给线程命名、多久改名一次；只是技巧说明，原帖和作者回复中都没有给出具体的命名指令原文，记资源索引",
+     "likes": 797,
+     "bookmarks": 301,
+     "url": "https://x.com/ajambrosino/status/2133586074102612196"
+    },
+    {
+     "id": "2133541558259515411",
+     "handle": "@emilkowalski",
+     "note": "X 周报 2026-12-12 至 12-18 提及：emilkowalski 发布 /ui-research skill，skill 介绍，无提示词原文",
+     "likes": 3242,
+     "bookmarks": 3589,
+     "url": "https://x.com/emilkowalski/status/2133541558259515411"
+    },
+    {
+     "id": "2132897573266772327",
+     "handle": "@0xaneri",
+     "note": "X 周报 2026-12-12 至 12-18 圈外热帖：poteto 直播的 20 条经验清单，经验清单，无完整提示词原文",
+     "likes": 6713,
+     "bookmarks": 9975,
+     "url": "https://x.com/0xaneri/status/2132897573266772327"
+    },
+    {
+     "id": "2132888284900606079",
+     "handle": "@SeanPinnock",
+     "note": "X 周报 2026-12-12 至 12-18 圈外热帖：Talos Engine 发布，产品发布，无提示词原文",
+     "likes": 18625,
+     "bookmarks": 17206,
+     "url": "https://x.com/SeanPinnock/status/2132888284900606079"
+    },
+    {
+     "id": "2133222828396724334",
+     "handle": "@azakhary",
+     "note": "X 周报 2026-12-12 至 12-18 圈外热帖：开源 Humanoit，产品发布，无提示词原文",
+     "likes": 7203,
+     "bookmarks": 10599,
+     "url": "https://x.com/azakhary/status/2133222828396724334"
+    },
+    {
+     "id": "2131474253505573013",
+     "handle": "@mattshumer_",
+     "note": "X 周报 2026-12-12 至 12-18 圈外热帖：GPT-6.3 Astra 一次做出破坏效果游戏，成品展示，无提示词原文",
+     "likes": 17752,
+     "bookmarks": 10940,
+     "url": "https://x.com/mattshumer_/status/2131474253505573013"
+    },
+    {
+     "id": "2132540236404273405",
+     "handle": "@miu21590",
+     "note": "X 周报 2026-12-12 至 12-18 圈外热帖：伪造人类灭绝互联网的模型实验，实验展示，无提示词原文",
+     "likes": 26706,
+     "bookmarks": 11647,
+     "url": "https://x.com/miu21590/status/2132540236404273405"
+    },
+    {
+     "id": "2132898744165392806",
+     "handle": "@drfeifei",
+     "note": "X 周报 2026-12-12 至 12-18 周末深读：李飞飞长文《Could You Patent the Sun?》，观点长文，无提示词原文",
+     "likes": 4248,
+     "bookmarks": 1439,
+     "url": "https://x.com/drfeifei/status/2132898744165392806"
+    },
+    {
+     "id": "2133570094257304030",
+     "handle": "@mukuarchives",
+     "note": "mukuarchives 的 Muse 2 短剧演示帖，“whole process + prompt”指向媒体或文章，帖内无提示词原文",
+     "likes": 18,
+     "bookmarks": 28,
+     "url": "https://x.com/mukuarchives/status/2133570094257304030"
+    }
+   ],
+   "excluded": [],
+   "reports_check": "已核对 X 早报 2026-12-18（/workspace/x-zaobao/briefs/2026-12-18.json，全文见 /workspace/x-zaobao/archive/staging/2026-12-18/早报/2026-12-18.md）。「提示词与命令」共 3 项：dotey 从长会话沉淀 Skill 的提示词 → 补录 C287（原帖已在 seen_ids 中，但不在 library.json，按原帖 ID 与原文核对未重复；赞 268、收藏 398）；Lonely__MH 的 Muse Video 2 参考图锁脸提示词 → 补录 C288（原文在作者评论区回复 2133468467932381640，主帖赞 215、收藏 202）；ajambrosino 的 Codex 线程命名技巧只有说明、没有具体指令原文，记资源索引。 已核对 X 周报 2026-12-12 至 12-18（/workspace/x-zaobao/weekly/2026-12-12至12-18.json 标注 status 为 published，全文见 /workspace/x-zaobao/archive/staging/combined-2026-12-17-18-weekly/周报/2026-12-12至12-18.md）。周报提到的提示词：dotey 长会话沉淀 Skill（补录为 C287，同时计入早报补录）；EianLu 规则体检与迁移提示词已入库 C079；poteto 差异化原型提示词已入库 C264；Addy Osmani 长文已入库 C254–C263。卡兹克 Antigravity 攻略文章、emilkowalski /ui-research、0xaneri 经验清单、chengyongru 上下文压缩长文、圈外热帖和李飞飞长文均无新的完整提示词原文，未入库的记资源索引。",
+   "notes": "10 条新入库来自 9 个原帖。种子 S2 组两次触发每分钟读取上限（请求未执行），稍后重试成功；未遇到 HTTP 429。"
+  }
+ ]
+}

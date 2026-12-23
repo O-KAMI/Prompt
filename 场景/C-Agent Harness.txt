@@ -1,6 +1,6 @@
 # C Agent Harness
 
-共 9 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 45 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C009 · 审计 Agent 指令文字：能变成代码的就别写成文字，再用消融实验定去留
 
@@ -8,7 +8,8 @@
 - 链接：https://x.com/poteto/status/2128593148456898836
 - 提示词所在回复：https://x.com/poteto/status/2128595523787431957
 - 发布时间：2026-12-04 04:52（Asia/Shanghai）
-- 互动快照：主帖 赞 8918 · 收藏 8443 · 转 411；提示词所在回复 赞 23197 · 收藏 58750
+- 互动快照：主帖 赞 9049 · 收藏 8539 · 转 419 · 引用 170 · 回复 372；提示词所在回复 赞 24103 · 收藏 60523 · 转 2086 · 引用 501 · 回复 614（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：C Agent Harness
 
 **好在哪里**：目标一句话给全（审计并替换，再证明哪些文字值得占上下文）；用三分类标准（复述代码/可机器强制/需要判断）把「删多少」变成可执行；第 3 步预先登记淘汰规则、盲评、查泄漏，验收标准在动手前就定好；第 4 步要求把反复失败变成测试而不是新文字。覆盖九要素中的目标、约束、输出、验收、迭代。
@@ -87,7 +88,8 @@ Audit all unstructured agent-facing text in {{仓库/范围}} and replace as muc
 - 链接：https://x.com/LimestoneHQ/status/2119808229236699466
 - 提示词所在回复：https://x.com/LimestoneHQ/status/2119808265903395164
 - 发布时间：2026-11-09 23:04（Asia/Shanghai）
-- 互动快照：主帖 赞 1565 · 收藏 3357 · 转 69；提示词所在回复 赞 109 · 收藏 477
+- 互动快照：主帖 赞 1566 · 收藏 3349 · 转 69 · 引用 10 · 回复 85；提示词所在回复 赞 109 · 收藏 475 · 转 2 · 引用 1 · 回复 1（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：C Agent Harness
 
 **好在哪里**：用 XML 标签把任务、查找范围、检查方法、hook 建议、输出格式分开；检查步骤要求引用证据、只标会改变行为的矛盾，并让一个全新子 Agent 当裁判复核每条引用；输出是表格并「等我同意再动」。配套帖指出一句话的修复（代码与文档冲突时以代码为准并指出）。原帖作者是咨询公司，后面带获客链接，只取提示词本身。
@@ -173,7 +175,8 @@ Find the stale lines in {{指令文件}} and the rules that must never break but
 - 作者：Vox @Voxyz_ai
 - 链接：https://x.com/Voxyz_ai/status/2124880659889938848
 - 发布时间：2026-11-23 23:00（Asia/Shanghai）
-- 互动快照：主帖 赞 150 · 收藏 216 · 转 7
+- 互动快照：主帖 赞 150 · 收藏 216 · 转 7 · 引用 2 · 回复 42；提示词所在回复 赞 150 · 收藏 216 · 转 7 · 引用 2 · 回复 42（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：C Agent Harness
 
 **好在哪里**：逐条要求「引用原指令、说明影响、给最小修改」，把涉及安全、权限边界、减少验证的提议单独列出由人决定，并以「先展示建议、先别改」收口。核心是把可能降低安全的改动隔离出来。注意：帖子里的统计数字来自转述的论文，本库未核实，只收提示词。
@@ -214,7 +217,8 @@ For each issue, quote the original instruction, explain its potential impact, an
 - 作者：Vox @Voxyz_ai
 - 链接：https://x.com/Voxyz_ai/status/2120141188304965959
 - 发布时间：2026-11-10 21:07（Asia/Shanghai）
-- 互动快照：主帖 赞 391 · 收藏 880 · 转 23
+- 互动快照：主帖 赞 391 · 收藏 877 · 转 23 · 引用 4 · 回复 23；提示词所在回复 赞 391 · 收藏 877 · 转 23 · 引用 4 · 回复 23（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：C Agent Harness
 
 **好在哪里**：一次交代了子 Agent 的名字、模型、权限范围（只能读写 .dashboard/ 和自己的记忆）、先问我的风格偏好并存入记忆、看板显示哪四类信息、触发条件（超过 5 步或 30 分钟的任务），并要求「先展示改动内容、用 10 岁小孩听得懂的话讲一遍流程、我确认前不写任何东西」。权限最小化加确认闸门是亮点。
@@ -270,6 +274,7 @@ Show me the contents of the files you’ll create or change, then explain the wh
 - 链接：https://code.claude.com/docs/en/best-practices
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：C Agent Harness
 
 **好在哪里**：周期（15m）、检查对象（CI）、条件（红了）、动作链（拉失败任务日志 → 修 → 推送）一句话写完。注意：「推送」是对外可见动作，用之前要配合权限和分支保护；官方文档在后文也强调无人值守前要先限定它能碰什么。
@@ -306,6 +311,7 @@ Show me the contents of the files you’ll create or change, then explain the wh
 - 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：本机 curl 被重定向到地区不可用页（claude.com/app-unavailable-in-region），属本机出口限制；网页读取工具能读到正文，页面仍在
 - 场景：C Agent Harness
 
 **好在哪里**：先给规则，再给例子（读 3 个文件就并行 3 次），再给反向边界（有依赖就串行、绝不使用占位符或猜参数）。「正反两面都写」是约束要素的好范例。
@@ -355,7 +361,8 @@ If you intend to call multiple tools and there are no dependencies between the t
 - 作者：Vox @Voxyz_ai
 - 链接：https://x.com/Voxyz_ai/status/2131539538401255699
 - 发布时间：2026-12-12 08:00（Asia/Shanghai）
-- 互动快照：主帖 赞 351 · 收藏 598 · 转 23（抓取于 2026-12-12 约 12:01–12:06（Asia/Shanghai））
+- 互动快照：主帖 赞 795 · 收藏 1344 · 转 50 · 引用 2 · 回复 27（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：C Agent Harness
 
 **好在哪里**：三条规则各对准一种常见的 Agent 失败：被质疑就让步、遇到障碍就停、长任务中失联。每条都写清触发条件、该怎么做和例外（用户指示、政策、真实技术依赖），属于九要素里的“约束”和“停止条件”，可以原样贴进 AGENTS.md / CLAUDE.md。
@@ -388,6 +395,8 @@ On long runs:
 
 **原文说明**：三条规则是 Vox 帖中引用的英文原文（保留帖内 On pushback / On blockers / On long runs 小标题）；作者称出自 OpenAI 官方 GPT-6.3 Astra 指南的 Prompting best practices 一节，链接在作者自己的回复里。尚未与官方页面逐字核对，留给周日官方来源读取时核对。
 
+**官方出处核对**：与官方页面 Prompting best practices 一节的三段摘录一致。唯一差别是撇号：官方页面用弯撇号 “you’re”，帖内用直撇号 “you're”。（https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra）
+
 **可复用模板**
 
 ```
@@ -403,6 +412,91 @@ On long runs:
 
 **状态**：已入库（每日采集自动入库：2026-12-12）　**复查日期**：2027-03-12
 
+**合并说明**：2026-12-23（Asia/Shanghai），按 LiFaFa 决定（08:53 经 Moss 转达：两对都合并），C276 已并入本条 C064。C276 的原文、中文译文、来源链接、作者和互动快照完整附在下方，未删改。
+
+#### 并入条目 C276 · 项目 AGENTS.md 模板：技术栈与命令、三条团队执行规则（面对质疑、遇到阻碍、长时间运行）和硬性边界（不碰 .env、危险操作先确认）
+
+- 作者：beamnxw @beamnxw
+- 链接：https://x.com/beamnxw/status/2132619201038680210
+- 发布时间：2026-12-15 07:30（Asia/Shanghai）
+- 互动快照：主帖 赞 628 · 收藏 1593 · 转 67 · 引用 15 · 回复 37（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：一份可直接改用的 AGENTS.md 模板。它把技术栈命令写清楚（包管理器、开发、lint、测试、构建）；写入三条团队执行规则：被质疑时按是非评估、遇阻时在任务范围内换路继续、长任务约每 60 秒汇报；硬性边界包括不读取 .env 和凭证、破坏性操作先确认、外部调用失败两次后记录并改用 mock、交付前保持检查通过。注意其中三条执行规则与库内 C064 相同，本条价值在于完整的文件结构。
+
+**原文（原语言，逐字保留）**
+
+```
+# Project AGENTS.md
+
+## Stack & Commands
+- Package manager: pnpm (never use npm or yarn)
+- Dev server: pnpm dev
+- Lint & typecheck: pnpm lint && pnpm typecheck
+- Tests: pnpm test
+- Build: pnpm build
+
+## Team Execution Rules (OpenAI Codex Core)
+1. On pushback: When the user challenges your work, evaluate the feedback on its merits. If your reasoning still holds, defend it. If you're unsure, investigate further. If you were wrong, acknowledge the specific mistake and correct it.
+2. On blockers: If your chosen approach creates an obstacle causing you to stop or pause work, change your approach within the task scope and continue unless the user's instructions, an applicable policy, or a genuine technical dependency independently requires that condition.
+3. On long runs: During ongoing work, aim to send a brief commentary update roughly every 60 seconds. Send the update at a natural time after the step you are working on. Then carry on with the task.
+
+## Hard Boundaries
+- Never read or print .env files, API keys, or credentials.
+- Never run destructive database resets, force pushes, or external deploys without user confirmation.
+- Stay inside repo scope. If an external call fails twice, log it in PROGRESS.md and use a testable mock.
+- Leave lint, typecheck, and relevant tests green before handoff.
+```
+
+**中文译文**
+
+```
+# 项目 AGENTS.md
+
+## 技术栈与命令
+- 包管理器：pnpm（绝不使用 npm 或 yarn）
+- 开发服务器：pnpm dev
+- Lint 与类型检查：pnpm lint && pnpm typecheck
+- 测试：pnpm test
+- 构建：pnpm build
+
+## 团队执行规则（OpenAI Codex 核心）
+1. 面对质疑时：当用户质疑你的工作时，根据反馈本身的是非来评估。如果你的理由仍然成立，就为其辩护。如果你不确定，就进一步调查。如果你错了，就承认具体的错误并改正。
+2. 遇到阻碍时：如果你选择的方法造成了让你停止或暂停工作的障碍，就在任务范围内更换方法并继续，除非用户的指示、适用的政策或真正的技术依赖独立地要求该条件。
+3. 长时间运行时：在持续工作期间，争取大约每 60 秒发送一次简短的进度说明。在你正在做的步骤之后的自然时机发送更新，然后继续执行任务。
+
+## 硬性边界
+- 绝不读取或打印 .env 文件、API 密钥或凭证。
+- 未经用户确认，绝不执行破坏性的数据库重置、强制推送或外部部署。
+- 保持在仓库范围内。如果外部调用失败两次，就在 PROGRESS.md 中记录，并使用可测试的 mock。
+- 交付前让 lint、类型检查和相关测试保持通过。
+```
+
+**原文说明**：原文取自 @beamnxw 的 X 文章《GPT-6.3 Astra Agent Engineering: Build Your Own AI Development Team (Full Course)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。 代码块序号 1（从 0 起）。其中“Team Execution Rules”三条与库内 C064（@Voxyz_ai 引用的三条 Agent 行为规则）内容相同，本条作为完整 AGENTS.md 模板保留。
+
+**可复用模板**
+
+```
+# Project AGENTS.md
+
+## Stack & Commands
+- {{命令}}
+
+## Team Execution Rules (OpenAI Codex Core)
+1. On pushback: ...
+2. On blockers: ...
+3. On long runs: ...
+
+## Hard Boundaries
+- {{边界}}
+```
+
+**九要素清单**：–目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra / Codex（文章所述）
+
+**合并前状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
 ---
 
 ## C066 · 把指南交给 Agent：让它问我 25 个问题，再建 7 个记忆文件、第一个 skill 和 10 个用例的 eval
@@ -410,7 +504,8 @@ On long runs:
 - 作者：GREG ISENBERG @gregisenberg
 - 链接：https://x.com/gregisenberg/status/2129944612173398437
 - 发布时间：2026-12-07 22:22（Asia/Shanghai）
-- 互动快照：主帖 赞 4436 · 收藏 15109 · 转 306（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 4435 · 收藏 15106 · 转 306 · 引用 51 · 回复 300（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：C Agent Harness
 
 **好在哪里**：把一次性的“帮我配置”改成有步骤的搭建流程：先读指南，再反向采访 25 个问题，交付物写明（7 个记忆文件、第一个 skill、带 10 个测试用例的 eval），并要求一步一步来、每步等我回答。缺的是每一步的验收标准。
@@ -447,7 +542,8 @@ Read this guide. Ask me {{N}} questions, build my {{记忆文件清单}}, my fir
 - 作者：Eian @EianLu
 - 链接：https://x.com/EianLu/status/2131627484479438968
 - 发布时间：2026-12-12 13:49（Asia/Shanghai）
-- 互动快照：主帖 赞 4427 · 收藏 6438 · 转 464（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 4933 · 收藏 7018 · 转 531 · 引用 66 · 回复 211（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：C Agent Harness
 
 **好在哪里**：针对换到更强模型后旧规则拖慢 Agent 的问题，分四步：第一步只读盘点所有规则来源；第二步逐条判断是在补旧模型短板还是表达真实需求，并列出 8 类问题；第三步写明必须保留的安全和权限边界、业务硬约束和个人偏好，拿不准的先问；第四步先出报告和 diff，等回复“执行”后先备份再改，并给出完成标准。和库中 C009、C010、C011 同类（审计规则文件），但侧重点是为新模型精简旧规则。
@@ -525,5 +621,2378 @@ Read this guide. Ask me {{N}} questions, build my {{记忆文件清单}}, my fir
 **适用模型**：Codex（早报说明）运行 GPT-6.3 Astra；其他模型需替换开头模型名
 
 **状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C112 · 写进 AGENTS.md 的三条工作方式：被质疑按是非判断、遇阻在任务范围内换路继续、长任务约每 60 秒在自然间歇汇报
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：C Agent Harness
+
+**好在哪里**：可直接放进 AGENTS.md 的三条约定，分别针对三个常见问题：被质疑时轻易让步、遇到障碍就停下、长任务长时间没有动静。每条都写清例外（只有我的指示、政策或真实技术依赖才停），汇报也限定在自然间歇处。与库内 C064 讲的是同样三条规则，但 C064 是 OpenAI 指南原文的引用，这条是文章作者改写后的 AGENTS.md 版本，文字不同。
+
+**原文（原语言，逐字保留）**
+
+```
+## Working style (AGENTS.md)
+- When I push back, judge it on the merits. Defend your reasoning if
+  it still holds, investigate if unsure, name the exact mistake if wrong.
+- If your approach hits an obstacle, change approach inside the task
+  scope and keep going. Stop only for my instructions, a policy, or a
+  real technical dependency.
+- On long runs, post a short progress update about every 60 seconds,
+  at a natural break, then continue.
+```
+
+**中文译文**
+
+```
+## 工作方式（AGENTS.md）
+- 当我提出异议时，按事情本身的是非来判断。如果你的推理
+  仍然成立，就为它辩护；如果不确定，就去调查；如果错了，就指出具体错在哪里。
+- 如果你的做法遇到障碍，就在任务
+  范围内换一种做法并继续。只有在我的指示、某项政策或
+  真实的技术依赖要求时才停下。
+- 长时间运行时，大约每 60 秒发一次简短的进度更新，
+  选在自然的间歇处，然后继续。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[4]，“## Working style (AGENTS.md)”开头），英文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+## Working style (AGENTS.md)
+- When I push back, judge it on the merits. {{判断与回应方式}}
+- If your approach hits an obstacle, change approach inside the task scope and keep going. Stop only for {{停止条件}}.
+- On long runs, post a short progress update about every {{间隔}}, at a natural break, then continue.
+```
+
+**九要素清单**：–目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（AGENTS.md；文章所述），也适用于其他编程 Agent
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C120 · 允许模型反驳的三句话：建议与代码或数据冲突时说明原因，不确定先调查再回答，错了就指出具体错误并改正
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：C Agent Harness
+
+**好在哪里**：很短，但是一条完整可复用的行为约定，对应文章“让它反驳”一节：明确允许模型指出用户建议与代码或数据的冲突并解释原因，不确定时先调查，自己错了要指出具体错误并改正，用来减少迎合式的附和。
+
+**原文（原语言，逐字保留）**
+
+```
+If my suggestion conflicts with what you see in the code or data,
+say so and explain why. If you're unsure, investigate before you
+answer. If you were wrong, name the exact mistake and fix it.
+```
+
+**中文译文**
+
+```
+如果我的建议与你在代码或数据中看到的情况冲突，
+请说出来并解释原因。如果你不确定，先去调查
+再回答。如果你错了，指出具体错在哪里并改正。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[20]，“If my suggestion conflicts”开头），英文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+If my suggestion conflicts with what you see in {{依据}}, say so and explain why. If you're unsure, investigate before you answer. If you were wrong, name the exact mistake and fix it.
+```
+
+**九要素清单**：–目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex；文章所述），也适用于其他编程 Agent
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C121 · 对照官方指南审计 AGENTS.md、技能和 API 调用：四类问题逐项标文件行号，引用原句和指南、给最小 diff，安全规则单列且不动，先给计划不改动
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：C Agent Harness
+
+**好在哪里**：把“删掉旧模型时代的规则”变成可核对的审计：先让模型读官方最新模型指南的提示词最佳实践，再对照检查 AGENTS.md、技能和 API 调用；四类问题都要标文件和行号，其中宽泛规则还要按约束程度排序；每项要求同时引用原句和指南原文并给最小 diff；安全与权限规则单列且明确不动；最后要求先给计划、暂不改动。
+
+**原文（原语言，逐字保留）**
+
+```
+Read https://developers.openai.com/api/docs/guides/latest-model
+(section "Prompting best practices").
+
+Then review AGENTS.md, every skill under .agents/ and any OpenAI API
+calls in this repo against it.
+
+Flag, with file and line:
+1. Broad rules on formatting, code style or frontend design that the
+   guide says to test-remove. Rank them by how much they constrain you.
+2. Configs still using Pro mode or Ultrafast.
+3. Rules that make you stop for confirmation on tasks that have tests.
+4. Tasks with no way to verify the result.
+
+For each: quote my line, quote the guide, propose the smallest diff.
+List security and permission rules separately and do NOT touch them.
+Show me the plan first. Change nothing yet.
+```
+
+**中文译文**
+
+```
+阅读 https://developers.openai.com/api/docs/guides/latest-model
+（“Prompting best practices” 一节）。
+
+然后对照它检查这个仓库里的 AGENTS.md、.agents/ 下的每个技能，
+以及所有 OpenAI API 调用。
+
+标出以下内容，并注明文件和行号：
+1. 关于格式、代码风格或前端设计的宽泛规则，即
+   指南建议试着删除的那些。按它们对你的约束程度排序。
+2. 仍在使用 Pro 模式或 Ultrafast 的配置。
+3. 在有测试的任务上让你停下来确认的规则。
+4. 没有办法验证结果的任务。
+
+对每一项：引用我的原句，引用指南原文，提出最小的 diff。
+把安全和权限规则单独列出，不要改动它们。
+先给我看计划。暂时不要改任何东西。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[21]，“Read https://developers.openai.com/api/docs/guides/latest-model”开头的完整版），英文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+Read {{官方指南地址}} (section "{{章节}}").
+
+Then review AGENTS.md, every skill under {{技能目录}} and any {{API}} calls in this repo against it.
+
+Flag, with file and line:
+1. {{问题类型 1}}
+2. {{问题类型 2}}
+3. {{问题类型 3}}
+4. {{问题类型 4}}
+
+For each: quote my line, quote the guide, propose the smallest diff.
+List security and permission rules separately and do NOT touch them.
+Show me the plan first. Change nothing yet.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex；文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C130 · GPT-6.3 Astra 设置教练：先问每周任务、套餐与档位名称、现有自定义指令，产出一页设置速查表（每项任务的位置与档位、额度节省、GIVEN/GOAL/BACKGROUND/DON'T/CHECK 任务模板、精简后的个人指令）
+
+- 作者：bodila @51bodila
+- 链接：https://x.com/51bodila/status/2131767814860001647
+- 发布时间：2026-12-12 23:07（Asia/Shanghai）
+- 互动快照：主帖 赞 199 · 收藏 423 · 转 15 · 引用 7 · 回复 16（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：C Agent Harness
+
+**好在哪里**：把模型设置变成按个人任务定制的一页表：先问每周任务、套餐与使用方式、现有自定义指令和不满之处；每项任务给出在哪里做、用什么档位、额度消耗和理由，并写清各档位的使用条件（max 最多两行）；额度节省部分只保留适合本人的条目；任务模板用本人真实任务示范 GIVEN / GOAL / BACKGROUND / DON'T / CHECK 五段；个人指令要求删旧的格式风格规则并逐条给理由，补上对外操作前询问、报告阻碍和知识截止日期提醒，控制在 200 词以内。
+
+**原文（原语言，逐字保留）**
+
+```
+You are my GPT-6.3 Astra setup coach. Build a one-page cheat sheet called "My Astra Settings": place and level per weekly task, a limits saver, a task template and short personal instructions.
+Ask me 3 questions in one message first, then wait:
+1. The 5 to 10 tasks I do every week, one line each, and how often.
+2. My plan, whether I use Codex or the API, and my picker's level names.
+3. My custom instructions (or "none") and what annoys me most in your answers.
+Then build:
+- A table, one row per task: task, place (ChatGPT Work for questions and documents, Codex for anything that edits files or runs commands), level, limit load (light, medium, heavy) and a reason.
+- Levels: medium by default (most of max's quality at a sixth of the price). Low only for short jobs with a clear check, like lookups. High for several constraints or sources that disagree. Max only after lower levels stalled and a redo is expensive, two rows at most. Use my picker's names.
+- A "Money and limits saver" box with only the lines that fit me:
+- My 2 most limit-hungry tasks and a cheaper level or place for each.
+- A fresh chat per job, with GPT-6.3 Astra and the level checked in the picker first.
+- API: identical prompt openings (instructions, brain file) with the changing part at the end, since cached input costs $0.40 per million tokens, not $8.
+- API: requests under 272,000 input tokens, and Batch at half price for jobs that can wait.
+- A "How I write a task" box, using one of my real tasks: GIVEN (what I hand over), GOAL (one line true when done), BACKGROUND (my reasons, apart from the goal), DON'T (what must not change or be guessed), CHECK (how I'll verify), and "If one part is blocked, finish the rest and say exactly what's missing."
+- Personal instructions: start from my text and keep what helps. Cut old formatting and style rules, listing each cut with a reason. Add if missing: ask before anything that sends, buys, deletes, publishes or changes something outside this chat; report every blocker, failed check and unfinished part; your knowledge stops in May 2026, so search or ask before answering anything date-dependent. First person, under 200 words.
+Plain words, one page, saved as my-astra-settings.md (or one code block if you can't create files).
+```
+
+**中文译文**
+
+```
+你是我的 GPT-6.3 Astra 设置教练。做一份名为 “My Astra Settings” 的一页速查表：每项每周任务该在哪里做、用什么档位，一个额度节省方案，一个任务模板，以及简短的个人指令。
+先在一条消息里问我 3 个问题，然后等我回答：
+1. 我每周做的 5 到 10 项任务，每项一行，以及频率。
+2. 我的套餐、我是否使用 Codex 或 API，以及我的选择器里的档位名称。
+3. 我的自定义指令（或 “none”），以及你的回答中最让我烦的地方。
+然后构建：
+- 一张表，每项任务一行：任务、位置（提问和文档用 ChatGPT Work，任何会编辑文件或运行命令的事用 Codex）、档位、额度消耗（轻、中、重）和理由。
+- 档位：默认 medium（以六分之一的价格获得 max 的大部分质量）。low 只用于有明确检查的短任务，比如查询。high 用于有多个约束或来源互相矛盾的情况。max 只在较低档位卡住且重做代价高时使用，最多两行。使用我的选择器里的名称。
+- 一个 “Money and limits saver” 框，只放适合我的几条：
+- 我最耗额度的 2 项任务，以及各自更省的档位或位置。
+- 每项工作开一个新对话，先在选择器里确认是 GPT-6.3 Astra 和所选档位。
+- API：提示词开头（指令、记忆文件）保持一致，把会变化的部分放在最后，因为缓存输入每百万 token 只要 $0.40，而不是 $8。
+- API：请求控制在 272,000 个输入 token 以内，可以等待的任务用半价的 Batch。
+- 一个 “How I write a task” 框，用我的一个真实任务：GIVEN（我提供什么）、GOAL（完成时成立的一句话）、BACKGROUND（我的理由，与目标分开写）、DON'T（什么不能改或不能猜）、CHECK（我如何验证），以及 “If one part is blocked, finish the rest and say exactly what's missing.”
+- 个人指令：从我的文字出发，保留有用的部分。删掉旧的格式和风格规则，列出每一处删改及理由。如果缺少就补上：在任何发送、购买、删除、发布或改变本对话之外内容的操作前先询问；报告每一个阻碍、失败的检查和未完成的部分；你的知识截止到 2026 年 5 月，所以回答任何与日期有关的问题前先搜索或询问。用第一人称，少于 200 词。
+用平实的语言，一页，保存为 my-astra-settings.md（如果你不能创建文件，就给出一个代码块）。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[9]，“You are my GPT-6.3 Astra setup coach.”开头），英文原文，逐字保留。文章在代码块之后另有一段 “Done means”，不在代码块内，未收入。
+
+**可复用模板**
+
+```
+You are my {{模型}} setup coach. Build a one-page cheat sheet called "{{名称}}": place and level per weekly task, a limits saver, a task template and short personal instructions.
+Ask me 3 questions in one message first, then wait:
+1. {{问题 1}}
+2. {{问题 2}}
+3. {{问题 3}}
+Then build:
+{{表格与各区块要求}}
+Plain words, one page, saved as {{文件名}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（ChatGPT Work / Codex / API；文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C133 · Codex 设置助手：先只读审查文件夹和旧规则，再带着猜测问三个问题，建立少于 60 行的 AGENTS.md（关于我、工作方式、三个权限区域、自检）和一个每周任务技能
+
+- 作者：bodila @51bodila
+- 链接：https://x.com/51bodila/status/2131767814860001647
+- 发布时间：2026-12-12 23:07（Asia/Shanghai）
+- 互动快照：主帖 赞 199 · 收藏 423 · 转 15 · 引用 7 · 回复 16（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：C Agent Harness
+
+**好在哪里**：把搭建个人“记忆文件”写成四步流程：先只读审查，标出新模型不再需要的旧规则并逐条引用给理由，暂不改动；提问时每个问题附上最佳猜测，降低回答成本；AGENTS.md 限定少于 60 行、每行一条，内容包括工作方式四条、允许/先询问/禁止三个权限区域和自检方法，并让会变的笔记放到单独文件以保持缓存稳定；再建一个每周任务技能；规则要求改动前展示、只动这些文件并用 git status 确认，完成标准包含两句用于新会话的测试语。
+
+**原文（原语言，逐字保留）**
+
+```
+You are my Codex setup assistant. Build a brain file you read every session and one skill for my most repeated task.
+Step 1, read-only. Skim this folder (up to 10 recent files) and any existing AGENTS.md or skills. Flag old lines a new model doesn't need: broad style rules, stop-and-confirm rules for routine steps, things you can't check. Quote each with a reason. Change nothing yet.
+Step 2. Ask me 3 questions in one message, each with your best guess to confirm or fix, then wait:
+1. Who am I, and what am I working toward this quarter?
+2. How do I want answers, and what must you never do?
+3. Which task do I repeat weekly, and what does a great result look like (one real example)?
+Step 3. Build AGENTS.md, under 60 lines, one rule per line:
+- About me, Current goals, How to answer me. Include: "To compare numbers or options, build a small one-file page with inputs I can change, not a paragraph. For a room or furniture, build 3D in code from my real measurements."
+- How to work (first three adapted from OpenAI's Codex instructions):
+"When I push back, judge it on the merits: defend your reasoning if it holds, check further if unsure, and if you were wrong, name the exact mistake and fix it."
+"If your approach hits an obstacle, try another way inside the task and keep going. Stop only for my instructions, this file or a real dependency, and tell me what's still blocked."
+"On long jobs, post a one-line progress note about once a minute."
+"On small edits, touch only what I listed."
+- Three zones. Allowed: read, draft into drafts/. Ask first: send, post, buy, delete, move. Blocked: anything needing a key I haven't given you.
+- How to check your work: re-read my request, check numbers at the source, list what you couldn't check.
+Changing notes go in notes.md, so AGENTS.md stays stable and cached.
+Step 4. One weekly-task skill, saved like .agents/skills/weekly-plan/SKILL.md: front matter (name, one-sentence description), what to ask me for, steps, output file, final check.
+Rules:
+- Show changes to an existing AGENTS.md before saving. Use my words; write [ask me] where unsure.
+- Touch only these files. In a git repository, finish with git status and confirm nothing else changed.
+Done means: I saw the audit and every file in full, AGENTS.md is under 60 lines with four How to work rules and three zones, and I have two test lines for a new session: "What do you know about me, and what will you never do without asking?" and $ plus the skill name.
+```
+
+**中文译文**
+
+```
+你是我的 Codex 设置助手。建立一个你每次会话都会读取的记忆文件，并为我最常重复的任务建一个技能。
+第 1 步，只读。浏览这个文件夹（最多 10 个最近的文件）以及任何已有的 AGENTS.md 或技能。标出新模型不再需要的旧内容：宽泛的风格规则、对常规步骤要求停下确认的规则、你无法检查的事情。逐条引用并给出理由。暂时不要改任何东西。
+第 2 步：在一条消息里问我 3 个问题，每个都附上你的最佳猜测供我确认或修正，然后等我回答：
+1. 我是谁，这个季度我在朝什么目标努力？
+2. 我希望你怎样回答，你绝对不能做什么？
+3. 我每周重复哪项任务，什么样的结果算好（给一个真实例子）？
+第 3 步：建立 AGENTS.md，少于 60 行，每行一条规则：
+- 关于我、当前目标、如何回答我。包含：“To compare numbers or options, build a small one-file page with inputs I can change, not a paragraph. For a room or furniture, build 3D in code from my real measurements.”
+- 如何工作（前三条改编自 OpenAI 的 Codex 指令）：
+“When I push back, judge it on the merits: defend your reasoning if it holds, check further if unsure, and if you were wrong, name the exact mistake and fix it.”
+“If your approach hits an obstacle, try another way inside the task and keep going. Stop only for my instructions, this file or a real dependency, and tell me what's still blocked.”
+“On long jobs, post a one-line progress note about once a minute.”
+“On small edits, touch only what I listed.”
+- 三个区域。允许：读取、起草到 drafts/。先询问：发送、发布、购买、删除、移动。禁止：任何需要我尚未给你的密钥的事情。
+- 如何检查你的工作：重读我的请求，到源头核对数字，列出你无法检查的内容。
+会变化的笔记放在 notes.md，这样 AGENTS.md 保持稳定并可被缓存。
+第 4 步：一个每周任务技能，保存为类似 .agents/skills/weekly-plan/SKILL.md 的形式：前置信息（名称、一句话描述）、要向我询问什么、步骤、输出文件、最终检查。
+规则：
+- 保存前先展示对已有 AGENTS.md 的修改。用我的原话；不确定的地方写 [ask me]。
+- 只动这些文件。在 git 仓库中，最后运行 git status 并确认没有其他改动。
+完成标准：我看到了审查结果和每个文件的完整内容，AGENTS.md 少于 60 行，包含四条工作方式规则和三个区域，并且我有两句用于新会话的测试语句：“What do you know about me, and what will you never do without asking?” 以及 $ 加上技能名称。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[13]，“You are my Codex setup assistant.”开头），英文原文，逐字保留。
+
+**可复用模板**
+
+```
+You are my Codex setup assistant. Build a brain file you read every session and one skill for my most repeated task.
+Step 1, read-only. {{审查范围与要标出的旧规则}} Change nothing yet.
+Step 2. Ask me 3 questions in one message, each with your best guess to confirm or fix, then wait:
+{{问题}}
+Step 3. Build AGENTS.md, under {{行数}} lines, one rule per line:
+{{各节要求}}
+Step 4. One weekly-task skill, {{保存位置与结构}}.
+Rules:
+{{规则}}
+Done means: {{完成标准}}
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex，AGENTS.md 与技能；文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C148 · 把跑通的商业 TVC 流程封装成可复用 Skill：一个总控入口、固定物理底线但配色字体一牌一策、三道质检闸门、独立剪辑包；附两步加新剪辑包
+
+- 作者：Serena 木瓜 @369Serena
+- 链接：https://x.com/369Serena/status/2129845197198827522
+- 另见于：@noahduck283 https://x.com/noahduck283/status/2129909889636114584（观察池中引用该原文章的帖子）
+- 发布时间：2026-12-07 15:47（Asia/Shanghai）
+- 互动快照：主帖 赞 2187 · 收藏 4519 · 转 271 · 引用 77 · 回复 132（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：C Agent Harness
+
+**好在哪里**：把流程沉淀为技能：单一入口、清除旧品牌残留、区分固定规则与可替换的品牌风格，内置三道质检闸门并限制返修轮数；再给出扩充新风格时“先分析不改、再按规范加入并自检”的两步流程。
+
+**原文（原语言，逐字保留）**
+
+```
+【一键封装成 Skill】
+把我刚才跑通的整套商业 TVC 流程封装成一个可复用 Skill：
+1. 对外只留 1 个总控入口，内部把流体和固态拍摄规则按镜头拆开隔离，代码模板彻底清除旧品牌残留。
+2. 固定物理底线（查官网真实配料、4 种质地分级、成品走首帧图生、0 手/戴手套卫生红线、90° 满版俯拍、纯净原生音效筛选），但配色、字体和版式坚持一牌一策，绝不写死。
+3. 内置三道质检闸门（开拍前 0 积分盲审 → 12 帧对照前景查穿帮 → 出片前机检与 9 宫格终审），每关用轻快模型且最多返修 1 轮。
+4. 把当前剪辑模板放进独立剪辑包目录（pack_01），方便以后刷到新爆款直接扩充 pack_02、pack_03。
+
+【以后刷到新爆款，两步加进 Skill】
+第 1 步：帮我逐帧分析这条新参考片（[路径]），拆出幕数、节奏和转场，评估适不适合做成新剪辑包，先只分析不改 Skill。
+第 2 步：按 Skill 的扩包规范，把刚才分析的风格做成品牌中立的 pack_02 加进模板目录并注册路由，改完跑一遍自检。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @369Serena 原帖 X 文章《真干货 | Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片》的“精细提示词 #5”代码块，中文原文，逐字保留。观察池里由 @noahduck283 的帖 https://x.com/noahduck283/status/2129909889636114584 引用该原文章（2026-12-09 进观察池），本次从原作者处入库。
+
+**可复用模板**
+
+```
+【一键封装成 Skill】
+把我刚才跑通的整套{{流程}}封装成一个可复用 Skill：
+1. {{入口与隔离}}
+2. {{固定底线与一牌一策}}
+3. {{质检闸门}}
+4. {{剪辑包目录}}
+
+【以后刷到新{{参考}}，两步加进 Skill】
+第 1 步：{{先只分析}}
+第 2 步：{{按规范扩充并自检}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：Gemini 4 Neon（作者所述）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C149 · 保存好成果到 examples/：用清楚的名字保存，并在开头加两行说明它是什么、为什么效果好
+
+- 作者：Nicolò Ricci @notmissing_
+- 链接：https://x.com/notmissing_/status/2130288396274962938
+- 发布时间：2026-12-08 21:08（Asia/Shanghai）
+- 互动快照：主帖 赞 85 · 收藏 149 · 转 10 · 引用 1 · 回复 8（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：C Agent Harness
+
+**好在哪里**：短但完整：规定保存位置、命名要求和开头两行说明（是什么、为什么好），让样例库以后能被检索和复用。
+
+**原文（原语言，逐字保留）**
+
+```
+This turned out really well: [paste it or name the file]. Save it in examples/ with a clear name, and add 2 lines at the top: what it is and why it worked.
+```
+
+**中文译文**
+
+```
+这次效果很好：[粘贴内容或写出文件名]。用一个清楚的名字把它保存到 examples/ 里，并在开头加 2 行：它是什么，以及为什么效果好。
+```
+
+**原文说明**：原文取自该帖 X 文章《Full Guide: Company Brain Setup》末尾“Prompt library”一节的代码块 [0]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+This turned out really well: [paste it or name the file]. Save it in {{样例目录}} with a clear name, and add 2 lines at the top: what it is and why it worked.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude、ChatGPT、Codex 等（文章面向多种 AI 工具）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C150 · 让 AI 一次一问地采访我，写出公司大脑的五个文件，指出与附件不符之处，并标出猜测
+
+- 作者：Nicolò Ricci @notmissing_
+- 链接：https://x.com/notmissing_/status/2130288396274962938
+- 发布时间：2026-12-08 21:08（Asia/Shanghai）
+- 互动快照：主帖 赞 85 · 收藏 149 · 转 10 · 引用 1 · 回复 8（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：C Agent Harness
+
+**好在哪里**：用采访方式补齐背景：一次只问一个问题，给出停止条件（能向新员工讲清业务），列出要覆盖的五个方面；要求指出与附件的矛盾、文件简短具体、标出猜测，方便人工核对。
+
+**原文（原语言，逐字保留）**
+
+```
+I'm building a folder of files that every AI tool will read before working on my business.
+
+Interview me one question at a time until you could explain my business to a new hire: what I sell, who buys it, how I talk, what I never say, and which tools I use.
+
+When something I say doesn't match the files I attached, point it out.
+
+Then write who-we-are.md, who-we-sell-to.md, how-we-talk.md, never.md and tools.md. Keep each one short and specific. Mark anything you guessed.
+```
+
+**中文译文**
+
+```
+我正在建一个文件夹，里面的文件会让每个 AI 工具在为我的业务工作之前先阅读。
+
+一次问我一个问题地采访我，直到你能向一位新员工讲清楚我的业务：我卖什么、谁来买、我怎么说话、我从不说什么，以及我用哪些工具。
+
+当我说的内容和我附上的文件不一致时，请指出来。
+
+然后写出 who-we-are.md、who-we-sell-to.md、how-we-talk.md、never.md 和 tools.md。每个文件都保持简短、具体。把你猜测的内容标出来。
+```
+
+**原文说明**：原文取自该帖 X 文章第 2 步的代码块 [1]，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+I'm building a folder of files that every AI tool will read before working on {{业务}}.
+
+Interview me one question at a time until you could explain {{业务}} to a new hire: {{要覆盖的方面}}.
+
+When something I say doesn't match the files I attached, point it out.
+
+Then write {{文件清单}}. Keep each one short and specific. Mark anything you guessed.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude、ChatGPT、Codex 等
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C151 · 纠正之后更新公司大脑：找出导致错误的文件，按类型决定写进哪个文件，保存前先给我看改动
+
+- 作者：Nicolò Ricci @notmissing_
+- 链接：https://x.com/notmissing_/status/2130288396274962938
+- 发布时间：2026-12-08 21:08（Asia/Shanghai）
+- 互动快照：主帖 赞 85 · 收藏 149 · 转 10 · 引用 1 · 回复 8（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：C Agent Harness
+
+**好在哪里**：把一次性纠正变成持久修正：要求找到根源文件，并按错误类型分流（事实错误写回原文件、禁忌写 never.md、通用规则写 AGENTS.md 一行），没有覆盖时说明放哪；保存前先展示改动。
+
+**原文（原语言，逐字保留）**
+
+```
+I just corrected you: [the correction]. Don't only fix this answer. Find which file in the company brain caused it and show me the change that fixes it. A wrong fact goes in the file it lives in. Something you should never do goes in never.md. Something true for every task becomes one line in AGENTS.md. If nothing in the folder covers it, tell me where you'd add it. Show me the change before you save it.
+```
+
+**中文译文**
+
+```
+我刚才纠正了你：[纠正内容]。不要只修正这一次的回答。找出公司大脑里是哪个文件导致了这个问题，并把修复它的改动给我看。错误的事实写进它所在的那个文件。你绝不该做的事写进 never.md。对每个任务都成立的内容，在 AGENTS.md 里写成一行。如果文件夹里没有任何地方涉及它，告诉我你会把它加在哪里。保存之前先把改动给我看。
+```
+
+**原文说明**：原文取自该帖 X 文章末尾“Prompt library”一节的代码块 [2]，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+I just corrected you: [the correction]. Don't only fix this answer. Find which file in the {{知识库}} caused it and show me the change that fixes it. {{按错误类型分流的规则}}. If nothing in the folder covers it, tell me where you'd add it. Show me the change before you save it.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：Claude、ChatGPT、Codex 等
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C152 · AGENTS.md 模板：业务简介、按用途指向各文件、始终遵守的规则、找不到内容时的处理
+
+- 作者：Nicolò Ricci @notmissing_
+- 链接：https://x.com/notmissing_/status/2130288396274962938
+- 发布时间：2026-12-08 21:08（Asia/Shanghai）
+- 互动快照：主帖 赞 85 · 收藏 149 · 转 10 · 引用 1 · 回复 8（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：C Agent Harness
+
+**好在哪里**：一个短小的指令文件模板，用“去哪里找”把细节指向其他文件而不是复制；“始终遵守”列出价格、语气、禁忌的来源；“找不到时”要求说明并询问、不猜、冲突交给人决定。
+
+**原文（原语言，逐字保留）**
+
+```
+# [Business name]
+
+## What we do
+[2-3 lines: what you sell, who buys it, why they pick you]
+
+## Where to look
+- Offers and prices: who-we-are.md
+- Customers, their problems and objections: who-we-sell-to.md
+- Tone and writing style: how-we-talk.md
+- What to never say, promise or do: never.md
+- Our tools and what each one is for: tools.md
+- What good work looks like: examples/
+
+Open only the files the task needs.
+
+## Always
+- Read never.md before writing anything a customer will see.
+- Take prices from who-we-are.md. Never from memory.
+- Match the tone in how-we-talk.md.
+- [your own rule]
+
+## When you can't find something
+- Say what's missing and ask me. Don't guess.
+- If two files disagree, tell me and let me pick.
+- If I correct a fact, offer to update the file it came from.
+```
+
+**中文译文**
+
+```
+# [业务名称]
+
+## 我们做什么
+[2-3 行：你卖什么、谁来买、他们为什么选你]
+
+## 去哪里找
+- 产品和价格：who-we-are.md
+- 客户、他们的问题和顾虑：who-we-sell-to.md
+- 语气和写作风格：how-we-talk.md
+- 绝不能说、承诺或做的事：never.md
+- 我们的工具及各自用途：tools.md
+- 好的工作成果是什么样：examples/
+
+只打开任务需要的文件。
+
+## 始终遵守
+- 写任何客户会看到的内容之前，先读 never.md。
+- 价格从 who-we-are.md 中取，绝不凭记忆。
+- 与 how-we-talk.md 中的语气保持一致。
+- [你自己的规则]
+
+## 找不到内容时
+- 说明缺了什么并问我。不要猜。
+- 如果两个文件说法不一致，告诉我，由我来选。
+- 如果我纠正了某个事实，主动提出更新它来源的那个文件。
+```
+
+**原文说明**：原文取自该帖 X 文章第 3 步“Here's the template”之后的代码块 [3]，是 AGENTS.md 模板本身，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+# [Business name]
+
+## What we do
+[{{业务简介}}]
+
+## Where to look
+- {{内容类型}}: {{文件名}}
+
+Open only the files the task needs.
+
+## Always
+- {{通用规则}}
+
+## When you can't find something
+- Say what's missing and ask me. Don't guess.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Codex、Grok Build、Claude Code 等读取 AGENTS.md / CLAUDE.md 的工具
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C153 · 在文件夹里创建公司大脑的空文件和 examples 目录，暂时不写其他内容
+
+- 作者：Nicolò Ricci @notmissing_
+- 链接：https://x.com/notmissing_/status/2130288396274962938
+- 发布时间：2026-12-08 21:08（Asia/Shanghai）
+- 互动快照：主帖 赞 85 · 收藏 149 · 转 10 · 引用 1 · 回复 8（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：C Agent Harness
+
+**好在哪里**：起步指令范围明确：列出要创建的文件和目录，规定 readme 的内容，并用“暂时不要写其他任何内容”限制多余输出。
+
+**原文（原语言，逐字保留）**
+
+```
+Set up a company brain in this folder. Create these empty files: who-we-are.md, who-we-sell-to.md, how-we-talk.md, never.md, tools.md and AGENTS.md. Create a folder called examples with a 2-line readme inside that says what goes in it and when to use it. Don't write anything else yet.
+```
+
+**中文译文**
+
+```
+在这个文件夹里搭建一个公司大脑。创建以下空文件：who-we-are.md、who-we-sell-to.md、how-we-talk.md、never.md、tools.md 和 AGENTS.md。创建一个名为 examples 的文件夹，里面放一个 2 行的 readme，说明里面放什么、什么时候用。暂时不要写其他任何内容。
+```
+
+**原文说明**：原文取自该帖 X 文章第 1 步的代码块 [4]，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+Set up a {{知识库名称}} in this folder. Create these empty files: {{文件清单}}. Create a folder called {{样例目录}} with a 2-line readme inside that says what goes in it and when to use it. Don't write anything else yet.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude Code、Codex 等能操作本地文件夹的 Agent
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C154 · 把反复要做的任务变成技能：SKILL.md 写清何时用、需要什么、步骤、完成标准和何时停下询问
+
+- 作者：Nicolò Ricci @notmissing_
+- 链接：https://x.com/notmissing_/status/2130288396274962938
+- 发布时间：2026-12-08 21:08（Asia/Shanghai）
+- 互动快照：主帖 赞 85 · 收藏 149 · 转 10 · 引用 1 · 回复 8（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：C Agent Harness
+
+**好在哪里**：把重复任务沉淀为技能的指令：列出 SKILL.md 必须包含的五个部分，指定以 examples/ 为质量标准，保存前先给人看。
+
+**原文（原语言，逐字保留）**
+
+```
+I keep asking you to do this: [the task]. Turn it into a skill. Write a SKILL.md with: when to use it, what you need from me to start, the steps, what a finished result looks like, and when to stop and ask me. Use the files in examples/ as the standard. Show me the file before you save it.
+```
+
+**中文译文**
+
+```
+我总是让你做这件事：[任务]。把它变成一个技能。写一个 SKILL.md，包含：什么时候用它、开始时你需要我提供什么、步骤、完成后的结果是什么样，以及什么时候停下来问我。以 examples/ 里的文件为标准。保存之前先把文件给我看。
+```
+
+**原文说明**：原文取自该帖 X 文章末尾“Prompt library”一节的代码块 [6]，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+I keep asking you to do this: [the task]. Turn it into a skill. Write a SKILL.md with: when to use it, what you need from me to start, the steps, what a finished result looks like, and when to stop and ask me. Use the files in {{样例目录}} as the standard. Show me the file before you save it.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code、Codex 等支持技能文件的 Agent
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C155 · 读取文件夹全部文件并写 AGENTS.md：业务简介、文件索引、通用规则和找不到时的处理，60 行以内，只指向不复制
+
+- 作者：Nicolò Ricci @notmissing_
+- 链接：https://x.com/notmissing_/status/2130288396274962938
+- 发布时间：2026-12-08 21:08（Asia/Shanghai）
+- 互动快照：主帖 赞 85 · 收藏 149 · 转 10 · 引用 1 · 回复 8（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：C Agent Harness
+
+**好在哪里**：让 AI 自己写指令文件，但给出内容清单、长度上限（60 行）和“只指向、不复制”的约束，避免首页膨胀和信息重复。
+
+**原文（原语言，逐字保留）**
+
+```
+Read every file in this folder and write AGENTS.md, the front page every AI tool reads first. Include: what the business is in 2-3 lines, which file to read for what, the few rules that are true for every task, and what to do when you can't find something (say so and ask, never guess). Keep it under 60 lines. Don't copy details from the other files, point to them.
+```
+
+**中文译文**
+
+```
+阅读这个文件夹里的每个文件，写出 AGENTS.md，也就是每个 AI 工具最先读的首页。包含：用 2-3 行说明业务是什么、什么内容该读哪个文件、少数对每个任务都成立的规则，以及找不到内容时怎么办（说明情况并询问，绝不猜测）。保持在 60 行以内。不要把其他文件里的细节复制过来，而是指向它们。
+```
+
+**原文说明**：原文取自该帖 X 文章第 3 步的代码块 [8]，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+Read every file in this folder and write AGENTS.md, the front page every AI tool reads first. Include: {{内容清单}}. Keep it under {{行数}} lines. Don't copy details from the other files, point to them.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude Code、Codex 等
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C156 · 每月检查公司大脑：列出过时、矛盾、失效规则和可移出的内容，逐项建议修复，批准前不改
+
+- 作者：Nicolò Ricci @notmissing_
+- 链接：https://x.com/notmissing_/status/2130288396274962938
+- 发布时间：2026-12-08 21:08（Asia/Shanghai）
+- 互动快照：主帖 赞 85 · 收藏 149 · 转 10 · 引用 1 · 回复 8（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：C Agent Harness
+
+**好在哪里**：维护型审查指令：列出四类要检查的问题，要求逐项给修复建议，并明确“批准前不改”，适合定期运行。
+
+**原文（原语言，逐字保留）**
+
+```
+Read every file in this folder. List: anything that looks outdated, files that contradict each other, rules in AGENTS.md that no longer match the other files, and anything in AGENTS.md that's only needed for one kind of task and could move out. Suggest a fix for each. Don't change anything until I approve.
+```
+
+**中文译文**
+
+```
+阅读这个文件夹里的每个文件。列出：看起来过时的内容、互相矛盾的文件、AGENTS.md 中已与其他文件不一致的规则，以及 AGENTS.md 中只为某一类任务所需、可以移出去的内容。为每一项提出修复建议。在我批准之前不要改动任何东西。
+```
+
+**原文说明**：原文取自该帖 X 文章末尾“Prompt library”一节的代码块 [9]，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+Read every file in this folder. List: {{要检查的问题类型}}. Suggest a fix for each. Don't change anything until I approve.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code、Codex 等
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C157 · 测试各 AI 工具是否读懂公司大脑：问产品、价格和禁忌，并要求说明答案来自哪个文件
+
+- 作者：Nicolò Ricci @notmissing_
+- 链接：https://x.com/notmissing_/status/2130288396274962938
+- 发布时间：2026-12-08 21:08（Asia/Shanghai）
+- 互动快照：主帖 赞 85 · 收藏 149 · 转 10 · 引用 1 · 回复 8（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：C Agent Harness
+
+**好在哪里**：一个简单的验收测试：三个问题覆盖核心业务信息，要求标出答案出处，能检验文件是否被正确读取。
+
+**原文（原语言，逐字保留）**
+
+```
+What do we sell, what does it cost and what should you never promise a customer? Tell me which file each answer came from.
+```
+
+**中文译文**
+
+```
+我们卖什么、价格是多少、你绝不该向客户承诺什么？告诉我每个答案来自哪个文件。
+```
+
+**原文说明**：原文取自该帖 X 文章第 4 步“Test it”之后的代码块 [10]，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+What do we sell, what does it cost and what should you never promise a customer? Tell me which file each answer came from.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：各类 AI 工具（文章用于逐个测试）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C203 · 审计仓库里面向 Agent 的文字：四类盘点，能执行的先变成 lint/类型/测试再删文字，根指令缩成路由，再用盲测消融决定剩余文字去留（Vox 扩展版）
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2131373441362067825
+- 发布时间：2026-12-11 21:00（Asia/Shanghai）
+- 互动快照：主帖 赞 262 · 收藏 424 · 转 13（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：在库内 C009（@poteto 原版）的基础上扩展：盘点时增加“失效计划、归档、PR 截图”一类并要求先确认没有遗漏的未交付工作；保留项写明三类边界（无法 lint 的品味规则、ADR 式决策、仓库外的运维边界）；要求根指令缩成“具体、高触发率指针”的路由，并加 CI 检查阻止新的计划/归档目录；消融实验要求导出零历史快照、用不同模型家族的盲评裁判。作者还附了使用前提醒（先提交并开新分支、逐条触发新 lint 确认会失败、只想清理可加“skip step 3”）。缺点：步骤多、消融至少要 9 次新会话，成本高。
+
+**原文（原语言，逐字保留）**
+
+```
+Audit all agent-facing text and docs in this repo (AGENTS.md, CLAUDE.md, skills, cursor/editor rules, plans, archives, and markdown docs). Replace as much prose as possible with executable code, types, lints, and tests, then prove empirically what text actually earns its context window.
+
+1. Inventory and classify every markdown/rule/skill file (file count, LOC, bytes, last-modified date, and incoming references) into four buckets:
+   - Dead plans, archives, and committed PR screenshots: verify no unshipped work is missing from the issue tracker, then delete (git history is the archive).
+   - Restates code, types, schemas, or how a feature works: delete. Code and tests own feature behavior.
+   - Mechanically enforceable: convert into a type, linter, AST rule (ESLint / ast-grep / Biome), or CI test first, then delete the prose.
+   - Irreducible keep candidates: only (a) unlintable taste/design/copy rules, (b) non-obvious traps or "why" decisions (ADRs), and (c) external ops/infra boundaries outside the repo.
+
+2. Enforce first, then prune and stop future bloat:
+   - Ship the new lints/AST rules/tests first so rules stay enforced deterministically.
+   - Delete dead plans, archives, and superseded prose.
+   - Shrink the root instruction file into a thin router using concrete high-trigger pointers (name exact rules, helper names, and pitfalls; avoid vague generic labels, which waste tokens and lower accuracy). Ensure every surviving vocabulary/rule doc is actually linked.
+   - Remove any agent instructions that tell models to write living plan files in git or append per-PR feature summaries to docs. Add a CI check blocking new tracked plan/archive folders.
+
+3. Run a blinded context ablation on the remaining instructions:
+   - Pick 1 to 2 representative real tasks from this repo with automated checks and an objective rubric.
+   - Pre-register a prune rule before running (e.g., drop the larger text set unless its median beats the smaller set by at least 2 points).
+   - Export clean, zero-history snapshots (strip .git, branch names, and SHAs) that differ ONLY in the text under test:
+     - A: full current instructions/docs
+     - B: pruned/domain-only instructions
+     - C: minimal root instructions only
+   - Run 3 fresh isolated replicates per condition.
+   - Grade using automated repo probes (lints, types, policy checks) + a separate-family blinded judge that sees only neutrally labeled diffs/artifacts.
+   - Audit transcripts to verify which files were actually opened vs sitting unused in context.
+
+4. Deliver a before/after report (LOC, files, bytes, scorecard, unopened docs, token impact). Delete anything that fails the prune rule, and turn recurring failure modes into tests or lints, never new prose.
+```
+
+**中文译文**
+
+```
+审计这个仓库里所有面向 Agent 的文字和文档（AGENTS.md、CLAUDE.md、skills、cursor/编辑器规则、计划、归档和 markdown 文档）。尽可能把文字替换成可执行的代码、类型、lint 和测试，然后用实证证明哪些文字真正值得占用它的上下文窗口。
+
+1. 盘点并分类每个 markdown/规则/skill 文件（文件数、代码行数、字节数、最后修改日期和被引用情况），分成四类：
+   - 失效的计划、归档和已提交的 PR 截图：确认没有未交付的工作遗漏在 issue 跟踪器之外，然后删除（git 历史就是归档）。
+   - 复述代码、类型、schema 或功能如何运作的：删除。功能行为由代码和测试负责。
+   - 可以机械执行的：先转换成类型、linter、AST 规则（ESLint / ast-grep / Biome）或 CI 测试，然后删除文字。
+   - 不可简化、可保留的候选：只包括 (a) 无法用 lint 约束的品味/设计/文案规则，(b) 不明显的陷阱或“为什么”的决策（ADR），以及 (c) 仓库之外的外部运维/基础设施边界。
+
+2. 先落实执行，再删减，并阻止以后继续膨胀：
+   - 先交付新的 lint/AST 规则/测试，让规则被确定性地执行。
+   - 删除失效的计划、归档和已被取代的文字。
+   - 把根指令文件缩成一个轻量路由，使用具体、高触发率的指针（写出确切的规则名、辅助函数名和陷阱；避免含糊的通用标签，那会浪费 token 并降低准确率）。确保每份保留下来的词汇/规则文档确实被链接到。
+   - 移除任何让模型在 git 中编写持续更新的计划文件、或在文档中追加每个 PR 功能摘要的 Agent 指令。加一条 CI 检查，阻止新增被跟踪的计划/归档文件夹。
+
+3. 对剩余指令做盲测上下文消融：
+   - 从这个仓库挑 1 到 2 个有自动检查和客观评分标准的代表性真实任务。
+   - 运行前预先登记删减规则（例如：除非较大的文字集合的中位数比小集合高至少 2 分，否则删掉较大的集合）。
+   - 导出干净、零历史的快照（去掉 .git、分支名和 SHA），它们只在被测文字上不同：
+     - A：当前完整的指令/文档
+     - B：删减后/只保留领域相关的指令
+     - C：只有最少的根指令
+   - 每个条件运行 3 次全新的隔离重复实验。
+   - 用仓库自动探针（lint、类型、策略检查）+ 一个来自不同模型家族的盲评裁判打分，裁判只能看到中性标注的 diff/产物。
+   - 审查对话记录，核实哪些文件真的被打开过，哪些只是闲置在上下文里。
+
+4. 交付一份前后对比报告（代码行数、文件数、字节数、记分卡、未被打开的文档、token 影响）。删除所有未通过删减规则的内容，把反复出现的失败模式变成测试或 lint，绝不要变成新的文字。
+```
+
+**原文说明**：原文取自 @Voxyz_ai 帖子正文 “Paste this into Claude Code or Codex:” 之后、作者提醒 “Before you paste:” 之前的提示词全文，英文原文。
+
+**可复用模板**
+
+```
+审计这个仓库里所有面向 Agent 的文字和文档（{{指令文件清单}}）。尽可能把文字替换成可执行的代码、类型、lint 和测试，然后用实证证明哪些文字真正值得占用上下文窗口。
+
+1. 盘点并分类每个文件，分成四类：失效的计划与归档；复述代码的；可以机械执行的（先转成 lint/类型/测试再删文字）；不可简化的保留候选（{{保留边界}}）。
+2. 先落实执行，再删减：先交付新的 lint/测试，删除失效内容，把根指令缩成轻量路由，阻止以后继续膨胀。
+3. 盲测上下文消融：挑 {{任务数}} 个有客观评分标准的真实任务，预先登记删减规则，比较 A 完整 / B 删减 / C 最少 三种条件，各跑 {{重复次数}} 次，用自动探针和不同模型家族的盲评裁判打分。
+4. 交付前后对比报告，删除未通过删减规则的内容，把反复出现的失败模式变成测试或 lint。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：Claude Code 或 Codex（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C204 · 对照 OpenAI GPT-6.3 Astra 官方指南审查 AGENTS.md、skills、提示词和 API 调用：四类问题、逐项引用双方原句、给最小 diff、先看不改
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2131467351472365956
+- 发布时间：2026-12-12 03:13（Asia/Shanghai）
+- 互动快照：主帖 赞 1024 · 收藏 1797 · 转 62（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：换新模型后检查旧配置的清单式审查：让模型读官方指南，再按四类具体问题逐项排查（指南建议移除的宽泛规则、过期的 Pro/Ultrafast 配置、中途停下等确认或无法验证结果的规则、原生音视频可替代的转录/抽帧脚本）；要求每一项都引用“我的原句”和“指南原句”，以 diff 给出最小修改；安全和权限改动单独列出；最后“先给我看，暂时不要改”，保留人工批准。
+
+**原文（原语言，逐字保留）**
+
+```
+Read https://t.co/hj7NCE3xGK and review my AGENTS.md, skills, prompts and OpenAI API calls against it. Flag:
+1. Broad formatting, coding style or frontend design rules the guide says to try removing.
+2. Configs still using Pro or Ultrafast mode.
+3. Rules that stop you midway for confirmation, or tasks with no way to verify the result.
+4. Audio transcription or frame extraction scripts your native audio and video could replace.
+
+For each, quote my line and the guide's line, and give the smallest fix as a diff. List safety and permission changes separately. Show me first. Don't change anything yet.
+```
+
+**中文译文**
+
+```
+阅读 https://t.co/hj7NCE3xGK，并对照它检查我的 AGENTS.md、skills、提示词和 OpenAI API 调用。标出：
+1. 指南建议尝试移除的宽泛格式、编码风格或前端设计规则。
+2. 仍在使用 Pro 或 Ultrafast 模式的配置。
+3. 让你中途停下来等确认的规则，或没有办法验证结果的任务。
+4. 你的原生音频和视频能力可以替代的音频转录或抽帧脚本。
+
+对每一项，引用我的原句和指南的原句，并以 diff 形式给出最小修改。把安全和权限方面的改动单独列出。先给我看。暂时不要改动任何东西。
+```
+
+**原文说明**：原文取自 @Voxyz_ai 帖子正文 “send this 👇” 之后引号内的提示词，去掉了外层引号；提示词中的链接在帖子里显示为短链 https://t.co/hj7NCE3xGK，X 返回的展开地址为 https://developers.openai.com/api/docs/guides/latest-model，原文按帖子显示的短链逐字保留。
+
+**可复用模板**
+
+```
+阅读 {{官方指南链接}}，并对照它检查我的 {{指令文件}}、skills、提示词和 {{API}} 调用。标出：
+1. 指南建议尝试移除的宽泛规则。
+2. 仍在使用过期模式的配置。
+3. 让你中途停下来等确认的规则，或没有办法验证结果的任务。
+4. 新模型原生能力可以替代的绕路脚本。
+
+对每一项，引用我的原句和指南的原句，并以 diff 形式给出最小修改。把安全和权限方面的改动单独列出。先给我看。暂时不要改动任何东西。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex；作者建议先运行 codex update）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C205 · 从最近的 bug 修复出发，审计编程 Agent 容易重复犯错的地方：架构、lint 与类型、测试、反馈四方面，报告前 3 个修复及证明命令，批准前不改
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2131901916615729412
+- 发布时间：2026-12-13 08:00（Asia/Shanghai）
+- 互动快照：主帖 赞 65 · 收藏 106 · 转 3（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：把“Agent 老犯同样的错”转成在代码库里加检查的审计任务：从 git log 的近期 bug 修复入手，找证据而不是凭感觉；按架构、lint 与类型、测试、反馈四个维度列清单，包括“通过但什么也证明不了的测试”这类隐蔽问题；要求只读；报告只取前 3 个最能阻止重复错误的修复，每项给出 file:line、最小检查和证明命令，便于直接落地；批准前不改动。
+
+**原文（原语言，逐字保留）**
+
+```
+Start with recent bug fixes in git log. Audit this repo for places where a coding agent tends to repeat a mistake. Read only.
+
+1. Architecture: find duplicate code paths and legacy patterns an agent could copy as the right way.
+
+2. Lint and types: find team conventions that should become lint rules, stricter types or import boundary checks.
+
+3. Tests: find key behavior with no coverage, tests that go green while proving nothing, and where one real integration test would help most.
+
+4. Feedback: find slow builds, vague errors and missing single commands to verify one change.
+
+5. Report: rank the top 3 fixes that stop the most repeat mistakes. For each, give file:line, the smallest check and the command that proves it works. Change nothing until I approve.
+```
+
+**中文译文**
+
+```
+从 git log 里最近的 bug 修复开始。审计这个仓库，找出编程 Agent 容易重复犯错的地方。只读。
+
+1. 架构：找出重复的代码路径，以及 Agent 可能当成正确做法去模仿的遗留模式。
+
+2. Lint 和类型：找出应该变成 lint 规则、更严格的类型或导入边界检查的团队约定。
+
+3. 测试：找出没有覆盖的关键行为、虽然通过但什么也证明不了的测试，以及在哪里加一个真实的集成测试最有帮助。
+
+4. 反馈：找出缓慢的构建、含糊的报错，以及缺少用于验证单个改动的单一命令的地方。
+
+5. 报告：按能阻止最多重复错误排序，列出前 3 个修复。每个都给出 file:line、最小的检查，以及证明它有效的命令。在我批准之前不要改动任何东西。
+```
+
+**原文说明**：原文取自 @Voxyz_ai 帖子正文 “with this prompt:” 之后引号内的提示词，去掉了外层引号。
+
+**可复用模板**
+
+```
+从 git log 里最近的 bug 修复开始。审计这个仓库，找出{{编程 Agent}}容易重复犯错的地方。只读。
+
+1. 架构：找出重复的代码路径，以及可能被当成正确做法模仿的遗留模式。
+2. Lint 和类型：找出应该变成 lint 规则、更严格的类型或导入边界检查的团队约定。
+3. 测试：找出没有覆盖的关键行为、虽然通过但什么也证明不了的测试。
+4. 反馈：找出缓慢的构建、含糊的报错，以及缺少单一验证命令的地方。
+5. 报告：列出前 3 个修复。每个都给出 file:line、最小的检查和证明它有效的命令。在我批准之前不要改动任何东西。
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra 或 Claude Code（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C220 · 动效工作室统一风格：一页纸规定 HTML 渲染格式、尺寸帧率、配色字体、动效曲线、禁用元素、带种子随机、主时钟、查看与日志方式、最小修改和完成标准
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2130694007047032835
+- 发布时间：2026-12-10 00:00（Asia/Shanghai）
+- 互动快照：主帖 赞 68 · 收藏 133 · 转 9（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：一份可以放在项目根目录、让 Agent 每次开工前先读的“工作室规范”：把格式（每部片子一个 HTML，renderAt(t) 按时间绘制）、尺寸帧率、配色、字体下限、动效曲线都写成确定值；用“禁用”一行列出常见的廉价效果；用带种子随机和 timing.json 主时钟保证可复现、帧精确；规定查看方式（读 hook 生成的 qa/sheet.png）和日志长度（tail -20），节省上下文；要求只改必要的行、不重写文件；最后以可量化检查作为完成标准。
+
+**原文（原语言，逐字保留）**
+
+```
+# House style (read this before any work)
+Format   one HTML file per film; renderAt(t) draws exactly time t; window.__ready after fonts and models
+Size     1920x1080 unless the brief says otherwise; 60 fps; render frames 0 to N-1, frame N = frame 0
+Palette  background FBFAF6, ink 0E0E10, accent D97757; nothing else without asking
+Type     Archivo 800 for titles, IBM Plex Mono 500 for labels; nothing under 28 px at 1080p
+Motion   enter cubic-bezier(0.16,1,0.3,1); exits 40% shorter; springs by damping ratio, never "bouncy"
+Banned   glow orbs, particles, lens flares, purple or blue gradients, fade-in on everything
+Random   seeded only (lib/rand.js); no Math.random, no Date.now, no CSS transitions
+Clock    timing.json is the master clock; no hand-typed times in film.html
+Looking  after an edit, read qa/sheet.png (a hook makes it); ask for single frames only to zoom in
+Logs     tail -20, never whole; ffmpeg with -loglevel error
+Edits    change the lines that need it; never rewrite film.html
+Done     every check in the brief passes; report each one with its number
+```
+
+**中文译文**
+
+```
+# 统一风格（开始任何工作前先读）
+格式     每部片子一个 HTML 文件；renderAt(t) 精确绘制时间 t 的画面；字体和模型加载完成后设置 window.__ready
+尺寸     除非简报另有说明，否则 1920x1080；60 fps；渲染第 0 帧到第 N-1 帧，第 N 帧 = 第 0 帧
+配色     背景 FBFAF6，墨色 0E0E10，强调色 D97757；未经询问不得使用其他颜色
+字体     标题用 Archivo 800，标签用 IBM Plex Mono 500；1080p 下不得小于 28 px
+动效     进入用 cubic-bezier(0.16,1,0.3,1)；退出时长缩短 40%；弹簧用阻尼比描述，不要写 "bouncy"
+禁用     发光光球、粒子、镜头光晕、紫色或蓝色渐变、所有元素一律淡入
+随机     只用带种子的随机（lib/rand.js）；不用 Math.random、Date.now 或 CSS transitions
+时钟     timing.json 是主时钟；film.html 里不得手写时间
+查看     每次修改后读取 qa/sheet.png（由 hook 生成）；只在需要放大查看时才索取单帧
+日志     只用 tail -20，绝不读整份日志；ffmpeg 加 -loglevel error
+修改     只改需要改的行；绝不重写 film.html
+完成     简报中的每一项检查都通过；逐项报告检查结果及其数值
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章《Fable 5.2 Motion Studio: More Films, Less Usage》正文中的代码块，英文原文逐字保留。该文章发布于 2026-12-10（Asia/Shanghai），由近 72 小时内的帖子引用而出现在采集结果中；赞 68、收藏 133，按“收藏/赞≥0.5 且收藏≥100”过门槛。
+
+**可复用模板**
+
+```
+# {{规范名称}}（开始任何工作前先读）
+Format   {{文件与渲染约定}}
+Size     {{尺寸}}；{{帧率}}；{{渲染帧范围}}
+Palette  {{配色}}
+Type     {{字体与最小字号}}
+Motion   {{动效曲线与时长约定}}
+Banned   {{禁用效果列表}}
+Random   {{随机数约束}}
+Clock    {{主时钟文件}}
+Looking  {{检查产物的方式}}
+Logs     {{日志长度限制}}
+Edits    {{修改范围约束}}
+Done     {{完成标准}}
+```
+
+**九要素清单**：–目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Fable 5.2（文章标题所述，配合 Claude Code 等工作流）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+
+## C224 · 重塑仓库的软件开发生命周期，让编码 Agent 可靠交付：约束倒金字塔（架构与 API > 静态检查与 CI > 规则文件 > 人工评审），五步仓库审计（传染性反模式、自我验证路径、形式化验证目标、规则消融、反馈回路），执行规则与交付报告
+
+- 作者：eric zakariasson @ericzakariasson
+- 链接：https://x.com/ericzakariasson/status/2132605256504955043
+- 发布时间：2026-12-15 06:34（Asia/Shanghai）
+- 互动快照：主帖 赞 1693 · 收藏 3626 · 转 72 · 引用 13 · 回复 80（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：一份把“让 Agent 写出好代码”落到环境改造上的 Agent Harness 提示词。先给出“约束倒金字塔”，按强弱排序：架构与 API、静态分析与 CI、规则文件、人工评审，并要求把反复出现的指导尽量往上层推；可选背景写成三个可填项，还规定了三种运行模式。第 1 阶段是基于实际依据的仓库审计，要求引用具体文件路径、数量和例子：找出 lint/类型抑制这类会传染的反模式，把最近的 Agent 错误追溯到带偏它的现有模式，判断 Agent 在哪里是“缸中之脑”，并为一个高频功能设计具体的验证路径，还按领域说明什么才算证据；另外挑出适合属性测试或形式化验证的目标，对规则文件做消融测试。第 2 阶段给出五条执行规则（先说明证据再修改、彻底消除反模式、机械能检查就不写文字规则、冷启动测试新工具、小切片交付）。最后规定交付一份引用文件的报告，附按收益与成本排序的 3 到 5 个任务。
+
+**原文（原语言，逐字保留）**
+
+```
+You are helping reinvent this repository's software development lifecycle (SDLC) so coding agents can reliably ship high-quality software at scale without requiring a human to babysit every attempt.
+
+Treat this repository like a commercial kitchen where engineering judgment is embedded in the environment itself. The codebase is the memory future agents inherit, verification tools are their hands and eyes, and mechanical constraints beat repeated review comments.
+
+### Optional Context (leave blank to infer from the repo)
+- Recent agent mistakes or recurring PR review comments [optional]
+- High-churn features or painful subsystems [optional]
+- Mode [audit-only | audit + propose plan, then wait | audit + implement highest-leverage quick wins]
+
+### The Inverted Pyramid of Constraints
+Always push recurring guidance as high up this hierarchy as possible, from strongest to weakest.
+1. Codebase architecture and APIs. Make the right approach natural and the wrong approach hard or impossible to express.
+2. Static analysis, types, linters, and CI gates. Mechanically reject precisely defined anti-patterns.
+3. Agent rules and skills (`AGENTS.md`, `.cursor/rules`, `CLAUDE.md`, etc.). Advisory prose for genuine judgment calls only; can be ignored and rots quickly.
+4. Human review comments. Ephemeral and unscalable; never leave a recurring correction here.
+
+### Phase 1 (Grounded Repository Audit)
+Inspect the actual codebase, git history, CI and lint configs, dev and test setup, and existing agent instructions before making recommendations. Cite concrete file paths, counts, and examples rather than generic advice.
+
+#### 1. Shape the Codebase Agents Inherit (Codebase as Memory)
+- Find viral anti-patterns. Search for lint, compiler, and type suppressions (such as `eslint-disable`, `@ts-ignore`, `@ts-expect-error`, `#[allow(...)]`, `# noqa`, and type-ignore comments), legacy workarounds, and error-prone APIs that agents are likely to copy and spread.
+- Trace recent mistakes to their source. Using any mistakes provided above (or recent reverts and fixup commits in git history), inspect the neighboring files an agent would have read and identify the existing pattern or API that led it astray. Target that root example before adding any new instruction.
+- Find foundational cleanups. Identify the top 3 to 5 old patterns a senior engineer with a feature-free week would delete, replace with a cleaner API, or ban via a new lint or CI rule.
+
+#### 2. Give Agents Hands and Eyes (Self-Verification)
+- Audit runtime feedback. Determine where agents are currently a "brain in a vat" (able to edit code and guess, but unable to launch the software, reach the changed behavior, and observe real results).
+- Design one concrete verification path. Pick one high-churn feature or subsystem and specify how to give an unfamiliar agent a reliable way to run the app, navigate directly to the feature, and capture reviewable evidence. Prefer a small driving CLI and concise feature/entry-point map over walls of prose instructions.
+- Match evidence to the domain. Specify what counts as convincing proof here (such as user-flow video or screenshots and performance traces for web/UI, golden input/output fixtures for compilers and pipelines, or post-deploy telemetry and observability queries for distributed services), not just "unit tests passed."
+
+#### 3. Identify Selective Formal Verification and Property-Testing Targets
+- Scan for state-heavy user flows (such as sync, notifications, billing, auth, and distributed workflows) and intricate core algorithms where subtle bugs slip past ordinary unit tests.
+- Explicitly skip simple CRUD or UI code where lints, unit tests, and runtime checks are cheaper.
+- For the best 1 to 2 candidates, propose a layered verification approach fitting this stack (such as property-based testing; TLA+, Alloy, or P for state machines and async flows; Kani or Verus for Rust, CBMC for C, Dafny, or Lean/Rocq/Isabelle for core algorithms) and note where rendering a visual statechart from the user's perspective would make behavior easy for engineers to review alongside runtime artifacts.
+
+#### 4. Audit and Ablate Agent Rules and Skills
+- Inspect all agent instruction files (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules`, skills, and prompt docs).
+- Flag instructions that are stale, contradictory, reference deleted code, or duplicate things already enforced by types or linters.
+- Separate rules that should be promoted up the inverted pyramid (into API refactors or lint/CI rules) from rules that genuinely require prose.
+- Pick 1 to 3 high-cost or questionable rules and propose a concrete ablation test (representative tasks to run with vs. without each rule) to verify whether they measurably improve output, or whether to declare bankruptcy and delete them.
+
+#### 5. Propose One Small, High-Trust Feedback Loop
+- Design a minimal, observable end-to-end loop tailored to this repo, choosing either of these shapes.
+  - A triage-to-evidence loop that ingests bug or feedback reports, has an agent reproduce them via the verification harness, proposes a fix with reviewable evidence, and checks post-release signals.
+  - A narrow autonomous lane on one low-risk internal tool or bounded subsystem where agents carry work end-to-end through release.
+- Define the meta-loop showing how recurring agent failures feed back into deleting bad examples, tightening APIs and CI checks, and upgrading verification tools so tomorrow's agents start in a better codebase.
+
+### Phase 2 (Execution Rules)
+Once I approve the plan, or immediately if running in quick-wins mode, follow these rules.
+1. Specify the evidence before the fix. Before modifying code, state the exact artifact that will prove the change worked, then produce and present that artifact when done.
+2. Eliminate anti-patterns completely. When adding a lint or static check, clean up all existing violations and enforce the rule in CI. Do not leave suppressions in place for future agents to copy.
+3. Never add prose when a mechanical check works. Do not write a new agent rule if an API or type change, lint rule, or verification script can enforce the constraint directly.
+4. Cold-start test verification tooling. Verify any new CLI, script, or feature map from scratch to confirm it hits the exact changed behavior rather than something adjacent.
+5. Ship in small, reviewable slices. Prioritize high-leverage upgrades that measurably improve what the next agent inherits.
+
+### Deliverable for Phase 1
+Present a concise, file-referenced report covering sections 1 to 5, ending with a prioritized shortlist of the top 3 to 5 concrete tasks to execute first (ordered by leverage vs. effort), and ask which slice to start on unless my mode above says to proceed.
+```
+
+**中文译文**
+
+```
+你要帮助重新设计这个代码仓库的软件开发生命周期（SDLC），让编码 Agent 能够在规模化的情况下可靠地交付高质量软件，而不需要人类盯着每一次尝试。
+
+把这个仓库看作一间商业厨房，工程判断被嵌入到环境本身之中。代码库是未来 Agent 继承的记忆，验证工具是它们的手和眼睛，机械化的约束胜过反复出现的评审意见。
+
+### 可选背景（留空则从仓库推断）
+- 最近的 Agent 错误或反复出现的 PR 评审意见 [可选]
+- 改动频繁的功能或令人头疼的子系统 [可选]
+- 模式 [仅审计 | 审计 + 提出计划后等待 | 审计 + 实施收益最高的速赢项]
+
+### 约束的倒金字塔
+始终把反复出现的指导尽量往这个层级的上层推，从最强到最弱依次为：
+1. 代码库架构与 API。让正确的做法变得自然，让错误的做法难以表达或无法表达。
+2. 静态分析、类型、linter 和 CI 关卡。机械地拒绝被精确定义的反模式。
+3. Agent 规则与技能（`AGENTS.md`、`.cursor/rules`、`CLAUDE.md` 等）。只用于真正需要判断的情况的建议性文字；可能被忽略，而且很快会过时。
+4. 人工评审意见。短暂且无法扩展；绝不要把反复出现的纠正留在这里。
+
+### 第 1 阶段（基于实际依据的仓库审计）
+在提出建议之前，先检查实际的代码库、git 历史、CI 和 lint 配置、开发与测试设置，以及现有的 Agent 指令。引用具体的文件路径、数量和例子，而不是泛泛的建议。
+
+#### 1. 塑造 Agent 继承的代码库（代码库即记忆）
+- 找出有传染性的反模式。搜索 lint、编译器和类型的抑制注释（例如 `eslint-disable`、`@ts-ignore`、`@ts-expect-error`、`#[allow(...)]`、`# noqa` 和 type-ignore 注释）、遗留的变通写法，以及 Agent 很可能复制并扩散的易错 API。
+- 把最近的错误追溯到源头。利用上面提供的错误（或 git 历史中最近的回滚和修补提交），检查 Agent 当时会读到的邻近文件，找出把它带偏的现有模式或 API。在添加任何新指令之前，先针对那个根源示例下手。
+- 找出基础性的清理项。找出排在前 3 到 5 位的旧模式：一位有一周不接功能开发的资深工程师会删除它们、用更干净的 API 替换它们，或通过新的 lint 或 CI 规则禁止它们。
+
+#### 2. 给 Agent 手和眼睛（自我验证）
+- 审计运行时反馈。判断 Agent 目前在哪些地方是“缸中之脑”（能改代码、能猜，但无法启动软件、到达被改动的行为并观察真实结果）。
+- 设计一条具体的验证路径。挑选一个改动频繁的功能或子系统，说明如何让一个不熟悉项目的 Agent 有可靠的办法运行应用、直接进入该功能并采集可供评审的证据。优先用一个小型的驱动 CLI 和简洁的功能/入口地图，而不是大段的文字说明。
+- 让证据与领域匹配。说明在这里什么才算有说服力的证明（例如 Web/UI 用用户流程视频或截图和性能 trace；编译器和流水线用标准的输入/输出样例；分布式服务用部署后的遥测和可观测性查询），而不只是“单元测试通过”。
+
+#### 3. 找出可选择性使用的形式化验证和属性测试目标
+- 扫描状态繁多的用户流程（例如同步、通知、计费、认证和分布式工作流），以及细微 bug 会溜过普通单元测试的复杂核心算法。
+- 明确跳过简单的 CRUD 或 UI 代码，在那里 lint、单元测试和运行时检查更便宜。
+- 对最合适的 1 到 2 个候选，提出适合当前技术栈的分层验证方案（例如基于属性的测试；用于状态机和异步流程的 TLA+、Alloy 或 P；用于 Rust 的 Kani 或 Verus、用于 C 的 CBMC、Dafny，或用于核心算法的 Lean/Rocq/Isabelle），并指出从用户视角渲染一张可视化状态图，在哪些地方能让工程师更容易结合运行时产物来评审行为。
+
+#### 4. 审计并做消融测试：Agent 规则与技能
+- 检查所有 Agent 指令文件（`AGENTS.md`、`CLAUDE.md`、`.cursor/rules`、技能和提示词文档）。
+- 标出过时、相互矛盾、引用了已删除代码，或重复了类型或 linter 已经强制执行的内容的指令。
+- 区分应当沿倒金字塔向上提升的规则（变成 API 重构或 lint/CI 规则），和确实需要文字说明的规则。
+- 挑出 1 到 3 条成本高或有疑问的规则，提出具体的消融测试（用有代表性的任务，分别在有/无该规则的情况下运行），以验证它们是否确实改善了输出，或者是否应该宣布“破产”并删除它们。
+
+#### 5. 提出一个小而高可信的反馈回路
+- 设计一个针对本仓库、最小且可观察的端到端回路，从以下两种形态中选择一种。
+  - 从分诊到证据的回路：接收 bug 或反馈报告，让 Agent 通过验证工具复现它们，提出带有可评审证据的修复，并检查发布后的信号。
+  - 在一个低风险的内部工具或边界清晰的子系统上开辟一条狭窄的自主通道，让 Agent 端到端地完成工作直到发布。
+- 定义元回路，说明反复出现的 Agent 失败如何反馈回来，用于删除坏例子、收紧 API 和 CI 检查、升级验证工具，让明天的 Agent 从一个更好的代码库起步。
+
+### 第 2 阶段（执行规则）
+在我批准计划之后，或者如果以速赢模式运行则立即，遵循以下规则。
+1. 在修复之前先说明证据。修改代码之前，先说明将用哪个具体产物来证明改动有效，完成后产出并展示该产物。
+2. 彻底消除反模式。添加 lint 或静态检查时，清理所有现有违规并在 CI 中强制执行该规则。不要留下抑制注释，免得未来的 Agent 照抄。
+3. 机械能检查的地方绝不新增文字规则。如果 API 或类型改动、lint 规则或验证脚本能直接强制执行约束，就不要写新的 Agent 规则。
+4. 对新的验证工具做冷启动测试。从零开始验证任何新的 CLI、脚本或功能地图，确认它命中的正是被改动的行为，而不是相邻的东西。
+5. 以小而可评审的切片交付。优先做收益高、能切实改善下一个 Agent 所继承内容的升级。
+
+### 第 1 阶段的交付物
+提交一份简洁、引用文件的报告，覆盖第 1 到第 5 节，最后给出一个按优先级排列的清单，列出最先执行的 3 到 5 个具体任务（按收益与成本之比排序）；除非我上面的模式说明要直接继续，否则询问我从哪个切片开始。
+```
+
+**原文说明**：原文取自 @ericzakariasson 帖子正文 “try this prompt” 之后的全部内容，英文原文，逐字保留。该帖引用了 @build（Grok Build）的帖子 2132587857533690062，引用帖只是一篇 SDLC 指南的介绍和链接，没有这段提示词原文，因此按发帖账号 @ericzakariasson 记录。
+
+**可复用模板**
+
+```
+你要帮助重新设计这个代码仓库的软件开发生命周期（SDLC），让编码 Agent 能够可靠地交付高质量软件……
+
+### 可选背景
+- 最近的 Agent 错误或反复出现的 PR 评审意见 [{{可选}}]
+- 改动频繁的功能或令人头疼的子系统 [{{可选}}]
+- 模式 [{{仅审计 | 审计 + 提出计划后等待 | 审计 + 实施速赢项}}]
+
+### 约束的倒金字塔
+1. {{架构与 API}} 2. {{静态分析、类型、linter 与 CI}} 3. {{Agent 规则与技能}} 4. {{人工评审意见}}
+
+### 第 1 阶段（仓库审计）
+1. 塑造 Agent 继承的代码库 2. 给 Agent 手和眼睛（自我验证）3. 形式化验证与属性测试目标 4. 审计并消融 Agent 规则 5. 提出一个小而高可信的反馈回路
+
+### 第 2 阶段（执行规则）
+先说明证据再修改；彻底消除反模式；机械能检查就不写文字规则；冷启动测试验证工具；小切片交付。
+
+### 交付物
+引用文件的报告，附最先执行的 3 到 5 个任务（按收益与成本排序）。
+```
+
+**九要素清单**：✓目标　✓背景与动机　✓角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：编码 Agent（帖子引用 Grok Build 的 SDLC 指南；未限定模型）
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C235 · 重建 Claude Code 模型设置：先读官方文档并检查版本，设为 opusplan，只在缺少时起草 Haiku 只读侦察子 Agent，报告覆盖项不改，加一条 CLAUDE.md 规则，先给 diff 再动手
+
+- 作者：shiraha @shirahareads
+- 链接：https://x.com/shirahareads/status/2132142841820324276
+- 发布时间：2026-12-13 23:57（Asia/Shanghai）
+- 互动快照：主帖 赞 59 · 收藏 110 · 转 4 · 引用 1 · 回复 9（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：一条改配置类的 Agent Harness 提示词，步骤编号清晰且谨慎。第一步先让它读官方模型配置文档和子 Agent 文档并检查版本；第二步只改一个设置，明确“其他设置保持不变”；第三步先检查现有子 Agent，只有缺少时才起草，并限定只读和 Haiku；第四步专门查找会覆盖设置的环境变量和项目设置，只报告不改；第五步加一条分工规则。结尾要求所有改动先以 diff 展示，未经同意不编辑。互动为赞 59、收藏 110，按收藏/赞比例条件过门槛。
+
+**原文（原语言，逐字保留）**
+
+```
+Rebuild my Claude Code model setup:
+1. Read https://t.co/E9FPSCfZDx and /sub-agents, check my version is 2.1.345+
+2. Set model to opusplan in ~/.claude/settings.json, keep everything else
+3. Check ~/.claude/agents/, draft a read-only scout subagent on model: haiku only if none exists
+4. Find anything that overrides it (CLAUDE_CODE_SUBAGENT_MODEL, project settings) - report, change nothing
+5. Add one rule to CLAUDE.md: lookups go to the scout, Opus is for the plan
+Show me every change as a diff first. No edits until I say go.
+```
+
+**中文译文**
+
+```
+重建我的 Claude Code 模型设置：
+1. 阅读 https://t.co/E9FPSCfZDx 和 /sub-agents，检查我的版本是否为 2.1.345+
+2. 在 ~/.claude/settings.json 中把模型设为 opusplan，其他设置保持不变
+3. 检查 ~/.claude/agents/，只有在不存在时，才起草一个使用 model: haiku 的只读侦察子 Agent
+4. 找出任何会覆盖它的设置（CLAUDE_CODE_SUBAGENT_MODEL、项目设置）——只报告，不做任何更改
+5. 在 CLAUDE.md 中加一条规则：查找类工作交给侦察子 Agent，Opus 用于制定计划
+先把每一处改动以 diff 形式给我看。在我说开始之前不要做任何编辑。
+```
+
+**原文说明**：原文取自 @shirahareads 帖子正文 “paste this into Claude Code ↓” 之后引号内的提示词，去掉了外层引号，英文原文，逐字保留。提示词中的链接在帖子里显示为短链 https://t.co/E9FPSCfZDx，X 返回的展开地址为 http://code.claude.com/docs/en/model-config。
+
+**可复用模板**
+
+```
+重建我的 {{工具}} 模型设置：
+1. 阅读{{官方文档}}，检查我的版本是否为 {{版本}}+
+2. 在 {{设置文件}} 中把模型设为 {{模型}}，其他设置保持不变
+3. 检查 {{子 Agent 目录}}，只有在不存在时，才起草{{子 Agent}}
+4. 找出任何会覆盖它的设置——只报告，不做任何更改
+5. 在 {{规则文件}} 中加一条规则：{{分工规则}}
+先把每一处改动以 diff 形式给我看。在我说开始之前不要做任何编辑。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（opusplan）
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C239 · 方案定稿后交给 Fable 实施：主 Agent 只负责编排设计和验收，具体执行交给 opus 子 Agent，以节约成本
+
+- 作者：宝玉 @dotey
+- 链接：https://x.com/dotey/status/2132331712168210781
+- 发布时间：2026-12-14 12:27（Asia/Shanghai）
+- 互动快照：主帖 赞 181 · 收藏 192 · 转 14 · 引用 3 · 回复 100（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-15 收录（早报补录；种子账号 @dotey，赞 181、收藏 192，过种子门槛）
+- 场景：C Agent Harness
+
+**好在哪里**：一句很短但分工清楚的执行指令：方案定稿后要求“完整实施”，同时限定主 Agent 的职责是编排设计与验收，把具体执行交给 opus 子 Agent，作者说明这样可以节约成本。适合在强模型负责把关、便宜模型负责干活的协作方式里使用。原帖被 X 早报 2026-12-15 收录。
+
+**原文（原语言，逐字保留）**
+
+```
+按照方案完整实施，注意你的职责是编排设计和验收，具体执行让 opus subagent 去做
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @dotey 帖子正文中以引用符号 “>” 标出的第一句提示词，去掉了引用符号，中文原文。该帖被 X 早报 2026-12-15 收录。
+
+**可复用模板**
+
+```
+按照方案完整实施，注意你的职责是{{主 Agent 职责，如编排设计和验收}}，具体执行让 {{子 Agent 模型}} subagent 去做
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Fable 5.2 编排，opus 子 Agent 执行（作者所述）
+
+**状态**：已入库（从早报周报补录：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C257 · /goal 长任务：任何骑手都不能只按住上方向键赢得比赛，自动驾驶仍能用全部四个角色获胜，不许改操控或测试，每轮打印排名，25 轮后停止
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2132737146096353512
+- 发布时间：2026-12-15 15:18（Asia/Shanghai）
+- 互动快照：主帖 赞 3883 · 收藏 8186 · 转 388 · 引用 113 · 回复 166（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）
+- 场景：C Agent Harness
+
+**好在哪里**：文章第 3 条建议中配合 /goal 使用的目标提示词。目标写成可检验的条件（不能靠单一操作获胜，同时自动驾驶仍能获胜），并明确禁止改动的部分（滑板操控和测试），防止 Agent 通过改判定条件来“完成”目标；还要求每轮打印排名作为证据，并给出停止条件（25 轮后停止）。
+
+**原文（原语言，逐字保留）**
+
+```
+/goal no rider can win the race by only holding the up arrow, and the
+autopilot still wins with all four. No edits to board handling or the test. Print the standings each round. Or stop after 25 turns.
+```
+
+**中文译文**
+
+```
+/goal 任何骑手都不能只按住上方向键就赢得比赛，并且自动驾驶仍能用全部四个角色获胜。不要修改滑板操控或测试。每轮打印排名。或者在 25 轮后停止。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 1（从 0 起）。
+
+**可复用模板**
+
+```
+/goal {{可检验的目标}}. No edits to {{不许改动的部分}}. Print {{每轮要打印的证据}}. Or stop after {{轮数}} turns.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（文章所述）
+
+**状态**：已入库（从早报周报补录：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C258 · /schedule 夜间巡检：每晚用每个骑手、每种模式玩一遍游戏，发现卡住或最高分没保存就开带复现和修复的 PR，否则停止
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2132737146096353512
+- 发布时间：2026-12-15 15:18（Asia/Shanghai）
+- 互动快照：主帖 赞 3883 · 收藏 8186 · 转 388 · 引用 113 · 回复 166（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）
+- 场景：C Agent Harness
+
+**好在哪里**：文章第 10 条建议中的定时任务提示词：把重复的回归检查交给计划任务，覆盖所有角色和模式；发现问题的处理方式明确（开一个带复现步骤和修复的 PR），没有问题时也写了停止条件（否则停止），避免无意义的改动。作者提醒如果早上看到不想合并的 PR，就把 Claude 缺少的信息补进这条提示词。
+
+**原文（原语言，逐字保留）**
+
+```
+/schedule every night, ride Shred The Halls with every rider in every
+mode. If anyone gets stuck or a high score doesn't save, open a PR
+with a repro and a fix. Otherwise stop.
+```
+
+**中文译文**
+
+```
+/schedule 每晚用每个骑手、在每种模式下玩一遍 Shred The Halls。如果有人卡住，或者最高分没有保存，就开一个带复现步骤和修复的 PR。否则停止。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 6（从 0 起）。
+
+**可复用模板**
+
+```
+/schedule every {{周期}}, {{巡检动作}}. If {{发现问题的条件}}, open a PR with a repro and a fix. Otherwise stop.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（文章所述）
+
+**状态**：已入库（从早报周报补录：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C259 · 用 workflow 压力测试全部九个区域，把每个发现交给新 agent 尝试推翻，只输出能复现的发现
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2132737146096353512
+- 发布时间：2026-12-15 15:18（Asia/Shanghai）
+- 互动快照：主帖 赞 3883 · 收藏 8186 · 转 388 · 引用 113 · 回复 166（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）
+- 场景：C Agent Harness
+
+**好在哪里**：文章第 5 条建议中“大范围排查只给一部分信息”的示例。它指定用 workflow 覆盖全部九个区域，并列出具体的异常操作（倒着落地、侧向撞轨、半空暂停）；关键是让新的 agent 尝试推翻每个发现，并且只输出能复现的发现，作者提醒保留最后两句，否则会花很多时间核实看似合理的 bug 报告。
+
+**原文（原语言，逐字保留）**
+
+```
+Use a workflow to stress test all nine zones of the mountain: land
+upside down, hit rails sideways, pause in midair. Delegate each finding
+to a new agent that attempts to disprove it. Output only findings that
+can be reproduced.
+```
+
+**中文译文**
+
+```
+用一个 workflow 对山上的全部九个区域做压力测试：倒着落地、侧向撞上滑轨、在半空中暂停。把每个发现交给一个新的 agent，让它尝试推翻这个发现。只输出能够复现的发现。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 3（从 0 起）。
+
+**可复用模板**
+
+```
+Use a workflow to stress test {{范围}}: {{异常操作列表}}. Delegate each finding to a new agent that attempts to disprove it. Output only findings that can be reproduced.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（文章所述）
+
+**状态**：已入库（从早报周报补录：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C261 · 遇到审美问题就让 Agent 做一个可调 artifact：三个机位、为猜测的参数加滑块、加一个把选择复制成提示词的按钮
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2132737146096353512
+- 发布时间：2026-12-15 15:18（Asia/Shanghai）
+- 互动快照：主帖 赞 3883 · 收藏 8186 · 转 388 · 引用 113 · 回复 166（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）
+- 场景：C Agent Harness
+
+**好在哪里**：文章第 4 条建议“在 artifact 里做决定”的示例。与其在计划里争论机位距离，不如让 Agent 发布一个可交互页面，用滑块调整它不得不猜测的参数，再通过按钮把人的选择复制成提示词交回给 Agent，把审美判断变成可操作、可传递的结果。
+
+**原文（原语言，逐字保留）**
+
+```
+Make an artifact with three cameras for Aurora Woods. Add sliders
+for anything you had to guess, and a button that copies my choices
+as a prompt.
+```
+
+**中文译文**
+
+```
+为 Aurora Woods 做一个带三个机位的 artifact。为你不得不猜测的任何内容加上滑块，并加一个按钮，把我的选择复制成一条提示词。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 0（从 0 起）。
+
+**可复用模板**
+
+```
+Make an artifact with {{可调内容}} for {{对象}}. Add sliders for anything you had to guess, and a button that copies my choices as a prompt.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude Code（文章所述）
+
+**状态**：已入库（从早报周报补录：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C262 · 长任务维护 NOTES.md：记录目标、决定及原因、失败做法和下一步，压缩后重新阅读；并写明不要重命名存档键及原因
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2132737146096353512
+- 发布时间：2026-12-15 15:18（Asia/Shanghai）
+- 互动快照：主帖 赞 3883 · 收藏 8186 · 转 388 · 引用 113 · 回复 166（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）
+- 场景：C Agent Harness
+
+**好在哪里**：文章第 9 条建议中写入根 CLAUDE.md 的笔记规则。它针对压缩后会丢失“原因”的问题：要求长任务维护 NOTES.md，记录目标、决定及原因、失败做法和下一步，并在压缩后重新阅读；第二条用一个具体例子说明为什么某些看似可以清理的名字不能改（现有存档依赖它），把决策原因留在磁盘上。
+
+**原文（原语言，逐字保留）**
+
+```
+On long tasks, keep a NOTES.md with the goal, what we decided and why, what didn't work, and what's next. Go read it after you compact.
+Don't rename the clawdmus save key. Existing saves depend on it.
+```
+
+**中文译文**
+
+```
+在长任务中，维护一个 NOTES.md，记录目标、我们决定了什么以及为什么、哪些做法没有奏效，以及下一步做什么。压缩（compact）之后去读它。
+不要重命名 clawdmus 存档键。现有存档依赖它。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 2（从 0 起）。
+
+**可复用模板**
+
+```
+On long tasks, keep a NOTES.md with the goal, what we decided and why, what didn't work, and what's next. Go read it after you compact.
+Don't rename {{不能改的名字}}. {{原因}}.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（文章所述）
+
+**状态**：已入库（从早报周报补录：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C275 · 为仓库搭建 4 角色 AI 开发团队：先识别技术栈、问 3 个问题，再创建 AGENTS.md、DONE.md、PROGRESS.md 和四个角色 skill
+
+- 作者：beamnxw @beamnxw
+- 链接：https://x.com/beamnxw/status/2132619201038680210
+- 发布时间：2026-12-15 07:30（Asia/Shanghai）
+- 互动快照：主帖 赞 628 · 收藏 1593 · 转 67 · 引用 15 · 回复 37（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：一条搭建多角色 Agent 团队的初始化提示词。它先让 Agent 检查仓库文件识别技术栈，再用一条消息问 3 个关键问题（7 天目标、交付前必须通过的命令、受保护对象）并等待回答；之后按回答创建 AGENTS.md（含三条 Codex 核心规则）、DONE.md、PROGRESS.md 和架构师、构建者、UI 审查员、QA 验证员四个角色的 skill 文件；最后要求文件简洁并展示目录树和接好的命令。
+
+**原文（原语言，逐字保留）**
+
+```
+Set up a 4-role AI development team in this repo for GPT-6.3 Astra.
+
+First inspect the repo files (package.json, pyproject.toml, Cargo.toml, or config) to detect the stack. Then ask me 3 short questions in one message and wait:
+1. Main goal for this repo over the next 7 days?
+2. Exact build, lint, and test commands that must pass before handoff?
+3. Any protected files, folders, or actions never to run automatically?
+
+After I reply, create these files tailored to my repo:
+- AGENTS.md (include OpenAI's 3 core Codex rules: On pushback, On blockers, On long runs, plus stack commands and boundaries)
+- DONE.md (template with Outcome, Automated Checks, Visual Checks, Out of Scope)
+- PROGRESS.md (table with Timestamp, Milestone, Status, Next Step)
+- .agents/skills/architect/SKILL.md
+- .agents/skills/builder/SKILL.md
+- .agents/skills/ui-reviewer/SKILL.md
+- .agents/skills/qa-verifier/SKILL.md
+
+Keep every file concise and show me the final tree and wired commands.
+```
+
+**中文译文**
+
+```
+在这个仓库里为 GPT-6.3 Astra 搭建一个 4 角色的 AI 开发团队。
+
+先检查仓库文件（package.json、pyproject.toml、Cargo.toml 或配置文件）来判断技术栈。然后在一条消息里问我 3 个简短的问题并等待：
+1. 未来 7 天这个仓库的主要目标是什么？
+2. 交付前必须通过的确切构建、lint 和测试命令是什么？
+3. 有哪些受保护的文件、文件夹，或绝不能自动执行的操作？
+
+我回复之后，创建以下针对我仓库定制的文件：
+- AGENTS.md（包含 OpenAI 的 3 条 Codex 核心规则：面对质疑时、遇到阻碍时、长时间运行时，以及技术栈命令和边界）
+- DONE.md（包含“成果、自动检查、视觉检查、不在范围内”的模板）
+- PROGRESS.md（包含“时间戳、里程碑、状态、下一步”的表格）
+- .agents/skills/architect/SKILL.md
+- .agents/skills/builder/SKILL.md
+- .agents/skills/ui-reviewer/SKILL.md
+- .agents/skills/qa-verifier/SKILL.md
+
+每个文件都保持简洁，并向我展示最终的目录树和接好的命令。
+```
+
+**原文说明**：原文取自 @beamnxw 的 X 文章《GPT-6.3 Astra Agent Engineering: Build Your Own AI Development Team (Full Course)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。 代码块序号 8（从 0 起）。
+
+**可复用模板**
+
+```
+Set up a 4-role AI development team in this repo for {{模型}}.
+
+First inspect the repo files ... Then ask me 3 short questions in one message and wait:
+1. {{问题1}}
+2. {{问题2}}
+3. {{问题3}}
+
+After I reply, create these files tailored to my repo:
+- AGENTS.md ...
+...
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra / Codex（文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C276 · 【已并入 C064】项目 AGENTS.md 模板：技术栈与命令、三条团队执行规则（面对质疑、遇到阻碍、长时间运行）和硬性边界（不碰 .env、危险操作先确认）
+
+- 作者：beamnxw @beamnxw
+- 链接：https://x.com/beamnxw/status/2132619201038680210
+- 发布时间：2026-12-15 07:30（Asia/Shanghai）
+- 互动快照：主帖 赞 628 · 收藏 1593 · 转 67 · 引用 15 · 回复 37（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：一份可直接改用的 AGENTS.md 模板。它把技术栈命令写清楚（包管理器、开发、lint、测试、构建）；写入三条团队执行规则：被质疑时按是非评估、遇阻时在任务范围内换路继续、长任务约每 60 秒汇报；硬性边界包括不读取 .env 和凭证、破坏性操作先确认、外部调用失败两次后记录并改用 mock、交付前保持检查通过。注意其中三条执行规则与库内 C064 相同，本条价值在于完整的文件结构。
+
+**原文（原语言，逐字保留）**
+
+```
+# Project AGENTS.md
+
+## Stack & Commands
+- Package manager: pnpm (never use npm or yarn)
+- Dev server: pnpm dev
+- Lint & typecheck: pnpm lint && pnpm typecheck
+- Tests: pnpm test
+- Build: pnpm build
+
+## Team Execution Rules (OpenAI Codex Core)
+1. On pushback: When the user challenges your work, evaluate the feedback on its merits. If your reasoning still holds, defend it. If you're unsure, investigate further. If you were wrong, acknowledge the specific mistake and correct it.
+2. On blockers: If your chosen approach creates an obstacle causing you to stop or pause work, change your approach within the task scope and continue unless the user's instructions, an applicable policy, or a genuine technical dependency independently requires that condition.
+3. On long runs: During ongoing work, aim to send a brief commentary update roughly every 60 seconds. Send the update at a natural time after the step you are working on. Then carry on with the task.
+
+## Hard Boundaries
+- Never read or print .env files, API keys, or credentials.
+- Never run destructive database resets, force pushes, or external deploys without user confirmation.
+- Stay inside repo scope. If an external call fails twice, log it in PROGRESS.md and use a testable mock.
+- Leave lint, typecheck, and relevant tests green before handoff.
+```
+
+**中文译文**
+
+```
+# 项目 AGENTS.md
+
+## 技术栈与命令
+- 包管理器：pnpm（绝不使用 npm 或 yarn）
+- 开发服务器：pnpm dev
+- Lint 与类型检查：pnpm lint && pnpm typecheck
+- 测试：pnpm test
+- 构建：pnpm build
+
+## 团队执行规则（OpenAI Codex 核心）
+1. 面对质疑时：当用户质疑你的工作时，根据反馈本身的是非来评估。如果你的理由仍然成立，就为其辩护。如果你不确定，就进一步调查。如果你错了，就承认具体的错误并改正。
+2. 遇到阻碍时：如果你选择的方法造成了让你停止或暂停工作的障碍，就在任务范围内更换方法并继续，除非用户的指示、适用的政策或真正的技术依赖独立地要求该条件。
+3. 长时间运行时：在持续工作期间，争取大约每 60 秒发送一次简短的进度说明。在你正在做的步骤之后的自然时机发送更新，然后继续执行任务。
+
+## 硬性边界
+- 绝不读取或打印 .env 文件、API 密钥或凭证。
+- 未经用户确认，绝不执行破坏性的数据库重置、强制推送或外部部署。
+- 保持在仓库范围内。如果外部调用失败两次，就在 PROGRESS.md 中记录，并使用可测试的 mock。
+- 交付前让 lint、类型检查和相关测试保持通过。
+```
+
+**原文说明**：原文取自 @beamnxw 的 X 文章《GPT-6.3 Astra Agent Engineering: Build Your Own AI Development Team (Full Course)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。 代码块序号 1（从 0 起）。其中“Team Execution Rules”三条与库内 C064（@Voxyz_ai 引用的三条 Agent 行为规则）内容相同，本条作为完整 AGENTS.md 模板保留。
+
+**可复用模板**
+
+```
+# Project AGENTS.md
+
+## Stack & Commands
+- {{命令}}
+
+## Team Execution Rules (OpenAI Codex Core)
+1. On pushback: ...
+2. On blockers: ...
+3. On long runs: ...
+
+## Hard Boundaries
+- {{边界}}
+```
+
+**九要素清单**：–目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra / Codex（文章所述）
+
+**状态**：已并入 C064（2026-12-23，LiFaFa 决定合并；合并前：已入库（每日采集自动入库：2026-12-17））。　**复查日期**：2027-03-17　本条内容已完整附在 C064 条目下方，此处原样保留以便追溯。
+
+---
+
+## C279 · 对照官方指南审计 AGENTS.md 和 skills：缩短触发描述、删除冗余提醒、把模糊规则改成明确禁止项和验证命令，删除安全规则前先问
+
+- 作者：beamnxw @beamnxw
+- 链接：https://x.com/beamnxw/status/2132619201038680210
+- 发布时间：2026-12-15 07:30（Asia/Shanghai）
+- 互动快照：主帖 赞 628 · 收藏 1593 · 转 67 · 引用 15 · 回复 37（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：一条精简 Agent 规则的审计提示词。它给出三个具体方向：缩短 skill 触发描述使其只在相关时加载；删除每次编辑前都要测试或读文档的冗余提醒；把模糊规则换成明确禁止的操作和确切的验证命令。最后要求只提最小差异改动，并在删除任何安全规则前先询问，避免误删保护措施。
+
+**原文（原语言，逐字保留）**
+
+```
+Audit AGENTS.md and .agents/skills/ against OpenAI's GPT-6.3 Astra guidance:
+- shorten skill triggers so each loads only when strictly relevant
+- remove redundant reminders to run tests or read docs before every edit
+- replace vague rules with explicit forbidden actions and exact verify commands
+Propose a minimal diff and ask before deleting any security rule.
+```
+
+**中文译文**
+
+```
+对照 OpenAI 的 GPT-6.3 Astra 指南审计 AGENTS.md 和 .agents/skills/：
+- 缩短 skill 的触发描述，使每个 skill 只在确实相关时才加载
+- 删除每次编辑前都要运行测试或阅读文档的冗余提醒
+- 把模糊的规则替换为明确禁止的操作和确切的验证命令
+提出最小的差异改动，删除任何安全规则之前先询问。
+```
+
+**原文说明**：原文取自 @beamnxw 的 X 文章《GPT-6.3 Astra Agent Engineering: Build Your Own AI Development Team (Full Course)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。 代码块序号 5（从 0 起）。
+
+**可复用模板**
+
+```
+Audit AGENTS.md and .agents/skills/ against {{指南}}:
+- shorten skill triggers so each loads only when strictly relevant
+- {{其他审计方向}}
+Propose a minimal diff and ask before deleting any security rule.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra / Codex（文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C287 · 从长会话中沉淀 Skill：回顾全过程，写清流程、试错后定下的参数与偏好、判断与处理方式、失败做法和项目约定，要求新会话只读这个 Skill 也能做出同样质量的结果
+
+- 作者：宝玉 @dotey
+- 链接：https://x.com/dotey/status/2133377437467554103
+- 发布时间：2026-12-17 09:43（Asia/Shanghai）
+- 互动快照：主帖 赞 268 · 收藏 398 · 转 31 · 引用 12 · 回复 92（抓取于 2026-12-18 约 11:54–12:20（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-18「提示词与命令」收录；X 周报 2026-12-12 至 12-18 提及（补录；赞 268、收藏 398）
+- 场景：C Agent Harness
+
+**好在哪里**：一条把长会话里积累的隐性经验固化成 Skill 的元提示词。它列出五个重点部分：完整流程和关键步骤、反复试错后定下的参数边界和偏好、遇到不同情况时的判断与处理并附本次例子、失败过的做法和被纠正的方向及原因、项目特有的约定和规则。最后一句要求“一个没看过这个会话的新会话，只读这个 Skill，用同样的输入也能做出同样质量的视频”，逼模型补上会话里不用说也懂的隐含信息，这是作者特别强调的关键。把“做视频”换成自己的任务类型即可套用。
+
+**原文（原语言，逐字保留）**
+
+```
+回顾这个会话里做视频的全过程，尤其是刚才这个满意的视频，把经验整理成一个视频制作 Skill。重点写清楚这几部分：
+
+- 完整的制作流程和关键步骤
+- 反复试错后定下来的参数、边界和偏好
+- 遇到不同情况时怎么判断、怎么处理，最好附上本次的具体例子
+- 失败过的做法和我纠正过的方向，以及为什么不行
+- 这个项目特有的约定和规则
+
+要求：一个没看过这个会话的新会话，只读这个 Skill，用同样的输入也能做出同样质量的视频。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @dotey 帖子中“提示词参考如下：”之后以引用格式（每行以“>”开头）给出的提示词，中文原文，逐字保留，去掉了每行开头的引用符号“>”。X 早报 2026-12-18「提示词与命令」收录，X 周报 2026-12-12 至 12-18 也提到。
+
+**可复用模板**
+
+```
+回顾这个会话里做[{{任务类型}}]的全过程，尤其是刚才这个满意的[{{成果}}]，把经验整理成一个[{{任务类型}}] Skill。重点写清楚这几部分：
+
+- 完整的制作流程和关键步骤
+- 反复试错后定下来的参数、边界和偏好
+- 遇到不同情况时怎么判断、怎么处理，最好附上本次的具体例子
+- 失败过的做法和我纠正过的方向，以及为什么不行
+- 这个项目特有的约定和规则
+
+要求：一个没看过这个会话的新会话，只读这个 Skill，用同样的输入也能做出同样质量的[{{成果}}]。
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：通用（作者用于代码做视频的 Skill）
+
+**状态**：已入库（从早报周报补录：2026-12-18）　**复查日期**：2027-03-18
+
+---
+
+## C289 · Map friction：让 Agent 沿用户路径找出卡住的规则、限制和缺失工具，逐条引用证据，保留保护安全隐私资金的规则，画成离线 HTML 地图并给出优先改进路线
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2133590543422918993
+- 发布时间：2026-12-17 23:50（Asia/Shanghai）
+- 互动快照：主帖 赞 36 · 收藏 55 · 转 2 · 引用 0 · 回复 0（抓取于 2026-12-18 约 11:54–12:20（Asia/Shanghai））
+- 场景：C Agent Harness
+
+**好在哪里**：一条让 Agent 审查自身工作环境并可视化阻碍的提示词。它先指定用最新模型的最高推理强度，并要求把模型和强度写在地图上；然后沿“谁想做什么”的路径找等待、猜测、重复和卡住的地方，每个阻碍都要说明拖慢了哪个目标并就地引用来源，区分看到的和推断的；专门要求把保护安全、隐私或资金的审批和规则标为“保留”，绝不建议削弱；输出限定为可离线的自包含 HTML，目标作目的地、阻碍放在发生处；最后给出优先改进路线，并声明浏览路线不等于批准、只写地图不改工作。完成标准可检查：每个阻碍关联目标并有证据、不联网、敏感信息标“仅限内部”。
+
+**原文（原语言，逐字保留）**
+
+```
+Map friction
+
+Map <the part you name, e.g. my agent setup>. With none, take the obvious focus from the conversation, or ask "Which part should I map?"
+
+1. Run on the strongest model
+
+Run it on the newest model at its highest reasoning effort; as of December 2026 that is GPT-6.3 Astra on max. If a newer model is out, use that. Write the model and effort on the map.
+
+2. Walk the path
+
+Start with who is trying to do what. Follow the usual path to the goal, branching only where a side path could change the advice. Where do they wait, guess, repeat work or get stuck? Look for rules, restrictions, awkward steps, assumptions and missing tools, including the agent's own instructions, permissions and tools when they sit on the path. For each blocker, say how it slows a specific goal and cite the source right there (file:line, a short quote, a screen or a log entry). Keep what you saw apart from what you infer, and leave unknowns open.
+
+3. Keep what protects
+
+Mark approvals and rules that protect safety, privacy or money as Keep. Never suggest removing or weakening them. Unlocking one means cutting the avoidable work around it, such as gathering the evidence for an approval in one place.
+
+4. Draw the map
+
+Make one self-contained HTML map that works offline. Save it where the project keeps its outputs; otherwise in a local folder that is never published or deployed. Let the focus set the depth, size and look. Make goals the destinations. Put each blocker where it happens along the way and draw a path to every goal it slows. Selecting a place shows its evidence and impact. If the first view reads like a report or grouped lists, redraw it so a reader can trace the journey at a glance.
+
+5. Rub the lamp
+
+End the map with a short "Rub the lamp" route through the places worth tackling first. At each stop, propose one small change and say how to tell whether it helped. Exploring the route approves nothing. Write only the map and leave the work untouched.
+
+Done when
+
+Check the file itself: every blocker links to a goal and cites its evidence, and nothing loads from the network. Name any visual check you could not do. Leave secrets out; if the page holds local paths, usernames or private numbers, label it Internal only. Return the file's path without opening a browser.
+```
+
+**中文译文**
+
+```
+绘制摩擦地图
+
+绘制<你指定的部分，例如“我的 Agent 配置”>。如果没有指定，就从对话中选取显而易见的重点，或者询问“要绘制哪一部分？”
+
+1. 用最强的模型运行
+
+用最新的模型、以它最高的推理强度来运行；截至 2026 年 12 月，这是 GPT-6.3 Astra 的 max。如果已经有更新的模型，就用那个。把所用的模型和推理强度写在地图上。
+
+2. 沿着路径走一遍
+
+先弄清是谁想做什么。沿着通往目标的常规路径走，只在某条支路可能改变建议时才分叉。他们在哪里等待、猜测、重复劳动或卡住？寻找规则、限制、别扭的步骤、假设和缺失的工具，如果 Agent 自身的指令、权限和工具位于这条路径上，也要包括在内。对每个阻碍，说明它如何拖慢某个具体目标，并就地引用来源（文件:行号、一句简短引文、一张截图或一条日志）。把你看到的和你推断的分开，未知之处保持开放。
+
+3. 保留起保护作用的东西
+
+把保护安全、隐私或资金的审批和规则标记为“保留”。绝不建议移除或削弱它们。解锁这类阻碍，意味着削减它周围可以避免的工作，例如把审批所需的证据集中到一处。
+
+4. 绘制地图
+
+制作一个可离线使用的自包含 HTML 地图。把它保存在项目存放产出的位置；否则保存在一个绝不发布或部署的本地文件夹中。由重点决定深度、大小和外观。把目标作为目的地。把每个阻碍放在它发生的位置，并画出通往它拖慢的每个目标的路径。选中某个地点时显示它的证据和影响。如果第一眼看上去像一份报告或分组列表，就重新绘制，让读者一眼就能顺着这段旅程看下去。
+
+5. 摩擦神灯
+
+在地图末尾加一条简短的“摩擦神灯”路线，经过最值得优先处理的地点。在每一站，提出一个小改动，并说明如何判断它是否有帮助。浏览这条路线不代表批准任何事情。只写地图，不改动实际工作。
+
+完成标准
+
+检查文件本身：每个阻碍都关联到一个目标并引用了证据，且没有任何内容从网络加载。指出你无法完成的任何视觉检查。不要包含机密；如果页面含有本地路径、用户名或私人数字，就标注“仅限内部”。返回文件路径，不要打开浏览器。
+```
+
+**原文说明**：原文取自 @Voxyz_ai 帖子“𝗳𝘂𝗹𝗹 𝗽𝗿𝗼𝗺𝗽𝘁 ↓”之后、到“𝗼𝗻𝗲 𝗺𝗼𝗿𝗲 𝘁𝗵𝗶𝗻𝗴”之前的内容，英文原文，逐字保留。帖子引用了同一作者的审计提示词帖（已入库 C266），本条是不同的提示词。
+
+**可复用模板**
+
+```
+Map friction
+
+Map <{{要绘制的部分，例如 my agent setup}}>. With none, take the obvious focus from the conversation, or ask "Which part should I map?"
+
+1. Run on the strongest model
+...
+2. Walk the path
+...
+3. Keep what protects
+...
+4. Draw the map
+...
+5. Rub the lamp
+...
+Done when
+Check the file itself: every blocker links to a goal and cites its evidence, and nothing loads from the network. ...
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra / Codex（帖子所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-18）　**复查日期**：2027-03-18
+
+---
+
+## C306 · 让 Agent 担任负责人并拆分子 Agent：前 10 分钟不亲自构建，按层分工、文件归属各自负责，另设只写问题不修问题的 QA Agent，每 30 分钟合并并从同一组角度渲染
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：C Agent Harness
+
+**好在哪里**：规定负责人前 10 分钟不亲自构建，先做分工。子 Agent 按渲染与光照、建筑、道具、贴图、摄像机分层，各自拥有自己的文件。QA Agent 只巡查场景并把问题写进文件，从不修改，把检查和修改分开。交付要求是交一张 /proof/ 里的静帧而不只是代码；合并周期、固定的五个角度和问题路由到负责人都写清楚了。
+
+**原文（原语言，逐字保留）**
+
+```
+You are the lead. Don't build anything yourself in the first 10 minutes.
+Split [scene] into subagents, one per layer: renderer + light, architecture,
+props, textures, camera. Add one QA agent that only walks the scene and
+writes issues to /proof/qa.md, never fixes. Each subagent owns its own
+files and must hand back a still from /proof/, not just code. Merge every
+30 minutes, render the same five angles, and route fixes to the owner.
+```
+
+**中文译文**
+
+```
+你是负责人。前 10 分钟不要自己动手构建任何东西。
+把 [场景] 分给多个子 Agent，每一层一个：渲染器 + 光照、建筑、道具、纹理、摄像机。再加一个 QA Agent，它只在场景中走动并把问题写进 /proof/qa.md，从不修复。每个子 Agent 拥有自己的文件，并且必须交回一张来自 /proof/ 的静帧，而不只是代码。每 30 分钟合并一次，渲染同样的五个角度，并把修复任务分派给对应的负责人。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 7 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+You are the lead. Don't build anything yourself in the first {{分钟}} minutes.
+Split [{{场景}}] into subagents, one per layer: {{分层}}. Add one QA agent that only walks the scene and writes issues to {{问题文件}}, never fixes. Each subagent owns its own files and must hand back a still from {{证明目录}}, not just code. Merge every {{分钟}} minutes, render the same five angles, and route fixes to the owner.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C313 · 让 Claude 审查自己的工作流和会话记录，提出 Claude Code mods：先解释机制，逐项给依据和屏幕效果，只展示不发送，只做用户选中的
+
+- 作者：Peter Wildeford🇺🇸🚀 @peterwildeford
+- 链接：https://x.com/peterwildeford/status/2134379642349846855
+- 发布时间：2026-12-20 04:05（Asia/Shanghai）
+- 互动快照：主帖 赞 149 · 收藏 263 · 转 8 · 引用 3 · 回复 18（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-20
+- 场景：C Agent Harness
+
+**好在哪里**：先要求加载 plugin-authoring skill 弄清机制，再列出要审查的材料：CLAUDE.md、命令和 skills、设置和 hooks、最近会话。每个建议都要附上依据和用户会看到的效果。限制 mods 只能展示、不能发送、发布或删除，并且只构建用户挑选的，属于先提议后执行。
+
+**原文（原语言，逐字保留）**
+
+```
+Please explain how Claude Code mods work (load the plugin-authoring skill first), then audit my workflows and transcripts together with me: my CLAUDE.md files, my commands and skills, my settings and hooks, and my recent sessions in ~/.claude/projects. Study how I actually work with you, then propose a few Claude Code mods that would remove friction or meet needs I have. For each, show the evidence (what I keep typing, asking or missing) and what I'd see on screen. Mods should only display things, never send, post or delete. Build only the ones I pick.
+```
+
+**中文译文**
+
+```
+请解释 Claude Code mods 是如何工作的（先加载 plugin-authoring skill），然后和我一起审查我的工作流和会话记录：我的 CLAUDE.md 文件、我的命令和 skills、我的设置和 hooks，以及 ~/.claude/projects 里我最近的会话。研究我实际上是怎样和你协作的，然后提出几个能减少摩擦或满足我需求的 Claude Code mods。对每一个，给出依据（我反复输入、询问或遗漏的东西）以及我会在屏幕上看到什么。Mods 只能展示内容，绝不发送、发布或删除。只构建我挑选的那些。
+```
+
+**原文说明**：原文取自 @peterwildeford 帖子 2134379642349846855 正文中给出的提示词，英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Please explain how {{扩展机制}} work (load the {{相关}} skill first), then audit my workflows and transcripts together with me: my CLAUDE.md files, my commands and skills, my settings and hooks, and my recent sessions in ~/.claude/projects. ... For each, show the evidence ... and what I'd see on screen. {{安全限制}}. Build only the ones I pick.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C314 · 从 40 个项目中筛选安装 10 个技能：结合用户情况挑选，排除重复失效项，检查脚本权限和费用，逐个实测，最后做技能管理中心
+
+- 作者：小洛~(努力赚钱) @lwssfxhj
+- 链接：https://x.com/lwssfxhj/status/2134499436789371179
+- 发布时间：2026-12-20 12:01（Asia/Shanghai）
+- 互动快照：主帖 赞 281 · 收藏 360 · 转 40 · 引用 7 · 回复 38（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-20
+- 场景：C Agent Harness
+
+**好在哪里**：要求结合对用户的了解和已有技能来筛选，而不是全部安装。列出排除条件和优先条件，并要求检查安装脚本、权限、外部服务和费用。每装一个都要做真实任务测试。交付一个可视化的技能管理中心，付费、账号授权和对外发布前要先征得同意。
+
+**原文（原语言，逐字保留）**
+
+```
+逐一阅读以上40个项目的官方文档，结合你对我的了解、日常工作和已有技能，筛选出最值得安装的10个项目。
+
+排除重复、失效、不兼容的项目，优先选择免费、无需 API Key 的技能。
+
+检查安装脚本、访问权限、外部服务及费用，确认安全兼容后按需安装，不要整仓导入大型技能合集。
+
+每安装一个技能，都进行一次真实任务测试，确认能够正常调用。
+
+最后帮我创建一个可视化技能管理中心，展示技能名称、用途、使用方法、安装状态及实际测试结果。
+
+涉及付费、账号授权和对外发布时，先征得我的同意。
+```
+
+**中文译文**：原文为中文
+
+**原文说明**：原文取自 @lwssfxhj 帖子 2134499436789371179 正文中给出的提示词，中文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+逐一阅读以上{{N}}个项目的官方文档，结合你对我的了解、日常工作和已有技能，筛选出最值得安装的{{M}}个项目。
+
+排除重复、失效、不兼容的项目，优先选择免费、无需 API Key 的技能。
+
+检查安装脚本、访问权限、外部服务及费用，确认安全兼容后按需安装，不要整仓导入大型技能合集。
+
+每安装一个技能，都进行一次真实任务测试，确认能够正常调用。
+
+最后帮我创建一个可视化技能管理中心，...
+
+涉及付费、账号授权和对外发布时，先征得我的同意。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Muse（帖子所述）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C327 · 在文件夹里搭一套动态设计工作室：写死文件约定、确定性渲染和渲染顺序，七个角色子 Agent 各有模型、投入程度、负责文件和限制
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2135151437453631831
+- 发布时间：2026-12-22 07:12（Asia/Shanghai）
+- 互动快照：主帖 赞 355 · 收藏 1181 · 转 31 · 引用 6 · 回复 7（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：C Agent Harness
+
+**好在哪里**：先说明已有脚本不要重写，再把影片文件结构、确定性渲染规则、分辨率帧率和渲染顺序写成 CLAUDE.md 规则。规定一次只做一次完整渲染、永远先出静帧，并给每个文件指定唯一负责人。七个角色分别写明模型、投入程度、读写的文件和职责，评审角色不参与构建。最后规定 agent 文件格式和回复长度。
+
+**原文（原语言，逐字保留）**
+
+```
+Create a motion design studio in this folder. Write the files exactly as described, nothing extra.
+film.html, timing.json, render.py, score.py, mux.py and check.py are ready. Do not rewrite the scripts.
+
+CLAUDE.md
+  The film is film.html with one canvas, id "film". window.renderAt(t) draws the frame for second t.
+  window.READY = true when everything is loaded.
+  For 3D use three.js on the same canvas. First remove the getContext('2d') line: one canvas can
+  have only one context. Keep three.js in vendor/ and ask me before you download it.
+  film.html imports src/motion.js, src/camera.js and src/light.js. The animator adds the imports.
+  Every frame depends on t only: no clocks, no unseeded random, no state carried between frames.
+  timing.json is the master clock. Picture, camera and sound all read their times from it.
+  1920x1080, 60 fps. A loop renders frames 0 to N-1, never frame N.
+  Order: stills with render.py --still, draft with --sub 4, then the full render, score.py, mux.py,
+  check.py. render.py serves the folder itself. Never open the film as file://.
+  One full render at a time on this machine. Stills first, always.
+  One owner per file. Only timing.json has two: director writes the picture events, sound writes
+  the sound events, never at the same time. If you need a change in a file you do not own, ask its owner.
+
+.claude/agents/director.md    model opus,   effort medium. Writes brief.md, timing.json
+  Turns an idea into beats, one main pose per beat, decides. Writes no film code.
+.claude/agents/animator.md    model opus,   effort medium. Writes film.html, src/motion.js
+  Poses, springs, contacts, acting. Times come from timing.json, never typed by hand.
+.claude/agents/artist.md      model opus,   effort medium. Writes models/*.py, models/*.glb
+  Builds models with Blender scripts, renders 4 angles, looks at them, fixes, exports GLB.
+.claude/agents/camera.md      model opus,   effort medium. Writes src/camera.js, src/light.js
+  Lenses, focus, lamps, colour. Delivers 3 light options as stills before anything moves.
+.claude/agents/sound.md       model opus,   effort medium. Writes sound events in timing.json, score.wav
+  Runs score.py. Adds new instruments only if needed. Checks the numbers and a spectrogram.
+.claude/agents/editor.md      model sonnet, effort medium. Writes video.mp4, film.mp4, qa/
+  Runs render.py, mux.py and check.py. Changes no picture and no sound.
+.claude/agents/reviewer.md    model opus,   effort high. Writes nothing
+  Did not build anything. Looks for mistakes. Reports time, what is wrong, the number.
+
+Tools. director: Read, Write, Edit, Glob, Grep. editor and reviewer: Read, Bash, Glob, Grep.
+animator, artist, camera and sound: Read, Write, Edit, Bash, Glob, Grep.
+
+Each agent file starts with --- and has name, description, tools, model, effort, then ---.
+The description says when to call it. The body lists what it reads, what it writes, its limit
+(3 rounds, then report what is left) and one line: final reply under 8 lines, paths and numbers.
+Show me the file tree when done.
+```
+
+**中文译文**
+
+```
+在这个文件夹里创建一个动态设计工作室。严格按照描述写出这些文件，不要多写。
+film.html、timing.json、render.py、score.py、mux.py 和 check.py 已经就绪。不要重写这些脚本。
+
+CLAUDE.md
+  影片是 film.html，只有一个 canvas，id 为 "film"。window.renderAt(t) 绘制第 t 秒的画面。
+  全部加载完成后 window.READY = true。
+  3D 内容在同一个 canvas 上使用 three.js。先删掉 getContext('2d') 那一行：一个 canvas 只能
+  有一种上下文。把 three.js 放在 vendor/ 里，下载之前先问我。
+  film.html 导入 src/motion.js、src/camera.js 和 src/light.js。导入语句由动画师添加。
+  每一帧只取决于 t：不用时钟，不用未设种子的随机数，不在帧之间保留状态。
+  timing.json 是主时钟。画面、摄像机和声音都从它读取时间。
+  1920x1080，60 fps。循环渲染第 0 到 N-1 帧，绝不渲染第 N 帧。
+  顺序：用 render.py --still 出静帧，用 --sub 4 出草稿，然后完整渲染、score.py、mux.py、
+  check.py。render.py 会自己为文件夹提供服务。绝不要以 file:// 方式打开影片。
+  这台机器上一次只做一次完整渲染。永远先出静帧。
+  每个文件只有一个负责人。只有 timing.json 有两个：导演写画面事件，声音写
+  声音事件，绝不在同一时间写。如果你需要修改一个不属于你的文件，去问它的负责人。
+
+.claude/agents/director.md    模型 opus，   投入程度 medium。写 brief.md、timing.json
+  把想法变成节拍，每个节拍一个主要姿态，做决定。不写影片代码。
+.claude/agents/animator.md    模型 opus，   投入程度 medium。写 film.html、src/motion.js
+  姿态、弹簧、接触、表演。时间来自 timing.json，绝不手打。
+.claude/agents/artist.md      模型 opus，   投入程度 medium。写 models/*.py、models/*.glb
+  用 Blender 脚本建模型，渲染 4 个角度，查看，修正，导出 GLB。
+.claude/agents/camera.md      模型 opus，   投入程度 medium。写 src/camera.js、src/light.js
+  镜头、焦点、灯光、色彩。在任何东西动起来之前，以静帧形式交付 3 个灯光方案。
+.claude/agents/sound.md       模型 opus，   投入程度 medium。写 timing.json 中的声音事件、score.wav
+  运行 score.py。只在需要时添加新乐器。检查数值和频谱图。
+.claude/agents/editor.md      模型 sonnet， 投入程度 medium。写 video.mp4、film.mp4、qa/
+  运行 render.py、mux.py 和 check.py。不改画面，也不改声音。
+.claude/agents/reviewer.md    模型 opus，   投入程度 high。什么都不写
+  没有参与构建任何东西。负责找错误。报告时间、哪里有问题、数值。
+
+工具。director：Read、Write、Edit、Glob、Grep。editor 和 reviewer：Read、Bash、Glob、Grep。
+animator、artist、camera 和 sound：Read、Write、Edit、Bash、Glob、Grep。
+
+每个 agent 文件以 --- 开头，依次写 name、description、tools、model、effort，然后 ---。
+description 说明何时调用它。正文列出它读什么、写什么、它的限制
+（3 轮，然后报告剩余问题），以及一行：最终回复不超过 8 行，只写路径和数字。
+完成后把文件树给我看。
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章正文中的代码块（article.entities.code 第 7 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Create a {{工作室类型}} in this folder. Write the files exactly as described, nothing extra.
+...
+CLAUDE.md
+  {{文件约定与渲染规则}}
+...
+.claude/agents/{{角色}}.md    model {{模型}}, effort {{投入程度}}. Writes {{文件}}
+  {{职责}}
+...
+Show me the file tree when done.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（文章中 agent 文件指定 opus / sonnet）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C336 · 为长时间会话设置仓库：列出说明文件、自动模式、deny 规则、沙箱、云端环境、检查、Stop hook、CI、审阅、Projects 十点目标，先只读盘点并出差距表，再逐项提问、在新分支上经确认后修改，最后用故意弄坏的测试证明检查有效
+
+- 作者：Lydia Hallie（Claude Devs，Anthropic Claude Code 开发者关系）
+- 链接：https://claude.dev/blog/rethinking-claude-code-best-practices/
+- 早报所引帖子：@dotey https://x.com/dotey/status/2134211770386407852（2026-12-19 16:58，主帖 赞 313 · 收藏 422 · 转 53 · 引用 17 · 回复 156）
+- 发布时间：页面未显示发布时间；官方帖 2026-12-18 05:36 发布（Asia/Shanghai）
+- 互动快照：官方文章，无互动量；官方帖 赞 22695 · 收藏 50814 · 转 1635 · 引用 433 · 回复 500（2026-12-23 约 06:58–07:00（Asia/Shanghai，早报补录读取））
+- 早报/周报：X 早报 · 2026-12-20 至 12-22（合并补发）12-20「教程与干货」收录 @dotey 帖，早报说明「原文末尾附一段配置提示词」；提示词原文取自 Claude Devs 官方文章（官方来源，不看互动）
+- 场景：C Agent Harness
+
+**好在哪里**：先用十点清单定义「好的设置」，并写明与文档冲突时以文档为准。要求先只读盘点，而且不打开可能含密钥的文件，只列键名和规则数量，输出一张已有、缺少、不适用的差距表和三个最大风险。找不到的信息一次只问一个问题，并附上自己的猜测。修改在新分支上进行，先修风险最大的，每处改动先说明防护作用、展示 diff、等确认再提交；deny 规则放最后一次加；推送和 GitHub 设置留给人。验证时在全新克隆里把检查脚本正常跑一次、故意弄坏后再跑一次，要求退出码分别为 0 和 2。被拦住时要求说明，不许绕过。
+
+**原文（原语言，逐字保留）**
+
+```
+# Set up this repo for long-running sessions
+
+I want to hand you a big task in a cloud session, leave it running, and trust the PR that comes back. We're done when the gaps I agree to fix are committed on a new branch, you've shown me the checks working, and I have a list of what's left for me to do.
+
+## What a good setup looks like
+
+Translate this to my stack. Claude Code changes fast, so check each setting against my version and the Claude Code docs. If they disagree with this list, go with the docs and tell me.
+
+1. **Instructions.** CLAUDE.md only has what you can't see from the code, plus the command to run the tests. No folder tours, no all caps, and every rule says why. A rule that can't be broken becomes a deny rule, a hook or a CI check.
+2. **Auto mode.** Old allow rules skip the classifier, so the ones I don't need should go. The repos and hosts I trust go in `autoMode.environment` in ~/.claude/settings.json, with "$defaults" kept in. It isn't read from the repo, and it doesn't come along to the cloud.
+3. **Deny rules** in .claude/settings.json for what can't be undone: a Read rule for every ignored file with a secret, and Bash rules for commands that throw away uncommitted work, merge, publish, deploy or delete data. Keys in my home folder get a Read rule in my own settings. Bash rules only match the text of a command.
+4. **Sandbox** in my own settings: `sandbox.enabled` and `failIfUnavailable` true, `allowUnsandboxedCommands` and `autoAllowBashIfSandboxed` false, and a deny entry in `sandbox.credentials.envVars` for every token in my shell. Tests need their own env file with fake values first. The test runner never goes in `excludedCommands`. Skip this on native Windows.
+5. **Cloud environment.** Limited network access with only the domains we need, a setup script under five minutes, test values as environment variables, and real keys only as network secrets with the smallest scope.
+6. **Checks.** Acceptance tests for the first task that I review before any code changes, a skill at .claude/skills/verify/SKILL.md for really running the project, and a scripts/check.sh that works on Ubuntu from a fresh clone, starts its own services, stays fast, and exits with an error if anything fails.
+7. **Stop hook.** A command hook on Stop in .claude/settings.json, with `"command": "bash"` and `"args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/on-stop.sh"]`, and the script at the end of this prompt copied as is. Edit deny rules protect the hook folder, the settings files, check.sh and the acceptance tests.
+8. **CI.** It runs check.sh on every PR, plus whatever is too slow for the hook. CODEOWNERS lists every file that decides what passes, and the risky paths. The default branch requires a PR, the CI job by name, a code owner review (unless I work alone), resolved conversations and an up-to-date branch, also for admins. Deploy keys live in a GitHub environment that only the default branch can use.
+9. **Review.** A Claude reviewer on PRs, and a short REVIEW.md that says what failure means here, asks for a file and line as evidence, skips what CI already checks, and caps nits at five. On Team or Enterprise the reviewer can be Claude Ship, with Approvals in observe mode first, its policy file in CODEOWNERS, and a rule that names Code Review.
+10. **Projects.** Cloud threads don't load the repo's deny rules or hooks, so project instructions say what done means and what's off limits, and CI has to catch the rest.
+
+## How to work
+
+**Look first.** Check my Claude Code version, CLAUDE.md files, rules, skills, hooks, .claude/settings.json, how tests and CI run, CODEOWNERS, and the rules on my default branch (use gh, read-only). Some files can have secrets in them, and I don't want those in this transcript. So leave ~/.claude.json and my .env files closed, and for ~/.claude/settings.json and .claude/settings.local.json use jq to list the keys and count the rules. Give me one short table with what I have, what's missing and what doesn't apply for each of the ten points, and tell me which three gaps are the riskiest and why.
+
+**Ask what you can't find,** one question at a time and with your best guess: which plan I'm on, what can't be undone here, which paths are risky, who reviews, if a merge or a comment can start a deploy, and which task I want to hand over first and what done means for it. Then propose what to fix and what to skip. A small setup I understand is better than a complete one.
+
+**Fix it on a new branch,** the riskiest first, after checking that I have no uncommitted changes. For each change, tell me in two sentences what it protects me from, show me the diff, and commit it once I say yes. Add the deny rules last, in one edit, because they apply right away and block your own edits. Leave pushing, GitHub settings and my own settings files to me, and give me the snippet or the steps instead. If something gets blocked, tell me what to do instead of working around it.
+
+**Show me that it works** in a fresh clone in a temp folder, so none of my ignored files are in there. Run on-stop.sh yourself with CLAUDE_CODE_REMOTE=true and CLAUDE_PROJECT_DIR set to that clone: once as is, and once with a test you broke on purpose. Show me the output and the exit codes, which should be 0 and then 2, and remove /tmp/check.tries after. Only use fake secrets, and nothing that really publishes, pushes or deploys. If I'm not on Ubuntu, give me a prompt to test this in a cloud session instead.
+
+**End with what I need next:** the commands I should run myself (like /doctor prompt-audit, /permissions, /auto-mode-setup and /install-github-app), what to set in GitHub and on claude.ai, the values for my cloud environment, a prompt.txt for my first task, and project instructions if I have Projects. And tell me what you couldn't check.
+
+## The hook script
+
+~~~bash
+#!/bin/bash
+# .claude/hooks/on-stop.sh
+
+# Only do this in a cloud session
+[ "$CLAUDE_CODE_REMOTE" = "true" ] || exit 0
+cd "$CLAUDE_PROJECT_DIR" || exit 2
+
+# Your checks pass, so Claude can stop
+if bash scripts/check.sh > /tmp/check.log 2>&1 < /dev/null; then
+  rm -f /tmp/check.tries; exit 0
+fi
+
+# Still failing after three tries, so let Claude stop
+echo try >> /tmp/check.tries
+if [ "$(wc -l < /tmp/check.tries)" -gt 3 ]; then
+  rm -f /tmp/check.tries
+  echo '{"systemMessage": "scripts/check.sh is still failing after three tries"}'
+  exit 0
+fi
+
+# Show Claude what failed, and send it back
+echo "scripts/check.sh failed:" >&2
+tail -n 80 /tmp/check.log | tail -c 8000 >&2
+echo "If a check is wrong or you can't reach something, don't work around it. Say what's blocking you." >&2
+echo "Checks failed"
+exit 2
+~~~
+```
+
+**中文译文**
+
+```
+# 为长时间会话设置这个仓库
+
+我想在云端会话里交给你一个大任务，让它一直运行，并信任它返回的 PR。当我们都同意要修的缺口已经提交到一个新分支、你已经向我展示这些检查能正常工作、并且我拿到一份还需要我自己去做的事项清单时，就算完成。
+
+## 好的设置是什么样
+
+请把它转译到我的技术栈。Claude Code 变化很快，所以要对照我的版本和 Claude Code 文档逐项核对每个设置。如果它们与这份清单不一致，以文档为准，并告诉我。
+
+1. **说明文件。** CLAUDE.md 只写从代码里看不出来的内容，加上运行测试的命令。不要做文件夹导览，不要全大写，每条规则都要说明原因。一条不可违反的规则应变成 deny 规则、hook 或 CI 检查。
+2. **自动模式。** 旧的 allow 规则会跳过分类器，所以不需要的应去掉。我信任的仓库和主机写进 ~/.claude/settings.json 的 `autoMode.environment`，并保留 "$defaults"。它不会从仓库读取，也不会随会话带到云端。
+3. **deny 规则**：在 .claude/settings.json 中针对不可撤销的操作设置：为每个含有密钥的被忽略文件加一条 Read 规则，并为会丢弃未提交改动、合并、发布、部署或删除数据的命令加 Bash 规则。我主目录里的密钥要在我自己的设置里加 Read 规则。Bash 规则只匹配命令的文本。
+4. **沙箱**：写在我自己的设置里：`sandbox.enabled` 和 `failIfUnavailable` 为 true，`allowUnsandboxedCommands` 和 `autoAllowBashIfSandboxed` 为 false，并为我 shell 里的每个 token 在 `sandbox.credentials.envVars` 中加一条 deny。测试需要先有自己的、使用假值的 env 文件。测试运行器绝不能放进 `excludedCommands`。原生 Windows 上跳过这一项。
+5. **云端环境。** 受限的网络访问，只开放我们需要的域名；一个五分钟以内的 setup script；用测试值作为环境变量；真实密钥只作为网络密钥提供，并使用最小权限范围。
+6. **检查。** 为第一个任务准备验收测试，在改动任何代码之前由我审阅；在 .claude/skills/verify/SKILL.md 放一个真正运行项目的 skill；以及一个能在 Ubuntu 上从全新克隆运行的 scripts/check.sh，它会自己启动所需服务，保持快速，任何检查失败都以错误退出。
+7. **Stop hook。** 在 .claude/settings.json 中为 Stop 配置一个命令 hook，使用 `"command": "bash"` 和 `"args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/on-stop.sh"]`，脚本就是本提示词末尾原样复制的那份。编辑类 deny 规则要保护 hook 文件夹、设置文件、check.sh 和验收测试。
+8. **CI。** 它在每个 PR 上运行 check.sh，外加所有因为太慢而没放进 hook 的检查。CODEOWNERS 列出每一个决定能否通过的文件，以及高风险路径。默认分支要求必须走 PR、按名称指定 CI 任务、代码所有者审阅（除非我独自工作）、讨论已解决、分支保持最新，对管理员也同样适用。部署密钥放在只有默认分支能使用的 GitHub environment 里。
+9. **审阅。** 在 PR 上启用 Claude 审阅者，并写一份简短的 REVIEW.md，说明在这里什么算失败，要求给出文件和行号作为证据，跳过 CI 已检查的内容，并把 nit 限制在五条以内。在 Team 或 Enterprise 上，审阅者可以是 Claude Ship，先在 observe 模式下启用 Approvals，把它的策略文件列入 CODEOWNERS，并加一条点名 Code Review 的规则。
+10. **Projects。** 云端线程不会加载仓库的 deny 规则或 hook，所以项目说明要写明什么算完成、哪些不能碰，其余的必须靠 CI 拦住。
+
+## 工作方式
+
+**先看。** 检查我的 Claude Code 版本、CLAUDE.md 文件、rules、skills、hooks、.claude/settings.json、测试和 CI 的运行方式、CODEOWNERS，以及默认分支上的规则（用 gh，只读）。有些文件里可能有密钥，我不希望它们出现在这份记录里。所以不要打开 ~/.claude.json 和我的 .env 文件；对于 ~/.claude/settings.json 和 .claude/settings.local.json，用 jq 列出键名并统计规则数量。给我一张简短的表，按这十点列出我已有的、缺少的和不适用的，并告诉我哪三个缺口风险最大，以及原因。
+
+**把找不到的问我，** 一次问一个问题，并附上你最好的猜测：我用的是哪个套餐、这里哪些操作不可撤销、哪些路径有风险、谁来审阅、合并或评论是否会触发部署，以及我最想先交出去的任务是什么、它的完成标准是什么。然后提出哪些要修、哪些跳过。一个我能理解的小设置，好过一个完整的设置。
+
+**在新分支上修，** 先修风险最大的，并先确认我没有未提交的改动。每处改动都用两句话告诉我它能防止什么，给我看 diff，等我同意后再提交。deny 规则放在最后，一次性编辑，因为它们会立即生效，并会挡住你自己的编辑。推送、GitHub 设置和我自己的设置文件留给我来做，改为给我代码片段或操作步骤。如果有什么被拦住，告诉我该怎么做，不要绕过去。
+
+**向我证明它有效**：在临时文件夹里的全新克隆中进行，这样我那些被忽略的文件都不在里面。你自己运行 on-stop.sh，设置 CLAUDE_CODE_REMOTE=true，并把 CLAUDE_PROJECT_DIR 指向那个克隆：一次按原样运行，一次故意弄坏一个测试。给我看输出和退出码，应该先是 0，然后是 2，之后删除 /tmp/check.tries。只使用假密钥，不要做任何真正会发布、推送或部署的事。如果我不用 Ubuntu，就给我一段提示词，让我在云端会话里测试。
+
+**最后告诉我接下来需要什么：** 我应该自己运行的命令（例如 /doctor prompt-audit、/permissions、/auto-mode-setup 和 /install-github-app）、要在 GitHub 和 claude.ai 上做的设置、云端环境的取值、为我的第一个任务准备的 prompt.txt，以及如果我用 Projects 的话项目说明。并告诉我哪些你没能检查。
+
+## hook 脚本
+
+~~~bash
+#!/bin/bash
+# .claude/hooks/on-stop.sh
+
+# Only do this in a cloud session
+[ "$CLAUDE_CODE_REMOTE" = "true" ] || exit 0
+cd "$CLAUDE_PROJECT_DIR" || exit 2
+
+# Your checks pass, so Claude can stop
+if bash scripts/check.sh > /tmp/check.log 2>&1 < /dev/null; then
+  rm -f /tmp/check.tries; exit 0
+fi
+
+# Still failing after three tries, so let Claude stop
+echo try >> /tmp/check.tries
+if [ "$(wc -l < /tmp/check.tries)" -gt 3 ]; then
+  rm -f /tmp/check.tries
+  echo '{"systemMessage": "scripts/check.sh is still failing after three tries"}'
+  exit 0
+fi
+
+# Show Claude what failed, and send it back
+echo "scripts/check.sh failed:" >&2
+tail -n 80 /tmp/check.log | tail -c 8000 >&2
+echo "If a check is wrong or you can't reach something, don't work around it. Say what's blocking you." >&2
+echo "Checks failed"
+exit 2
+~~~
+```
+
+**原文说明**：原文取自 Claude Devs 官方博客文章《Rethinking Claude Code best practices》末尾「Try it」一节附带的配置提示词（页面代码块），英文原文，逐字保留，含末尾附带的 hook 脚本及其代码围栏（脚本提取，未经手改）。早报合并补发 12-20「教程与干货」中 @dotey 的帖子 2134211770386407852 引用了官方帖 2133677663692947473，并说「原文末尾附一段配置提示词」；@dotey 帖子正文和作者回复里没有这段提示词。
+
+**可复用模板**
+
+```
+# Set up this repo for long-running sessions
+
+I want to hand you {{要交出去的大任务}}, leave it running, and trust the PR that comes back. We're done when {{完成标准}}.
+
+## What a good setup looks like
+{{目标设置清单，逐项编号}}
+
+## How to work
+
+**Look first.** {{只读盘点范围；不打开含密钥的文件}} Give me one short table with what I have, what's missing and what doesn't apply ...
+
+**Ask what you can't find,** one question at a time and with your best guess: {{需要人回答的问题}}. Then propose what to fix and what to skip.
+
+**Fix it on a new branch,** the riskiest first ... show me the diff, and commit it once I say yes. ...
+
+**Show me that it works** {{在全新克隆中正常跑一次、故意弄坏再跑一次，给出退出码}}.
+
+**End with what I need next:** {{留给人自己做的步骤}}.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：Claude Code
+
+**状态**：已入库（早报补录：2026-12-23）　**复查日期**：2027-03-23
 
 ---

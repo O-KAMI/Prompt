@@ -1,6 +1,6 @@
 # E 代码生成视频
 
-共 13 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 58 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C019 · 用 open-artifact 的 motion 技能一句话做教学视频
 
@@ -8,7 +8,8 @@
 - 链接：https://x.com/dotey/status/2124282462343967111
 - 提示词所在回复：https://x.com/dotey/status/2124295497795920225
 - 发布时间：2026-11-22 07:23（Asia/Shanghai）
-- 互动快照：主帖 赞 262 · 收藏 184 · 转 34；提示词所在回复 赞 37 · 收藏 63
+- 互动快照：主帖 赞 262 · 收藏 184 · 转 34 · 引用 14 · 回复 107；提示词所在回复 赞 37 · 收藏 62 · 转 7 · 引用 1 · 回复 5（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：E 代码生成视频
 
 **好在哪里**：先点名技能（/open-artifact motion）再给主题；主题里列出要回答的五个问题（历史、意义、为何多年未证、为何现在证明、带来什么变化），并指定配音（Gemini TTS）和素材来源（检索资料与 YouTube 片段）。前提是装好对应插件/Skill。
@@ -41,6 +42,7 @@
 - 链接：https://www.remotion.dev/prompts/news-article-headline-highlight
 - 发布时间：页面标注「约 10 个月前」，具体日期未核实
 - 互动快照：页面社区票数 388（非 X 互动量）
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：E 代码生成视频
 
 **好在哪里**：一句话里串起工具链（tesseract OCR 定位文字 → 新建 composition → 慢速 3D 轻微旋转 → 先模糊再清晰 → rough.js 荧光笔划词），每个动效都带数值（5 秒、约 15°、1 秒），并规定「荧光笔在文字后面」「安装依赖前检查 lockfile」两条易错约束。开头点名 remotion best practices 技能。
@@ -77,6 +79,7 @@ use remotion best practices. import the following image into the project: {{图�
 - 链接：https://www.remotion.dev/prompts/travel-route-on-map-with-3d-landmarks
 - 发布时间：页面标注「约 10 个月前」，具体日期未核实
 - 互动快照：页面社区票数 382（非 X 互动量）
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：E 代码生成视频
 
 **好在哪里**：极简但有结构：技能名、镜头运动（缩小并保持聚焦）、路线动画（LA→NY，镜头跟随），下一句追加一站并指定 3D 地标。适合学「分层追加、每次只加一个元素」。
@@ -119,6 +122,7 @@ add another {{追加元素}}, this time {{新内容}}. {{进阶效果}}!
 - 链接：https://www.remotion.dev/prompts/product-demo-for-presscut
 - 发布时间：页面标注「约 10 个月前」，具体日期未核实
 - 互动快照：页面社区票数 260（非 X 互动量）
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：E 代码生成视频
 
 **好在哪里**：没有硬塞细节，而是把「采访我」写进提示词（Really grill me with questions），并说明最终目标是复刻创始人给客户演示的场景；以首页为取舍依据，语言要简单。适合信息不全时用。
@@ -155,6 +159,7 @@ Create a demo video of {{产品}} using {{框架}}. {{复刻/风格要求}}. Tak
 - 链接：https://www.remotion.dev/prompts/cinematic-tech-intro
 - 发布时间：页面标注「约 10 个月前」，具体日期未核实
 - 互动快照：页面社区票数 211（非 X 互动量）
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：E 代码生成视频
 
 **好在哪里**：典型的「完整视觉规格」写法：分辨率帧率、背景、字体名、品牌色 #76B900、入场动效（3 倍缩到 1 倍）、帧号（第 40 帧）、屏幕文字、HUD 面板位置和起点（-600px），最后规定物理类过渡统一用 spring 和 interpolate。弱点：所有元素都写死，适合复刻某个具体画面而不是探索。
@@ -191,6 +196,7 @@ Create a high-energy Remotion video component ({{分辨率}}, {{帧率}}) for {{
 - 链接：https://www.remotion.dev/prompts/transparent-call-to-action-overlay
 - 发布时间：页面标注「约 10 个月前」，具体日期未核实
 - 互动快照：页面社区票数 187（非 X 互动量）
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：E 代码生成视频
 
 **好在哪里**：输出格式写在最后一句（透明 ProRes），中间对每个动效指定缓动类型（按下用 ease-out，松开用轻微回弹的 spring），还提醒「页面上有多个订阅数，要找对的那个」。把数据来源（用 curl 抓取）和易错点写进指令，是值得学的地方。
@@ -227,6 +233,7 @@ use remotion best practices. this is {{数据来源}}: use {{获取方式}} to f
 - 链接：https://www.remotion.dev/prompts/rocket-launches-timeline
 - 发布时间：页面标注「约 10 个月前」，具体日期未核实
 - 互动快照：页面社区票数 136（非 X 互动量）
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：E 代码生成视频
 
 **好在哪里**：三句话：内容（2015–2025 全部发射、按时间顺序）、视觉（抛物线、轨迹渐隐、抽象极简）、流程（先给三个版本，我挑一个再按反馈改）。「先出三版再收敛」是迭代要素的最小写法。
@@ -263,6 +270,7 @@ Animate {{内容范围}} in {{顺序}}. Show {{主视觉}} with {{细节}}. Use 
 - 链接：https://www.remotion.dev/prompts/threejs-top-20-games-sold-ranking-1
 - 发布时间：页面标注「约 10 个月前」，具体日期未核实
 - 互动快照：页面社区票数 104（非 X 互动量）
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：E 代码生成视频
 
 **好在哪里**：开头交代起点（空的 remotion 项目 + 默认 R3F 示例，并要求删掉示例）；规格（1920x1080、60fps）；镜头路径（从最后一名底部爬到第一名顶部，每名停几毫秒）；数据以占位符 [data as a JSON string] 单独放最后。输入材料与指令分开，是它值得学的地方。注意：页面里的占位符需要你自己替换成真实数据。
@@ -336,6 +344,7 @@ here is the data you need
 - 链接：https://hyperframes.heygen.com/prompting/overview
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：E 代码生成视频
 
 **好在哪里**：官方给出的骨架 [route][spec][beats][copy][technique][negatives] 的完整拼装：先写时长分辨率；每个节拍带时间戳并写明「停在光标上」这类留白；屏幕文字加引号；点名两个技法块；最后用 negatives 收口（没有旁白、没有图片或媒体文件）。官方文档同时强调「没旁白」不等于「静音」，要静音得写「no audio」。
@@ -372,6 +381,7 @@ Make an {{秒数}}-second {{分辨率}} video. Beat 1 (0-{{t1}}s): {{元素 + �
 - 链接：https://hyperframes.heygen.com/prompting/overview
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：E 代码生成视频
 
 **好在哪里**：以真实网址为素材（「交给它材料」比「凭空描述」更丰富），写明气质（有活力但极简）、取色取图来源、四段结构（痛点钩子、三个功能节拍配 UI 截图和一句字幕、结尾卡片含 logo 和文案）、配音与音乐（女声 TTS、自信语气、电子背景乐低于 -18dB）。每段都可检查。
@@ -408,7 +418,8 @@ Make a {{秒数}}-second {{分辨率}} launch video for <{{网址}}>. {{气质}}
 - 链接：https://x.com/op7418/status/2129777767105618183
 - 提示词所在回复：https://x.com/op7418/status/2129777851583070332
 - 发布时间：2026-12-07 11:19（Asia/Shanghai）
-- 互动快照：主帖 赞 230 · 收藏 355 · 转 29；提示词所在回复 赞 51 · 收藏 100 · 转 5（抓取于 2026-12-09 约 11:58–12:05（Asia/Shanghai））
+- 互动快照：主帖 赞 230 · 收藏 357 · 转 29 · 引用 9 · 回复 62；提示词所在回复 赞 52 · 收藏 101 · 转 5 · 引用 3 · 回复 7（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：E 代码生成视频
 
 **好在哪里**：把“像实拍的界面虚焦动画”拆成可执行的离线流水线：状态和镜头都写成时间的纯函数 renderAt(t)/shotAt(t)，保证可复现；镜头参数、景深采样、胶片质感都给了具体数值；单列“已知坑”（CDP 大截图卡死、AV1 解码）和上网页的无障碍要求；验收里要求先交 4 张测试帧确认再出全片，并能一条命令重出。
@@ -533,7 +544,8 @@ Make a {{秒数}}-second {{分辨率}} launch video for <{{网址}}>. {{气质}}
 - 作者：宝玉 @dotey
 - 链接：https://x.com/dotey/status/2131605797725495331
 - 发布时间：2026-12-12 12:23（Asia/Shanghai）
-- 互动快照：主帖 赞 585 · 收藏 768 · 转 92（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 666 · 收藏 894 · 转 109 · 引用 13 · 回复 70（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：E 代码生成视频
 
 **好在哪里**：要求“深入研究原画全部细节”并列出会影响还原的要素；用“不出现人物但保留生活痕迹”反向要求环境细节；明确“必须建立在真实三维空间之上，不要依赖只服务于单一镜头的假透视”；指定持续模式和多个子 Agent 从历史还原、建筑、材质、光照、镜头等角度挑毛病；交付物写明工程、视频和每轮迭代记录。原作者是卡兹克，宝玉转贴推荐。
@@ -566,7 +578,8 @@ Make a {{秒数}}-second {{分辨率}} launch video for <{{网址}}>. {{气质}}
 - 作者：dominik kundel @dkundel
 - 链接：https://x.com/dkundel/status/2131537806073684464
 - 发布时间：2026-12-12 07:53（Asia/Shanghai）
-- 互动快照：主帖 赞 1289 · 收藏 1004 · 转 100（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 1351 · 收藏 1085 · 转 106 · 引用 34 · 回复 64（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：E 代码生成视频
 
 **好在哪里**：一段话写清内容（40 秒、车内驾驶视角、稀疏森林、左侧低垂的夕阳）、画面要求（照片级、电影感、正确反射、变形宽银幕镜头光晕）、实现方式（自己用 C++ 或 Rust 写 GPU 渲染器）和时间预算（6 小时，做到最好）。
@@ -596,5 +609,2784 @@ Can you render a {{时长}} clip of {{内容}} shot from {{视角}}. {{光线}}.
 **适用模型**：GPT-6.3 Astra，Persistent 模式，6 小时预算（原帖）
 
 **状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C087 · 用 Blender 重建《桃花源记》三维世界并制作电影质感 3D 动画短片：时代考据、生活痕迹、落英缤纷、八个记忆点场景、三组前后呼应镜头、以朗读音频为时间基准（宝玉）
+
+- 作者：宝玉 @dotey
+- 链接：https://x.com/dotey/status/2131909617349480880
+- 提示词所在回复：https://x.com/dotey/status/2131913414515544465
+- 发布时间：2026-12-13 08:30（Asia/Shanghai）
+- 互动快照：主帖 赞 721 · 收藏 478 · 转 78 · 引用 20 · 回复 170；提示词所在回复 赞 66 · 收藏 92 · 转 2 · 引用 1 · 回复 11（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：E 代码生成视频
+
+**好在哪里**：在 C081《清明上河图》那类“Blender 重建三维世界”写法上扩展成完整的叙事短片任务书：先定最终目标和观众情绪曲线（好奇、震撼、向往、惆怅），再按十节展开时代考据、建模真实感、环境动态、人物小故事、镜头语言、配音字幕和交付。用“禁止使用二维图片拼接、静态图片推拉、单一机位假透视”排除偷懒做法；列出八个有记忆点的场景（倒骑牛背吹笛的牧童、公鸡扑斗等）和三组前后呼应镜头；指定以李立宏朗读音频为唯一时间基准并保留间奏；让独立子 Agent 像导演和视效总监一样挑 CG 破绽并逐轮记录；交付清单和“不要停留在方案、示例代码、概念图或几张预览图阶段”的停止条件都很明确。作者注明这是“基于成品让 Astra 帮我写的”参考提示词。
+
+**原文（原语言，逐字保留）**
+
+```
+请使用 Blender，将陶渊明的《桃花源记》重建为一个完整、可信、可以从任意机位拍摄的真实三维世界，并制作一部具有电影质感的 3D 动画短片。
+
+充分发挥 Codex 的自主执行能力，使用持续模式和多个子 Agent，独立完成前期研究、美术设计、三维建模、角色制作、动画、摄影、灯光、渲染、声音、字幕、审片和反复迭代，直到最终成片实际生成。
+
+我希望只需要提供这一次提示词。
+
+## 一、最终目标
+
+让观众相信，一位现代电影摄影师带着摄影机穿越回东晋，跟随武陵渔人误入桃花源，真实记录了这段奇遇。
+
+画面要有摄影级的真实感、东方美学、自然光影、电影级构图和细腻的人物表演。
+
+让观众在开头产生好奇，在进入桃花源时感到震撼，在村庄生活中产生向往，在离开后感到惆怅，最终留下对那个再也找不到的世界的想象。
+
+## 二、时代与场景研究
+
+深入研究《桃花源记》原文，以及秦汉至东晋时期中国南方的建筑、服饰、农业、船舶、器物、饮食、村落布局和自然环境。
+
+依据原文建立完整的空间关系，包括：
+
+- 武陵溪流与两岸山林
+- 绵延数百步的桃花林
+- 桃林尽头的水源与山洞
+- 只能容一人通过的狭窄通道
+- 豁然开朗的山间盆地
+- 良田、美池、桑树、竹林和田间小路
+- 村庄、庭院、住宅、厨房、水井与宴席
+- 山外的郡府与刘子骥的书斋
+
+所有场景都必须建立在真实三维空间之上，可以自由移动摄影机，可以从不同方向拍摄。
+
+禁止使用二维图片拼接、静态图片推拉、单一机位假透视来代替三维建模。
+
+## 三、建模与真实感
+
+尽可能使用高质量的真实三维模型、扫描资产和 PBR 材质。允许自行下载许可合适的人物、动物、植物、建筑与材质资源，并进行必要的修改。
+
+重点追求：
+
+- 真实的人体比例、面部结构、皮肤、眼睛、头发和手指
+- 符合时代的麻布衣物、发髻、斗笠、蓑衣和草鞋
+- 具有真实结构的木船、竹篙、船篷和渔具
+- 有木纹、磨损、裂缝、苔藓、污渍和使用痕迹的建筑
+- 具有反射、折射、波纹、水深变化和水下生物的溪流
+- 有层次的远山、晨雾、空气透视和自然植被
+
+村庄必须充满生活痕迹。门半开着，衣物正在晾晒，炊烟缓缓升起，灶膛留有余灰，桌上摆着酒食，泥地上留有脚印，水井边有刚刚提水留下的湿痕。
+
+## 四、让整个世界活起来
+
+所有可见的树木、桃花枝、竹林、草丛、衣摆、布料和炊烟都应该自然地受到风的影响。
+
+建立统一的风场，同时让不同植物拥有各自的摆动幅度、频率和延迟。
+
+重点表现“芳草鲜美，落英缤纷”。
+
+桃花要有丰富的花瓣、花蕊、花苞和枝干细节。风吹过时，大量花瓣从枝头飘落，在不同深度旋转、翻飞、掠过镜头，最终落入溪水，随水流漂走。
+
+让这一段成为全片最绚丽、最令人难忘的视觉场面之一。
+
+水中有成群游动的鱼，偶尔有鲤鱼跃出水面，产生真实的水花和涟漪。
+
+岸边有青蛙连续跳跃，树枝上有鸟雀转头、鸣叫、跳动和飞起，夜晚有蟋蟀振翅。
+
+所有小动物都需要自然的行为动画，避免静止摆放和机械重复。
+
+## 五、人物与独立的小故事
+
+保留渔人、老人、妇人、青年、儿童、农人和其他村民。
+
+每个人都应有自己的外貌、服装、动作、情绪和正在进行的事情。
+
+人物需要自然地呼吸、眨眼、转头、观察、交谈、行走和操作器物。
+
+尤其设计以下几个具有记忆点的场景：
+
+1. 渔人撑船进入桃花林，看见漫天花瓣后停下竹篙，神情惊异。
+
+2. 走出狭窄山洞的瞬间，辽阔的田野、村庄和远山突然展现在眼前。
+
+3. 一个牧童倒骑在缓慢行走的水牛背上，面朝牛尾吹奏横笛。身体随牛背起伏，手指按孔和笛声同步。
+
+4. 另一处水田中，农人牵着戴木轭的耕牛劳作，牛蹄踏入湿泥，耙齿划过水面。这与牧童骑牛是两个不同的场景。
+
+5. “鸡犬相闻”时，两只毛色不同的公鸡为争夺谷子竖起颈羽、腾空扑斗、落地退让，母鸡趁机啄食。镜头重点表现公鸡，两只村犬留在生活化的远景中。
+
+6. 村民第一次发现陌生渔人，有人停下手中的工作，有人好奇围观，有人上前询问，随后热情邀请渔人回家吃饭。
+
+7. 夜晚村民围坐饮酒，桌上有热气腾腾的食物，灯火照亮人物的面孔。听到外面的历史变迁时，人们露出各不相同的惊讶和叹惋神情。
+
+8. 渔人离开时，村民依依不舍地送别。后来渔人再次寻找桃花源，却再也找不到入口。
+
+## 六、电影摄影与镜头语言
+
+参考高水平历史电影和自然纪录片的摄影语言。
+
+使用真实摄影机参数、景深、焦距、快门角、运动模糊和自然曝光。
+
+交替使用航拍远景、贴水跟拍、人物中景、过肩镜头、面部特写、微距摄影和环境空镜。
+
+运镜必须有叙事动机，避免全程匀速飞行和机械式环绕。
+
+设计约 60 个具有明确叙事目的的镜头。
+
+全片需要有三组视觉上的前后呼应：
+
+- 开头渔舟驶入桃林，结尾相同的溪流只剩流水和落花。
+- 初入桃林时拍摄一枝桃花，最后再次回到同一枝桃花。
+- 渔人离开时放下作为标记的石头，重寻时用相似构图再次拍摄这块石头。
+
+通过这些细节表现桃花源的真实与不可复得。
+
+## 七、配音、时间轴和声音设计
+
+使用我提供的李立宏《桃花源记》完整朗读音频作为唯一时间基准。
+
+全片约 4 分 08 秒，严格保留原录音的语速、停顿、配乐和间奏。
+
+分析原始音频，建立逐句、逐字时间标记，让画面内容与朗读语义精确对应。
+
+特别保留“豁然开朗”之后约 31 秒的器乐间奏，用于展示田园风光、倒骑吹笛的牧童、柳树、美池、游鱼和青蛙。
+
+加入溪流、风声、鸟鸣、虫鸣、鸡鸣、犬吠、牛蹄、竹笛、脚步、船桨、水花和杯盏碰撞等环境音效。
+
+拟音需要与画面动作同步，声音具有空间距离和远近层次，始终保持朗读清晰。
+
+## 八、动画字幕与封面
+
+制作具有东方书法美感的动态中文字幕。
+
+使用优雅的楷书字体，米白色与暖金色相结合，文字随着朗读轻柔显现、逐字点亮、自然消散。
+
+让文字仿佛融入画面的光线和空气中，避免普通播放器字幕、黑色背景条和夸张的文字特效。
+
+从桃花林中的渔舟场景单独渲染一张电影级 4K 封面。
+
+封面包含以下文字：
+
+桃花源记
+
+陶渊明 原作
+李立宏 朗读
+
+作者：宝玉
+制作工具：Codex+Blender
+模型：GPT 6.3 Astra
+
+使用书法标题、留白、朱印和电影海报式构图。
+
+将封面直接合成到正片开头，静置 2.75 秒，再用约 1.1 秒淡入第一镜，利用原有音乐前奏，不增加影片总时长。
+
+## 九、自主研究、评审和迭代
+
+充分利用持续模式和多个子 Agent。
+
+分别安排不同 Agent 负责或评审：
+
+- 历史考据与时代细节
+- 建筑结构和生活器物
+- 人物建模与表演
+- 植物、动物和环境动态
+- 材质、灯光与水面
+- 摄影构图与镜头语言
+- 声音与字幕同步
+- 整体真实感与视觉质量
+
+先完成低成本预览，再选择关键镜头进行高质量试渲染。
+
+让独立的 Agent 像挑剔的电影导演和视觉特效总监一样审查实际渲染结果，主动找出所有暴露 CG 感的破绽。
+
+尤其关注人物僵硬、塑料皮肤、模型穿插、脚底打滑、手部握空、动物静止、植被重复、水面失真、光影不合理和机械运镜。
+
+根据批评反复修改、重新渲染、比较前后差异。
+
+每一轮迭代都需要解决具体的视觉问题，并记录关键改进。
+
+不要满足于第一版可以运行的结果。
+
+## 十、渲染和最终交付
+
+充分利用本机 GPU、CPU、多核并行、实例化、缓存、降噪和断点续渲能力。
+
+根据实际硬件性能选择合适的渲染方案，在保证画面质量的前提下提高效率。
+
+最终输出要求：
+
+- 1920 × 1080
+- 24 fps
+- 约 248 秒
+- 5952 帧
+- H.264 MP4
+- 高质量立体声
+- 完整动画字幕
+- 已合并的片头封面
+
+只需要输出写实字幕版本。
+
+最终交付：
+
+1. 完整、可编辑、包含所需资产的 Blender 工程
+2. 可以直接播放的最终 MP4 视频
+3. 独立的 4K 封面
+4. 全部建模、动画、渲染和合成脚本
+5. 分镜表与字幕时间轴
+6. 每轮迭代的关键改进记录
+
+抽查关键镜头与音画同步即可，无需逐帧检查最终视频。
+
+请直接开始执行，持续工作直到上述成果实际生成。不要停留在方案、示例代码、概念图或几张预览图阶段。遇到问题时自主研究和解决，只有确实需要我提供缺失素材或授权时才询问我。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自宝玉在自己主帖（https://x.com/dotey/status/2131909617349480880 ）下的回复，“参考提示词（基于成品让 Astra 帮我写的）：”之后的全部内容，中文原文；回复开头的说明语未收入。
+
+**可复用模板**
+
+```
+请使用 Blender，将{{作品}}重建为一个完整、可信、可以从任意机位拍摄的真实三维世界，并制作一部具有电影质感的 3D 动画短片。
+
+充分发挥 Codex 的自主执行能力，使用持续模式和多个子 Agent，独立完成前期研究、美术设计、三维建模、角色制作、动画、摄影、灯光、渲染、声音、字幕、审片和反复迭代，直到最终成片实际生成。
+
+## 一、最终目标
+{{观众应获得的感受与情绪曲线}}
+
+## 二、时代与场景研究
+深入研究{{原作}}原文，以及{{时代}}的{{建筑、服饰、器物等}}。依据原文建立完整的空间关系，包括：
+- {{场景 1}}
+- {{场景 2}}
+所有场景都必须建立在真实三维空间之上。禁止使用二维图片拼接、静态图片推拉、单一机位假透视来代替三维建模。
+
+## 三、建模与真实感
+{{重点追求的真实感要素}}。场景必须充满生活痕迹：{{生活痕迹举例}}。
+
+## 四、让整个世界活起来
+{{风场、植物、动物等环境动态要求}}
+
+## 五、人物与独立的小故事
+{{人物清单}}。尤其设计以下几个具有记忆点的场景：
+1. {{场景}}
+2. {{场景}}
+
+## 六、电影摄影与镜头语言
+设计约 {{镜头数}} 个具有明确叙事目的的镜头。全片需要有{{数量}}组视觉上的前后呼应：
+- {{呼应 1}}
+
+## 七、配音、时间轴和声音设计
+使用{{朗读音频}}作为唯一时间基准。{{时长、间奏、环境音要求}}
+
+## 八、动画字幕与封面
+{{字幕样式与封面文字}}
+
+## 九、自主研究、评审和迭代
+让独立的 Agent 像挑剔的电影导演和视觉特效总监一样审查实际渲染结果，主动找出所有暴露 CG 感的破绽。尤其关注{{常见破绽清单}}。每一轮迭代都需要解决具体的视觉问题，并记录关键改进。
+
+## 十、渲染和最终交付
+最终输出要求：
+- {{分辨率}}
+- {{帧率}}
+- {{时长与帧数}}
+- {{格式}}
+最终交付：
+1. {{交付物 1}}
+2. {{交付物 2}}
+
+请直接开始执行，持续工作直到上述成果实际生成。不要停留在方案、示例代码、概念图或几张预览图阶段。
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（Codex，持续模式 + 多个子 Agent）+ Blender（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C088 · 逐镜头情绪追踪视频：让 GPT-6.3 Astra 读原片音画，输出 1:1 方形叠加界面（指向线标签、情绪信息栏、近 6 秒情绪占比堆叠面积图）
+
+- 作者：Leaf Yeah! @leaf_sanren
+- 链接：https://x.com/leaf_sanren/status/2131743769091535250
+- 发布时间：2026-12-12 21:31（Asia/Shanghai）
+- 互动快照：主帖 赞 180 · 收藏 200 · 转 21 · 引用 9 · 回复 24（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：E 代码生成视频
+
+**好在哪里**：把“分析视频里的情绪”落成一个可验收的成片规格：规定输出为 1:1 方形 1080×1080 的全中文视频；分四块写清画面布局（原片区加指向眼睛、嘴角或手部的折线和短标签）、中间信息栏（情绪图标、姓名、状态词、两行白描）、底部近 6 秒情绪占比的平滑堆叠面积图，以及“时间刻度不重叠”这类细节；最后要求保留原声，并在渲染后自动抽帧自检排版和指向锚点，把检查交给模型自己做。
+
+**原文（原语言，逐字保留）**
+
+```
+请分析这段视频的音频和画面，逐镜头追踪人物的微表情、眼神和小动作，输出一个 1:1 方形（1080×1080）的全中文情绪追踪视频：
+1. 样式：深色星空外框 + 苹果白圆角大卡片，上半区放原片（右上角带表情追踪时间戳），画白色折线精准指向人物的眼睛、嘴角或手部动作并配短标签。
+2. 中间信息栏：左侧放当前人物情绪图标、姓名和状态词，中间用 2 行白描中文写清这一秒发生了什么。
+3. 底部情绪区：用平滑堆叠面积图实时展示近 6 秒各情绪时长占比，底部时间刻度保持清晰不重叠。
+4. 全程保留原片无损原声，渲染完成后自动抽帧自检排版和指向锚点。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自帖子正文「我用的提示词（直接丢原片给 Codex CLI 跑）👍：」之后「」内的内容，去掉了外层「」，中文原文。
+
+**可复用模板**
+
+```
+请分析这段视频的音频和画面，逐镜头追踪{{追踪对象}}的{{观察点}}，输出一个 {{画幅与尺寸}} 的{{语言}}{{成品类型}}：
+1. 样式：{{外框与卡片风格}}，上半区放原片（右上角带{{时间戳说明}}），画{{指向线样式}}精准指向{{指向部位}}并配短标签。
+2. 中间信息栏：左侧放{{当前状态图标、名称和状态词}}，中间用 {{行数}} 行{{文字风格}}写清这一秒发生了什么。
+3. 底部{{图表区}}：用{{图表类型}}实时展示近 {{秒数}} 秒各{{类别}}时长占比，底部时间刻度保持清晰不重叠。
+4. 全程保留原片无损原声，渲染完成后自动抽帧自检{{自检项}}。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex CLI，原生音视频理解；作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C094 · 渲染后自检循环：带声音完整观看成片，按帧间运动、接触点、音画同步、文字可读时长检查，二次观看无问题才停止
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：E 代码生成视频
+
+**好在哪里**：把“看片检查”写成可执行的自检循环：要求带声音完整观看，而不是抽几帧；检查项具体到帧间抖动、帧率不匹配、脚是否踩实、手是否触键、音效是否对上画面击打、文字是否至少可读 2 秒；要求列出问题带时间戳、修复、重新渲染；停止条件是“第二次完整观看没有发现问题”，避免改一次就交差。适合附加在代码生成视频或动画任务的末尾。
+
+**原文（原语言，逐字保留）**
+
+```
+After each render, watch the full clip with audio before you report.
+Check: motion between frames (no jitter, no frame-rate mismatch),
+contact points (feet planted, hands touching keys), audio in sync
+with on-screen hits, text readable for 2+ seconds.
+List what you found with timestamps, fix it, render again.
+Only stop when a second full watch finds nothing.
+```
+
+**中文译文**
+
+```
+每次渲染后，在汇报之前带着声音完整看一遍成片。
+检查：帧间运动（无抖动、无帧率不匹配），
+接触点（脚踩实地面、手触到琴键），音频与画面上的击打同步，
+文字至少清晰可读 2 秒以上。
+列出你发现的问题及时间戳，修复，重新渲染。
+只有在第二次完整观看没有发现任何问题时才停止。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（“After each render, watch the full clip with audio before you report.”开头），英文原文，逐字保留。
+
+**可复用模板**
+
+```
+After each render, watch the full clip with audio before you report.
+Check: {{检查项 1}},
+{{检查项 2}}, {{检查项 3}}, {{检查项 4}}.
+List what you found with timestamps, fix it, render again.
+Only stop when a second full watch finds nothing.
+```
+
+**九要素清单**：–目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（原生音视频理解，可回看自己渲染的视频；文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C109 · 让 Agent 克隆风格库并自选最适合的风格，做 20 秒 C++ 动画讲解 CPU 缓存，说明选择理由后渲染、观看、修正
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：E 代码生成视频
+
+**好在哪里**：不在提示词里描述风格，而是指向一个现成的风格库，让 Agent 自己读索引并挑选最适合技术讲解的风格，还要说明选了哪种及原因；最后用“渲染它，观看它，修正它”要求它自己回看成片并修正。
+
+**原文（原语言，逐字保留）**
+
+```
+Clone https://github.com/petergpt/cpp-3d-styles and read the style
+index. Make a 20-second C++ animation explaining how a CPU cache
+works, in the style that fits a technical explainer best.
+Tell me which style you picked and why, render it, watch it, fix it.
+```
+
+**中文译文**
+
+```
+克隆 https://github.com/petergpt/cpp-3d-styles 并阅读风格
+索引。制作一段 20 秒的 C++ 动画，讲解 CPU 缓存
+如何工作，使用最适合技术讲解的风格。
+告诉我你选了哪种风格以及原因，渲染它，观看它，修正它。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[1]，“Clone https://github.com/petergpt/cpp-3d-styles”开头），英文原文，逐字保留。
+
+**可复用模板**
+
+```
+Clone {{风格库地址}} and read the style index. Make a {{时长}} {{技术}} animation explaining {{主题}}, in the style that fits {{用途}} best. Tell me which style you picked and why, render it, watch it, fix it.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述，用 C++ 制作动画）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C116 · 一镜到底的自我介绍视频：让 GPT-6.3 Astra 用一个连续电影长镜头介绍自己，限定不用 ImageGen、技能和过往聊天，画面只在最后一帧出现名称，其余完全自由
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：E 代码生成视频
+
+**好在哪里**：文章转述的 OpenAI 工程师一句话成片提示词，结构是“角色 + 情绪目标 + 硬限制 + 限制内完全自由”：要求一个连续不断的电影长镜头，目标是让观众惊叹并想马上开始；限制只用少数几条（不用 ImageGen、技能、过往聊天，画面文字只在最后一帧出现名称），其余交给模型并允许使用多个 Agent。文章注明这里的文字略有改写，原作者的原话在其帖子下的回复中。
+
+**原文（原语言，逐字保留）**
+
+```
+You are GPT-6.3 Astra. Introduce yourself to the world in one
+continuous, unbroken cinematic shot. Leave viewers awestruck by what
+you can help them do and eager to start today.
+Limits: no ImageGen, no skills, no past chats. No on-screen text
+except "GPT-6.3 Astra" in the final frame.
+You have full creative freedom and can use multiple agents. Surprise me.
+```
+
+**中文译文**
+
+```
+你是 GPT-6.3 Astra。用一个
+连续不断的电影长镜头向世界介绍你自己。让观众对你能帮他们做的事
+感到惊叹，并迫不及待想今天就开始。
+限制：不用 ImageGen，不用技能，不用过往聊天记录。画面上不出现文字，
+最后一帧的 “GPT-6.3 Astra” 除外。
+你拥有完全的创作自由，可以使用多个 Agent。给我惊喜。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[11]，“You are GPT-6.3 Astra. Introduce yourself”开头），英文原文，逐字保留（含原有换行）。文章注明此段“Paraphrased slightly”，原作者原话在其回复中。
+
+**可复用模板**
+
+```
+You are {{模型/角色}}. {{任务：用一个连续镜头介绍自己}}. Leave viewers {{期望的观众感受}}.
+Limits: {{限制 1}}, {{限制 2}}. No on-screen text except "{{文字}}" in the final frame.
+You have full creative freedom and can use multiple agents. Surprise me.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C118 · 视频拆解模板：带声音观看视频，先用音频缩小范围，再以更高帧率检查那几秒，按时序和逐帧所见作答，然后做 30 秒带箭头和旁白的讲解短片
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：E 代码生成视频
+
+**好在哪里**：短模板，体现文章所说的视频理解用法：先用音频缩小搜索范围，再只对那几秒用更高帧率细看，避免逐帧读完整段视频；回答要求带时间戳和逐帧所见；最后把分析结果做成带箭头和旁白的讲解短片。
+
+**原文（原语言，逐字保留）**
+
+```
+Watch the attached video with sound. [What happens in it.]
+Find [the moment / the mistake / the change] using the audio to
+narrow the search, then inspect those seconds at a higher frame rate.
+Answer with timestamps and what you saw frame by frame.
+Then make a 30s explainer clip with arrows and a voiceover.
+```
+
+**中文译文**
+
+```
+带声音观看附上的视频。[视频里发生了什么。]
+借助音频缩小搜索范围，找出 [那个时刻 / 那个错误 / 那处变化]，
+然后以更高的帧率检查那几秒。
+回答时给出时间戳，以及你逐帧看到的内容。
+然后制作一段 30 秒、带箭头和旁白的讲解短片。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[13]，“Watch the attached video with sound.”开头），英文原文，逐字保留（含原有换行）；数据中末尾粘着的“Copy”已确认是复制按钮文字，未计入原文。
+
+**可复用模板**
+
+```
+Watch the attached video with sound. [{{视频内容说明}}]
+Find [{{要找的时刻/错误/变化}}] using the audio to narrow the search, then inspect those seconds at a higher frame rate.
+Answer with timestamps and what you saw frame by frame.
+Then make a {{时长}} explainer clip with {{标注方式}} and a voiceover.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（原生音视频理解；文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C136 · 让 Agent 用 FFmpeg 合成成片：1080p 24fps 按配音卡点剪辑、禁用逐帧缩放防抖，规定硬切与淡黑、叠化时长，竖排诗句逐列淡入，配音/BGM 侧链闪避/环境音分轨混音
+
+- 作者：图图 Elle @Elleelledu
+- 链接：https://x.com/Elleelledu/status/2131765441995719160
+- 发布时间：2026-12-12 22:57（Asia/Shanghai）
+- 互动快照：主帖 赞 248 · 收藏 408 · 转 27 · 引用 4 · 回复 19（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：E 代码生成视频
+
+**好在哪里**：把剪辑要求写成 Agent 可执行的规格：固定分辨率帧率和缩放算法，并禁止会造成抖动的逐帧缩放；转场按时长区分幕内硬切、段落间淡黑和情绪连贯处的叠化；字幕规定竖排方向、各幕位置和随朗诵逐列淡入；混音分别给出配音、BGM、环境音的音量和侧链闪避参数，可选项注明不适用时可删，最后限定导出限幅。
+
+**原文（原语言，逐字保留）**
+
+```
+用本机 FFmpeg 按 1080p 24fps 将视频素材按配音卡点剪辑，
+禁止使用逐帧动态缩放滤镜以免画面抖动
+（固定用 scale=1920:1080:flags=lanczos）：
+1. 幕内硬切，各大段之间用 0.7 秒淡黑过渡，
+情绪连贯处用 0.6～1.4 秒交叉叠化，
+片尾留出 5 秒纯音乐与远景缓缓淡黑；
+2. 扫描电脑本地宋体字，画面只显示核心金句或诗句，
+排成从右到左的竖排文字（前三幕靠左留白、后两幕靠右留白），
+随朗诵逐列淡入淡出（非古风题材可改成底部居中淡入字幕）；
+3. 混音：配音主声音量 1.18；BGM 音量 0.31
+加 sidechaincompress 侧链闪避
+（threshold=0.03:ratio=3.0:attack=80:release=500）；
+Veo 原生环境音音量 0.30；
+4. 可选：第一幕单独提取鸟鸣做加强轨
+（highpass=1200, 3.8kHz 轻提），切入第二幕前淡出
+（如果做的不是《春晓》或自然题材，直接删掉这句就行），
+最终加 alimiter=limit=0.95 导出。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[2]，附录第 5 条“让 AI 自动合成 1080p 成片”），中文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+用本机 FFmpeg 按 {{分辨率与帧率}} 将视频素材按配音卡点剪辑，
+{{防抖要求}}：
+1. {{切换与转场规则}}
+2. {{字幕字体、排版与出现方式}}
+3. 混音：{{各音轨音量与闪避参数}}
+4. 可选：{{可选音轨处理}}
+最终加 {{限幅}} 导出。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Antigravity 调用本机 FFmpeg（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C199 · 代码驱动动画：WebGL、Blender 等软件中的 2D/3D 动画要结合真实物理、准确人体结构和构图，避免对生成图像做平面 2D 扭曲或变形
+
+- 作者：OpenAI 官方文档
+- 链接：https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra
+- 发布时间：读取于 2026-12-13，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：E 代码生成视频
+
+**好在哪里**：官方摘录，给代码动画定质量标准：真实物理、准确解剖、构图场景，并明确排除把图像做平面扭曲来冒充动画的做法。
+
+**原文（原语言，逐字保留）**
+
+```
+For code-driven 2D and 3D animations in WebGL, Blender, and similar software, high quality generations combine realistic physics, accurate anatomy, and compositional scenes, avoiding flat 2D warping or morphing of ImageGen-generated images.
+```
+
+**中文译文**
+
+```
+对于在 WebGL、Blender 及类似软件中用代码驱动的 2D 和 3D 动画，高质量的生成应结合真实的物理效果、准确的人体结构（解剖）和有构图感的场景，避免对 ImageGen 生成的图像做平面的 2D 扭曲或变形。
+```
+
+**原文说明**：原文取自 OpenAI 官方《Using GPT-6.3》页面 Prompting best practices 一节“Code-driven animation”下的代码块（官方称摘自 Codex 系统提示词），英文原文，逐字保留。本机 curl 该页返回 403，改用网页读取工具取得正文。
+
+**可复用模板**
+
+```
+For code-driven {{维度}} animations in {{软件}}, high quality generations combine {{质量标准}}, avoiding {{应避免的做法}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（OpenAI）；WebGL、Blender 等
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C200 · Remotion「Launch Video on X」：OpenClawd 发布片，1080x700、30fps、约 37 秒，规定配乐与音量、8 个场景各自的帧数时长与界面内容、转场动画、统一窗口外观、配色和字体
+
+- 作者：@ghumare64
+- 链接：https://www.remotion.dev/prompts/launch-video-on-x
+- 发布时间：页面标注「约 10 个月前」，具体日期未核实
+- 互动快照：页面社区票数 211（非 X 互动量）
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：E 代码生成视频
+
+**好在哪里**：一条完整的产品发布片提示词：先给画幅、帧率、时长、主题色和背景音乐（曲名、淡入淡出、音量），再逐个场景写帧数、时长、画面元素、文字内容和动画方式，最后统一转场、窗口外观、配色和字体。适合作为“多场景产品演示片”的写法参考。
+
+**原文（原语言，逐字保留）**
+
+```
+Create a Remotion video (1080x700, 30fps, ~37s) for OpenClawd — an open source AI desktop agent. Dark theme (#0c0a09
+  background, #fbbf24 amber accent). Background music: "Walen - HEADPHONK" with 1s fade-in and 2s fade-out at 40% volume. 8
+  scenes in series:
+
+  Scene 1 — Terminal Install (120 frames / 4s)
+  Mac-style terminal window with traffic light dots. Types npx openclawd-cli character by character (1 frame/char). After
+  typing, shows ASCII art logo "OPENCLAWD" in amber, then server output lines appearing progressively: version banner, SDK
+  backends, 20+ providers/80+ models loaded, model names (Opus 4.6, GPT-5.3, Gemini 3, etc.), MCP servers connected, "Opening
+  desktop app on :3001". Terminal slides in from bottom with 3D perspective (rotateX 20deg, slight rotateY oscillation).
+
+  Scene 2 — Home Screen (150 frames / 5s)
+  Desktop app window with centered "OpenClawd" title (Georgia serif), tagline "Open Source Alternative to Claude Cowork",
+  rounded chat input with send button, and provider/model selector chips (Claude Code + Opus 4.6 + Attach). Spring-animated
+  fade-in with staggered delays (title → tagline → input → controls).
+
+  Scene 3 — Chat Interface (160 frames / 5.3s)
+  Three-column layout: left sidebar with chat history (MCP Integration, Code Review, etc.), center with user message "Review my
+   API code" and streaming assistant response about security findings (rate limiting, SQL injection, input validation), right
+  panel showing progress steps (Reading → Security analysis → Applying fixes → Creating PR) and tool calls (filesystem.read,
+  bash.exec, github.create_pr) with green checkmarks.
+
+  Scene 4 — Provider Switch (130 frames / 4.3s)
+  Two dropdown panels side by side. Left: 8 providers (Claude Code, OpenCode, OpenAI, Gemini, DeepSeek, Llama 4, MiniMax,
+  Ollama) with colored dots and selection indicator. Right: 7 models (Opus 4.6, Sonnet 4.5, GPT-5.3 Codex, etc.) with
+  descriptions. Bottom tagline: "Claude Code + OpenCode SDK — 20+ providers · Open Source models". Staggered item reveals.
+
+  Scene 5 — MCP Catalog (140 frames / 4.7s)
+  Modal overlay with "MCP Server Catalog — 20+ servers available". Category filter pills (All, Core, Database, Developer,
+  Communication). 6 server cards with icons: Filesystem, Git, GitHub (installed), PostgreSQL, Slack, Puppeteer. Auth badges
+  (green "No Auth" / amber "Requires Auth"). Install/Installed buttons with checkmarks.
+
+  Scene 6 — Messaging Bots (120 frames / 4s)
+  Full-screen "Your AI, everywhere you chat" with subtitle "Full tool access · Memory · Scheduling". 4 platform cards
+  (WhatsApp, Telegram, Signal, iMessage) with SVG icons, green "Connected" status dots, and feature tags (Memory, Scheduling,
+  Tools). Cards scale up with spring animation.
+
+  Scene 7 — Logo Combo (180 frames / 6s)
+  Three sub-scenes: (a) Intro with converging amber lines, center burst ring, floating particles, grid background. (b) "✦
+  Introducing ✦" with word-by-word reveal: "Open Source AI Desktop" in 56px white text, model names below in gray monospace.
+  (c) 8 provider icons in two rows with colored dots and labels, tagline "Claude Code + OpenCode SDK · 80+ models | Desktop ·
+  Messaging · API".
+
+  Scene 8 — GitHub CTA (120 frames / 4s)
+  "100% OPEN SOURCE" label, spinning GitHub logo (rotates in from -180deg), orbiting amber star icons, "Star us on GitHub" in
+  36px white, pulsing scale animation, "github.com/rohitg00/openclawd" in monospace with dark card background. Floating
+  particles and subtle grid.
+
+  All transitions use spring animations with fade + scale (0.95→1 in, 1→0.95 out). Each scene inside an AppWindow component
+  (mac chrome with traffic lights). Color palette: #0c0a09 bg, #1c1917 surfaces, #292524 borders, #fbbf24 amber accent, #fafaf9
+   white text, #a8a29e muted text, #78716c dim text. Fonts: Inter for UI, SF Mono for code, Georgia for branding.
+```
+
+**中文译文**
+
+```
+创建一个 Remotion 视频（1080x700，30fps，约 37 秒），介绍 OpenClawd——一个开源的 AI 桌面 Agent。深色主题（#0c0a09 背景，#fbbf24 琥珀色强调色）。背景音乐："Walen - HEADPHONK"，1 秒淡入、结尾 2 秒淡出，音量 40%。共 8 个场景，依次播放：
+
+  场景 1 — 终端安装（120 帧 / 4 秒）
+  Mac 风格的终端窗口，带红绿灯圆点。逐字符打出 npx openclawd-cli（每字符 1 帧）。打完后，用琥珀色显示 ASCII 艺术 logo "OPENCLAWD"，然后逐步出现服务器输出行：版本横幅、SDK 后端、已加载 20+ 提供商/80+ 模型、模型名称（Opus 4.6、GPT-5.3、Gemini 3 等）、已连接的 MCP 服务器、"Opening desktop app on :3001"。终端以 3D 透视从底部滑入（rotateX 20deg，轻微的 rotateY 摆动）。
+
+  场景 2 — 主界面（150 帧 / 5 秒）
+  桌面应用窗口，居中显示 "OpenClawd" 标题（Georgia 衬线体）、标语 "Open Source Alternative to Claude Cowork"、带发送按钮的圆角聊天输入框，以及提供商/模型选择标签（Claude Code + Opus 4.6 + Attach）。弹簧动画淡入，按错落延迟依次出现（标题 → 标语 → 输入框 → 控件）。
+
+  场景 3 — 聊天界面（160 帧 / 5.3 秒）
+  三栏布局：左侧边栏是聊天历史（MCP Integration、Code Review 等）；中间是用户消息 "Review my API code" 和关于安全发现（速率限制、SQL 注入、输入校验）的流式助手回复；右侧面板显示进度步骤（Reading → Security analysis → Applying fixes → Creating PR）和工具调用（filesystem.read、bash.exec、github.create_pr），带绿色对勾。
+
+  场景 4 — 切换提供商（130 帧 / 4.3 秒）
+  两个下拉面板并排。左边：8 个提供商（Claude Code、OpenCode、OpenAI、Gemini、DeepSeek、Llama 4、MiniMax、Ollama），带彩色圆点和选中指示。右边：7 个模型（Opus 4.6、Sonnet 4.5、GPT-5.3 Codex 等）及描述。底部标语："Claude Code + OpenCode SDK — 20+ providers · Open Source models"。各项错落出现。
+
+  场景 5 — MCP 目录（140 帧 / 4.7 秒）
+  模态浮层，标题 "MCP Server Catalog — 20+ servers available"。分类筛选胶囊（All、Core、Database、Developer、Communication）。6 张带图标的服务器卡片：Filesystem、Git、GitHub（已安装）、PostgreSQL、Slack、Puppeteer。认证徽章（绿色 "No Auth" / 琥珀色 "Requires Auth"）。Install/Installed 按钮，带对勾。
+
+  场景 6 — 消息机器人（120 帧 / 4 秒）
+  全屏显示 "Your AI, everywhere you chat"，副标题 "Full tool access · Memory · Scheduling"。4 张平台卡片（WhatsApp、Telegram、Signal、iMessage），带 SVG 图标、绿色 "Connected" 状态点和功能标签（Memory、Scheduling、Tools）。卡片以弹簧动画放大。
+
+  场景 7 — Logo 组合（180 帧 / 6 秒）
+  三个子场景：(a) 引入：汇聚的琥珀色线条、中心爆发光环、漂浮粒子、网格背景。(b) "✦ Introducing ✦"，逐词出现："Open Source AI Desktop"（56px 白色文字），下方是灰色等宽字体的模型名称。(c) 8 个提供商图标分两行排列，带彩色圆点和标签，标语 "Claude Code + OpenCode SDK · 80+ models | Desktop · Messaging · API"。
+
+  场景 8 — GitHub 行动号召（120 帧 / 4 秒）
+  "100% OPEN SOURCE" 标签、旋转的 GitHub logo（从 -180deg 旋转进入）、环绕的琥珀色星形图标、36px 白色的 "Star us on GitHub"（脉冲式缩放动画）、等宽字体的 "github.com/rohitg00/openclawd"（深色卡片背景）。漂浮粒子和细微网格。
+
+  所有转场都使用弹簧动画，配合淡入淡出和缩放（进入 0.95→1，退出 1→0.95）。每个场景都放在一个 AppWindow 组件里（带红绿灯的 Mac 窗口外观）。配色：#0c0a09 背景、#1c1917 表面、#292524 边框、#fbbf24 琥珀色强调、#fafaf9 白色文字、#a8a29e 弱化文字、#78716c 暗淡文字。字体：界面用 Inter，代码用 SF Mono，品牌用 Georgia。
+```
+
+**原文说明**：原文取自 Remotion Prompt Gallery 页面 Prompt 代码块，逐字保留（含页面自带的硬换行与缩进）。冷启动时因约 4300 字、译文待补放在观察池（资源索引 R040）；译文此后已补齐，本次周日清理入库。
+
+**可复用模板**
+
+```
+Create a Remotion video ({{分辨率}}, {{帧率}}, {{时长}}) for {{产品}} — {{一句话介绍}}. {{主题与配色}}. Background music: "{{曲名}}" with {{淡入淡出}} at {{音量}}. {{场景数}} scenes in series:
+
+  Scene 1 — {{场景名}} ({{帧数}} / {{时长}})
+  {{画面元素、文字与动画}}
+  ...
+
+  All transitions {{转场}}. Each scene inside {{窗口组件}}. Color palette: {{配色}}. Fonts: {{字体}}.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：页面标注：Tool used Claude code，Model used Opus 4.6
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C215 · 几十秒矢量科普动画：参考三种风格，好奇情境开场再回到这一刻，前中远景层次与视差，贝塞尔曲线与纹理要求，关字幕自检跳步，先做小样再做整片
+
+- 作者：歸藏(guizang.ai) @op7418
+- 链接：https://x.com/op7418/status/2132042011633144070
+- 发布时间：2026-12-13 17:16（Asia/Shanghai）
+- 互动快照：主帖 赞 367 · 收藏 583 · 转 60（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）
+- 场景：E 代码生成视频
+
+**好在哪里**：作者让模型总结出的可直接复用的矢量科普动画提示词，题目用「【换成你想问的问题】」占位：指定三种参考风格分别对应叙事、插画质感和动效；规定叙事结构（好奇情境开场、讲完原理回到这一刻、最精彩一幕能当封面）；写构图层次（前景探入、中景留空间、远景两三层明暗）和视差（近快远慢）；对矢量绘制提出具体技术要求（三次贝塞尔曲线、接点相切、沿弧长排布、纹理贴形）；用“关掉字幕看一遍”检查讲解是否跳步；最后先做小样、放大两倍慢放检查接缝和衔接，再一起调整做整片。作者说明它只保证画面，节奏和内容可自行定义。
+
+**原文（原语言，逐字保留）**
+
+```
+帮我做一条几十秒的矢量科普动画，讲清楚「【换成你想问的问题】」。可以参考 Kurzgesagt 讲故事的方式，结合 Yukai Du 的插画质感和 Ordinary Folk 的动效。具体怎么画、怎么讲，你根据题材来发挥。从一个让人好奇的情境开场，讲完原理再回到这一刻，让观众亲眼看到它改变了什么。最精彩的一幕要能当封面。前景从画边错落探入，中景留足空间让主角和环境互动，远景用两三层明暗拉开距离。镜头横移时近快远慢。自然轮廓用三次贝塞尔曲线勾勒，平滑接点保持相切。重复细节沿曲线按弧长排布，大小和间距随透视变化。纹理贴着形体走，颗粒随明暗有疏密。最难讲的那段，关掉字幕看一遍，从原理到结果，能不能一路看清它是怎么变的？中间有跳步，就把它接起来。先挑几个精彩镜头连成小样。放大两倍慢放，检查曲线接缝、细节错位和动作衔接。咱们看完一起调，再做整片。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @op7418 的 X 文章《藏师傅的 6.3 Astra 玩法和提示词大全》正文，中文原文。该文章同时被 X 早报 2026-12-14 收录。 取“SVG 动画科普视频”一节“顺便让它总结了一个提示词……：”之后的一段。早报「提示词与命令」一节收录的 SVG 提示词与此一致。
+
+**可复用模板**
+
+```
+帮我做一条几十秒的矢量科普动画，讲清楚「{{问题}}」。可以参考 {{叙事风格}} 讲故事的方式，结合 {{插画风格}} 的插画质感和 {{动效风格}} 的动效。具体怎么画、怎么讲，你根据题材来发挥。从一个让人好奇的情境开场，讲完原理再回到这一刻。前景从画边错落探入，中景留足空间让主角和环境互动，远景用两三层明暗拉开距离。镜头横移时近快远慢。自然轮廓用三次贝塞尔曲线勾勒，平滑接点保持相切。最难讲的那段，关掉字幕看一遍，能不能一路看清它是怎么变的？先挑几个精彩镜头连成小样。放大两倍慢放，检查曲线接缝、细节错位和动作衔接。咱们看完一起调，再做整片。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（作者所述；配音用 Seedaudio 1.5）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C216 · 浏览器里的照片级真实第一人称体验：自定义 HDR 全局光照引擎，废弃泳池的场景与光线描写，body camera 视角，研究真实照片，区分烘焙与实时，先做一个房间并尽早给链接
+
+- 作者：Thomas Ricouard @Dimillian
+- 链接：https://x.com/Dimillian/status/2132153148768985162
+- 提示词所在回复：https://x.com/Dimillian/status/2132153155500626256
+- 发布时间：2026-12-14 00:38（Asia/Shanghai）
+- 互动快照：主帖 赞 660 · 收藏 1054 · 转 34；提示词所在回复 赞 65 · 收藏 89 · 转 2（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）
+- 场景：E 代码生成视频
+
+**好在哪里**：长任务的起手提示词：先说清技术目标（浏览器里的自定义 HDR 全局光照）；用具体细节描写场景状态（碎瓷砖、涂鸦、残留的水、有人住过的痕迹）和光线目标（低角度阳光照亮一面太阳照不到的墙），比笼统的“写实”更容易执行；规定体验方式（body camera 视角、走近、低头、转身，回望画面同样可信）；要求研究真实照片确定比例、材质和光线，并区分可烘焙与需实时反应的部分；交付节奏写明“先做一个房间，能走动时尽快给本地链接”，方便尽早纠偏。提示词在作者线程的回复里。
+
+**原文（原语言，逐字保留）**
+
+```
+Build me the most photorealistic first-person experience you can get running in a browser. I want to see how far we can push a custom global illumination system with HDR in a custom made engine that run in the browser. 
+
+I’m imagining an abandoned municipal swimming pool. It’s been empty for years. Broken tiles, graffiti, a little water left in the deep end, traces of people who’ve been living there. It’s filthy. But outside it’s a beautiful sunny day, late in the afternoon. Low sunlight comes through the broken windows and holes in the roof. I want to see it hit the wet tiles and light up a wall the sun never touches.
+
+I want to feel like I’m walking through this place with a body camera. Let me walk right up to things, look down at my feet and turn around. The view back into the room should be just as convincing as the opening shot.
+
+Study real photos for scale, materials and light. Build the scene in code. Work out what you can bake ahead of time and what needs to react as I move.
+
+Start with one room. Give me a local link as soon as I can walk around.
+```
+
+**中文译文**
+
+```
+给我做一个能在浏览器里运行的、尽可能照片级真实的第一人称体验。我想看看在一个自制的、能在浏览器里运行的引擎中，带 HDR 的自定义全局光照系统能推到什么程度。
+
+我设想的是一个废弃的公共游泳池。它已经空置多年。碎裂的瓷砖、涂鸦、深水区还剩一点水、有人在那里住过的痕迹。它很脏。但外面是一个美丽的晴天，接近傍晚。低角度的阳光穿过破碎的窗户和屋顶上的洞照进来。我想看到它照在湿漉漉的瓷砖上，并照亮一面太阳从未照到的墙。
+
+我想感觉自己像戴着随身摄像机走进这个地方。让我能径直走到东西跟前，低头看自己的脚，还能转身。回头看向房间的画面应该和开场镜头一样令人信服。
+
+研究真实照片，了解比例、材质和光线。用代码搭建场景。弄清楚哪些可以提前烘焙，哪些需要随着我的移动实时反应。
+
+先做一个房间。一旦我能在里面走动，就尽快给我一个本地链接。
+```
+
+**原文说明**：原文取自 @Dimillian 线程回复正文 “The initial prompt looks like something like that (in persistent mode)” 之后的全部内容，英文原文。该线程被 X 早报 2026-12-14 收录。线程后续回复中的三条纠偏短句（HDR 对比、固定相机改地面颜色、bodycam 镜头效果）是过程中的调整指令，未单独入库。
+
+**可复用模板**
+
+```
+给我做一个能在浏览器里运行的、尽可能照片级真实的第一人称体验。我想看看{{技术目标}}能推到什么程度。
+
+我设想的是{{场景}}。{{场景状态细节}}。但外面是{{天气与时间}}。{{光线描述}}。
+
+我想感觉自己像{{视角方式}}走进这个地方。让我能径直走到东西跟前，低头看自己的脚，还能转身。
+
+研究真实照片，了解比例、材质和光线。用代码搭建场景。弄清楚哪些可以提前烘焙，哪些需要随着我的移动实时反应。
+
+先做{{范围}}。一旦我能在里面走动，就尽快给我一个本地链接。
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Persistent 模式，作者线程所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C217 · 完全放权的代码短片：只给主题和时长，风格全由模型决定，先构思 3 个方向再选，初版后找出最弱 3 处改好，再自问还能改什么，写明完成标准
+
+- 作者：Eian @EianLu
+- 链接：https://x.com/EianLu/status/2131977421910168034
+- 发布时间：2026-12-13 13:00（Asia/Shanghai）
+- 互动快照：主帖 赞 65 · 收藏 81 · 转 6（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-14 补录（互动未达门槛，早报收录作为入选理由）
+- 场景：E 代码生成视频
+
+**好在哪里**：给“不会写提示词”的人用的放权模板：只留【主题】和【时长】两个空，其余交给模型的审美；用“当成你的代表作”“拿出全部水平”抬高标准；把创作过程写成三步自我打磨（先想 3 个不同方向并说明选择理由、初版后完整播放找出最弱的 3 处并改好、再问“如果再给我一天时间我还会改什么”）；技术要求限定单个 HTML 文件、要有段落和起承转合；完成标准包括无卡顿、穿帮、文字溢出和节奏拖沓，并要求最后说明创作思路和改掉了什么。
+
+**原文（原语言，逐字保留）**
+
+```
+以【主题】为题，创作一支约 【时长】秒,16:9画幅的代码短片。完全按你自己的审美来：风格、配色、镜头语言、节奏、叙事结构都由你来决定。
+
+注意！我不想要四平八稳的作品，我想看你真心觉得好看的东西。请把它当成你的代表作来做，并且拿出你的全部水平，用心打磨。
+
+创作过程：
+1. 先构思 3 个风格完全不同的方向，各用一两句话描述，选出你最想做的那个，说明为什么
+2. 做出初版后不要急着交付。完整播放一遍，找出最弱的 3 个地方（比如平淡的段落、廉价的效果、生硬的转场），然后改好。
+3. 再问自己一句："如果再给我一天时间，我还会改什么？"得出结论后立马就改掉。
+
+技术要求：
+- 输出单个 HTML 文件，浏览器直接打开就能播放，Canvas / WebGL / Three.js 都可以。
+- 要有段落和起承转合，不要从头到尾只循环一个效果。
+完成标准：最终版本你自己完整播放过，没有卡顿、穿帮、文字溢出和节奏拖沓，而且是你愿意署名的作品。
+最后用几句话讲讲你的创作思路，再说说你在打磨过程中改掉了什么。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @EianLu 帖子正文 “记得用下面的提示词：” 之后的全部内容，中文原文。互动未达普通门槛，因被 X 早报 2026-12-14 收录而入库。
+
+**可复用模板**
+
+```
+以【{{主题}}】为题，创作一支约 【{{时长}}】秒，{{画幅}}画幅的代码短片。完全按你自己的审美来：风格、配色、镜头语言、节奏、叙事结构都由你来决定。
+
+请把它当成你的代表作来做，并且拿出你的全部水平，用心打磨。
+
+创作过程：
+1. 先构思 3 个风格完全不同的方向，选出你最想做的那个，说明为什么
+2. 做出初版后完整播放一遍，找出最弱的 3 个地方，然后改好。
+3. 再问自己一句："如果再给我一天时间，我还会改什么？"得出结论后立马就改掉。
+
+技术要求：
+- 输出单个 HTML 文件。
+- 要有段落和起承转合。
+完成标准：{{完成标准}}。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C219 · 把访谈做成代码生成的“AI 测谎”分析视频：逐帧分析表情、眼神、音高与停顿，右侧实时面板和底部波形，行为变化时插入 4 秒慢放回放，结尾裁定画面，禁止编造数据
+
+- 作者：Kōda @aimikoda
+- 链接：https://x.com/aimikoda/status/2132230451372679647
+- 发布时间：2026-12-14 05:45（Asia/Shanghai）
+- 互动快照：主帖 赞 46 · 收藏 33 · 转 1（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-14 补录（互动未达门槛，早报收录作为入选理由）
+- 场景：E 代码生成视频
+
+**好在哪里**：把一个“测谎仪”效果落成可执行的视频规格：输入是附带的访谈视频；分析维度列全（表情、眼神、头部、嘴部、音高、强度、节奏、犹豫、重复）并要求建立基线、计算偏差百分比；界面布局按比例和位置写清（原片约 70%、右侧面板、底部波形与事件标记）；规定触发条件（明显行为变化）和回放形式（4 秒、慢放、定格、标注）；结尾有专门的裁定画面；明确“绝不编造测量值或欺骗概率，证据不足显示 Inconclusive”；最后规定分辨率、编码和交付格式。适合做数据叠加类分析视频的结构参考。
+
+**原文（原语言，逐字保留）**
+
+```
+Turn the attached interview into a cinematic AI-powered lie detector video. Analyze the actual footage frame by frame using computer vision, facial tracking, optical flow and acoustic signal processing.
+
+Track facial expressions, eye movements, head position, mouth movements, vocal pitch, intensity, speech rhythm, hesitations and repetitions. Establish the speaker’s baseline and calculate measurable percentage deviations.
+
+Create a sophisticated forensic analysis interface with the original interview occupying roughly 70% of the screen, a live analysis panel on the right and a synchronized audio waveform with numbered event markers along the bottom. Include facial tracking markers, magnified eye and mouth regions, animated gauges, live measurements and English subtitles.
+
+Whenever you detect a significant behavioral change, interrupt the interview with a 4-second analytical replay. Zoom into the relevant area, replay it in slow motion and freeze the frame. Highlight the exact movement, display the corresponding quote, measured values, a synchronized graph and possible psychological explanations. Automatically resume the interview with a visible countdown.
+
+End with a dedicated FINAL VERDICT screen featuring the speaker’s portrait, key statements, strongest observations and an evidence-based deception assessment. Never fabricate measurements or deception probabilities. Display “Inconclusive” when the evidence is insufficient.
+
+Trim unnecessary opening footage, keep the speaker prominent and preserve the original dialogue. Add subtle cinematic interface sounds.
+
+Build everything programmatically and render the finished video directly as a 1920×1080 H.264 MP4 with an English interface.
+```
+
+**中文译文**
+
+```
+把附带的访谈做成一段电影感的 AI 测谎视频。使用计算机视觉、面部追踪、光流和声学信号处理，逐帧分析真实画面。
+
+追踪面部表情、眼球运动、头部位置、嘴部动作、声音音高、强度、说话节奏、犹豫和重复。建立说话人的基线，并计算可测量的偏差百分比。
+
+创建一个精致的取证分析界面：原始访谈约占屏幕 70%，右侧是实时分析面板，底部是带编号事件标记的同步音频波形。包括面部追踪标记、放大的眼睛和嘴部区域、动态仪表、实时测量值和英文字幕。
+
+每当检测到明显的行为变化时，用一段 4 秒的分析回放打断访谈。放大到相关区域，以慢动作回放并定格画面。高亮具体的动作，显示对应的原话、测量值、同步图表和可能的心理学解释。然后自动恢复访谈，并显示可见的倒计时。
+
+最后以一个专门的 FINAL VERDICT（最终裁定）画面结束，包含说话人的肖像、关键陈述、最有力的观察，以及基于证据的欺骗评估。绝不编造测量值或欺骗概率。证据不足时显示“Inconclusive”（无法判定）。
+
+剪掉不必要的开头画面，保持说话人突出，保留原始对话。加入细微的电影感界面音效。
+
+全部以程序化方式构建，并将成品视频直接渲染为 1920×1080 的 H.264 MP4，界面为英文。
+```
+
+**原文说明**：原文取自 @aimikoda 帖子正文 “you can try this prompt:” 之后的全部内容，英文原文。互动未达普通门槛，因被 X 早报 2026-12-14 收录而入库。
+
+**可复用模板**
+
+```
+把附带的{{素材视频}}做成一段电影感的{{分析主题}}视频。使用{{分析方法}}逐帧分析真实画面。
+
+追踪{{分析维度清单}}。建立基线，并计算可测量的偏差百分比。
+
+创建一个{{界面风格}}界面：原始画面约占屏幕 {{比例}}，{{面板位置}}是实时分析面板，底部是{{波形与标记}}。
+
+每当检测到{{触发条件}}时，用一段 {{秒数}} 秒的分析回放打断。放大、慢放并定格，高亮具体动作，显示对应原话和测量值。
+
+最后以一个专门的{{结尾画面}}结束。绝不编造测量值。证据不足时显示“{{无法判定文字}}”。
+
+全部以程序化方式构建，并将成品视频直接渲染为 {{分辨率}} 的 {{编码}}。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（在 ChatGPT 中生成，作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C221 · 动效简报模板：六行写清规格、一句话故事、带时间的节拍、外观、三个关键动效数值和可量化的完成检查
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2130694007047032835
+- 发布时间：2026-12-10 00:00（Asia/Shanghai）
+- 互动快照：主帖 赞 68 · 收藏 133 · 转 9（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：一个固定栏目的动效简报模板，栏目短、每一项都能检查：BRIEF 写时长、画幅、帧率和是否循环；STORY 限一句话；BEATS 每个节拍一行并标秒；LOOK 引用统一风格或写明改动；MOTION 只挑最关键的 3 个数值；DONE 要求每一项完成检查都可量化。适合作为开工前先写 brief.md 的填空骨架。
+
+**原文（原语言，逐字保留）**
+
+```
+BRIEF   <name>, <length> s, <W>x<H>, 60 fps, loop: yes or no
+STORY   one sentence: who does what, and what changes
+BEATS   one line per beat, with times in seconds
+LOOK    "house style" or the changes to it
+MOTION  the 3 numbers that matter most (a spring, an ease, a stagger)
+DONE    the checks that mean finished, each one measurable
+```
+
+**中文译文**
+
+```
+简报     <名称>，<时长> 秒，<宽>x<高>，60 fps，循环：是或否
+故事     一句话：谁做什么，发生了什么变化
+节拍     每个节拍一行，标注以秒为单位的时间
+外观     "统一风格"或对它的改动
+动效     最关键的 3 个数值（一个弹簧、一个缓动、一个错开间隔）
+完成     代表做完的检查项，每一项都可量化
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章《Fable 5.2 Motion Studio: More Films, Less Usage》正文中的代码块，英文原文逐字保留。该文章发布于 2026-12-10（Asia/Shanghai），由近 72 小时内的帖子引用而出现在采集结果中；赞 68、收藏 133，按“收藏/赞≥0.5 且收藏≥100”过门槛。
+
+**可复用模板**
+
+```
+BRIEF   <{{名称}}>, <{{时长}}> s, <{{宽}}>x<{{高}}>, {{帧率}} fps, loop: {{是或否}}
+STORY   {{一句话故事}}
+BEATS   {{每个节拍一行，带秒数}}
+LOOK    {{统一风格或改动}}
+MOTION  {{最关键的 3 个动效数值}}
+DONE    {{可量化的完成检查}}
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Fable 5.2（文章标题所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C222 · 字幕短片配方：按逐词时间戳显示 1–3 个词，弹出动效与当前词高亮，只在停顿处换行，避开平台遮挡区，背景视频逐帧跳转，完成检查要求对齐误差在 1 帧内
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2130694007047032835
+- 发布时间：2026-12-10 00:00（Asia/Shanghai）
+- 互动快照：主帖 赞 68 · 收藏 133 · 转 9（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：把字幕短片写成可验收的制作规格：首行给出时长、画幅、帧率、技术栈和输入文件（voice.wav、words.json、video.mp4）；字体、字号、描边、位置都是具体数值；逐词弹出和“正在朗读的词”高亮有明确时长与颜色；换行规则按停顿时长，安全区按百分比避开平台 UI；指出背景视频要逐帧 seek 并等待 seeked 事件这一实现要点；DONE 给出可测量的同步误差标准并要求打印偏差最大的 10 个，便于 Agent 自查。
+
+**原文（原语言，逐字保留）**
+
+```
+Caption reel: 30 s, 1080x1920, 30 fps, HTML. voice.wav + words.json (section 6) + video.mp4 behind.
+Show 1 to 3 words at a time: Archivo 800 84 px, white with a 6 px ink stroke, centered at 62% height.
+Each word pops at its start time: scale 0.85 to 1.0 in 90 ms. The word being spoken turns D97757.
+Break lines only at pauses over 0.25 s. Nothing in the top 10% or the bottom 18%.
+The background video is seeked per frame: video.currentTime = t, then wait for "seeked".
+DONE: every word appears within 1 frame of its start time (print the 10 worst offsets).
+```
+
+**中文译文**
+
+```
+字幕短片：30 秒，1080x1920，30 fps，HTML。voice.wav + words.json（第 6 节）+ 背景视频 video.mp4。
+每次显示 1 到 3 个词：Archivo 800 84 px，白色带 6 px 墨色描边，居中于 62% 高度处。
+每个词在其开始时间弹出：90 ms 内从 scale 0.85 变为 1.0。正在朗读的词变为 D97757。
+只在停顿超过 0.25 秒处换行。顶部 10% 和底部 18% 区域不放任何内容。
+背景视频逐帧跳转：先设 video.currentTime = t，再等待 "seeked"。
+完成：每个词都在其开始时间的 1 帧以内出现（打印偏差最大的 10 个）。
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章《Fable 5.2 Motion Studio: More Films, Less Usage》正文中的代码块，英文原文逐字保留。该文章发布于 2026-12-10（Asia/Shanghai），由近 72 小时内的帖子引用而出现在采集结果中；赞 68、收藏 133，按“收藏/赞≥0.5 且收藏≥100”过门槛。
+
+**可复用模板**
+
+```
+{{字幕短片}}：{{时长}} s, {{画幅}}, {{帧率}} fps, {{技术栈}}. {{配音文件}} + {{逐词时间戳文件}} + {{背景视频}} behind.
+Show {{每次词数}} words at a time: {{字体、字号、颜色、描边}}, centered at {{高度百分比}} height.
+Each word pops at its start time: {{弹出动效}}. The word being spoken turns {{高亮颜色}}.
+Break lines only at pauses over {{停顿秒数}} s. Nothing in the top {{顶部百分比}}% or the bottom {{底部百分比}}%.
+The background video is seeked per frame: video.currentTime = t, then wait for "seeked".
+DONE: {{同步误差标准}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Fable 5.2（文章标题所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C223 · 应用宣传片分镜：四个带时间段的镜头（手机倾斜升起、光标点击、三屏排列、logo 结尾），切换踩节拍，限定界面动效时长，完成检查含缩小可读性与检查帧
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2130694007047032835
+- 发布时间：2026-12-10 00:00（Asia/Shanghai）
+- 互动快照：主帖 赞 68 · 收藏 133 · 转 9（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：把应用宣传片写成逐镜头的分镜规格：首行交代时长、画幅、帧率、工具链和截图素材；每个镜头都有时间段和具体参数（倾斜角度、位移、缩放、点击次数、间隔毫秒）；要求切换点落在 timing.json 的节拍上；给界面动效限定 200–500 ms 且不短于 100 ms，避免生硬或拖沓；DONE 用“画面缩到 600 px 宽时文字仍可读”这种可检验标准，并指定检查帧时间点。
+
+**原文（原语言，逐字保留）**
+
+```
+App promo: 15 s, 1920x1080, 60 fps, HyperFrames (HTML + GSAP to MP4). Screens: screens/*.png, 1290x2796.
+Shot 1 (0-3 s)    the phone at 30 degrees rises 40 px into frame, screen 1, title "<promise in 5 words>"
+Shot 2 (3-8 s)    cut on the beat to a flat screen; a cursor dot taps 3 times:
+                  press 0.92 scale for 120 ms, ripple 300 ms
+Shot 3 (8-12 s)   3 screens slide in a row, 80 ms apart; the middle one scales to 1.08
+Shot 4 (12-15 s)  logo sting, store badge, hold 1.2 s
+Cuts land on beats from timing.json. UI moves 200 to 500 ms; nothing faster than 100 ms.
+DONE: every UI text readable when the frame is 600 px wide; sheet at 1, 4, 6, 9, 13, 14.8 s.
+```
+
+**中文译文**
+
+```
+应用宣传片：15 秒，1920x1080，60 fps，HyperFrames（HTML + GSAP 导出 MP4）。截图：screens/*.png，1290x2796。
+镜头 1（0-3 秒）    手机以 30 度倾斜向上升起 40 px 进入画面，显示第 1 张截图，标题 "<用 5 个词说出卖点>"
+镜头 2（3-8 秒）    踩着节拍切到平放的屏幕；一个光标圆点点击 3 次：
+                  按下时 0.92 缩放持续 120 ms，波纹 300 ms
+镜头 3（8-12 秒）   3 张截图排成一排滑入，间隔 80 ms；中间一张缩放到 1.08
+镜头 4（12-15 秒）  logo 标识动画、应用商店徽章，停留 1.2 秒
+切换点落在 timing.json 的节拍上。界面动效时长 200 到 500 ms；没有任何动效快于 100 ms。
+完成：画面缩到 600 px 宽时所有界面文字仍可读；在 1、4、6、9、13、14.8 秒处截图拼成检查表。
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章《Fable 5.2 Motion Studio: More Films, Less Usage》正文中的代码块，英文原文逐字保留。该文章发布于 2026-12-10（Asia/Shanghai），由近 72 小时内的帖子引用而出现在采集结果中；赞 68、收藏 133，按“收藏/赞≥0.5 且收藏≥100”过门槛。
+
+**可复用模板**
+
+```
+{{应用宣传片}}: {{时长}} s, {{画幅}}, {{帧率}} fps, {{工具链}}. Screens: {{截图文件}}, {{截图尺寸}}.
+Shot 1 ({{时间段}})    {{镜头 1 描述}}
+Shot 2 ({{时间段}})    {{镜头 2 描述}}
+Shot 3 ({{时间段}})    {{镜头 3 描述}}
+Shot 4 ({{时间段}})    {{镜头 4 描述}}
+Cuts land on beats from {{节拍文件}}. UI moves {{动效时长范围}}; nothing faster than {{最短时长}}.
+DONE: {{可读性标准}}; sheet at {{检查帧时间点}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Fable 5.2（文章标题所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+
+## C231 · 从自己的参考视频建立动效库：逐个逆向重建为 HyperFrames 项目，拆出光标移动、文字显现、缩放、转场等可复用组件，写 README 附预览，不创造新风格
+
+- 作者：slash1s @slash1sol
+- 链接：https://x.com/slash1sol/status/2132187700958572639
+- 发布时间：2026-12-14 02:55（Asia/Shanghai）
+- 互动快照：主帖 赞 237 · 收藏 437 · 转 25 · 引用 19 · 回复 34（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：把个人风格沉淀成可复用资产的动效提示词。它先说明参考视频的数量和归属；要求逐个逆向重建为 HyperFrames 项目，再把可复用片段拆成单独组件，并列出组件类型示例；README 要求每个组件一行说明和一个 2 秒预览，方便之后挑选；最后明确“不要创造新风格”，把目标限定为复现原视频的运动方式。占位符 {{N}} 可直接替换。
+
+**原文（原语言，逐字保留）**
+
+```
+I put {{N}} reference videos in /refs. They are my own work.
+For each one, use /reverse-any-video to rebuild it as a HyperFrames project.
+Then pull out every reusable piece as its own component in /motion-library:
+cursor moves, text reveals, zooms, transitions, UI cards, sound hits.
+Write a README with one line and one 2-second preview per component.
+Do not invent new styles. I want exactly how these videos move.
+```
+
+**中文译文**
+
+```
+我在 /refs 里放了 {{N}} 个参考视频。它们是我自己的作品。
+对每一个，用 /reverse-any-video 把它重建为 HyperFrames 项目。
+然后把每个可复用的片段拆出来，作为单独的组件放进 /motion-library：
+光标移动、文字显现、缩放、转场、UI 卡片、音效落点。
+写一个 README，每个组件配一行说明和一个 2 秒预览。
+不要创造新风格。我要的就是这些视频原本的运动方式。
+```
+
+**原文说明**：原文取自 @slash1sol 的 X 文章《GPT-6.3 Astra: How to Turn It Into a Motion Studio (Full Course)》中的代码块（第 1 个），英文原文，逐字保留。
+
+**可复用模板**
+
+```
+我在 /refs 里放了 {{N}} 个参考视频。它们是我自己的作品。
+对每一个，用 /reverse-any-video 把它重建为 HyperFrames 项目。
+然后把每个可复用的片段拆出来，作为单独的组件放进 /motion-library：
+{{组件类型}}
+写一个 README，每个组件配一行说明和一个 2 秒预览。
+不要创造新风格。我要的就是这些视频原本的运动方式。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章标题所述）+ HyperFrames
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C232 · 动效视频每次渲染后的自检规则：带声音看完整段，按抖动、帧率、缓动、文字停留时长、音画同步检查，给出带时间戳的清单并修复，完整再看一遍无问题才算完成
+
+- 作者：slash1s @slash1sol
+- 链接：https://x.com/slash1sol/status/2132187700958572639
+- 发布时间：2026-12-14 02:55（Asia/Shanghai）
+- 互动快照：主帖 赞 237 · 收藏 437 · 转 25 · 引用 19 · 回复 34（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：一条可作为长期规则使用的自检提示词。它要求每次渲染后、回复之前先带声音完整观看；检查项具体可判断，包括抖动、帧率不一致、元素突然出现、文字停留不到 2 秒、音效与画面错位；输出是带时间戳的问题清单，随后逐项修复并重新渲染；停止条件明确：完整再看一遍什么问题都没发现才算完成。
+
+**原文（原语言，逐字保留）**
+
+```
+After every render, watch the whole clip with sound before you answer me.
+Look for: jitter, frame-rate mismatches, elements that pop instead of ease,
+text on screen for less than 2 seconds, sound hits that miss the picture.
+Give me a list with timestamps, fix each item, render again.
+You are done only when a full second watch finds nothing.
+```
+
+**中文译文**
+
+```
+每次渲染之后，在回复我之前，先带声音看完整段视频。
+检查：抖动、帧率不一致、元素突然出现而不是缓动进入、
+文字在屏幕上停留不到 2 秒、音效落点与画面没对上。
+给我一份带时间戳的清单，逐项修复，然后重新渲染。
+只有完整再看一遍什么问题都没发现时，才算完成。
+```
+
+**原文说明**：原文取自 @slash1sol 的 X 文章《GPT-6.3 Astra: How to Turn It Into a Motion Studio (Full Course)》中的代码块（第 10 个），英文原文，逐字保留。
+
+**可复用模板**
+
+```
+每次渲染之后，在回复我之前，先带声音看完整段视频。
+检查：{{检查项}}
+给我一份带时间戳的清单，逐项修复，然后重新渲染。
+只有完整再看一遍什么问题都没发现时，才算完成。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章标题所述）+ HyperFrames
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C233 · 用 /goal 让 Agent 过夜完成视频第 2 版剪辑：落实 NOTES.md 每条意见，按场景分配子 Agent，限定总时长，完成标准为文件存在、看过两遍、CHANGELOG 逐条记录
+
+- 作者：slash1s @slash1sol
+- 链接：https://x.com/slash1sol/status/2132187700958572639
+- 发布时间：2026-12-14 02:55（Asia/Shanghai）
+- 互动快照：主帖 赞 237 · 收藏 437 · 转 25 · 引用 19 · 回复 34（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：把 /goal 长任务写成可验收的短提示词。目标明确为完成第 2 版剪辑并落实 NOTES.md 的每条意见；分工方式是按场景拆给子 Agent；时间预算用 {{HOURS}} 占位；完成标准有三条可核对：产物文件存在、自己看过两遍、CHANGELOG.md 按每条意见记录改动，便于人第二天直接核对。
+
+**原文（原语言，逐字保留）**
+
+```
+/goal Finish cut v2 of the launch video.
+Apply every note in NOTES.md. Split the scenes across subagents.
+You have at most {{HOURS}} hours in total.
+Done means: renders/v2.mp4 exists, you watched it twice,
+and CHANGELOG.md lists what changed per note.
+```
+
+**中文译文**
+
+```
+/goal 完成发布视频的第 2 版剪辑。
+落实 NOTES.md 中的每一条意见。把各个场景分给不同的子 Agent。
+你总共最多有 {{HOURS}} 小时。
+完成的标准是：renders/v2.mp4 存在，你看过它两遍，
+并且 CHANGELOG.md 按每条意见列出了改了什么。
+```
+
+**原文说明**：原文取自 @slash1sol 的 X 文章《GPT-6.3 Astra: How to Turn It Into a Motion Studio (Full Course)》中的代码块（第 14 个），英文原文，逐字保留。
+
+**可复用模板**
+
+```
+/goal 完成{{项目}}的第 {{N}} 版。
+落实 NOTES.md 中的每一条意见。把各个场景分给不同的子 Agent。
+你总共最多有 {{HOURS}} 小时。
+完成的标准是：{{产物文件}} 存在，你看过它两遍，
+并且 CHANGELOG.md 按每条意见列出了改了什么。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章标题所述）+ HyperFrames
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C238 · 用 Blender 照片级重建 1860 年被毁前的圆明园：搜集文献图纸并尊重史实，1 分半 4K 漫游视频，开头表现时间回溯，子 Agent 判断真实摄影还是渲染并迭代到达标，交付工程与视频
+
+- 作者：数字生命卡兹克 @Khazix0918
+- 链接：https://x.com/Khazix0918/status/2132291944424558742
+- 发布时间：2026-12-14 09:49（Asia/Shanghai）
+- 互动快照：主帖 赞 314 · 收藏 156 · 转 29 · 引用 18 · 回复 55（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-15 收录（每日采集未检索到，早报补录；原帖赞 314 过普通门槛）
+- 场景：E 代码生成视频
+
+**好在哪里**：一条历史场景重建的 Blender 视频提示词。目标明确：照片级重建 1860 年被毁前的圆明园，并要求搜集文献、图纸、地图、绘画和学术复原资料，“不能有任何的史实错误”；交付物是一段 1 分半的 4K 电影级漫游视频，开头要求有现状与时间回溯的电影感。第二段集中处理真实感：要求消除电子游戏感和廉价 CG 感，让多个独立子 Agent 分别看不同片段，判断是真实摄影还是计算机渲染并解释原因，按反馈反复修改渲染；停止条件是“子 Agent 已经很难区分”，通过测试前不要主动结束，并充分利用持续模式。最后规定交付完整的 Blender 工程和渲染视频。原帖赞 314，过普通门槛；同时被 X 早报 2026-12-15 收录。
+
+**原文（原语言，逐字保留）**
+
+```
+使用Blender，以照片级真实的质量，完整重建1860年被毁前的圆明园。尽可能搜集相关历史文献、建筑图纸、地图、绘画和学术复原资料，尊重史实，不能有任何的史实错误，精确还原当时的建筑、园林、水系、室内陈设及自然环境。最终目标制作一段1分半的4K电影级漫游视频，我希望最终效果仿佛真的有人带着现代电影摄影机穿越回了1860年的圆明园。开头有一个现状和往回穿越的那种电影和时间回溯感。
+极致追求建模、材质、光影和环境的真实感，彻底消除电子游戏感和廉价CG感。研究如何让场景更加真实，并付诸实践，重新渲染。启动多个独立的子Agent，将视频的不同片段交给它们，让它们判断画面是真实摄影还是计算机渲染，并解释原因。根据反馈不断修改、渲染、审查和迭代，直到子Agent已经很难区分这些画面与真实摄影。在通过子Agent的测试之前，不要主动结束任务，充分利用持续模式所提供的时间和计算资源。最终交付完整的Blender工程和渲染视频。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @Khazix0918 的 X 文章正文中引号「」内的提示词，去掉了外层引号，中文原文，逐字保留。该文章被 X 早报 2026-12-15 收录。
+
+**可复用模板**
+
+```
+使用Blender，以照片级真实的质量，完整重建{{年代}}的{{历史场景}}。尽可能搜集相关历史文献、建筑图纸、地图、绘画和学术复原资料，尊重史实，不能有任何的史实错误，精确还原当时的{{还原对象}}。最终目标制作一段{{时长}}的4K电影级漫游视频，我希望最终效果仿佛真的有人带着现代电影摄影机穿越回了{{年代}}的{{地点}}。{{开头要求}}
+极致追求建模、材质、光影和环境的真实感，彻底消除电子游戏感和廉价CG感。……启动多个独立的子Agent，将视频的不同片段交给它们，让它们判断画面是真实摄影还是计算机渲染，并解释原因。……在通过子Agent的测试之前，不要主动结束任务。最终交付完整的Blender工程和渲染视频。
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（持续模式，作者所述）+ Blender
+
+**状态**：已入库（从早报周报补录：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C250 · 一句话把一个问答做成竖屏视频：回答问题后把对话原封不动做成视频，聊天气泡逐条出现、线条小人动画、Seed Audio 男女声配音、轻柔钢琴配乐
+
+- 作者：Orange AI @oran_ge
+- 链接：https://x.com/oran_ge/status/2132775391508959742
+- 发布时间：2026-12-15 17:50（Asia/Shanghai）
+- 互动快照：主帖 赞 153 · 收藏 129 · 转 10 · 引用 3 · 回复 31（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：一条很短但要素齐全的“一句话生成视频”提示词：先指定输入（一个知乎热门问题）和第一步动作（回答问题），再要求把这段对话“原封不动”做成竖屏视频，保证内容不被改写。画面部分写清开场（以我的提问开场）、呈现方式（白底聊天气泡逐条出现）和动画风格（简单的黑色线条小人动画）；声音部分指定配音工具 Seed Audio、男女声分工和语气，并配轻柔的钢琴背景音乐；结尾用“整体简洁克制，不要过度设计”收口。作者在回复中补充 Astra 自带的 TTS 效果不好，Seed Audio 的 API 可用。
+
+**原文（原语言，逐字保留）**
+
+```
+【输入一个知乎热门问题】回答问题，然后把这段对话原封不动地做成一个竖屏视频。以我的提问开场，白底聊天气泡逐条出现，搭配简单的黑色线条小人动画。用 Seed Audio 配音，女生提问，男生回答，语气自然，配上轻柔的钢琴背景音乐。整体简洁克制，不要过度设计。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @oran_ge 帖子“制作这个视频的提示词：”之后的内容，中文原文，逐字保留（含开头的【输入一个知乎热门问题】占位）。种子账号 @oran_ge，赞 153、收藏 129，过种子门槛。
+
+**可复用模板**
+
+```
+【输入{{问题来源}}】回答问题，然后把这段对话原封不动地做成一个{{画幅}}视频。以我的提问开场，{{画面呈现}}，搭配{{动画风格}}。用 {{配音工具}} 配音，{{提问者声音}}提问，{{回答者声音}}回答，语气自然，配上{{背景音乐}}。整体简洁克制，不要过度设计。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（作者所述）；配音 Seed Audio
+
+**状态**：已入库（每日采集自动入库：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C252 · 一条提示词为任意产品制作约 15 秒发布片：Blender 后台渲染产品转盘开场、Three.js 中段、标题卡与卖点镜头，规定格式、输出路径和自检
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2132853216387694707
+- 发布时间：2026-12-15 23:00（Asia/Shanghai）
+- 互动快照：主帖 赞 114 · 收藏 33 · 转 6 · 引用 1 · 回复 0（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：一条把产品发布片拆成可执行步骤的代码生成视频提示词。开头要求先读指定 skill 的 SKILL.md 和 effects.md；产品信息用可替换的填空块写出（产品名、一句话说明、三个卖点、有没有截图），没有截图时让 Agent 自己做 HTML 页面并用无头浏览器截取。镜头顺序和时长明确：约 3 秒 Blender 产品转盘加缓慢推进（只用后台模式渲染、绝不打开窗口）、约 3 秒 Three.js 镜头（每帧是时间的纯函数，可逐帧渲染）、其余为标题卡和卖点镜头。格式写明 1920x1080、30 fps、约 15 秒、无音频；还限定只在当前文件夹工作，规定成片和联系表的输出路径，要求交付前自己用 ffprobe 和查看画面帧检查，最后列出失败过的命令及修复方法。文章说明替换产品名和三个卖点即可复用，后面几条跟进提示词用于逐项修改。
+
+**原文（原语言，逐字保留）**
+
+```
+Make a launch film of about 15 seconds for my product, using the build-launch-effects skill (it is installed; read its SKILL.md and effects.md first).
+
+Product: Driftlog
+What it is: a CLI and dashboard that catches config drift between staging and production before you deploy.
+Three selling points:
+1. One command diffs env vars, feature flags and which secrets exist, across every environment.
+2. It blocks the deploy in CI when production has drifted.
+3. It posts the one-line fix as a comment on the pull request.
+Screenshots: I have none. Build the screens the film needs yourself as small HTML pages and capture them with the headless shell at $HYPERFRAMES_BROWSER_PATH (or Playwright).
+
+Shots, in this order:
+- Opening, about 3 s: a Blender product turntable with a slow camera push-in. Model a simple hero object for Driftlog in a bpy script (a small physical object that stands for the product, with its logo on it) and render it with Blender in background mode only: `Blender -b -P <script.py>` (Blender is on PATH; never open its window). Render a PNG sequence or an MP4 and put it in the film as its opening clip.
+- Middle, about 3 s: one Three.js shot (real 3D in WebGL, every frame a pure function of time so it renders frame by frame).
+- The rest: a title card and the selling-point shots, built from the skill's effects with Driftlog swapped in.
+
+Format: 1920x1080, 30 fps, about 15 s, no audio.
+
+Work only inside the current folder. When you are done, the film must be at ./out/driftlog-launch.mp4 and a contact sheet of it at ./out/sheet.jpg. Check the film yourself (ffprobe for duration and size, and look at frames) before you say it is done. At the end, list every command you ran that failed and how you fixed it.
+```
+
+**中文译文**
+
+```
+为我的产品制作一部约 15 秒的发布片，使用 build-launch-effects skill（已安装；先阅读它的 SKILL.md 和 effects.md）。
+
+产品：Driftlog
+它是什么：一个 CLI 和仪表盘，在你部署之前发现预发布环境与生产环境之间的配置漂移。
+三个卖点：
+1. 一条命令即可比较各个环境中的环境变量、功能开关以及存在哪些密钥。
+2. 当生产环境发生漂移时，它会在 CI 中阻止部署。
+3. 它会把一行修复建议作为评论发到拉取请求上。
+截图：我没有。请自己把影片需要的界面做成小的 HTML 页面，并用 $HYPERFRAMES_BROWSER_PATH 处的无头 shell（或 Playwright）截取。
+
+镜头，按此顺序：
+- 开场，约 3 秒：Blender 产品转盘，配合缓慢的镜头推进。在 bpy 脚本中为 Driftlog 建一个简单的主体物体（一个代表该产品、带有其标志的小实体物件），并且只用 Blender 后台模式渲染：`Blender -b -P <script.py>`（Blender 已在 PATH 中；绝不要打开它的窗口）。渲染 PNG 序列或 MP4，并把它作为开场片段放进影片。
+- 中段，约 3 秒：一个 Three.js 镜头（WebGL 中的真实 3D，每一帧都是时间的纯函数，因此可以逐帧渲染）。
+- 其余部分：标题卡和卖点镜头，用该 skill 的效果制作，并把内容替换为 Driftlog。
+
+格式：1920x1080，30 fps，约 15 秒，无音频。
+
+只在当前文件夹内工作。完成后，影片必须位于 ./out/driftlog-launch.mp4，它的联系表（contact sheet）位于 ./out/sheet.jpg。在说完成之前，自己检查影片（用 ffprobe 检查时长和尺寸，并查看画面帧）。最后，列出你运行过的每一条失败命令以及你是如何修复的。
+```
+
+**原文说明**：原文取自 @Voxyz_ai 的 X 文章《How I Make a Launch Video for Any Product With One Prompt (Blender and Three.js Shots Included)》中 Step 2 的代码块（文章说明这是作者实际发送的提示词），英文原文，逐字保留，去掉了代码块围栏。文章其余跟进修改提示词未分别入库。种子账号 @Voxyz_ai，赞 114、收藏 33，过种子门槛。
+
+**可复用模板**
+
+```
+Make a launch film of about {{时长}} for my product, using the {{skill 名称}} skill (it is installed; read its SKILL.md and effects.md first).
+
+Product: {{产品名}}
+What it is: {{一句话说明}}
+Three selling points:
+1. {{卖点1}}
+2. {{卖点2}}
+3. {{卖点3}}
+Screenshots: {{截图情况}}
+
+Shots, in this order:
+- Opening, about {{秒数}}: {{开场镜头}}
+- Middle, about {{秒数}}: {{中段镜头}}
+- The rest: {{标题卡与卖点镜头}}
+
+Format: {{分辨率}}, {{帧率}}, about {{时长}}, {{音频}}.
+
+Work only inside the current folder. …… Check the film yourself …… before you say it is done.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：SenseNova 6.9 Flash（文章所述，运行在 Claude Code 中）；Blender、Three.js
+
+**状态**：已入库（每日采集自动入库：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C267 · 代码动画起手：先要 10 个概念（每个两行：第一帧、转折点、最后一帧），暂不制作
+
+- 作者：wluha @cryptowluha
+- 链接：https://x.com/cryptowluha/status/2132157242031931727
+- 发布时间：2026-12-14 00:54（Asia/Shanghai）
+- 互动快照：主帖 赞 98 · 收藏 367 · 转 4 · 引用 5 · 回复 3（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：导演式流程的第一步：先要想法，不要直接要视频。它用时长、主题、观众和“感觉”四个填空交代需求，要求 10 个概念、每个只用两行写清第一帧、转折点和最后一帧，便于快速比较；并明确“先不要制作任何东西”，把选方案和制作分开，避免直接采用第一个、也是最常见的想法。
+
+**原文（原语言，逐字保留）**
+
+```
+I want to make a [15-second] video about [topic] for [who will watch it].
+The feeling: [one or two words].
+Give me 10 concepts, two lines each: the first frame, the twist, the last frame.
+Don't build anything yet.
+```
+
+**中文译文**
+
+```
+我想做一个关于 [主题] 的 [15 秒] 视频，面向 [观看者]。
+感觉：[一两个词]。
+给我 10 个概念，每个两行：第一帧、转折点、最后一帧。
+先不要制作任何东西。
+```
+
+**原文说明**：原文取自 @cryptowluha 的 X 文章《GPT-6.3 Astra Video: The Full Guide (Director Prompts, 24-Hour Runs, the Realism Test, Real Costs)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。作者说明这些提示词是根据 OpenAI 人员公开的做法改写的（“The wording is mine”）。 代码块序号 7（从 0 起），对应文章第 04 节第 1 步。
+
+**可复用模板**
+
+```
+I want to make a [{{时长}}] video about [{{主题}}] for [{{观看者}}].
+The feeling: [{{一两个词}}].
+Give me {{数量}} concepts, two lines each: the first frame, the twist, the last frame.
+Don't build anything yet.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述，代码动画）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C268 · 把选定概念做成整支视频的粗剪：全部用代码、第一版就加声音、场景之间用形状或动作衔接
+
+- 作者：wluha @cryptowluha
+- 链接：https://x.com/cryptowluha/status/2132157242031931727
+- 发布时间：2026-12-14 00:54（Asia/Shanghai）
+- 互动快照：主帖 赞 98 · 收藏 367 · 转 4 · 引用 5 · 回复 3（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：导演式流程的第二步：快速得到一个“丑但完整”的版本。它指定做某个概念的整支粗剪，从头到尾；限定全部用代码（2D 用 Python，3D 用 Blender），不用 AI 视频生成器；要求第一版就加入声音；并要求场景衔接——每个场景结尾的形状或动作开启下一个场景，让成片连贯。
+
+**原文（原语言，逐字保留）**
+
+```
+Build concept 3 as a rough cut of the whole video, start to finish.
+All in code: Python for 2D, Blender for 3D. No AI video generators.
+Put sound in from the first version.
+Connect the scenes: one shape or movement at the end of each scene should start the next one.
+```
+
+**中文译文**
+
+```
+把概念 3 做成整支视频从头到尾的粗剪。
+全部用代码：2D 用 Python，3D 用 Blender。不用 AI 视频生成器。
+从第一版开始就加入声音。
+把场景连接起来：每个场景结尾的一个形状或动作，应该开启下一个场景。
+```
+
+**原文说明**：原文取自 @cryptowluha 的 X 文章《GPT-6.3 Astra Video: The Full Guide (Director Prompts, 24-Hour Runs, the Realism Test, Real Costs)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。作者说明这些提示词是根据 OpenAI 人员公开的做法改写的（“The wording is mine”）。 代码块序号 10（从 0 起），对应文章第 04 节第 2 步。
+
+**可复用模板**
+
+```
+Build concept {{编号}} as a rough cut of the whole video, start to finish.
+All in code: Python for 2D, Blender for 3D. No AI video generators.
+Put sound in from the first version.
+Connect the scenes: one shape or movement at the end of each scene should start the next one.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述）；Python、Blender
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C269 · 让模型拆解参考视频的运动方式：按镜头、字体、转场、节奏、声音分部分，带时间戳，借鉴运动而非照搬内容
+
+- 作者：wluha @cryptowluha
+- 链接：https://x.com/cryptowluha/status/2132157242031931727
+- 发布时间：2026-12-14 00:54（Asia/Shanghai）
+- 互动快照：主帖 赞 98 · 收藏 367 · 转 4 · 引用 5 · 回复 3（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：“展示而不是描述”的做法：与其用文字描述动作，不如给模型一段参考视频。它要求把视频拆成镜头、字体、转场、节奏、声音几部分，带时间戳说明是什么让动作感觉好；最后一句划清边界——借鉴它的运动方式，不要照搬它展示的内容，避免直接复制参考素材。
+
+**原文（原语言，逐字保留）**
+
+```
+Watch the attached video. Break it into parts: camera, type, transitions, timing, sound.
+Tell me what makes the movement feel good, with timestamps.
+Use how it moves. Don't copy what it shows.
+```
+
+**中文译文**
+
+```
+观看附带的视频。把它拆成几部分：镜头、字体、转场、节奏、声音。
+带时间戳告诉我是什么让这段动作感觉很好。
+借鉴它的运动方式，不要照搬它展示的内容。
+```
+
+**原文说明**：原文取自 @cryptowluha 的 X 文章《GPT-6.3 Astra Video: The Full Guide (Director Prompts, 24-Hour Runs, the Realism Test, Real Costs)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。作者说明这些提示词是根据 OpenAI 人员公开的做法改写的（“The wording is mine”）。 代码块序号 1（从 0 起），对应文章第 04 节第 3 步。
+
+**可复用模板**
+
+```
+Watch the attached video. Break it into parts: camera, type, transitions, timing, sound.
+Tell me what makes the movement feel good, with timestamps.
+Use how it moves. Don't copy what it shows.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述，可观看视频）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C270 · 按场景给修改意见：写明哪里不对和想要的效果，分配子 Agent，给出总时限和删减优先级
+
+- 作者：wluha @cryptowluha
+- 链接：https://x.com/cryptowluha/status/2132157242031931727
+- 发布时间：2026-12-14 00:54（Asia/Shanghai）
+- 互动快照：主帖 赞 98 · 收藏 367 · 转 4 · 引用 5 · 回复 3（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：在模型工作过程中发送修改意见的模板。它按场景列出“哪里不对 → 想要的替代效果”，格式清楚；允许用子 Agent 分别处理不同场景；给出总时限（示例为 4 小时），并预先指定必须删减时先删哪一项，减少模型自行取舍带来的偏差。
+
+**原文（原语言，逐字保留）**
+
+```
+Notes, by scene:
+- Scene 1: [what's wrong] -> [what you want instead]
+- Scene 3: ...
+Use subagents for separate scenes. You have 4 hours in total for all of this.
+If you have to cut something, cut [the least important thing] first.
+```
+
+**中文译文**
+
+```
+修改意见，按场景：
+- 场景 1：[哪里不对] -> [你想要的替代效果]
+- 场景 3：...
+用子 Agent 分别处理不同场景。这一切总共给你 4 小时。
+如果必须删减，先删 [最不重要的东西]。
+```
+
+**原文说明**：原文取自 @cryptowluha 的 X 文章《GPT-6.3 Astra Video: The Full Guide (Director Prompts, 24-Hour Runs, the Realism Test, Real Costs)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。作者说明这些提示词是根据 OpenAI 人员公开的做法改写的（“The wording is mine”）。 代码块序号 3（从 0 起），对应文章第 04 节第 4 步。
+
+**可复用模板**
+
+```
+Notes, by scene:
+- Scene {{编号}}: [{{哪里不对}}] -> [{{想要的替代效果}}]
+- Scene {{编号}}: ...
+Use subagents for separate scenes. You have {{时限}} in total for all of this.
+If you have to cut something, cut [{{最不重要的东西}}] first.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述，持续模式）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C271 · 让模型观看完成后的视频自查：找脚底滑动、卡顿、穿模，带时间戳列问题，修最严重的三个并给前后对比
+
+- 作者：wluha @cryptowluha
+- 链接：https://x.com/cryptowluha/status/2132157242031931727
+- 发布时间：2026-12-14 00:54（Asia/Shanghai）
+- 互动快照：主帖 赞 98 · 收藏 367 · 转 4 · 引用 5 · 回复 3（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：让模型检查自己成片的提示词。它强调看完整视频而不是单帧，因为单帧看不出动作问题；列出具体检查项（脚底滑动、卡顿、跳帧、突然出现或穿模）；要求带时间戳列问题、只修最严重的三个，避免一次改太多；最后给出修改前后对比，方便人判断。
+
+**原文（原语言，逐字保留）**
+
+```
+Watch the finished video, not single frames.
+Look for sliding feet, stutter, jumps, anything that pops or passes through something else.
+List the problems with timestamps, fix the three worst, and show me before and after.
+```
+
+**中文译文**
+
+```
+观看完成后的视频，而不是单帧截图。
+查找脚底滑动、卡顿、跳帧，以及任何突然出现或穿过其他物体的情况。
+带时间戳列出问题，修复最严重的三个，并给我看修改前和修改后的对比。
+```
+
+**原文说明**：原文取自 @cryptowluha 的 X 文章《GPT-6.3 Astra Video: The Full Guide (Director Prompts, 24-Hour Runs, the Realism Test, Real Costs)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。作者说明这些提示词是根据 OpenAI 人员公开的做法改写的（“The wording is mine”）。 代码块序号 5（从 0 起），对应文章第 04 节第 5 步。
+
+**可复用模板**
+
+```
+Watch the finished video, not single frames.
+Look for {{检查项}}.
+List the problems with timestamps, fix the three worst, and show me before and after.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述，可观看视频）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C272 · 动作描述附加块：重量感、脚要踩稳、一次一个镜头运动、展示前检查帧间动作
+
+- 作者：wluha @cryptowluha
+- 链接：https://x.com/cryptowluha/status/2132157242031931727
+- 发布时间：2026-12-14 00:54（Asia/Shanghai）
+- 互动快照：主帖 赞 98 · 收藏 367 · 转 4 · 引用 5 · 回复 3（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：一段可以加进任何视频提示词的动作要求。它把“怎么动”写具体：一切都有重量，重物启动和停止都慢；脚触地后停在原地直到下一步；一次只做一个镜头运动然后停住；展示前先检查帧与帧之间的动作。对应文章转述的 OpenAI 动画建议：描述运动方式而不只是画面内容。
+
+**原文（原语言，逐字保留）**
+
+```
+MOVEMENT
+- Everything has weight. Heavy things start slowly and stop slowly.
+- A foot that touches the ground stays there until the next step.
+- One camera move at a time, then hold still.
+- Check the motion between frames before you show me anything.
+```
+
+**中文译文**
+
+```
+动作
+- 一切都有重量。重的东西启动慢，停止也慢。
+- 脚接触地面后，要停留在那里直到下一步。
+- 一次只做一个镜头运动，然后保持静止。
+- 在给我看任何东西之前，先检查帧与帧之间的动作。
+```
+
+**原文说明**：原文取自 @cryptowluha 的 X 文章《GPT-6.3 Astra Video: The Full Guide (Director Prompts, 24-Hour Runs, the Realism Test, Real Costs)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。作者说明这些提示词是根据 OpenAI 人员公开的做法改写的（“The wording is mine”）。 代码块序号 9（从 0 起），对应文章第 05 节。
+
+**可复用模板**
+
+```
+MOVEMENT
+- Everything has weight. Heavy things start slowly and stop slowly.
+- {{动作要求}}
+- One camera move at a time, then hold still.
+- Check the motion between frames before you show me anything.
+```
+
+**九要素清单**：–目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述，代码动画）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C273 · 真实感迭代：让子 Agent 分段判断画面是真是假及原因，按指出的问题修复重渲染，直到评审认为是真的，并设时限
+
+- 作者：wluha @cryptowluha
+- 链接：https://x.com/cryptowluha/status/2132157242031931727
+- 发布时间：2026-12-14 00:54（Asia/Shanghai）
+- 互动快照：主帖 赞 98 · 收藏 367 · 转 4 · 引用 5 · 回复 3（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：一个用子 Agent 当评审的真实感迭代循环。它先点明问题（看起来像渲染的），再把目标定为“像真实拍摄”；让子 Agent 分段判断真假并说明原因，得到具体可改的反馈；按反馈修复并重新渲染，直到评审认可。最后加了时限，因为这种循环可能运行很久。文章提醒：风格化影片可改问“看起来是设计过的还是 AI 做的”。
+
+**原文（原语言，逐字保留）**
+
+```
+It still looks rendered. Make it look like real footage.
+Use subagents as judges: give each one a part of the video
+and ask whether it is real or fake, and why.
+Fix what they point at and render again.
+Don't stop until the judges say it's real. You have [N] hours.
+```
+
+**中文译文**
+
+```
+它看起来仍然像渲染出来的。让它看起来像真实拍摄的画面。
+用子 Agent 当评审：给每个子 Agent 分配视频的一部分，
+问它这是真的还是假的，以及为什么。
+修复它们指出的问题，然后重新渲染。
+直到评审们说它是真的才停止。你有 [N] 小时。
+```
+
+**原文说明**：原文取自 @cryptowluha 的 X 文章《GPT-6.3 Astra Video: The Full Guide (Director Prompts, 24-Hour Runs, the Realism Test, Real Costs)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。作者说明这些提示词是根据 OpenAI 人员公开的做法改写的（“The wording is mine”）。 代码块序号 0（从 0 起），对应文章第 07 节；文章说明这是作者根据 Sharif Shameem 公开的提示词改写的版本。
+
+**可复用模板**
+
+```
+It still looks rendered. Make it look like real footage.
+Use subagents as judges: give each one a part of the video
+and ask whether it is real or fake, and why.
+Fix what they point at and render again.
+Don't stop until the judges say it's real. You have [{{N}}] hours.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述，Blender 渲染）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C274 · 一条消息完成导演流程：设定角色与规格，依次要概念、粗剪、场景衔接、动作要求、禁用清单、自查修复和时限汇报
+
+- 作者：wluha @cryptowluha
+- 链接：https://x.com/cryptowluha/status/2132157242031931727
+- 发布时间：2026-12-14 00:54（Asia/Shanghai）
+- 互动快照：主帖 赞 98 · 收藏 367 · 转 4 · 引用 5 · 回复 3（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：E 代码生成视频
+
+**好在哪里**：把文章的五步导演流程合成一条提示词。开头设定“动态设计导演”角色和视频规格（时长、分辨率、帧率），限定全部用代码制作；七条依次覆盖：先给 10 个概念并选出最强的、先做带声音的粗剪、场景衔接、动作要求、禁用的“AI 味”元素、自己观看成片并修复最严重的三个问题、时限和中途汇报。适合没时间分步沟通时一次交代。
+
+**原文（原语言，逐字保留）**
+
+```
+You are my motion director. The video: [your idea], [length] seconds, 1080x1350, 60 fps.
+Build it entirely in code: Python for 2D, Blender for 3D. No AI video generators.
+
+1. Give me 10 concepts first, two lines each: first frame, twist, last frame. Pick the strongest and say why.
+2. Make a rough cut of the whole video with sound before polishing anything.
+3. Connect the scenes: a shape or movement at the end of each one starts the next.
+4. Movement: everything has weight, feet stay planted, one camera move at a time, then hold.
+5. Never: purple glow, glass cards, floating particles, spinning logos, text that types itself.
+6. Watch the finished video yourself. List problems with timestamps and fix the three worst.
+7. You have [N] hours. Tell me when you're halfway.
+```
+
+**中文译文**
+
+```
+你是我的动态设计导演。视频：[你的想法]，[时长] 秒，1080x1350，60 fps。
+完全用代码制作：2D 用 Python，3D 用 Blender。不用 AI 视频生成器。
+
+1. 先给我 10 个概念，每个两行：第一帧、转折点、最后一帧。选出最强的一个并说明原因。
+2. 在打磨任何东西之前，先做一个带声音的整支视频粗剪。
+3. 连接各个场景：每个场景结尾的一个形状或动作开启下一个场景。
+4. 动作：一切都有重量，脚要踩稳，一次只做一个镜头运动，然后停住。
+5. 绝不使用：紫色光晕、玻璃卡片、漂浮粒子、旋转的 logo、自己打出来的文字。
+6. 自己观看完成后的视频。带时间戳列出问题，并修复最严重的三个。
+7. 你有 [N] 小时。进行到一半时告诉我。
+```
+
+**原文说明**：原文取自 @cryptowluha 的 X 文章《GPT-6.3 Astra Video: The Full Guide (Director Prompts, 24-Hour Runs, the Realism Test, Real Costs)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。作者说明这些提示词是根据 OpenAI 人员公开的做法改写的（“The wording is mine”）。 代码块序号 8（从 0 起），对应文章第 12 节。
+
+**可复用模板**
+
+```
+You are my motion director. The video: [{{想法}}], [{{时长}}] seconds, {{分辨率}}, {{帧率}} fps.
+Build it entirely in code: Python for 2D, Blender for 3D. No AI video generators.
+
+1. Give me 10 concepts first...
+...
+7. You have [{{N}}] hours. Tell me when you're halfway.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述，代码动画）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C300 · 用 Blender MCP 按层建场景：每层一个可从空文件重跑的 Python 脚本，每层之后渲染三个视角，先交无材质白模再上贴图，真实米制比例，最后导出 GLB 并用 Cycles 渲染
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：E 代码生成视频
+
+**好在哪里**：按地形、建筑、道具、人物、灯光、摄像机分层，每层一个脚本，并要求能从空文件重跑，保证可复现。每层之后渲染远景、平视、特写三个视角。流程上先看白模再贴图，同一帧交线框、白模、成片三种结果。比例、不悬浮、不相交写成硬约束，并规定导出格式、渲染器和先交白模静帧。
+
+**原文（原语言，逐字保留）**
+
+```
+Use the Blender MCP. Build [scene] as Python scripts in /blender/,
+one script per layer: terrain, architecture, props, people, lights, camera.
+Every script must be re-runnable from an empty file.
+
+After each layer, render three views at 960px in Eevee: wide, eye-level,
+close-up. Save them to /proof/. Show me clay (no materials) before you
+texture anything, then wireframe + clay + final for the same frame.
+
+Scale is real meters. Nothing floats, nothing intersects. When the look is
+locked, export hero assets as GLB for Three.js and render the film pass in
+Cycles. You have 4 hours in Persistent mode. Send me the clay stills first.
+```
+
+**中文译文**
+
+```
+使用 Blender MCP。在 /blender/ 中用 Python 脚本构建 [场景]，每一层一个脚本：地形、建筑、道具、人物、灯光、摄像机。
+每个脚本都必须能从空文件重新运行。
+每完成一层，在 Eevee 中以 960px 渲染三个视角：广角、平视、近景。保存到 /proof/。在你给任何东西加纹理之前，先给我看白模（无材质），然后对同一帧给出线框 + 白模 + 最终效果。
+尺度为真实米制。没有东西悬空，没有东西穿插。外观确定后，把主要素材导出为 GLB 供 Three.js 使用，并在 Cycles 中渲染成片通道。你在 Persistent 模式下有 4 小时。先把白模静帧发给我。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 11 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Use the Blender MCP. Build [{{场景}}] as Python scripts in /blender/,
+one script per layer: {{分层}}.
+Every script must be re-runnable from an empty file.
+
+After each layer, render three views at 960px in Eevee: wide, eye-level,
+close-up. ...
+
+Scale is real meters. Nothing floats, nothing intersects. ... You have {{小时}} hours in Persistent mode. Send me the clay stills first.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C301 · 森林中废弃哥特大教堂的 60 秒 4K 漫游影片：先研究建筑、工艺和植物演替，逐项写出结构、时间痕迹和光照效果，要求真实 3D，并用子 Agent 分领域研究、构建、渲染和批评
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：E 代码生成视频
+
+**好在哪里**：开头就要求先研究中世纪哥特结构力学、石雕、彩绘玻璃、森林演替和风化，给建模提供依据。结构和时间痕迹部分列出大量具体物件和现象。光照部分点名体积光、彩色透光、花粉和物理反射折射。要求真实 3D 空间，禁止单机位强制透视和平面贴片。最后让子 Agent 按领域反复批评，直到 CG 破绽消失。
+
+**原文（原语言，逐字保留）**
+
+```
+Build a 60-second 4K cinematic walkthrough of a colossal European Gothic
+cathedral abandoned for over a century deep inside an old-growth temperate
+forest, as a complete, believable 3D world filmable from any camera angle.
+Research medieval Gothic structural mechanics, stone carving craft,
+stained-glass leading, temperate forest plant succession, and architectural
+weathering patterns first. Reconstruct 40-meter ribbed vaults, carved Gothic
+piers, partially collapsed roof bays, and a massive ancient oak bursting out
+of the central nave floor as nature reclaims the building.
+
+Leave dense physical evidence of time: shattered stained glass, thick roots
+splitting floor tiles and wrapping stone shafts, erosion, moss and lichen on
+limestone, collapsed pews, rusted iron, and puddles mirroring the vaults
+above. Focus on volumetric light shafts, colored light through glass onto
+damp stone, drifting pollen, wind in the vines, and physical reflection,
+refraction, and subsurface scattering.
+
+Everything must exist in true 3D space with no single-camera forced
+perspective or flat 2D cutouts. Use sub-agents to research, build, render,
+and harshly critique each pass across architecture, botany, weathering
+patina, lighting, and cinematography until every CG giveaway is gone.
+```
+
+**中文译文**
+
+```
+构建一段 60 秒、4K、电影感的漫游镜头，场景是一座被遗弃一个多世纪的巨大欧洲哥特式大教堂，深藏在一片原始温带森林中，作为一个完整、可信、可从任意摄像机角度拍摄的 3D 世界。
+先研究中世纪哥特式结构力学、石雕工艺、彩色玻璃的铅条工艺、温带森林的植物演替和建筑风化规律。重建 40 米高的肋拱穹顶、雕刻的哥特式柱墩、部分坍塌的屋顶开间，以及一棵巨大的古橡树从中央中殿地面破土而出，表现自然重新占据这座建筑。
+留下密集的时间痕迹：破碎的彩色玻璃、撑裂地砖并缠绕石柱的粗大根须、侵蚀、石灰岩上的苔藓和地衣、倒塌的长椅、锈蚀的铁件，以及映出上方穹顶的水洼。重点表现体积光束、透过玻璃洒在潮湿石头上的彩色光、飘浮的花粉、藤蔓间的风，以及物理上的反射、折射和次表面散射。
+一切都必须存在于真实的 3D 空间中，不能用单摄像机的强制透视或平面 2D 贴片。使用子 Agent 在建筑、植物、风化痕迹、光照和摄影各个环节进行研究、构建、渲染并严厉批评每一轮，直到所有 CG 破绽都消失。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 17 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Build a {{秒数}}-second 4K cinematic walkthrough of {{场景}}, as a complete, believable 3D world filmable from any camera angle.
+Research {{需要研究的领域}} first. Reconstruct {{结构}}.
+
+Leave dense physical evidence of time: {{时间痕迹}}. Focus on {{光照与氛围}}.
+
+Everything must exist in true 3D space with no single-camera forced
+perspective or flat 2D cutouts. Use sub-agents to research, build, render,
+and harshly critique each pass across {{领域}} until every CG giveaway is gone.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C302 · 用纯 C++17 自制路径追踪渲染器制作短片：不借助引擎和导入素材，分线框、白模、成片三次渲染并逐次查看，集中管理时间线和外观参数、固定随机种子，最后由独立评审逐帧检查并汇报
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：E 代码生成视频
+
+**好在哪里**：限定纯代码实现，并规定渲染器要自己写，列出路径追踪、BVH、采样数和降噪范围。三次渲染分别检查布局、形体光照和最终效果，每次停下查看。要求时间线、外观参数各自集中在一处，随机数固定种子，保证同一时间对应同一帧。评审由单独的批评者逐帧检查画面和声音，只重渲失败镜头。汇报项包括三角形数、每帧耗时、最没把握的帧和命令。
+
+**原文（原语言，逐字保留）**
+
+```
+Build a [SECONDS]-second film of [SCENE] in plain C++17 with no game
+engine and no imported models or textures. Everything is code.
+
+- Write the renderer yourself: a path tracer with a BVH, [SPP] samples
+  per pixel, a depth+normal-guided denoise on indirect light only.
+- Render in three passes and stop after each to look at the frames:
+  wireframe (layout and scale), clay (shapes and light), final.
+- Keep every timing in one TIMELINE struct, every look parameter in
+  one place, and seed all randomness so one t always gives one frame.
+- Render [W]x[H] frames to /renders, encode with FFmpeg, then review
+  picture and sound frame by frame as a separate critic. Fix and re-render
+  only the shots that fail.
+- Report: triangle count, seconds per frame, the 3 frames you're least
+  sure about, and the build + render commands.
+```
+
+**中文译文**
+
+```
+用纯 C++17 制作一部 [SECONDS] 秒的 [SCENE] 影片，不使用游戏引擎，不导入模型或纹理。一切都用代码完成。
+- 自己编写渲染器：带 BVH 的路径追踪器，每像素 [SPP] 个采样，只对间接光做基于深度和法线引导的降噪。
+- 分三遍渲染，每一遍之后停下来查看画面：线框（布局和比例）、白模（形状和光照）、最终效果。
+- 把所有时间安排放在一个 TIMELINE 结构体里，把所有外观参数放在一个地方，并为所有随机数设定种子，使同一个 t 始终得到同一帧。
+- 把 [W]x[H] 的帧渲染到 /renders，用 FFmpeg 编码，然后作为独立的评审者逐帧检查画面和声音。只修复并重新渲染不合格的镜头。
+- 报告：三角形数量、每帧耗时、你最没把握的 3 帧，以及构建和渲染命令。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 16 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Build a [{{秒数}}]-second film of [{{场景}}] in plain C++17 with no game
+engine and no imported models or textures. Everything is code.
+
+- Write the renderer yourself: {{渲染器要求}}
+- Render in three passes and stop after each to look at the frames:
+  wireframe (layout and scale), clay (shapes and light), final.
+- Keep every timing in one TIMELINE struct, ... and seed all randomness so one t always gives one frame.
+- ... review picture and sound frame by frame as a separate critic. ...
+- Report: {{汇报项}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C303 · 让另一个模型担任苛刻的试玩者和摄影师评审录屏：列出最破坏真实感的 10 个问题并按影响排序，每条写时间点、看到什么、真实摄像机或真实场景会怎样，不要代码和着色器名称
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：E 代码生成视频
+
+**好在哪里**：指定评审者角色为苛刻的试玩者和摄影师，输入是附带的录屏。要求只列 10 个问题并按损害程度排序，避免罗列琐碎问题。每条要有时间点和对照说明，便于定位和修改。禁止写代码和着色器名称，让评审停留在画面层面。
+
+**原文（原语言，逐字保留）**
+
+```
+(Gemini 4 Neon, attach a screen recording of the build)
+You are a harsh playtester and cinematographer. Watch this 60-second
+capture. List the 10 things that most break the illusion, in order of how
+much they hurt. For each: timestamp, what you see, what a real camera or
+real place would show instead. No code, no shader names.
+```
+
+**中文译文**
+
+```
+（Gemini 4 Neon，附上构建过程的屏幕录制）
+你是一位严苛的试玩员和电影摄影师。观看这段 60 秒的录制。按破坏真实感的程度，列出最破坏幻觉的 10 件事。对每一件：时间戳、你看到了什么、真实摄像机或真实场所会呈现什么。不要代码，不要着色器名称。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 12 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+(attach a screen recording of the build)
+You are a harsh playtester and cinematographer. Watch this {{秒数}}-second
+capture. List the {{N}} things that most break the illusion, in order of how
+much they hurt. For each: timestamp, what you see, what a real camera or
+real place would show instead. No code, no shader names.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Gemini 4 Neon（原文括号注明）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C304 · 借助仓库里的 Code to Video (C++) skill 制作 12 秒短片：先给出仓库和要读的文件，用几句话写出故事节拍，让模型推荐风格、等用户选定后再改编代码、测试、渲染评审
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：E 代码生成视频
+
+**好在哪里**：开头给出仓库地址和要遵循的 skill 文件，把实现方式交给已有规范。故事用几句话按顺序写出画面和停顿。要求先推荐最多三种风格并给出建议，等用户选择后再改代码，保留了选择权。之后要求在运动中测试反射、渲染并评审，交付 MP4 和可编辑的 C++。
+
+**原文（原语言，逐字保留）**
+
+```
+Open https://github.com/petergpt/cpp-3d-styles
+Read AGENTS.md and follow the Code to Video (C++) skill.
+
+Make a 12-second film. The last ferry has just left. We see its
+lights receding in a puddle on the pier. A bicycle wheel rolls
+up and stops. Hold for a beat. The lights come back.
+
+Suggest up to three styles and recommend one. Once I choose,
+adapt its C++ to this story. Test the reflection in motion,
+render and review the film, then give me the MP4 and editable C++.
+```
+
+**中文译文**
+
+```
+打开 https://github.com/petergpt/cpp-3d-styles
+阅读 AGENTS.md，并遵循 Code to Video (C++) skill。
+制作一部 12 秒的影片。最后一班渡轮刚刚离开。我们看到它的灯光在码头的水洼里渐渐远去。一个自行车轮滚过来停下。停顿一拍。灯光又回来了。
+推荐最多三种风格，并推荐其中一种。等我选定后，把它的 C++ 改写成这个故事。在运动中测试倒影，渲染并检查影片，然后把 MP4 和可编辑的 C++ 交给我。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 18 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Open {{仓库地址}}
+Read AGENTS.md and follow the {{skill 名称}}.
+
+Make a {{秒数}}-second film. {{故事节拍}}
+
+Suggest up to three styles and recommend one. Once I choose,
+adapt its C++ to this story. Test {{关键效果}} in motion,
+render and review the film, then give me the MP4 and editable C++.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C307 · 暂停新功能，渲染 6 张 4K 证明静帧并列出所有 CG 破绽：按破坏真实感程度排序，修前五个，重渲同一帧并并排展示修改前后
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：E 代码生成视频
+
+**好在哪里**：先叫停新功能，把工作集中到质量检查。列出常见 CG 破绽的具体类型，作为检查清单。要求排序后只修最严重的五个，控制范围。修改后重渲同一组帧并并排对比，便于核对是否真的改善。
+
+**原文（原语言，逐字保留）**
+
+```
+Pause new features. Render the 6 proof stills at 4K and list every CG
+giveaway you can find: floating objects, repeating textures, perfect edges,
+uniform roughness, light with no second bounce, scale errors. Rank them by
+how much they break the illusion, fix the top five, re-render the same
+frames and show me before and after side by side.
+```
+
+**中文译文**
+
+```
+暂停新功能。以 4K 渲染 6 张验证静帧，并列出你能找到的每一个 CG 破绽：悬空的物体、重复的纹理、完美的边缘、均匀的粗糙度、没有二次反弹的光、比例错误。按它们破坏真实感的程度排序，修复前五个，重新渲染同样的帧，并把前后效果并排给我看。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 15 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Pause new features. Render the {{N}} proof stills at 4K and list every CG
+giveaway you can find: {{破绽类型}}. Rank them by
+how much they break the illusion, fix the top {{M}}, re-render the same
+frames and show me before and after side by side.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C309 · Three.js + WebGPU 连续镜头 3D 场景的填空模板：方括号里填地点、时间、机位和事件，规定真实米制尺度、由确定性时间驱动、立体声由场景运动合成，并给出研究、建模、打光、多时刻静帧、批评修正的迭代流程和时限
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：E 代码生成视频
+
+**好在哪里**：把可复用的部分固定下来，只留一对方括号让使用者填具体场景，并要求用领域词汇描述。技术约束写明真实米制 3D、确定性时间 t、无导入模型。流程要求研究参考、渲染多个时间点的静帧、严厉批评像 CG 的地方并反复修正，给出 3 小时时限，并要求场景一跑起来就先交白模静帧。
+
+**原文（原语言，逐字保留）**
+
+```
+Build a 45-second native 4K continuous-shot 3D scene in Three.js + WebGPU +
+TSL, pure procedural code, no imported models. [2–3 sentences: exact place,
+time of day, where the camera person stands, the physical event and its
+aftermath, in real domain vocabulary.] Everything lives in true meter-scale
+3D driven by deterministic time t, with stereo sound synthesized from the
+scene's motion. Research references, model, light, render multi-timestamp
+stills, harshly critique anything that looks CG, fix it, repeat. You have 3
+hours in Persistent mode. Share blockout stills as soon as the scene runs.
+```
+
+**中文译文**
+
+```
+用 Three.js + WebGPU + TSL 构建一个 45 秒、原生 4K、一镜到底的 3D 场景，纯程序化代码，不导入模型。[2–3 句话：具体地点、时间段、摄像者站在哪里、发生的物理事件及其后果，使用真实的专业词汇。]一切都存在于真实米制尺度的 3D 空间中，由确定性的时间 t 驱动，立体声由场景的运动合成。研究参考资料，建模，布光，渲染多个时间点的静帧，严厉批评任何看起来像 CG 的地方，修复，重复。你在 Persistent 模式下有 3 小时。场景一跑起来就尽快分享白模静帧。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 1 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Build a {{秒数}}-second native 4K continuous-shot 3D scene in Three.js + WebGPU + TSL, pure procedural code, no imported models. [{{地点、时间、机位、事件}}] Everything lives in true meter-scale 3D driven by deterministic time t, with stereo sound synthesized from the scene's motion. Research references, model, light, render multi-timestamp stills, harshly critique anything that looks CG, fix it, repeat. You have {{小时}} hours in Persistent mode. Share blockout stills as soon as the scene runs.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C315 · 搭建 AI 动画制作工作流的 8 步提示词：逐一读文档并检查安全与兼容，先出方案和预览样片，参数可调，渲染后抽帧检查，最后沉淀为 Skill
+
+- 作者：锦鲤同学 @loi_jinli
+- 链接：https://x.com/loi_jinli/status/2134560937780842579
+- 发布时间：2026-12-20 16:06（Asia/Shanghai）
+- 互动快照：主帖 赞 346 · 收藏 535 · 转 56 · 引用 3 · 回复 26（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-20
+- 场景：E 代码生成视频
+
+**好在哪里**：第一步要求逐一读官方文档，检查安全、依赖和兼容，区分项目类型，避免重复安装。流程上先出分镜和方案，再做 5～10 秒预览。要求把文案、配色等做成可调参数，并在渲染后抽帧检查常见问题。交付物列明，还要求把经验整理成 Skill。结尾规定无法运行要说明原因，付费或新增敏感权限先征求同意。
+
+**原文（原语言，逐字保留）**
+
+```
+请研究以上18个GitHub项目，帮我搭建一套专属的AI动画制作工作流。
+
+1. 逐一阅读官方文档，检查安全性、运行环境、依赖关系和兼容性，区分Skills、代码库、独立软件及素材平台，按需配置，避免重复安装。
+
+2. 当我提供参考视频时，自动分析镜头构图、视觉风格、配色、字体、运动轨迹、转场方式、动画节奏及声音设计。
+
+3. 根据我的创作需求选择合适的工具组合，先输出分镜脚本和制作方案，再制作一段5～10秒的预览样片。
+
+4. 优先采用可编辑、可复用的代码动画方案，将文案、图片、配色、价格、动画速度等设置为独立可调参数。
+
+5. 根据背景音乐自动分析节拍，完成动画卡点、字幕对齐和音画同步。
+
+6. 渲染完成后抽帧检查，排查文字溢出、画面遮挡、动画卡顿、字幕错位等问题。
+
+7. 最终交付MP4成片、完整工程源码、素材目录及参数修改说明。
+
+8. 将验证通过的制作经验整理为可复用的动画制作Skill，今后根据我的需求自动调用。
+
+无法运行的项目明确说明原因，涉及付费服务或新增敏感权限时先征求我的同意。
+```
+
+**中文译文**：原文为中文
+
+**原文说明**：原文取自 @loi_jinli 帖子 2134560937780842579 正文中给出的提示词，中文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+请研究以上{{N}}个GitHub项目，帮我搭建一套专属的{{类型}}制作工作流。
+
+1. 逐一阅读官方文档，检查安全性、运行环境、依赖关系和兼容性，...
+...
+8. 将验证通过的制作经验整理为可复用的{{类型}}制作Skill，今后根据我的需求自动调用。
+
+无法运行的项目明确说明原因，涉及付费服务或新增敏感权限时先征求我的同意。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Muse（帖子所述）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C321 · 动画简报填空模板：影片一句话、主角及占比、时长帧率速度、按秒分的节拍、外观三要素和禁止出现的默认效果
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2135151437453631831
+- 发布时间：2026-12-22 07:12（Asia/Shanghai）
+- 互动快照：主帖 赞 355 · 收藏 1181 · 转 31 · 引用 6 · 回复 7（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：E 代码生成视频
+
+**好在哪里**：用六个固定标签把动画需求拆成可填的槽位。节拍一行按秒列出开场、问题、最大时刻和收尾，并标明循环回到 0。外观限定三个颜色、一种材质和一个光照方向，逼迫做取舍。最后单列禁止项，用来排除常见的默认效果。
+
+**原文（原语言，逐字保留）**
+
+```
+FILM      <one sentence: who wants what, and what gets in the way>
+HERO      <who, how big: at least 25% of the frame width in main shots>
+CLOCK     <seconds> at 60 fps, <bpm> bpm, seamless loop
+BEATS     0.0 <already moving> / 2.0 <problem> / 5.0 <biggest moment> / 8.0 <settle> / 10.0 = 0.0
+LOOK      <3 hex colours>, <one material>, <one light direction>
+BANS      <the defaults you never want to see>
+```
+
+**中文译文**
+
+```
+影片      <一句话：谁想要什么，以及什么阻碍了他>
+主角      <是谁，多大：在主要镜头中至少占画面宽度的 25%>
+时钟      <秒数>，60 fps，<bpm> bpm，无缝循环
+节拍      0.0 <已经在动> / 2.0 <问题出现> / 5.0 <最大的时刻> / 8.0 <安定下来> / 10.0 = 0.0
+外观      <3 个十六进制颜色>，<一种材质>，<一个光照方向>
+禁止      <你永远不想看到的那些默认效果>
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章正文中的代码块（article.entities.code 第 17 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+FILM      <{{一句话故事}}>
+HERO      <{{主角及画面占比}}>
+CLOCK     <{{秒数}}> at 60 fps, <{{bpm}}> bpm, seamless loop
+BEATS     0.0 <{{开场}}> / {{t1}} <{{问题}}> / {{t2}} <{{最大时刻}}> / {{t3}} <{{收尾}}> / {{总时长}} = 0.0
+LOOK      <{{3 个颜色}}>, <{{材质}}>, <{{光照方向}}>
+BANS      <{{禁止的默认效果}}>
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　✓示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude（文章主题为 Opus 5.6 动态设计）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C322 · 制作 4 秒无缝循环动画：规定只用 t 驱动、不用随机和时间函数，写清主角动作的物理细节、配色和循环帧范围，先交计划和 4 张静帧
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2135151437453631831
+- 发布时间：2026-12-22 07:12（Asia/Shanghai）
+- 互动快照：主帖 赞 355 · 收藏 1181 · 转 31 · 引用 6 · 回复 7（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：E 代码生成视频
+
+**好在哪里**：规则部分禁止随机数、Date 和 CSS 动画，保证可重复渲染，时间统一从 timing.json 读取。动作部分写出拉伸、压扁、地面形变等具体数值。循环部分明确帧范围，避免首尾重复一帧。流程上先给两句话计划，再出 4 张关键静帧并指出最弱的一张修好。
+
+**原文（原语言，逐字保留）**
+
+```
+Read film.html and timing.json. Make a new seamless 4 s loop in film.html, 1920x1080, 60 fps.
+
+RULES     One canvas with id "film". window.renderAt(t) draws second t from t alone.
+          No Math.random, no Date, no CSS animation. Keep the helper functions and window.READY.
+          Read every time from timing.json with fetch. Type no times into the code.
+HERO      <a round little creature with two dark eyes>, at least 25% of the frame width.
+ACTION    He bounces left and right. Each landing is a "bounce" event.
+MOTION    x is linear, y is a parabola. He stretches with speed up to 1.16 and squashes
+          to 0.6 on contact, volume kept. The floor is a thick string that dips where he
+          lands and rings at 4 Hz until it is still. Eyes look at the next landing spot.
+LOOK      Background <deep green 0F6E66>, hero <orange D97757>, one cream accent.
+          One light from the upper left, a contact shadow that shrinks as he rises.
+LOOP      Frame 240 would equal frame 0. Render frames 0 to 239.
+FIRST     Tell me the plan in two sentences. Then make 4 stills: contact, going up, top,
+          coming down. Put them in one sheet, name the weakest one, fix it, then stop.
+```
+
+**中文译文**
+
+```
+阅读 film.html 和 timing.json。在 film.html 中制作一个新的无缝 4 秒循环，1920x1080，60 fps。
+
+规则      一个 id 为 "film" 的 canvas。window.renderAt(t) 只根据 t 绘制第 t 秒。
+          不用 Math.random，不用 Date，不用 CSS 动画。保留辅助函数和 window.READY。
+          用 fetch 从 timing.json 读取每个时间。不要把时间写进代码。
+主角      <一个圆滚滚的小生物，有两只深色眼睛>，至少占画面宽度的 25%。
+动作      他左右弹跳。每次落地都是一个 "bounce" 事件。
+运动      x 是线性的，y 是抛物线。他随速度拉伸，最多到 1.16，接触时压扁
+          到 0.6，体积保持不变。地面是一根粗绳，在他落地处下陷，并以 4 Hz 振动直到静止。
+          眼睛看向下一个落点。
+外观      背景 <深绿色 0F6E66>，主角 <橙色 D97757>，一个奶油色点缀。
+          一束来自左上方的光，接触阴影随他升高而缩小。
+循环      第 240 帧会等于第 0 帧。渲染第 0 到 239 帧。
+首先      用两句话告诉我计划。然后做 4 张静帧：接触、上升、最高点、
+          下落。把它们放在一张图里，指出最弱的一张，修好它，然后停下。
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章正文中的代码块（article.entities.code 第 15 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Read film.html and timing.json. Make a new seamless {{时长}} s loop in film.html, 1920x1080, 60 fps.
+
+RULES     ...
+HERO      <{{主角}}>
+ACTION    {{动作}}
+MOTION    ...
+LOOK      ...
+LOOP      ...
+FIRST     Tell me the plan in two sentences. Then make 4 stills: ... name the weakest one, fix it, then stop.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　✓示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude（文章主题为 Opus 5.6 动态设计）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C323 · 套娃吉祥物 10 秒循环 3D 动画：按秒写出 2 秒周期内的动作，指定五种材质顺序、装配间隙、布景镜头、材质音效和循环条件
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2135151437453631831
+- 发布时间：2026-12-22 07:12（Asia/Shanghai）
+- 互动快照：主帖 赞 355 · 收藏 1181 · 转 31 · 引用 6 · 回复 7（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：E 代码生成视频
+
+**好在哪里**：主角引用已有的 GLB 模型，并规定画面占比范围。一个 2 秒周期按 0.0 到 2.0 秒逐段写出动作和数值。五种材质按顺序列出，装配写明壁厚、唇边和间隙并要求数值检查。声音为每种材质指定音色，循环条件写成姿态是 t mod 10 的函数。
+
+**原文（原语言，逐字保留）**
+
+```
+use glint: Make "Nesting Clawds", a 10 second endless loop, 1920x1080, 60 fps, no text.
+
+HERO: my mascot from models/mascot.glb, crisp black eyes in every material. He is a nesting doll and fills 45 to 65% of frame height.
+
+CYCLE: 5 mascots, 2.0 s each, 120 bpm.
+0.0 s he stands on a turntable, looks at us, shows his own emotion.
+0.7 s he takes a breath: squash 0.88.
+1.0 s his top pops up, tips back and shows the dark inside.
+1.2 s the smaller one inside (scale 0.60) hops out and grows to 1.0 in the air, while the turntable spins 90 degrees under him.
+1.75 s he lands with a springy squash.
+2.0 s the old lid clicks shut on the old base, now small, behind him.
+
+MATERIALS, in order: glazed terracotta D97757, white porcelain with hand-painted cobalt, honey glass you can see through, brushed brass, raspberry felt. The felt one opens to the terracotta one.
+
+FIT: wall 0.45 units, a real lip 0.5 high, clearance 0.03. No intersections, checked numerically.
+
+SET: colour studio, warm key, 85 mm macro lens, shallow focus that follows the jumper. Each pop sends a new background colour out in a circle: teal, vermilion, plum, cobalt, marigold.
+
+SOUND: code only, -14 LUFS. Each material has its own voice (clay knock, china clink, glass ting, brass ring, soft pop) and the five pops climb one melody.
+
+LOOP: every pose is a function of t mod 10. Frame 600 equals frame 0.
+```
+
+**中文译文**
+
+```
+use glint: 制作 "Nesting Clawds"，一个 10 秒的无限循环，1920x1080，60 fps，无文字。
+
+主角：我在 models/mascot.glb 里的吉祥物，在每种材质下都有清晰的黑色眼睛。他是一个套娃，占画面高度的 45% 到 65%。
+
+周期：5 个吉祥物，每个 2.0 秒，120 bpm。
+0.0 秒 他站在转台上，看着我们，展现自己的情绪。
+0.7 秒 他吸一口气：压扁到 0.88。
+1.0 秒 他的顶部弹起，向后翻开，露出深色的内部。
+1.2 秒 里面较小的那个（缩放 0.60）跳出来，在空中长大到 1.0，同时转台在他下方旋转 90 度。
+1.75 秒 他落地，带有弹性的压扁。
+2.0 秒 旧盖子在他身后咔哒一声合在旧底座上，此时已经变小。
+
+材质，按顺序：上釉陶土 D97757、手绘钴蓝的白瓷、能看透的蜂蜜色玻璃、拉丝黄铜、覆盆子色毛毡。毛毡那个打开后变成陶土那个。
+
+贴合：壁厚 0.45 单位，真实的唇边高 0.5，间隙 0.03。不得穿插，需数值检查。
+
+布景：彩色摄影棚，暖色主光，85 mm 微距镜头，浅景深跟随跳跃者。每次弹开都会让一种新的背景色以圆形扩散出去：青色、朱红、梅红、钴蓝、金盏花黄。
+
+声音：只用代码，-14 LUFS。每种材质有自己的声音（陶土敲击、瓷器轻碰、玻璃叮、黄铜鸣、轻柔的噗声），五次弹开逐级上行一段旋律。
+
+循环：每个姿态都是 t mod 10 的函数。第 600 帧等于第 0 帧。
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章正文中的代码块（article.entities.code 第 21 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+use {{工具}}: Make "{{片名}}", a {{时长}} second endless loop, 1920x1080, 60 fps, no text.
+
+HERO: {{主角}}
+
+CYCLE: {{周期}}
+{{按秒动作}}
+
+MATERIALS, in order: {{材质}}
+
+FIT: {{装配要求}}
+
+SET: {{布景与镜头}}
+
+SOUND: {{声音}}
+
+LOOP: every pose is a function of t mod {{时长}}. Frame {{总帧数}} equals frame 0.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude（文章中通过 glint 调用）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C324 · 「口袋星球」12 秒循环 3D 影片：按主角、世界、建造、细节、表演、光照、摄像机、声音分栏，四个区域逐一描述，先完成一个区域并交 6 张静帧
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2135151437453631831
+- 发布时间：2026-12-22 07:12（Asia/Shanghai）
+- 互动快照：主帖 赞 355 · 收藏 1181 · 转 31 · 引用 6 · 回复 7（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：E 代码生成视频
+
+**好在哪里**：用标签分栏组织需求，每栏只管一类要素。世界部分列出四个区域，每个区域有具体的构成物。建造部分规定时间决定画面、部件的运动方式和建造顺序；表演部分要求眼睛先动再动身体，并列出几个小动作。步骤上先完成一个区域、交 6 张静帧并等待确认。
+
+**原文（原语言，逐字保留）**
+
+```
+Make "Pocket Planet", a 12 second 3D film in three.js that loops perfectly. 1920x1080, 60 fps, with sound.
+
+HERO: my mascot, a soft rounded clay box in #D97757 with four short feet, two small arms and shiny black eyes. He rides a small wooden board. Always in focus, about 30% of the picture width.
+
+WORLD: a tiny planet that turns once in 12 seconds. Houses build themselves in front of him and fold away behind him.
+1. Harbour made of teapots.
+2. Forest of mushrooms and brass gears.
+3. Snow hills made of wool, with an observatory.
+4. Fair at sunset, with a paper Ferris wheel.
+
+BUILD: the time t decides every picture. Every part has a home, a start time, a curved flight, a spin and a small bounce when it lands. Order: floor, walls, roof, lights.
+
+DETAIL: no plain boxes, cones or balls. Use round edges, seams, tiles and small colour changes. Make everything in code.
+
+ACTING: the eyes move first, then the body. He looks at the next house, hops over a root, looks at a snowflake on his nose, ducks under a log and waves at a balloon.
+
+LIGHT: one warm sun, soft shadows, real light from the windows. One sky colour per region.
+
+CAMERA: long lens, soft background, slow movement that ends where it started.
+
+SOUND: 120 bpm. One tune over four chords. Every landing makes the sound of its material.
+
+STEPS: finish one region first. Show me 6 stills and wait. Then check the motion, render and measure the file.
+```
+
+**中文译文**
+
+```
+制作 "Pocket Planet"，一部 12 秒、在 three.js 中完美循环的 3D 影片。1920x1080，60 fps，带声音。
+
+主角：我的吉祥物，一个柔软圆润的陶土盒子，颜色 #D97757，有四只短脚、两只小手臂和闪亮的黑眼睛。他坐在一块小木板上。始终对焦，约占画面宽度的 30%。
+
+世界：一颗在 12 秒内自转一周的小行星。房子在他面前自己建造起来，在他身后折叠消失。
+1. 由茶壶组成的港口。
+2. 由蘑菇和黄铜齿轮组成的森林。
+3. 由羊毛做成的雪山，带一座天文台。
+4. 日落时的集市，有一个纸做的摩天轮。
+
+建造：时间 t 决定每一个画面。每个部件都有一个归位点、一个开始时间、一段弧形飞行、一次旋转和落地时的小弹跳。顺序：地板、墙、屋顶、灯光。
+
+细节：不要普通的方块、圆锥或球。使用圆角、接缝、瓦片和小的颜色变化。一切都用代码制作。
+
+表演：眼睛先动，然后是身体。他看向下一栋房子，跳过一条树根，看落在鼻子上的雪花，低头躲过一根木头，并向一个气球挥手。
+
+光照：一个暖色太阳，柔和的阴影，窗户发出真实的光。每个区域一种天空颜色。
+
+摄像机：长焦镜头，柔和的背景，缓慢移动并回到起点。
+
+声音：120 bpm。一段旋律，四个和弦。每次落地都发出其材质的声音。
+
+步骤：先完成一个区域。给我看 6 张静帧并等待。然后检查运动，渲染并测量文件。
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章正文中的代码块（article.entities.code 第 30 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Make "{{片名}}", a {{时长}} second 3D film in three.js that loops perfectly. 1920x1080, 60 fps, with sound.
+
+HERO: {{主角}}
+
+WORLD: {{世界}}
+1. {{区域 1}}
+...
+BUILD: ...
+DETAIL: ...
+ACTING: ...
+LIGHT: ...
+CAMERA: ...
+SOUND: ...
+
+STEPS: finish one region first. Show me {{N}} stills and wait. Then check the motion, render and measure the file.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude（文章主题为 Opus 5.6 动态设计）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C325 · 让没参与制作的评审者只看画面挑错：画格表、残影、接触帧、首尾接缝、缩小灰度五项检查，输出按严重程度排序的问题表
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2135151437453631831
+- 发布时间：2026-12-22 07:12（Asia/Shanghai）
+- 互动快照：主帖 赞 355 · 收藏 1181 · 转 31 · 引用 6 · 回复 7（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：E 代码生成视频
+
+**好在哪里**：开头声明评审者没有参与制作，并且先不看源码，减少先入为主。五项检查各有具体做法：均匀抽帧、叠加看运动轨迹、放大看落地前后、放大首尾差、缩小灰度看辨识度。输出规定为表格，包含时间、问题、测得数值和负责人，最多 7 行，最后列出无法从画面判断的内容。
+
+**原文（原语言，逐字保留）**
+
+```
+You did not build this film. Find what is wrong with it. Do not open the source yet.
+
+1. SHEET      24 frames, evenly spaced, 6 x 4, with the time under each one.
+2. GHOSTS     For the 3 fastest moves: 9 frames laid over each other, so I see the arc.
+3. CONTACT    For every landing: 2 frames before, the contact, 2 frames after, zoomed on
+              the feet.
+4. SEAM       Last frame, first frame, and their difference made 8 times brighter.
+5. SQUINT     Every shot in grey at 160 px wide. Can you still tell who the hero is?
+
+Then report a table: time | what is wrong | measured number | who fixes it.
+Worst first, max 7 rows. At the end list what you could not check from pictures.
+```
+
+**中文译文**
+
+```
+这部影片不是你做的。找出它哪里有问题。先不要打开源码。
+
+1. 画格表    24 帧，均匀间隔，6 x 4 排列，每帧下方标注时间。
+2. 残影      对 3 个最快的动作：把 9 帧叠在一起，让我看到运动轨迹。
+3. 接触      对每一次落地：接触前 2 帧、接触瞬间、接触后 2 帧，放大脚部。
+4. 接缝      最后一帧、第一帧，以及它们的差值并增亮 8 倍。
+5. 眯眼看    每个镜头转成灰色并缩到 160 px 宽。你还能分辨出谁是主角吗？
+
+然后报告一张表：时间 | 哪里有问题 | 测得的数值 | 由谁修复。
+最严重的排在前面，最多 7 行。最后列出哪些是你无法从画面中检查的。
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章正文中的代码块（article.entities.code 第 31 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+You did not build this film. Find what is wrong with it. Do not open the source yet.
+
+1. SHEET      {{抽帧方式}}
+2. GHOSTS     ...
+3. CONTACT    ...
+4. SEAM       ...
+5. SQUINT     ...
+
+Then report a table: time | what is wrong | measured number | who fixes it.
+Worst first, max {{N}} rows. At the end list what you could not check from pictures.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude（文章中的 reviewer 角色）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C326 · 给代码动画配乐：按情绪、速度、和弦、旋律、打击和静默逐项写要求，旋律跟随主角动作，高潮前留静默，再用频谱图自查
+
+- 作者：wood @woodxbt
+- 链接：https://x.com/woodxbt/status/2135151437453631831
+- 发布时间：2026-12-22 07:12（Asia/Shanghai）
+- 互动快照：主帖 赞 355 · 收藏 1181 · 转 31 · 引用 6 · 回复 7（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：E 代码生成视频
+
+**好在哪里**：用标签分行写配乐要求，速度和画面事件对齐到同一节拍网格。旋律要求跟随主角升降，只用当前和弦的音。打击声按动作类型区分，并让声像跟随主角位置。要求高潮前留出静默，最后生成频谱图检查每个事件是否有打击声，并说明哪些无法凭图判断。
+
+**原文（原语言，逐字保留）**
+
+```
+Write the score for this film into timing.json. Change no picture events.
+MOOD      <curious, then proud>
+TEMPO     <120> bpm. Beat = 0.5 s. Every picture event already sits on the grid.
+CHORDS    F - Am - Bb - Dm - C, one per bar (2 s), as pads with 3 notes each. Last chord leads back
+          to the first, because this is a loop.
+MELODY    5 to 7 plucks that follow the hero: up when he rises, down when he falls.
+          Notes only from the current chord. The biggest moment gets the highest note.
+HITS      Heavy landing: impact at note 36 to 41. Small contact: tick. Fast move: whoosh
+          that ends exactly on its event. Pan follows the hero's x position.
+SILENCE   Leave 0.3 s with no hit and no melody right before the biggest moment.
+THEN      Run score.py. Make spectrogram.png with numpy or ffmpeg, a thin line at every event. Look at it:
+          is there a hit on every line, a gap before the climax, no mud under 200 Hz?
+          Tell me in three lines what you see and what you cannot judge without ears.
+```
+
+**中文译文**
+
+```
+把这部影片的配乐写进 timing.json。不要改动任何画面事件。
+情绪      <好奇，然后自豪>
+速度      <120> bpm。一拍 = 0.5 秒。每个画面事件都已经落在节拍网格上。
+和弦      F - Am - Bb - Dm - C，每小节（2 秒）一个，用每个 3 个音的铺底音色。最后一个和弦要引回
+          第一个，因为这是一个循环。
+旋律      5 到 7 个拨弦音跟随主角：他上升时上行，下落时下行。
+          只用当前和弦里的音。最大的时刻用最高的音。
+打击      重落地：在音符 36 到 41 处加撞击声。小接触：滴答声。快速动作：嗖声，
+          正好在对应事件处结束。声像跟随主角的 x 位置。
+静默      在最大的时刻之前，留出 0.3 秒没有打击声和旋律。
+然后      运行 score.py。用 numpy 或 ffmpeg 生成 spectrogram.png，在每个事件处画一条细线。看一看：
+          每条线上是否都有打击声，高潮前是否有空隙，200 Hz 以下是否没有浑浊？
+          用三行告诉我你看到了什么，以及哪些是不靠耳朵无法判断的。
+```
+
+**原文说明**：原文取自 @woodxbt 的 X 文章正文中的代码块（article.entities.code 第 10 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Write the score for this film into timing.json. Change no picture events.
+MOOD      <{{情绪}}>
+TEMPO     <{{速度}}> bpm. ...
+CHORDS    {{和弦进行}}
+MELODY    ...
+HITS      ...
+SILENCE   ...
+THEN      Run score.py. Make spectrogram.png ... Look at it: ...
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　✓示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude（文章主题为 Opus 5.6 动态设计）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C340 · 一句提示词：用 threejs 纯代码制作一支混合风格、快节奏、主题为追击的动画，镜头设计和视觉风格完全交给模型，要求自主迭代、不要降低标准
+
+- 作者：Eian @EianLu
+- 链接：https://x.com/EianLu/status/2135321973333139521
+- 发布时间：2026-12-22 18:30（Asia/Shanghai）
+- 互动快照：主帖 赞 140 · 收藏 129 · 转 15 · 引用 4 · 回复 25（抓取于 2026-12-23 约 06:58–07:00（Asia/Shanghai，早报补录读取））
+- 早报/周报：X 早报 2026-12-23「提示词与命令」收录；互动 赞 140、收藏 129，未达普通门槛，以早报收录作为入选理由
+- 场景：E 代码生成视频
+
+**好在哪里**：只限定主题、技术和节奏，镜头设计和视觉风格明确交给模型决定，并写明「完全自主的创作权利」。最后要求自主迭代、自主更新、不要降低标准，用一句话给出质量底线。与作者 12-20 所说「少限定技术路线，把画面描述清楚」相比，这条连画面也交给模型，适合观察模型自主发挥。
+
+**原文（原语言，逐字保留）**
+
+```
+请制作一支混合风格的动画，主题为追击，用threejs纯代码制作，快节奏，风格鲜明，镜头设计、视觉风格完全由你决定。你有完全自主的创作权利，请自主迭代、自主更新，不要降低你的标准。
+```
+
+**中文译文**：原文为中文
+
+**原文说明**：原文取自 @EianLu 帖子 2135321973333139521 正文「提示词：」之后、视频链接之前的一句，中文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+请制作一支混合风格的动画，主题为{{主题}}，用{{技术}}纯代码制作，{{节奏}}，风格鲜明，镜头设计、视觉风格完全由你决定。你有完全自主的创作权利，请自主迭代、自主更新，不要降低你的标准。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：未注明
+
+**状态**：已入库（早报补录：2026-12-23）　**复查日期**：2027-03-23
 
 ---

@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-23",
+ "kind": "digest_backfill",
+ "sources": [
+  "X 早报 · 2026-12-20 至 12-22（合并补发）",
+  "X 早报 2026-12-23"
+ ],
+ "filed": [
+  {
+   "id": "C336",
+   "key": "claudedevs_long_session_setup",
+   "scenario": "C",
+   "digest_day": "合并补发 12-20",
+   "title": "为长时间会话设置仓库：列出说明文件、自动模式、deny 规则、沙箱、云端环境、检查、Stop hook、CI、审阅、Projects 十点目标，先只读盘点并出差距表，再逐项提问、在新分支上经确认后修改，最后用故意弄坏的测试证明检查有效",
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+   "prompt_page_url": null,
+   "report_source": "X 早报 · 2026-12-20 至 12-22（合并补发）12-20「教程与干货」收录 @dotey 帖，早报说明「原文末尾附一段配置提示词」；提示词原文取自 Claude Devs 官方文章（官方来源，不看互动）"
+  },
+  {
+   "id": "C337",
+   "key": "eianlu_muse_phone_signup",
+   "scenario": "B",
+   "digest_day": "合并补发 12-21",
+   "title": "委托 Agent 按官方 Skill 注册一个免费美加号码：不绑卡、不充值、不开自动续费，验证码到邮箱后停下等人转发，api_key 不打印到聊天而是存进安全位置，开通后回报号码状态、续费日和剩余额度",
+   "url": "https://x.com/EianLu/status/2134566221895082043",
+   "prompt_page_url": null,
+   "report_source": "X 早报 · 2026-12-20 至 12-22（合并补发）12-21「提示词与命令」收录；互动 赞 72、收藏 117，收藏/赞 ≥ 0.5 且收藏 ≥ 100，过收藏比门槛；早报收录亦为入选理由"
+  },
+  {
+   "id": "C338",
+   "key": "morganlinton_read_link_ask",
+   "scenario": "L",
+   "digest_day": "12-23",
+   "title": "用新模型之前先让智能体读一份说明链接，思考它如何适用于自己的工作，并提出问题来调整协作方式",
+   "url": "https://x.com/morganlinton/status/2135130339479896485",
+   "prompt_page_url": null,
+   "report_source": "X 早报 2026-12-23「提示词与命令」收录（@berryxia 转述 @morganlinton）；原作者帖 赞 6447、收藏 15733，过普通门槛"
+  },
+  {
+   "id": "C339",
+   "key": "dimillian_zombie_shooter",
+   "scenario": "H",
+   "digest_day": "12-23",
+   "title": "原创高写实第一人称僵尸射击游戏：废弃巴黎地铁站，自定义 WebGPU 引擎在桌面浏览器运行，按画面、枪战、玩法、执行四部分提要求，并要求持续试玩、截图录像评估、性能分析并迭代，交付可玩的本地版本",
+   "url": "https://x.com/Dimillian/status/2135450206284214565",
+   "prompt_page_url": "https://x.com/Dimillian/status/2135453437533868283",
+   "report_source": "X 早报 2026-12-23「提示词与命令」收录；线程开篇 赞 237、收藏 99，提示词所在回复 赞 32、收藏 48，未达普通门槛，以早报收录作为入选理由"
+  },
+  {
+   "id": "C340",
+   "key": "eianlu_threejs_chase",
+   "scenario": "E",
+   "digest_day": "12-23",
+   "title": "一句提示词：用 threejs 纯代码制作一支混合风格、快节奏、主题为追击的动画，镜头设计和视觉风格完全交给模型，要求自主迭代、不要降低标准",
+   "url": "https://x.com/EianLu/status/2135321973333139521",
+   "prompt_page_url": null,
+   "report_source": "X 早报 2026-12-23「提示词与命令」收录；互动 赞 140、收藏 129，未达普通门槛，以早报收录作为入选理由"
+  }
+ ],
+ "resource_index": [
+  {
+   "handle": "@dotey",
+   "note": "合并补发 12-21「教程与干货」及「今日可动手」：让 Agent 读 X 帖子或 X Article 时用 fxtwitter API。原帖只有「只要告诉你的 Agent 用 fxtwitter 请求即可」，早报代码块里的英文一句是早报转写，不是原帖原文；属经验说明",
+   "url": "https://x.com/dotey/status/2134778081307173318"
+  },
+  {
+   "handle": "@poteto",
+   "note": "合并补发 12-21「提示词与命令」及「今日可动手」：纠正 Agent 时对它说「shift left」。只有两个词，不是完整提示词（@dexhorthy 2134708945508016447 只解释这个词的意思）",
+   "url": "https://x.com/poteto/status/2134680206749352047"
+  },
+  {
+   "handle": "@EianLu",
+   "note": "合并补发 12-20「提示词与命令」：给能力强的模型写提示词时少限定技术路线、把画面描述清楚。属经验，无提示词原文",
+   "url": "https://x.com/EianLu/status/2134098893780799917"
+  },
+  {
+   "handle": "@Dimillian",
+   "note": "合并补发 12-20「提示词与命令」：持续任务中途插话提问或调整没问题。属经验，无提示词原文",
+   "url": "https://x.com/Dimillian/status/2134191674335322269"
+  },
+  {
+   "handle": "@gregisenberg",
+   "note": "合并补发 12-22「提示词与命令」：用 OpenAI Skydive 搭注册转化优化循环的四步。是给人看的步骤说明，不是交给模型的完整提示词",
+   "url": "https://x.com/gregisenberg/status/2134831458250326025"
+  },
+  {
+   "handle": "@op7418",
+   "note": "12-23「提示词与命令」及「今日可动手」：年终写信提示词。帖子正文只有评论，作者回复也没有提示词文字，原文只在配图里；早报从图上抄录的文字不作为原帖原文入库",
+   "url": "https://x.com/op7418/status/2135417868393340992"
+  },
+  {
+   "handle": "@DanielZambrini",
+   "note": "12-23「值得收藏」：一句提示词用 Opus 5.6 做出「松鼠眼中的世界」。原帖、作者在该线程下的回复及作者近期帖子里都没有提示词原文；@dotey 2135431288467447837 说「提示词见原推」，但原推里没有",
+   "url": "https://x.com/DanielZambrini/status/2135352552531108343"
+  },
+  {
+   "handle": "@Saccc_c",
+   "note": "12-23「值得收藏」：Opus 5.6 两小时做出日式场景动画，作者称只给了一张参考图。作品展示，无提示词原文",
+   "url": "https://x.com/Saccc_c/status/2135322696422724024"
+  }
+ ],
+ "notes": "阅读 Page 未更新（每周才更新）。种子账号、疑似重复、GitHub、Drive 共享均未改。"
+}

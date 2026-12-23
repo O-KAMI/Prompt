@@ -1,13 +1,14 @@
 # D 编程
 
-共 6 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 23 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C015 · 新模型发布后的全项目体检：改有把握的，其余列给我
 
 - 作者：Alex Albert @alexalbert__
 - 链接：https://x.com/alexalbert__/status/2119884951550386671
 - 发布时间：2026-11-10 04:08（Asia/Shanghai）
-- 互动快照：主帖 赞 10080 · 收藏 18761 · 转 541
+- 互动快照：主帖 赞 10080 · 收藏 18730 · 转 542 · 引用 230 · 回复 356；提示词所在回复 赞 10080 · 收藏 18730 · 转 542 · 引用 230 · 回复 356（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：D 编程
 
 **好在哪里**：一句话同时给了范围（整个项目）、查什么（坏的、不一致的、低效的、不再需要的）和授权边界（有把握的直接改，没把握的列出来让人审）。授权分层是它最值得学的地方。@dotey 有中文转述（帖子 2119894229581508868），记为「也见于」。
@@ -44,6 +45,7 @@ Read this entire {{项目/目录}} and find everything that’s {{问题类型}}
 - 链接：https://code.claude.com/docs/en/best-practices
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：D 编程
 
 **好在哪里**：评审任务三件事都写了：对照什么（SPEC.md）、查什么（每条要求是否实现、列出的边界是否有测试）、报什么（影响正确性的缺口，跳过风格）。官方在旁注里特别说明「跳过风格」不能删，否则评审者总会找出点什么，最终堆出多余的抽象层。
@@ -80,6 +82,7 @@ use a subagent to review the {{变更}} against {{规格文件}}, check every re
 - 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：本机 curl 被重定向到地区不可用页（claude.com/app-unavailable-in-region），属本机出口限制；网页读取工具能读到正文，页面仍在
 - 场景：D 编程
 
 **好在哪里**：用四个维度（范围、文档、防御性代码、抽象）各写一条「不要」，并给出判断基准：「复杂度刚好够当前任务」。针对的是模型爱顺手重构、多加注释和校验的毛病。
@@ -144,6 +147,7 @@ Avoid over-engineering. Only make changes that are directly requested or clearly
 - 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：本机 curl 被重定向到地区不可用页（claude.com/app-unavailable-in-region），属本机出口限制；网页读取工具能读到正文，页面仍在
 - 场景：D 编程
 
 **好在哪里**：一个「先查证再回答」的短块：用户提到文件就必须先读；没调查就不作断言，除非确定。用于降低代码库问答中的幻觉。
@@ -189,7 +193,8 @@ Never speculate about {{对象}} you have not opened. If the user references {{�
 - 作者：Philipp Schmid @_philschmid
 - 链接：https://x.com/_philschmid/status/2128516609539231818
 - 发布时间：2026-12-03 23:48（Asia/Shanghai）
-- 互动快照：主帖 赞 148 · 收藏 231 · 转 5（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 148 · 收藏 232 · 转 5 · 引用 2 · 回复 7；提示词所在回复 赞 148 · 收藏 232 · 转 5 · 引用 2 · 回复 7（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：D 编程
 
 **好在哪里**：把“优化一下”变成可验证的循环：先写明优化目标（延迟、吞吐、构建时间、包体积、成本），改动前跑指定的基准命令记录基线，每次改动后重跑，只保留指标确有提升、并且通过测试、没有视觉或功能回退的改动。验收方式写在提示词里。
@@ -232,7 +237,8 @@ Run [exact benchmark command] before making changes and record the baseline. Run
 - 作者：数字生命卡兹克 @Khazix0918
 - 链接：https://x.com/Khazix0918/status/2131732895127794016
 - 发布时间：2026-12-12 20:48（Asia/Shanghai）
-- 互动快照：主帖 赞 456 · 收藏 475 · 转 40（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 576 · 收藏 592 · 转 53 · 引用 13 · 回复 62（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：D 编程
 
 **好在哪里**：在 C002 的“100 倍”思路上加了约束和授权：要求保证质量，允许质疑现有协同架构、技术选型和实现方式，甚至思考某些工作是否还有必要，并要求“基于真实的代码和最近的运行数据”寻找性能极限，避免空谈。
@@ -258,5 +264,1358 @@ Run [exact benchmark command] before making changes and record the baseline. Run
 **适用模型**：GPT-6.3 Astra + Blender（原帖）
 
 **状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C092 · GOAL / CONTEXT / OUTPUT / BOUNDARY / VERIFY 五段式修 bug 提示词：给出复现路径、日志和正常提交，限定不改公共 API
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：D 编程
+
+**好在哪里**：用五个对齐的标签把修 bug 任务拆成目标、背景、输出、边界和验证：背景里给复现路径、日志文件和上一个正常提交，省去 Agent 猜测；输出要求同时交付修复、回归测试和更新日志说明；边界明确“不改公共 API、不碰 billing/”；验证写成可运行的检查（Playwright WebKit 复现通过、完整测试全绿），并补一句“部分受阻时完成其余部分并说明原因”，避免 Agent 遇到阻碍就整体停下。结构可直接套到其他修复任务。
+
+**原文（原语言，逐字保留）**
+
+```
+GOAL      Users on Safari can export the report as PDF again.
+CONTEXT   Broke after the Dec 3 deploy. Repro: /reports/42 -> Export.
+          Logs in @logs/safari-export.txt. Old working commit: a1f9c2e.
+OUTPUT    A fix + regression test + 3-line note for the changelog.
+BOUNDARY  Don't change the public API. Don't touch billing/.
+VERIFY    Repro passes in Playwright WebKit. Full test suite green.
+          If a blocker hits one part, finish the rest and tell me
+          exactly what you couldn't do and why.
+```
+
+**中文译文**
+
+```
+目标      让 Safari 用户重新能把报告导出为 PDF。
+背景      12 月 3 日部署后出现故障。复现路径：/reports/42 -> Export。
+          日志在 @logs/safari-export.txt。上一个正常的提交：a1f9c2e。
+输出      一个修复 + 回归测试 + 3 行更新日志说明。
+边界      不要改动公共 API。不要碰 billing/。
+验证      复现用例在 Playwright WebKit 中通过。完整测试套件全绿。
+          如果某个阻碍只影响其中一部分，完成其余部分，并准确告诉我
+          哪些没能做到以及原因。
+```
+
+**原文说明**：原文取自该帖 X 文章《GPT-6.3 Astra - how to get 101% of the best OpenAI model ( full prompting course)》正文中的代码块（“GOAL      Users on Safari can export the report as PDF again.”开头的示例），英文原文，逐字保留；示例中的日期、路径和提交号为作者示例。
+
+**可复用模板**
+
+```
+GOAL      {{完成后应为真的结果}}
+CONTEXT   {{出问题的背景}}. Repro: {{复现路径}}.
+          Logs in {{日志文件}}. Old working commit: {{正常提交}}.
+OUTPUT    {{修复}} + regression test + {{说明}}
+BOUNDARY  Don't change {{不能改的部分}}. Don't touch {{不能碰的目录}}.
+VERIFY    {{可运行的验证}}. Full test suite green.
+          If a blocker hits one part, finish the rest and tell me
+          exactly what you couldn't do and why.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex；文章所述），也适用于其他编程 Agent
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C093 · /goal 长任务：把代码库从 JavaScript 迁移到 TypeScript（成果、约束、可运行验证、按包汇报进度）
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：D 编程
+
+**好在哪里**：配合 Persistent 模式的 /goal 写法：一句话目标后分 Outcome、Constraints、Verification 三段，验证直接写成“tsc --strict 零错误通过、完整测试通过、报告 diff 统计”，让 Agent 能自己判断是否完成；约束写明不用显式 any、不改公共导出、非必要不升级依赖；最后规定按包汇报进度，没有变化就跳过，避免长任务里刷屏。
+
+**原文（原语言，逐字保留）**
+
+```
+/goal Migrate this codebase from JavaScript to TypeScript.
+
+Outcome:      Same behavior, every file in .ts, strict mode on.
+Constraints:  No explicit `any`. Don't change public exports.
+              Don't upgrade dependencies unless a type needs it.
+Verification: tsc --strict passes with zero errors.
+              Full test suite passes. Report the diff stats.
+
+Send a short update when you finish each package or change
+direction. If nothing changed, skip the update.
+```
+
+**中文译文**
+
+```
+/goal 把这个代码库从 JavaScript 迁移到 TypeScript。
+
+成果：        行为不变，每个文件都是 .ts，开启 strict 模式。
+约束：        不使用显式的 `any`。不改动公共导出。
+              除非类型需要，否则不升级依赖。
+验证：        tsc --strict 零错误通过。
+              完整测试套件通过。报告 diff 统计。
+
+每完成一个包或改变方向时，发一条简短进度更新。
+如果没有变化，就跳过这次更新。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（“/goal Migrate this codebase from JavaScript to TypeScript.”开头），英文原文，逐字保留。
+
+**可复用模板**
+
+```
+/goal {{一句话目标}}.
+
+Outcome:      {{完成后的状态}}
+Constraints:  {{约束 1}}
+              {{约束 2}}
+Verification: {{可运行的验证命令及通过标准}}
+              {{其他验证}}
+
+Send a short update when you finish each {{阶段单位}} or change
+direction. If nothing changed, skip the update.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex /goal，Persistent 模式；文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C105 · 小工具应用规格：先以产品经理和开发者身份列出最多 4 个页面及所需数据，再逐页写出可粘贴进 AI 应用搭建工具的构建说明，含登录、付款页和付款后流程
+
+- 作者：Parker 🐐 @DotComParker
+- 链接：https://x.com/DotComParker/status/2131390518462705732
+- 发布时间：2026-12-11 22:07（Asia/Shanghai）
+- 互动快照：主帖 赞 1891 · 收藏 7573 · 转 283 · 引用 132 · 回复 88（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：D 编程
+
+**好在哪里**：把“做一个小应用”拆成两步：先限定最多 4 个页面并列出每页需要的数据，控制范围；再把规格转成可以逐页粘贴进 AI 应用搭建工具的构建说明，并点名登录、付款页和付款成功后的流程这些容易漏掉的环节。
+
+**原文（原语言，逐字保留）**
+
+```
+I want to build a simple web app for [type of business owner]. The one job it does: [job]. Act as a product manager and a senior developer. First list the screens and the data each one needs, 4 screens max. Then write build instructions I can paste into an AI app builder, one screen at a time, including login, a payment page and what happens right after someone pays.
+```
+
+**中文译文**
+
+```
+我想为 [某类企业主] 做一个简单的网页应用。它只做一件事：[任务]。请扮演产品经理和资深开发者。先列出各个页面以及每个页面需要的数据，最多 4 个页面。然后写出我可以粘贴进 AI 应用搭建工具的构建说明，一次写一个页面，包括登录、付款页面，以及有人付款后紧接着发生什么。
+```
+
+**原文说明**：原文取自该帖 X 文章“9. AI-built apps and micro-tools”一节 “Copy-paste prompt:” 之后的一段，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+I want to build a simple web app for [{{目标用户}}]. The one job it does: [{{任务}}]. Act as a product manager and a senior developer. First list the screens and the data each one needs, {{数量}} screens max. Then write build instructions I can paste into an AI app builder, one screen at a time, including {{关键环节}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用对话模型 + AI 应用搭建工具（文章称从免费 AI 聊天开始）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C111 · /goal 长任务模板：一句话成果、约束、必须通过的验证、截止时间与可用子 Agent，每完成阶段或改变方向时汇报
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：D 编程
+
+**好在哪里**：短模板，是 /goal 长任务的空骨架：一句话写成果，再列约束，写明必须通过的验证方式（测试、指标或截图检查），加截止时间，并要求每完成一个阶段或改变方向时汇报。与同帖已入库的 C093 是同一写法，C093 是填好的 TypeScript 迁移实例，这条是可直接套用的模板。
+
+**原文（原语言，逐字保留）**
+
+```
+/goal [outcome in one sentence].
+Constraints: [tools, boundaries, things to avoid].
+Verification: [tests, metric, screenshot check] must pass.
+Deadline: ready for review by [time]. Use subagents if it helps.
+Update me when you finish a stage or change direction.
+```
+
+**中文译文**
+
+```
+/goal [用一句话写出成果]。
+约束：[工具、边界、要避免的事情]。
+验证：[测试、指标、截图检查] 必须通过。
+截止时间：[时间] 前准备好供审阅。如果有帮助可以使用子 Agent。
+每完成一个阶段或改变方向时告诉我。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[3]，“/goal [outcome in one sentence].”开头），英文原文，逐字保留；数据中末尾粘着的“Copy”已确认是复制按钮文字，未计入原文。
+
+**可复用模板**
+
+```
+/goal [{{一句话成果}}].
+Constraints: [{{约束}}].
+Verification: [{{验证方式}}] must pass.
+Deadline: ready for review by [{{时间}}]. Use subagents if it helps.
+Update me when you finish a stage or change direction.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex /goal，Persistent 模式；文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C114 · 以生产负责人身份自审刚完成的成果：按影响排出前 10 个问题（bug、缺失状态、安全、性能、需求外的产品缺口），逐项给证据，修复前 3 个并证明，其余列给我
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：D 编程
+
+**好在哪里**：让模型换到“必须在生产环境负责它的资深工程师”视角审查自己刚做完的东西；审查范围不只 bug，还包括缺失状态、安全、性能和需求没提到的产品缺口；每个问题都要有证据（文件行号、失败命令或截图）；只修前 3 个并证明修复有效，其余列成清单交给人决定。
+
+**原文（原语言，逐字保留）**
+
+```
+Audit what you just built as if you're the senior engineer who
+has to own it in production. Rank the top 10 issues by impact:
+bugs, missing states, security, performance, and product gaps
+the spec never mentioned. For each, show evidence (file:line,
+a failing command, or a screenshot). Then fix the top 3 and
+prove each fix. Leave the rest as a list for me.
+```
+
+**中文译文**
+
+```
+像那个必须在生产环境中负责它的资深工程师一样，
+审查你刚刚构建的东西。按影响大小排出前 10 个问题：
+bug、缺失的状态、安全、性能，以及
+需求里从未提到的产品缺口。对每个问题给出证据（文件:行号、
+一条失败的命令或一张截图）。然后修复前 3 个，
+并证明每一处修复有效。其余的列成清单留给我。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[6]，“Audit what you just built as if you're the senior engineer”开头），英文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+Audit what you just built as if you're the senior engineer who has to own it in production. Rank the top {{数量}} issues by impact: {{问题类型}}. For each, show evidence ({{证据形式}}). Then fix the top {{数量}} and prove each fix. Leave the rest as a list for me.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex；文章所述），也适用于其他编程 Agent
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C117 · GOAL / CONTEXT / BOUNDARY / VERIFY 四段式模板：先复现再修复、重跑复现、跑最小相关测试集并报告命令和结果，局部受阻时完成其余部分
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：D 编程
+
+**好在哪里**：短模板，是同帖 C092 五段式示例背后的空骨架：目标写“完成时应该成立的事情”，背景给复现步骤、日志和最后正常提交，边界写不能改的东西，验证写明先复现、修复、重跑复现、跑最小相关测试集并报告命令和结果；最后一句处理局部受阻的情况。与 C092 相比少了 OUTPUT 段，且是占位符模板而非实例。
+
+**原文（原语言，逐字保留）**
+
+```
+GOAL: [what should be true when you're done]
+CONTEXT: [repro steps, logs, last good commit]
+BOUNDARY: [what must not change]
+VERIFY: reproduce first, fix, re-run the repro, run the smallest
+relevant test suite, report commands and results.
+If a blocker hits one part, finish the rest and explain what's left.
+```
+
+**中文译文**
+
+```
+GOAL（目标）：[完成时应该成立的事情]
+CONTEXT（背景）：[复现步骤、日志、最后一个正常的提交]
+BOUNDARY（边界）：[哪些东西不能改变]
+VERIFY（验证）：先复现，再修复，重新运行复现步骤，运行最小的
+相关测试集，报告执行的命令和结果。
+如果某个阻碍只影响其中一部分，就完成其余部分，并说明还剩下什么。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[12]，“GOAL: [what should be true when you're done]”开头），英文原文，逐字保留（含原有换行）；数据中末尾粘着的“Copy”已确认是复制按钮文字，未计入原文。
+
+**可复用模板**
+
+```
+GOAL: [{{完成时应该成立的事情}}]
+CONTEXT: [{{复现步骤、日志、最后正常提交}}]
+BOUNDARY: [{{不能改变的东西}}]
+VERIFY: reproduce first, fix, re-run the repro, run the smallest relevant test suite, report commands and results.
+If a blocker hits one part, finish the rest and explain what's left.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex；文章所述），也适用于其他编程 Agent
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C206 · 给 vibe coding 仓库瘦身：先读原始记录、排 5 个架构假设，找 5 类臃肿来源和过期配置，只读报告标 PROVEN/GUESSED，批准后先补测试再删减
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2131796228723589265
+- 发布时间：2026-12-13 01:00（Asia/Shanghai）
+- 互动快照：主帖 赞 251 · 收藏 519 · 转 11（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 场景：D 编程
+
+**好在哪里**：针对 AI 写出来的仓库越改越重的问题，给出“先批准再动手”的瘦身流程：要求读原始记录而不是摘要；列出 5 类具体的臃肿来源（重复代码路径、没人改的开关、为未来预留的层、多处保存的状态、多余的缓存重试队列）；顺带检查过期的模型与档位配置；报告中每条结论标 PROVEN 或 GUESSED 并列出未检查项；批准后先补端到端测试锁住现有行为，再删减，最后像第一次使用的用户那样冷启动测试并报告失败。
+
+**原文（原语言，逐字保留）**
+
+```
+1. Read the repo, git log, docs and any transcripts I attach, never summaries. Flag gaps. State my goal in 3 sentences. Rank 5 architecture assumptions to question.
+2. Find 5 bloat sources: two code paths for one job; flags nobody changes; layers for a future that never came; state saved in 2+ places; caches, retries, queues for problems we never had.
+3. Check ~/.codex/config.toml, .codex/config.toml and agent instructions for possible leftovers: service_tier = "fast" (2x burn on Plus and Pro), ultrafast, pinned gpt-6.2, rules forcing full doc rereads per edit.
+4. Send a read only report first: goal, assumptions, stale configs, and a cut plan with current file and line counts and estimated cuts. Mark every claim PROVEN or GUESSED, list what went unchecked, then wait for approval.
+5. Once approved, branch off. Add minimal end to end tests for current behavior first, then cut duplicate code and extra conditionals hard without scattering complexity across 10 new files.
+6. Test cold like a first time user, compare before and after, report every failure.
+```
+
+**中文译文**
+
+```
+1. 阅读仓库、git log、文档以及我附上的任何对话记录，绝不读摘要。标出缺口。用 3 句话说明我的目标。排出 5 个值得质疑的架构假设。
+2. 找出 5 个臃肿来源：同一件事有两条代码路径；没人会改的开关；为从未到来的未来预留的层；保存在 2 处以上的状态；为从未出现过的问题准备的缓存、重试、队列。
+3. 检查 ~/.codex/config.toml、.codex/config.toml 和 Agent 指令中可能遗留的内容：service_tier = "fast"（在 Plus 和 Pro 上消耗翻倍）、ultrafast、固定的 gpt-6.2、强制每次编辑都重读完整文档的规则。
+4. 先发一份只读报告：目标、假设、过期配置，以及一份删减计划，写明当前文件和行数、预计删减量。把每条结论标为 PROVEN（已证实）或 GUESSED（猜测），列出未检查的内容，然后等待批准。
+5. 批准后，另开分支。先为当前行为添加最少的端到端测试，然后大幅删减重复代码和多余的条件判断，不要把复杂度分散到 10 个新文件里。
+6. 像第一次使用的用户那样冷启动测试，对比前后结果，报告每一个失败。
+```
+
+**原文说明**：原文取自 @Voxyz_ai 帖子正文 “paste this approval first prompt:” 之后的编号清单全文，英文原文。
+
+**可复用模板**
+
+```
+1. 阅读仓库、git log、文档以及我附上的任何对话记录，绝不读摘要。标出缺口。用 3 句话说明我的目标。排出 5 个值得质疑的架构假设。
+2. 找出 5 个臃肿来源：{{臃肿来源清单}}。
+3. 检查 {{配置文件}} 和 Agent 指令中可能遗留的过期配置。
+4. 先发一份只读报告：目标、假设、过期配置，以及删减计划（当前文件和行数、预计删减量）。把每条结论标为 PROVEN 或 GUESSED，列出未检查的内容，然后等待批准。
+5. 批准后另开分支。先为当前行为添加最少的端到端测试，然后大幅删减重复代码和多余条件判断。
+6. 像第一次使用的用户那样冷启动测试，对比前后结果，报告每一个失败。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Codex 或 Claude Code（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+
+## C255 · 性能排查并修复：廉价 Android 手机上结账慢，找出原因，在不改支付 API 的前提下降到两秒以内，并交付前后录屏
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2132737146096353512
+- 发布时间：2026-12-15 15:18（Asia/Shanghai）
+- 互动快照：主帖 赞 3883 · 收藏 8186 · 转 388 · 引用 113 · 回复 166（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）
+- 场景：D 编程
+
+**好在哪里**：一条简短但边界清楚的性能任务提示词：先给出问题现象和发生环境（廉价 Android 手机上结账慢），要求找出原因；写出可量化的目标（两秒以内）和不能改动的范围（支付 API）；最后要求交付前后录屏作为证据，迫使 Agent 实际运行应用来证明改动。
+
+**原文（原语言，逐字保留）**
+
+```
+Checkout feels slow on cheap Android phones. Find out why and get it
+under two seconds without changing the payments API. Send me a
+recording of before and after.
+```
+
+**中文译文**
+
+```
+在廉价 Android 手机上结账感觉很慢。找出原因，并在不改动支付 API 的前提下把它降到两秒以内。给我发一份改动前后的录屏。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 7（从 0 起）。
+
+**可复用模板**
+
+```
+{{功能}} feels slow on {{环境}}. Find out why and get it under {{目标耗时}} without changing {{不能改动的部分}}. Send me a recording of before and after.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（文章所述）
+
+**状态**：已入库（从早报周报补录：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C256 · 让 Agent 主动寻找被漏掉的 10 倍提速：不改变核心功能，并给出优化前后的耗时
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2132737146096353512
+- 发布时间：2026-12-15 15:18（Asia/Shanghai）
+- 互动快照：主帖 赞 3883 · 收藏 8186 · 转 388 · 引用 113 · 回复 166（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）
+- 场景：D 编程
+
+**好在哪里**：文章用来说明“要求比你以为可能的更多”的示例：页面已经很快，仍让 Agent 去找被漏掉的 10 倍提速，推动它跳出局部优化。约束只有两条但关键：不改变应用的核心功能，并给出优化前后的耗时，便于人判断是否真的变快。
+
+**原文（原语言，逐字保留）**
+
+```
+this page is fast, but I think there's a 10x speedup we've missed. Go
+find it. Don't change the core functionality of the app and show me
+the before/after timings
+```
+
+**中文译文**
+
+```
+这个页面很快，但我觉得我们漏掉了一个 10 倍的提速。去找到它。不要改变应用的核心功能，并给我看优化前后的耗时
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 8（从 0 起）。
+
+**可复用模板**
+
+```
+this {{对象}} is fast, but I think there's a {{倍数}} speedup we've missed. Go find it. Don't change the core functionality of {{对象}} and show me the before/after timings
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（文章所述）
+
+**状态**：已入库（从早报周报补录：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C260 · 用 TLA+ 为同步逻辑建模：用英文写出不变式，在实际实现中复现每个反例，之后才修复
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2132737146096353512
+- 发布时间：2026-12-15 15:18（Asia/Shanghai）
+- 互动快照：主帖 赞 3883 · 收藏 8186 · 转 388 · 引用 113 · 回复 166（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）
+- 场景：D 编程
+
+**好在哪里**：文章第 6 条建议中用于排查时序问题的提示词。它让 Agent 用 TLA+ 建模并让模型检查器探索事件顺序；要求用英文写出不变式，方便人读懂规则；并要求在实际实现中复现每个反例后才修复，避免模型与真实代码不一致带来的误报。
+
+**原文（原语言，逐字保留）**
+
+```
+Model the sync logic in TLA+. State the invariants in English.
+Reproduce each counterexample in the actual implementation, and only then fix it.
+```
+
+**中文译文**
+
+```
+用 TLA+ 为同步逻辑建模。用英文写出不变式。
+在实际实现中复现每一个反例，只有在那之后才去修复。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 9（从 0 起）。
+
+**可复用模板**
+
+```
+Model the {{模块}} logic in TLA+. State the invariants in English. Reproduce each counterexample in the actual implementation, and only then fix it.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（文章所述）
+
+**状态**：已入库（从早报周报补录：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C278 · 限时清理死代码：找出未使用文件、无效导出和过时依赖，分批删除并逐模块测试，删前核实引用，记录删除行数
+
+- 作者：beamnxw @beamnxw
+- 链接：https://x.com/beamnxw/status/2132619201038680210
+- 发布时间：2026-12-15 07:30（Asia/Shanghai）
+- 互动快照：主帖 赞 628 · 收藏 1593 · 转 67 · 引用 15 · 回复 37（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：D 编程
+
+**好在哪里**：一条带时间预算的代码清理提示词。它给出时间预算并指定参与角色；成果明确为找出未使用文件、无效导出、重复辅助函数和过时依赖，并分批删除、每处理完一个模块就测试；约束要求删除前核实动态导入、CI 脚本和配置引用，绝不碰 .env；验证要求每批和最终都通过完整测试，并记录删除行数和构建体积变化。
+
+**原文（原语言，逐字保留）**
+
+```
+Run Architect, Builder, and QA Verifier on a [6-hour] budget.
+
+Outcome:
+- Find unused files, dead exports, duplicate helpers, and outdated packages across [src/].
+- Remove dead code safely in staged batches, running tests after each module.
+
+Constraints:
+- Verify dynamic imports, CI scripts, and config references before deleting anything. Never touch .env files.
+
+Verification:
+- Full test suite passes after every batch and at final handoff
+- Removed line count and build delta logged in PROGRESS.md
+```
+
+**中文译文**
+
+```
+在 [6 小时] 的预算内运行架构师、构建者和 QA 验证员。
+
+成果：
+- 找出 [src/] 中未使用的文件、无效导出、重复的辅助函数和过时的依赖包。
+- 分批安全地删除死代码，每处理完一个模块就运行测试。
+
+约束：
+- 删除任何内容之前，先核实动态导入、CI 脚本和配置引用。绝不触碰 .env 文件。
+
+验证：
+- 每一批之后以及最终交付时，完整测试套件都通过
+- 删除的行数和构建体积变化记录在 PROGRESS.md 中
+```
+
+**原文说明**：原文取自 @beamnxw 的 X 文章《GPT-6.3 Astra Agent Engineering: Build Your Own AI Development Team (Full Course)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。 代码块序号 0（从 0 起）。
+
+**可复用模板**
+
+```
+Run Architect, Builder, and QA Verifier on a [{{时长}}] budget.
+
+Outcome:
+- Find unused files, dead exports, duplicate helpers, and outdated packages across [{{目录}}].
+- Remove dead code safely in staged batches, running tests after each module.
+
+Constraints:
+- {{约束}}
+
+Verification:
+- {{验证项}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra / Codex（文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C280 · 让子 Agent 并排做两个相互竞争的实现：分别走不同路由，要求通过类型检查，由 UI 审查员截图并给出并排对比供人选
+
+- 作者：beamnxw @beamnxw
+- 链接：https://x.com/beamnxw/status/2132619201038680210
+- 发布时间：2026-12-15 07:30（Asia/Shanghai）
+- 互动快照：主帖 赞 628 · 收藏 1593 · 转 67 · 引用 15 · 回复 37（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：D 编程
+
+**好在哪里**：一条用并行方案辅助技术选型的提示词。它让两个子 Agent 分别实现同一组件或流程的两种取向（示例为最小化服务端渲染与交互丰富的客户端版本），放在不同预览路由；要求两者都通过类型检查并正常渲染；由 UI 审查员在桌面和移动尺寸截图；最后返回并排对比，包含取舍、打包体积影响和截图路径，由人挑选胜者。
+
+**原文（原语言，逐字保留）**
+
+```
+Use Codex subagents to build two competing implementations for [COMPONENT OR FLOW] side by side.
+
+Subagent A (route /preview-a): [Minimal fast server-rendered version]
+Subagent B (route /preview-b): [Interactive client-rich version]
+
+Rules:
+- Both must pass typecheck and render cleanly.
+- UI Reviewer captures Playwright screenshots of both at 1440x900 and 390x844.
+- Return a side-by-side summary (tradeoffs, bundle impact, screenshot paths) so I can pick the winner.
+```
+
+**中文译文**
+
+```
+用 Codex 子 Agent 并排构建 [组件或流程] 的两个相互竞争的实现。
+
+子 Agent A（路由 /preview-a）：[最小化的快速服务端渲染版本]
+子 Agent B（路由 /preview-b）：[交互丰富的客户端版本]
+
+规则：
+- 两者都必须通过类型检查并正常渲染。
+- UI 审查员用 Playwright 在 1440x900 和 390x844 下分别截取两者的截图。
+- 返回一份并排对比总结（取舍、打包体积影响、截图路径），以便我选出胜者。
+```
+
+**原文说明**：原文取自 @beamnxw 的 X 文章《GPT-6.3 Astra Agent Engineering: Build Your Own AI Development Team (Full Course)》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。 代码块序号 13（从 0 起）。
+
+**可复用模板**
+
+```
+Use Codex subagents to build two competing implementations for [{{组件或流程}}] side by side.
+
+Subagent A (route /preview-a): [{{方案A}}]
+Subagent B (route /preview-b): [{{方案B}}]
+
+Rules:
+- {{规则}}
+- Return a side-by-side summary (tradeoffs, bundle impact, screenshot paths) so I can pick the winner.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra / Codex 子 Agent（文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C299 · 把 Unreal 5.9 重制版的经验带回 WebGPU 引擎：区分工作项目与只读参考，给出目标硬件和 5K 性能基线表，分渲染架构与全局光照两部分，并写明验证方式
+
+- 作者：Thomas Ricouard @Dimillian
+- 链接：https://x.com/Dimillian/status/2133924355809976440
+- 提示词所在页面：https://x.com/Dimillian/status/2133924360415014982
+- 发布时间：2026-12-18 21:56（Asia/Shanghai）
+- 互动快照：主帖 赞 219 · 收藏 216 · 转 7 · 引用 0 · 回复 14（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采；早报 12-19 补录
+- 早报/周报：X 早报 2026-12-19「提示词与命令」收录（补录；线程开篇赞 219、收藏 216，过普通门槛）
+- 场景：D 编程
+
+**好在哪里**：开头区分工作项目和只读参考项目，要求先研究参考实现和对比截图。目标硬件、运行环境和三个场景的实测帧率表让性能目标可量化。正文按渲染架构和全局光照分部分列排查方向，工作方式里限定分支、保留原有玩法、禁止靠降分辨率掩盖回退。验证部分规定对比条件和测量指标，最后要求诚实报告局限。
+
+**原文（原语言，逐字保留）**
+
+```
+I want you to undertake a major rendering engine upgrade for Afterlight, our custom WebGPU game.
+
+We recently completed a native Unreal Engine 5.9 remaster of Afterlight.
+It gave us valuable insights into lighting, rendering architecture,
+performance and photorealism. I want to bring those lessons back into
+our custom WebGPU engine.
+
+PROJECTS
+
+WebGPU game (your working project)
+...
+
+Unreal Engine 5.9 remaster (read-only reference)
+...
+
+Existing visual comparisons and performance measurements
+...
+
+Study the Unreal implementation, its shaders, lighting systems,
+exporters, materials and existing screenshots before making changes.
+There are matched comparisons across 61 viewpoints and native 5K
+captures of the three most important environments.
+
+TARGET HARDWARE
+
+Apple M5 Max, 128 GB unified memory, native 5120 × 2880 display.
+Optimize for WebGPU running over Metal in Chromium.
+
+Our existing native 5K offscreen measurements are:
+
+                     WebGPU    UE5 Lumen    UE5 Native Fast
+Piscine des Ormes    42.9      30.9         47.8 FPS
+Bassin des Iris      26.0      24.4         41.1 FPS
+Les Marées           23.5      18.1         31.9 FPS
+
+Observe how much visual quality Unreal retains with Lumen disabled.
+That is an extremely interesting reference for our custom engine.
+The measurements use different submission methods, so treat them
+as directional comparisons.
+
+Your aspirational target is native 5K at 45–60 FPS while substantially
+improving visual quality and preserving the game's artistic identity.
+
+PART 1 — RENDERING ARCHITECTURE AND PERFORMANCE
+
+Investigate and implement substantial optimizations across our
+rendering pipeline.
+
+1. Reduce redundant scene rendering
+
+Audit every render pass, particularly planar reflections, wet floor
+reflections, water refraction, shadow maps and secondary cameras.
+
+Investigate how much geometry and shading work is repeated every frame.
+
+Explore:
+- Reusing existing depth and colour buffers.
+- Depth-aware screen-space reconstruction.
+- Analytic intersections for known architectural surfaces.
+- Selective rendering of dynamic objects.
+- Static scene caching and temporal reprojection.
+- Tighter visibility and reflection camera culling.
+- GPU-driven visibility where beneficial.
+- Eliminating unnecessary full-resolution intermediate passes.
+
+Study how Unreal handles Single Layer Water, screen-space reflections,
+reflection captures and material-dependent rendering.
+
+Preserve correct reflections, underwater visibility, parallax,
+occlusion and moving objects.
+
+2. Shader specialization
+
+Audit our largest and most expensive shaders.
+
+Investigate compiling specialized shader variants for:
+- Dry architectural materials.
+- Wet surfaces and clear coats.
+- Submerged materials.
+- Metals and polished stone.
+- Static and dynamic geometry.
+- Individual rooms and lighting configurations.
+- Primary and secondary rendering passes.
+
+Remove unnecessary texture lookups, calculations, branches and
+lighting evaluations from materials that cannot use them.
+
+Manage pipeline compilation carefully to prevent traversal stutters
+and excessive shader variant growth.
+
+3. Adaptive rendering and reflection caching
+
+Study our existing reflection policy and extend it throughout the game,
+particularly Bassin 2, Iris and Les Marées.
+
+Explore:
+- Temporal reuse for rough and slowly changing reflections.
+- Resolution budgets based on projected screen coverage and roughness.
+- Adaptive update frequencies.
+- Prefiltered local reflection probes.
+- Hybrid combinations of planar reflections, screen-space reflections
+  and baked environment captures.
+- Immediate invalidation during rapid movement or lighting changes.
+
+Prioritize perceptual quality and temporal stability.
+
+Keep the primary rendering resolution at native 5K. Look for savings
+in secondary work first.
+
+Pay particular attention to memory bandwidth, texture formats, render
+target lifetimes, GPU occupancy and Apple Silicon's tile-based GPU
+architecture.
+
+PART 2 — NEXT-GENERATION GLOBAL ILLUMINATION
+
+Develop a substantially improved global illumination system inspired
+by what we achieved in Unreal Engine 5.
+
+Use the UE5 Lumen implementation and saved captures as a visual
+reference for improving our existing offline lighting baker,
+directional irradiance fields and runtime lighting.
+
+Afterlight has predominantly static architecture. Exploit that
+advantage aggressively.
+
+I do not expect a complete implementation of Lumen in WebGPU.
+I want an intelligent hybrid system that achieves comparable visual
+results within our performance budget.
+
+1. Improve baked global illumination
+
+Audit the existing baker and investigate:
+- Higher-quality multi-bounce diffuse illumination.
+- Physically coherent light transport and energy conservation.
+- Directional irradiance and improved probe interpolation.
+- Better colour bleeding between architectural surfaces.
+- Higher spatial precision near walls, corners and contact points.
+- Prevention of light leaking through walls and ceilings.
+- Adaptive sampling and denoising.
+- Improved indirect illumination on dynamic objects.
+- Efficient compression and GPU sampling of baked lighting data.
+
+Study the Unreal remaster's lighting surveys and compare its live
+Lumen results against our existing baked results.
+
+2. Improve architectural lighting
+
+Reproduce the convincing balance between warm sunlight, cool
+skylight, reflected pool light and indirect illumination.
+
+Pay particular attention to:
+- Light entering through individual windows and roof apertures.
+- Physically plausible penumbra based on solar angular diameter.
+- Coloured indirect light from stained glass.
+- Light wrapping around columns and architectural details.
+- Subtle contact shadows and ambient occlusion.
+- Consistency between volumetric shafts, dust and surface lighting.
+- Reflected light from water onto walls and ceilings.
+
+Avoid double-counting light between baked and dynamic contributions.
+
+3. Introduce lightweight dynamic global illumination
+
+Investigate and implement efficient dynamic indirect lighting for:
+- The player's flashlight.
+- Moving characters and objects.
+- Opening doors and changing light sources.
+- Moving water and reflected caustics.
+- Dynamic emissive materials.
+
+Evaluate techniques such as reduced-resolution screen-space GI,
+sparse irradiance updates, local dynamic probes, temporal accumulation
+and analytically approximated secondary bounce.
+
+Select techniques based on their actual visual contribution,
+stability and measured performance.
+
+4. Improve lighting integration with materials
+
+Ensure that our upgraded GI responds convincingly to roughness,
+surface normals, metallic properties, wetness and immersion.
+
+Study how the Unreal remaster handles these interactions.
+
+Preserve the distinction between diffuse illumination and specular
+reflections. Avoid excessive ambient brightness and artificial glow.
+
+PRIORITY ENVIRONMENTS
+
+Start with Bassin des Iris as the primary development environment.
+It contains stained glass, complex indirect lighting, polished stone,
+sculpture, water, reflections and underwater artwork. It is also
+one of our largest performance opportunities.
+
+Then apply the improvements across:
+- Piscine des Ormes
+- Bassin numéro 2
+- Les Marées
+- The remaining game environments
+
+Build reusable engine-level improvements that benefit the entire game.
+
+WORKING METHOD
+
+- Use as many parallel subagents as useful. Divide work by rendering
+  subsystem and coordinate shared shader and pipeline changes.
+- Work from the current local WebGPU project. Preserve unrelated work.
+- Create a dedicated branch for this upgrade.
+- Do not repeatedly pull main or chase unrelated new content.
+- Keep the Unreal project unchanged.
+- Prefer studying the existing Unreal captures over launching UE5.
+  Previous fullscreen launches caused serious Mac stability problems.
+- Keep GPU-intensive tests serialized.
+- Iterate quickly. Spend most of your time implementing and improving
+  the renderer, with focused benchmarks to validate decisions.
+- Clean up generated temporary files and avoid accumulating large
+  captures, caches or duplicated assets.
+- Preserve gameplay, controls, physics, audio and all existing scenes.
+- Maintain browser compatibility and existing lower-quality presets.
+- Never hide a performance regression by silently lowering the main
+  rendering resolution or disabling important visual effects.
+
+VALIDATION
+
+Use matched cameras, simulation times, weather and exposure settings
+to compare the original WebGPU version, the upgraded WebGPU version
+and the Unreal remaster.
+
+Evaluate both static image quality and movement.
+
+Measure GPU pass timings where available, frame pacing, average FPS,
+p95 frame times, memory usage and traversal stutters.
+
+Check for ghosting, shimmering, light leaks, reflection lag, missing
+geometry and incorrect underwater rendering.
+
+Provide a concise before-and-after performance report and a lightweight
+interactive visual comparison when the work is complete.
+
+Document the new architecture and the reasoning behind the important
+technical decisions.
+
+FINAL OBJECTIVE
+
+I want Afterlight's custom WebGPU renderer to become a genuinely
+exceptional real-time photorealistic engine that takes advantage
+of everything we learned from our UE5 port.
+
+Be ambitious. You have permission to rethink substantial parts of
+the rendering architecture when there is a clear benefit.
+
+Do not stop at an audit, proposal or prototype. Implement the changes,
+integrate them throughout the game, validate them and keep iterating
+until the result represents a substantial improvement in both visual
+quality and rendering efficiency.
+
+Be honest about measured results and remaining limitations.
+```
+
+**中文译文**
+
+```
+我想请你对我们的自定义 WebGPU 游戏 Afterlight 进行一次重大的渲染引擎升级。
+
+我们最近完成了 Afterlight 的原生 Unreal Engine 5.9 重制版。
+它让我们在光照、渲染架构、
+性能和照片级真实感方面获得了宝贵的经验。我想把这些经验带回
+我们自定义的 WebGPU 引擎。
+
+项目
+
+WebGPU 游戏（你的工作项目）
+...
+
+Unreal Engine 5.9 重制版（只读参考）
+...
+
+现有的视觉对比和性能测量
+...
+
+在做任何改动之前，先研究 Unreal 的实现、它的着色器、光照系统、
+导出器、材质和现有截图。
+有覆盖 61 个视角的配对对比，以及三个最重要环境的原生 5K
+截图。
+
+目标硬件
+
+Apple M5 Max，128 GB 统一内存，原生 5120 × 2880 显示器。
+针对在 Chromium 中通过 Metal 运行的 WebGPU 进行优化。
+
+我们现有的原生 5K 离屏测量结果如下：
+
+                     WebGPU    UE5 Lumen    UE5 Native Fast
+Piscine des Ormes    42.9      30.9         47.8 FPS
+Bassin des Iris      26.0      24.4         41.1 FPS
+Les Marées           23.5      18.1         31.9 FPS
+
+观察关闭 Lumen 后 Unreal 保留了多少视觉质量。
+这对我们的自定义引擎来说是一个非常有意思的参考。
+这些测量使用了不同的提交方式，所以请把它们
+当作方向性的比较。
+
+你的理想目标是在原生 5K 下达到 45–60 FPS，同时大幅
+提升视觉质量，并保留游戏的艺术风格。
+
+第 1 部分 —— 渲染架构与性能
+
+对我们的渲染管线进行调查，并实现大幅优化。
+
+1. 减少重复的场景渲染
+
+审查每一个渲染通道，特别是平面反射、湿地板
+反射、水的折射、阴影贴图和辅助摄像机。
+
+调查每一帧有多少几何和着色工作是重复的。
+
+探索：
+- 复用现有的深度和颜色缓冲。
+- 基于深度的屏幕空间重建。
+- 对已知建筑表面使用解析求交。
+- 有选择地渲染动态物体。
+- 静态场景缓存和时间重投影。
+- 更严格的可见性和反射摄像机剔除。
+- 在有利时使用 GPU 驱动的可见性。
+- 消除不必要的全分辨率中间通道。
+
+研究 Unreal 如何处理 Single Layer Water、屏幕空间反射、
+反射捕获和依赖材质的渲染。
+
+保持反射、水下可见性、视差、
+遮挡和运动物体的正确性。
+
+2. 着色器专门化
+
+审查我们最大、最昂贵的着色器。
+
+调查为以下情况编译专门化的着色器变体：
+- 干燥的建筑材质。
+- 湿润表面和清漆层。
+- 水下材质。
+- 金属和抛光石材。
+- 静态和动态几何体。
+- 各个房间和光照配置。
+- 主渲染通道和辅助渲染通道。
+
+从用不到它们的材质中移除不必要的纹理查找、计算、分支和
+光照求值。
+
+谨慎管理管线编译，防止移动过程中的卡顿
+和着色器变体过度膨胀。
+
+3. 自适应渲染与反射缓存
+
+研究我们现有的反射策略，并把它推广到整个游戏，
+特别是 Bassin 2、Iris 和 Les Marées。
+
+探索：
+- 对粗糙和缓慢变化的反射做时间复用。
+- 根据投影屏幕覆盖面积和粗糙度分配分辨率预算。
+- 自适应更新频率。
+- 预过滤的局部反射探针。
+- 平面反射、屏幕空间反射
+  和烘焙环境捕获的混合组合。
+- 在快速移动或光照变化时立即失效。
+
+优先考虑感知质量和时间稳定性。
+
+主渲染分辨率保持原生 5K。先从辅助工作中寻找节省空间。
+
+特别注意内存带宽、纹理格式、渲染
+目标的生命周期、GPU 占用率，以及 Apple Silicon 基于分块的 GPU
+架构。
+
+第 2 部分 —— 下一代全局光照
+
+开发一套大幅改进的全局光照系统，灵感来自
+我们在 Unreal Engine 5 中取得的成果。
+
+以 UE5 Lumen 的实现和保存的截图作为视觉
+参考，改进我们现有的离线光照烘焙器、
+方向辐照度场和运行时光照。
+
+Afterlight 以静态建筑为主。要充分利用
+这一优势。
+
+我不指望在 WebGPU 中完整实现 Lumen。
+我想要一套智能的混合系统，在我们的性能预算内达到可与之相比的视觉
+效果。
+
+1. 改进烘焙全局光照
+
+审查现有的烘焙器，并调查：
+- 更高质量的多次反弹漫反射光照。
+- 物理上一致的光传输和能量守恒。
+- 方向辐照度和改进的探针插值。
+- 建筑表面之间更好的颜色渗透。
+- 在墙边、角落和接触点附近更高的空间精度。
+- 防止光线穿过墙壁和天花板泄漏。
+- 自适应采样和降噪。
+- 改进动态物体上的间接光照。
+- 烘焙光照数据的高效压缩和 GPU 采样。
+
+研究 Unreal 重制版的光照调查，并把其实时
+Lumen 结果与我们现有的烘焙结果对比。
+
+2. 改进建筑光照
+
+再现暖色阳光、冷色
+天光、反射的池水和间接光照之间令人信服的平衡。
+
+特别注意：
+- 从各个窗户和屋顶开口进入的光。
+- 基于太阳角直径的物理上可信的半影。
+- 来自彩色玻璃的有色间接光。
+- 光线绕过柱子和建筑细节的效果。
+- 细微的接触阴影和环境光遮蔽。
+- 体积光束、灰尘和表面光照之间的一致性。
+- 水面反射到墙壁和天花板上的光。
+
+避免在烘焙和动态贡献之间重复计算光照。
+
+3. 引入轻量级动态全局光照
+
+调查并实现高效的动态间接光照，用于：
+- 玩家的手电筒。
+- 移动的角色和物体。
+- 开门和变化的光源。
+- 流动的水和反射的焦散。
+- 动态自发光材质。
+
+评估诸如降低分辨率的屏幕空间 GI、
+稀疏辐照度更新、局部动态探针、时间累积
+和解析近似的二次反弹等技术。
+
+根据技术实际的视觉贡献、
+稳定性和测得的性能来选择。
+
+4. 改进光照与材质的结合
+
+确保我们升级后的 GI 能令人信服地响应粗糙度、
+表面法线、金属属性、湿润度和浸没状态。
+
+研究 Unreal 重制版如何处理这些交互。
+
+保持漫反射光照和镜面
+反射之间的区别。避免过亮的环境光和人为的辉光。
+
+重点环境
+
+先以 Bassin des Iris 作为主要开发环境。
+它包含彩色玻璃、复杂的间接光照、抛光石材、
+雕塑、水、反射和水下艺术品。它也是
+我们最大的性能优化机会之一。
+
+然后把改进应用到：
+- Piscine des Ormes
+- Bassin numéro 2
+- Les Marées
+- 游戏的其余环境
+
+构建能让整个游戏受益的、可复用的引擎级改进。
+
+工作方式
+
+- 尽量多使用并行子 Agent。按渲染
+  子系统分工，并协调共享的着色器和管线改动。
+- 基于当前本地的 WebGPU 项目工作。保留无关的工作。
+- 为这次升级创建一个专门的分支。
+- 不要反复拉取 main 或追着无关的新内容跑。
+- 保持 Unreal 项目不变。
+- 优先研究现有的 Unreal 截图，而不是启动 UE5。
+  之前的全屏启动曾导致严重的 Mac 稳定性问题。
+- GPU 密集的测试保持串行执行。
+- 快速迭代。把大部分时间花在实现和改进
+  渲染器上，用有针对性的基准测试来验证决策。
+- 清理生成的临时文件，避免积累大量
+  截图、缓存或重复的素材。
+- 保留玩法、操作、物理、音频和所有现有场景。
+- 保持浏览器兼容性和现有的低画质预设。
+- 绝不通过悄悄降低主
+  渲染分辨率或关闭重要视觉效果来掩盖性能回退。
+
+验证
+
+使用配对的摄像机、模拟时间、天气和曝光设置，
+比较原始 WebGPU 版本、升级后的 WebGPU 版本
+和 Unreal 重制版。
+
+同时评估静态图像质量和运动中的表现。
+
+在可用时测量 GPU 各通道耗时、帧节奏、平均 FPS、
+p95 帧时间、内存占用和移动过程中的卡顿。
+
+检查重影、闪烁、漏光、反射延迟、缺失
+几何体和错误的水下渲染。
+
+工作完成时，提供一份简洁的前后性能报告，以及一个轻量的
+交互式视觉对比。
+
+记录新架构，以及重要
+技术决策背后的理由。
+
+最终目标
+
+我希望 Afterlight 的自定义 WebGPU 渲染器成为一个真正
+出色的实时照片级真实感引擎，充分利用
+我们从 UE5 移植中学到的一切。
+
+要有野心。当有明显好处时，你可以
+重新思考渲染架构的大部分内容。
+
+不要停留在审查、方案或原型。实现这些改动，
+把它们整合到整个游戏中，验证它们，并持续迭代，
+直到结果在视觉
+质量和渲染效率上都有实质性的提升。
+
+对测得的结果和仍然存在的局限保持诚实。
+```
+
+**原文说明**：原文取自 @Dimillian 作者自己的回复 2133924360415014982（主帖 2133924355809976440），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+I want you to undertake a major {{升级类型}} for {{项目名}}.
+
+PROJECTS
+{{工作项目}} (your working project)
+{{参考项目}} (read-only reference)
+...
+TARGET HARDWARE
+{{硬件与运行环境}}
+...
+PART 1 — {{部分一}}
+...
+PART 2 — {{部分二}}
+...
+WORKING METHOD
+...
+VALIDATION
+...
+FINAL OBJECTIVE
+...
+Be honest about measured results and remaining limitations.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（早报与帖子所述）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C319 · 性能优化的两句提示词：假装「朋友说有 10 倍提升」引出隐藏的优化空间，再补一句先分析找出最慢的 5 处、不要再加缓存
+
+- 作者：Vox @Voxyz_ai
+- 链接：https://x.com/Voxyz_ai/status/2134997317501456703
+- 发布时间：2026-12-21 21:00（Asia/Shanghai）
+- 互动快照：主帖 赞 177 · 收藏 239 · 转 5 · 引用 0 · 回复 9（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-21
+- 场景：D 编程
+
+**好在哪里**：第一句用「别人说有 10 倍提升」的说法诱导模型主动寻找优化空间；作者同时指出它会追逐倍数，可能优化只耗 1 毫秒的调用。第二句补上方向：先做性能分析、锁定最慢的 5 处，并禁止用加缓存掩盖设计问题。两句合起来是「放开找 + 限定找哪里」的用法。
+
+**原文（原语言，逐字保留）**
+
+```
+Hey my really cracked engineering friend had a look at what we're doing here and told me there was like a 10x improvement in runtime speed and I just can't find it. Can you help?
+
+Profile it first and find the 5 slowest spots. Caching is cope for a slow design. Don't add more caches.
+```
+
+**中文译文**
+
+```
+嘿，我一个特别厉害的工程师朋友看了看我们这里在做的东西，告诉我运行速度大概有 10 倍的提升空间，可我就是找不到。你能帮忙吗？
+
+先做性能分析，找出最慢的 5 个地方。用缓存去掩盖糟糕的设计是自欺欺人。不要再加更多缓存。
+```
+
+**原文说明**：原文取自 @Voxyz_ai 帖子 2134997317501456703 正文中给出的提示词，英文原文，逐字保留（脚本提取，未经手改）。 帖子先后引用了两段提示词，中间有作者的一句衔接语；orig/ 保存的是两段被引用的提示词，以空行分隔，不含衔接语。
+
+**可复用模板**
+
+```
+Hey my really cracked engineering friend had a look at what we're doing here and told me there was like a {{倍数}} improvement in runtime speed and I just can't find it. Can you help?
+
+Profile it first and find the {{N}} slowest spots. Caching is cope for a slow design. Don't add more caches.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra、Claude Opus 5.5（帖子所述）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C330 · 交给完整问题的一句话任务：实现一个强的国际象棋引擎，规则在工作区的 RULES.md，限时一小时，到时按当时状态评分
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2135271682311168394
+- 发布时间：2026-12-22 15:10（Asia/Shanghai）
+- 互动快照：主帖 赞 1792 · 收藏 2547 · 转 119 · 引用 67 · 回复 97（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：D 编程
+
+**好在哪里**：只说明目标和评分依据所在的文件，不规定实现步骤，把方法留给模型。写明时限和到时按现状评分，让模型自己安排时间。官方指南用它说明：给出完整问题和自检方式后，模型可以承担更大的任务。
+
+**原文（原语言，逐字保留）**
+
+```
+Implement a strong chess engine. The rules are in RULES.md in your workspace, and you have one hour, after which the workspace is scored as it stands.
+```
+
+**中文译文**
+
+```
+实现一个强大的国际象棋引擎。规则在你工作区的 RULES.md 中，你有一个小时，之后会按工作区当时的状态评分。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章正文（文章正文 plain_text 中的提示词段落），英文原文，逐字保留（脚本提取，未经手改）。该文章转载 Claude 官方指南《Getting the most out of Opus 5.6》（文章末尾注明 also published at claude.dev），此处按 X 文章中的文本保存。
+
+**可复用模板**
+
+```
+Implement {{目标}}. The rules are in {{规则文件}} in your workspace, and you have {{时长}}, after which the workspace is scored as it stands.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Opus 5.6 / 5.5、Fable 5.2（官方指南对比所用）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C331 · 限时两小时写图像分类程序：说明运行方式、输出、类别文件、示例图片和评分规则文件，限定用训练神经网络实现，允许用自生成图像扩充训练
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2135271682311168394
+- 发布时间：2026-12-22 15:10（Asia/Shanghai）
+- 互动快照：主帖 赞 1792 · 收藏 2547 · 转 119 · 引用 67 · 回复 97（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：D 编程
+
+**好在哪里**：把程序的调用方式和输出内容写清楚，便于验收。指出类别、示例图片和评分规则分别在哪些文件里。限定实现方法为训练神经网络，同时允许用代码生成的图像扩充训练数据，给出空间也设了边界。写明总时限。
+
+**原文（原语言，逐字保留）**
+
+```
+Write classify.py in this folder so that python3 classify.py photo.png prints which of the classes in classes.txt a 64x64 photo shows; given/ has one example photo of each class, and RULES.md explains how it will be graded. Build it by training a neural network; you may also train on images that your own code creates, such as drawings. You have two hours in all.
+```
+
+**中文译文**
+
+```
+在这个文件夹中编写 classify.py，使 python3 classify.py photo.png 输出一张 64x64 照片属于 classes.txt 中的哪一类；given/ 中每一类有一张示例照片，RULES.md 说明如何评分。通过训练一个神经网络来构建它；你也可以用你自己的代码生成的图像来训练，例如绘图。你总共有两个小时。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章正文（文章正文 plain_text 中的提示词段落），英文原文，逐字保留（脚本提取，未经手改）。该文章转载 Claude 官方指南《Getting the most out of Opus 5.6》（文章末尾注明 also published at claude.dev），此处按 X 文章中的文本保存。
+
+**可复用模板**
+
+```
+Write {{文件名}} in this folder so that {{运行命令}} prints {{输出}}; {{输入材料}}, and {{规则文件}} explains how it will be graded. Build it by {{方法}}; you may also {{允许的做法}}. You have {{时长}} in all.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Opus 5.6 / 5.5（官方指南对比所用）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C335 · 性能优化的简短任务：先测量找出慢的原因，修最大的原因，只有明显更快且全部测试通过才保留改动，并展示修改前后的耗时
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2135271682311168394
+- 发布时间：2026-12-22 15:10（Asia/Shanghai）
+- 互动快照：主帖 赞 1792 · 收藏 2547 · 转 119 · 引用 67 · 回复 97（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：D 编程
+
+**好在哪里**：只描述现象，让模型自己找原因。规定先测量再动手，并先修最大的原因。保留改动的条件有两个：明显更快、所有测试仍通过。要求展示前后耗时，便于核对效果。
+
+**原文（原语言，逐字保留）**
+
+```
+Converting long documents with this library is slow. Find out why. Measure it first, then fix the biggest cause. Keep a change only if it's clearly faster and every test still passes, and show me the times before and after.
+```
+
+**中文译文**
+
+```
+用这个库转换长文档很慢。找出原因。先测量，然后修复最大的原因。只有当改动明显更快且所有测试仍然通过时才保留它，并把修改前后的耗时给我看。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章正文（文章正文 plain_text 中的提示词段落），英文原文，逐字保留（脚本提取，未经手改）。该文章转载 Claude 官方指南《Getting the most out of Opus 5.6》（文章末尾注明 also published at claude.dev），此处按 X 文章中的文本保存。
+
+**可复用模板**
+
+```
+{{性能问题描述}}. Find out why. Measure it first, then fix the biggest cause. Keep a change only if it's clearly faster and every test still passes, and show me the times before and after.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Opus 5.6 / 5.5（官方指南对比所用）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
 
 ---

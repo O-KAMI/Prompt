@@ -1,13 +1,14 @@
 # I 图像与图表
 
-共 6 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 37 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C036 · AI 视频前置：人物三视图 + 产品 360° 参考图，避免反复烧额度
 
 - 作者：Kyro @Kyroscales
 - 链接：https://x.com/Kyroscales/status/2126695586237669682
 - 发布时间：2026-11-28 23:11（Asia/Shanghai）
-- 互动快照：主帖 赞 154 · 收藏 241 · 转 16
+- 互动快照：主帖 赞 154 · 收藏 239 · 转 16 · 引用 1 · 回复 6；提示词所在回复 赞 154 · 收藏 239 · 转 16 · 引用 1 · 回复 6（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：I 图像与图表
 
 **好在哪里**：两段提示词都先给产出物（六视图 / 2×4 的 8 个视图，每格转 45°），再用「严格保留」列出不能变的特征，最后统一背景和光线，保证后续生成一致。把固定不变量写成清单，是图像类提示词的通用写法。
@@ -83,7 +84,8 @@ Use a clean {{背景}} background with {{光线}} lighting.
 - 作者：Ziha @Ziha_ai
 - 链接：https://x.com/Ziha_ai/status/2129816542179443076
 - 发布时间：2026-12-07 13:53（Asia/Shanghai）
-- 互动快照：主帖 赞 447 · 收藏 400 · 转 31（抓取于 2026-12-09 约 11:58–12:05（Asia/Shanghai））
+- 互动快照：主帖 赞 460 · 收藏 409 · 转 31 · 引用 1 · 回复 19（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：I 图像与图表
 
 **好在哪里**：先锁死版式（3:4、正中等分、无缝相接），再分区下指令：上半只许延展背景、不许变形主体；下半先让模型找出照片“一眼可认”的特征，再限定成一到两个元素的几何符号。配色限定从原图取 2–3 色，结尾用“设计档案里的一页”把两半的关系讲清楚，并列出不要大标题、不要商业渐变等排除项。
@@ -156,7 +158,8 @@ Print Texture
 - 作者：Ziha @Ziha_ai
 - 链接：https://x.com/Ziha_ai/status/2130169918880674250
 - 发布时间：2026-12-08 13:17（Asia/Shanghai）
-- 互动快照：主帖 赞 238 · 收藏 180 · 转 19（抓取于 2026-12-09 约 11:58–12:05（Asia/Shanghai））
+- 互动快照：主帖 赞 256 · 收藏 189 · 转 24 · 引用 1 · 回复 15（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：I 图像与图表
 
 **好在哪里**：按“风格 → 色板 → 保留原貌 → 背景装饰 → 构图 → 成品描述 → 重要禁止项”分段写，每段只管一件事。色板直接点名 8 种颜色，保留段写明机位和布局不变，最后一段把“不要照片感、不要文字、不要拼贴”集中放在结尾强调，符合“关键限制放最后”的写法。
@@ -254,7 +257,8 @@ Important: {{放在最后的禁止项：No photorealism, no text, no logos, no w
 - 作者：Sharon Riley @Just_sharon7
 - 链接：https://x.com/Just_sharon7/status/2130750261769773226
 - 发布时间：2026-12-10 03:43（Asia/Shanghai）
-- 互动快照：主帖 赞 394 · 收藏 34 · 转 12（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 互动快照：主帖 赞 374 · 收藏 34 · 转 12 · 引用 1 · 回复 39（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：I 图像与图表
 
 **好在哪里**：用 JSON 把一张海报拆成项目参数、创意方向、背景、文字、摄影内容、特效、配色、品牌元素、构图规则、负面提示和最终输出，每一项都能单独替换，适合当作可复用的海报模板。文字部分写明“作为照片的剪贴蒙版”和“保持拼写完全正确”；连续性一节明确要求字母里是同一张连续照片，而不是每个字母各放一张，这正是这类海报最容易出错的地方。负面提示列了 21 项具体失败，包括错字、重复车辆、字母内照片断开。注意帖子带 #ElevenLabsAmbassador 标签，属于推广合作内容；另外收藏只有 34，是靠点赞 394 过的门槛，收藏/赞偏低。
@@ -696,7 +700,8 @@ Important: {{放在最后的禁止项：No photorealism, no text, no logos, no w
 - 作者：fofr @fofrAI
 - 链接：https://x.com/fofrAI/status/2130742061485711704
 - 发布时间：2026-12-10 03:11（Asia/Shanghai）
-- 互动快照：主帖 赞 4935 · 收藏 4721 · 转 277（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 4934 · 收藏 4719 · 转 277 · 引用 120 · 回复 159；提示词所在回复 赞 575 · 收藏 1040 · 转 23 · 引用 5 · 回复 8（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：I 图像与图表
 
 **好在哪里**：把“时间”编码进一张静态图：上 75% 是 3×3 的 9 帧精灵表，逐帧写明动作和时间占比；下 25% 是全宽 STFT 频谱图，横轴时间与 9 帧严格对齐，纵轴对数频率 250 Hz–9600 Hz，并用 Inferno/Magma 色标规定响度对应的颜色。透明背景、网格、留白、禁止出现的元素都写成硬性规定，负面清单单独列出。
@@ -803,7 +808,8 @@ STRICT PROHIBITIONS: {{不要出现的元素}}
 - 作者：fofr @fofrAI
 - 链接：https://x.com/fofrAI/status/2131027783585239199
 - 发布时间：2026-12-10 22:06（Asia/Shanghai）
-- 互动快照：主帖 赞 1116 · 收藏 417 · 转 41（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 1118 · 收藏 420 · 转 42 · 引用 16 · 回复 39（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：I 图像与图表
 
 **好在哪里**：很短的模板，先描述效果（嵌入隐藏单词，难以发现，一旦发现就无法忽视），再给三个可替换位置：单词、字体、建筑风格，方便批量变体。
@@ -833,5 +839,2481 @@ make a photo with a hidden word embedded into it, make the word hard to see unti
 **适用模型**：Nano Banana 3（原帖）
 
 **状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C095 · 同一画面瞬间出 6 种画风供客户挑选：自然电影感、剪纸、水彩、二维动画、木刻、水墨（古诗词短片定风格）
+
+- 作者：图图 Elle @Elleelledu
+- 链接：https://x.com/Elleelledu/status/2131765441995719160
+- 发布时间：2026-12-12 22:57（Asia/Shanghai）
+- 互动快照：主帖 赞 248 · 收藏 408 · 转 27 · 引用 4 · 回复 19（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：I 图像与图表
+
+**好在哪里**：在做分镜之前先用同一个画面瞬间批量出多种画风让客户选，避免风格没定就铺全片造成返工；画面瞬间写得很具体（雨刚停、两只鸟一叫一听），六种画风逐一列出；规定 16:9、留出放字空间，最后要求列一张表说明各版特点，方便比较拍板。用【】标出可替换的主题和画面。
+
+**原文（原语言，逐字保留）**
+
+```
+我要做一个【你的主题】短片，请用同一个画面瞬间：
+【雨刚停，枝头两只小鸟，一只开口鸣叫，另一只侧头听】，
+帮我画 6 种不同画风给客户选：自然电影感、立体剪纸、
+透明水彩、二维动画电影、黑白木刻、新中式写意水墨。
+16:9 横屏，留出放字的空间，最后列一张表说明各版特点。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自该帖 X 文章《Antigravity 全自动做视频超小白教程……（附完整提示词）》正文中的代码块（“我要做一个【你的主题】短片”开头，“出 6 版画风给客户（或自己）选”一段），中文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+我要做一个【{{主题}}】短片，请用同一个画面瞬间：
+【{{画面瞬间描述}}】，
+帮我画 {{数量}} 种不同画风给客户选：{{画风 1}}、{{画风 2}}、
+{{画风 3}}、{{画风 4}}、{{画风 5}}、{{画风 6}}。
+{{画幅}}，留出放字的空间，最后列一张表说明各版特点。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Gemini（Nano Banana 3）生图，经 Antigravity 调用（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C134 · 「自然电影感」生图提示词（中文版）：《春晓》雨后江南清晨，海棠花枝与两只绣眼鸟一鸣一听，金色晨光勾边，左侧留白放竖排诗句，纪录片质感、无塑料感
+
+- 作者：图图 Elle @Elleelledu
+- 链接：https://x.com/Elleelledu/status/2131765441995719160
+- 发布时间：2026-12-12 22:57（Asia/Shanghai）
+- 互动快照：主帖 赞 248 · 收藏 408 · 转 27 · 引用 4 · 回复 19（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：I 图像与图表
+
+**好在哪里**：作者称为“万能”的同款生图提示词中文版：依次写明媒介与镜头（写实摄影、16:9、35mm 近景微距）、时间地点与天气、主体位置与动作（两只鸟一鸣一听）、光线方向与效果、背景虚化，并明确左侧预留留白供后期放竖排诗句；结尾用“自然纪录片级实拍质感、轻微胶片颗粒、无塑料感、无文字、无水印”约束画质。作者说明换题材时只需替换主体。
+
+**原文（原语言，逐字保留）**
+
+```
+写实自然电影感摄影，16:9 横屏，35mm 电影镜头近景微距实拍。
+《春晓》雨后初晴的江南清晨，一根挂满晶莹水珠的湿润粉白海棠花枝
+从画面右侧斜伸而出，两只黄绿色白眼圈绣眼鸟停在湿润枝头，
+右边一只仰头微张鸟喙清脆鸣叫，左边一只毛茸茸地侧头安静倾听。
+温暖柔和的金色晨光从左上方穿透带露嫩叶，
+照亮小鸟细腻绒羽边缘和水珠高光，背景是柔和的自然深绿虚化光斑。
+画面左侧预留大片干净的虚化留白，方便后期放竖排诗句。
+自然纪录片级实拍质感，细腻自然光影与轻微胶片颗粒，
+无塑料感，无文字，无水印。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自该帖 X 文章第二步中“中文版（直接粘贴可用）：”之后的代码块（第 2 个代码块，按数据中的顺序从 0 计为 [1]），中文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+写实自然电影感摄影，16:9 横屏，35mm 电影镜头近景微距实拍。
+{{诗题/题材}}{{时间与天气}}，{{主体与位置}}
+{{主体动作}}
+{{光线方向与效果}}，背景是{{背景}}。
+画面{{位置}}预留大片干净的虚化留白，方便后期放竖排诗句。
+自然纪录片级实拍质感，细腻自然光影与轻微胶片颗粒，
+无塑料感，无文字，无水印。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Gemini（Nano Banana 3）生图，经 Antigravity 调用（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C135 · 「自然电影感」生图提示词（英文版）：与中文版同一画面，作者称出图光影更稳，浅景深、轮廓光、自然虚化、胶片颗粒，左侧留白
+
+- 作者：图图 Elle @Elleelledu
+- 链接：https://x.com/Elleelledu/status/2131765441995719160
+- 发布时间：2026-12-12 22:57（Asia/Shanghai）
+- 互动快照：主帖 赞 248 · 收藏 408 · 转 27 · 引用 4 · 回复 19（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：I 图像与图表
+
+**好在哪里**：与中文版同一画面的英文写法，作者注明“出图光影更稳，推荐”。英文版把镜头语言写得更细：浅景深、轮廓光（rim-lighting）、真实光学虚化、轻微胶片颗粒、无 AI 塑料光泽，并同样要求左侧留出柔焦留白放竖排诗句。作为同一画面的中英对照版本单独成条，便于比较。
+
+**原文（原语言，逐字保留）**
+
+```
+Photorealistic natural cinema still, 16:9 widescreen,
+shot on 35mm cinema macro lens with shallow depth
+of field. Early spring morning in Jiangnan right
+after rain stops. A dew-drenched pale pink
+crabapple blossom branch with wet green leaves and
+glistening raindrops extends diagonally from the
+right side of the frame. Two fluffy olive-green
+Japanese white-eye songbirds perch closely on the
+wet branch: the bird on the right lifts its head
+with beak open mid-chirp, while the bird on the
+left tilts its head gently listening. Soft warm
+golden morning sunlight filters from the upper left
+through wet foliage, rim-lighting the birds'
+delicate feathers and water droplets against a
+creamy deep-green natural bokeh background.
+Generous clean soft-focus negative space on the
+left side for vertical poetry text.
+Nature documentary realism, authentic optical bokeh,
+subtle film grain, no AI plastic gloss,
+no text, no watermark.
+```
+
+**中文译文**
+
+```
+照片级写实的自然电影感静帧，16:9 宽屏，
+用 35mm 电影微距镜头拍摄，浅景深。
+江南早春的清晨，雨刚停。一根挂满露水的淡粉色
+海棠花枝，带着湿润的绿叶和
+晶莹的雨滴，从画面右侧斜伸而出。
+两只毛茸茸的黄绿色绣眼鸟紧挨着停在
+湿润的枝头：右边那只仰起头，
+鸟喙张开，正在鸣叫；左边那只轻轻侧着头
+倾听。柔和温暖的金色晨光从左上方
+透过湿润的枝叶洒下，勾勒出小鸟
+细腻的羽毛和水珠的轮廓光，背景是
+柔润的深绿色自然虚化。
+画面左侧留出大片干净的柔焦留白，
+用于竖排诗句。
+自然纪录片的写实质感，真实的光学虚化，
+轻微的胶片颗粒，没有 AI 塑料光泽，
+无文字，无水印。
+```
+
+**原文说明**：原文取自该帖 X 文章第二步中“英文版（出图光影更稳，推荐）：”之后的代码块（[5]），英文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+Photorealistic natural cinema still, 16:9 widescreen,
+shot on 35mm cinema macro lens with shallow depth of field. {{时间地点}}
+{{主体与位置}}
+{{主体动作}}
+{{光线}}
+Generous clean soft-focus negative space on the {{位置}} for vertical poetry text.
+Nature documentary realism, authentic optical bokeh,
+subtle film grain, no AI plastic gloss,
+no text, no watermark.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Gemini（Nano Banana 3）生图，经 Antigravity 调用（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C140 · JSON 结构化角色提示词：健身房高角度自拍，分 meta、subject、environment、lighting_and_color、photography_technical 五组写清外貌、姿势、服装和镜头参数
+
+- 作者：MAX @maxxmalist
+- 链接：https://x.com/maxxmalist/status/2130456123563991148
+- 发布时间：2026-12-09 08:14（Asia/Shanghai）
+- 互动快照：主帖 赞 387 · 收藏 1108 · 转 32 · 引用 7 · 回复 10（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：用 JSON 把生图要素分组：画幅与风格、主体（外貌、表情、姿势、服装、配饰）、环境、光线与色彩、摄影参数各自成块，便于只改其中一块做变体；反复写“自然纹理、零磨皮、真实手机颗粒”，针对 AI 塑料感。缺点是字段很多，换角色时要逐项替换。
+
+**原文（原语言，逐字保留）**
+
+```
+{
+  "meta": {
+    "aspect_ratio": "9:16",
+    "style": "candid smartphone selfie, authentic UGC aesthetic, raw unedited photo",
+    "camera_device": "iPhone 0.5x ultrawide lens",
+    "shot_type": "extreme high-angle POV selfie, wide-angle perspective distortion"
+  },
+  "subject": {
+    "demographics": "young woman in her early 20s",
+    "appearance": {
+      "face": "fair to light-medium skin with natural texture, subtle rosy blush on cheeks, defined full dark eyebrows, dark brown eyes looking directly up into the camera",
+      "expression": "subtle confident pout, lips pressed forward slightly",
+      "hair": "dark brown hair with a sleek middle part, pulled back smoothly with the length draping over her left shoulder",
+      "makeup": "minimal natural gym makeup, light lip gloss, groomed brows"
+    },
+    "pose": {
+      "body_position": "seated on a gym hip abductor machine, leaning slightly back against the black padded backrest",
+      "legs": "legs spread wide in a V-shape resting against the machine's padded leg levers",
+      "arms": "right arm extended straight up toward the camera lens to take the selfie, creating strong wide-angle foreshortening of the black sleeve in the lower-left foreground; left hand resting relaxed on the edge of the black seat next to her thigh",
+      "head_tilt": "head tilted slightly toward her right shoulder, chin angled up toward the lens"
+    },
+    "outfit": {
+      "top": "fitted black long-sleeve zip-up athletic jacket, partially unzipped at the chest, layered over a black scoop-neck sports bra",
+      "bottoms": "dark navy blue athletic leggings with a subtle satin/sheen finish that reflects overhead light as a bright cobalt blue highlight along the thighs",
+      "footwear": "white and metallic silver retro-style athletic running sneakers (chunky mesh/synthetic overlay design) with white ankle socks"
+    },
+    "accessories": {
+      "headphones": "pastel light pink wireless over-ear headphones resting over her hair",
+      "jewelry": "delicate thin gold chain necklace with a tiny minimalist cross pendant on her chest; small silver hoop earring barely visible beneath the right earcup"
+    }
+  },
+  "environment": {
+    "location": "commercial indoor gym",
+    "foreground_equipment": "grey metallic hip abductor machine with black leatherette padded seat, backrest, and knee pads; dark grey metal weight-stack shroud visible on the far right edge",
+    "flooring": "contrasting two-tone gym floor featuring beige mottled square ceramic tiles running diagonally across the center, bordered by warm medium-brown wood-grain vinyl planks in the bottom foreground and upper background",
+    "background_details": "gym floor seen from above showing a black-and-silver hyperextension bench, a weight rack with a flat black bench and barbell plates, and a row of treadmills in the upper-left corner"
+  },
+  "lighting_and_color": {
+    "lighting_type": "overhead commercial gym ceiling lights, warm-neutral artificial illumination",
+    "highlights": "soft sheen on the forehead and cheekbones, bright specular reflection along the navy leggings and the smooth plastic of the pink headphones",
+    "shadows": "natural, slightly diffused multi-directional shadows cast beneath the gym equipment and along the floor",
+    "color_palette": "earthy browns, beige tile, matte black, metallic grey, deep navy/cobalt blue, and a soft accent of pastel pink"
+  },
+  "photography_technical": {
+    "lens_characteristics": "13mm equivalent ultrawide smartphone lens, noticeable edge stretching and foreshortening on the extended arm and lower legs",
+    "focus": "deep depth of field typical of a smartphone sensor, subject's face in crisp focus while background gym equipment remains clearly recognizable with minimal natural falloff",
+    "image_quality": "authentic handheld smartphone capture, subtle high-ISO digital grain, natural skin pores, zero artificial smoothing or studio polish, realistic smartphone HDR"
+  }
+}
+```
+
+**中文译文**
+
+```
+{
+  "meta": {
+    "aspect_ratio": "9:16",
+    "style": "随拍式智能手机自拍，真实的 UGC 美学，未经编辑的原始照片",
+    "camera_device": "iPhone 0.5x 超广角镜头",
+    "shot_type": "极高角度第一人称视角自拍，广角透视畸变"
+  },
+  "subject": {
+    "demographics": "二十出头的年轻女性",
+    "appearance": {
+      "face": "白皙到浅中等肤色，自然纹理，脸颊有淡淡的玫瑰色腮红，轮廓分明的浓密深色眉毛，深棕色眼睛直直向上看向镜头",
+      "expression": "轻微而自信的嘟嘴，嘴唇略微向前抿起",
+      "hair": "深棕色头发，光滑的中分，向后顺滑拢起，发尾垂在她的左肩上",
+      "makeup": "极简的自然健身妆，淡淡的唇彩，修整过的眉毛"
+    },
+    "pose": {
+      "body_position": "坐在健身房的髋外展器械上，身体略向后靠在黑色软垫靠背上",
+      "legs": "双腿呈 V 字形大幅张开，抵在器械的软垫腿部杠杆上",
+      "arms": "右臂笔直向上伸向镜头自拍，使左下前景中的黑色袖子产生强烈的广角透视缩短；左手放松地搭在大腿旁黑色座椅的边缘",
+      "head_tilt": "头略微向她的右肩倾斜，下巴朝镜头向上扬起"
+    },
+    "outfit": {
+      "top": "修身黑色长袖拉链运动外套，胸前部分拉开，里面叠穿黑色圆领运动内衣",
+      "bottoms": "深藏青色运动紧身裤，带有细微的缎面/光泽质感，把头顶灯光反射成大腿上明亮的钴蓝色高光",
+      "footwear": "白色与金属银配色的复古风运动跑鞋（厚实的网面/合成材料拼接设计），搭配白色短袜"
+    },
+    "accessories": {
+      "headphones": "淡粉彩色的无线头戴式耳机，戴在头发上",
+      "jewelry": "精致的细金链项链，胸前挂着小巧简约的十字架吊坠；右耳罩下方隐约可见一只小银圈耳环"
+    }
+  },
+  "environment": {
+    "location": "商业室内健身房",
+    "foreground_equipment": "灰色金属髋外展器械，配黑色人造革软垫座椅、靠背和膝垫；最右侧边缘可见深灰色金属配重片护罩",
+    "flooring": "对比鲜明的双色健身房地面：中央是斜向铺设的米色斑驳方形瓷砖，底部前景和上方背景是暖调中棕色木纹乙烯基地板",
+    "background_details": "从上方看到的健身房地面，有一张黑银色山羊挺身凳、一个带黑色平板凳和杠铃片的深蹲架，以及左上角的一排跑步机"
+  },
+  "lighting_and_color": {
+    "lighting_type": "商业健身房头顶天花板灯，暖中性的人工照明",
+    "highlights": "额头和颧骨上的柔和光泽，藏青色紧身裤和粉色耳机光滑塑料表面的明亮镜面反射",
+    "shadows": "自然、略微扩散的多方向阴影，投在健身器械下方和地面上",
+    "color_palette": "大地棕色、米色瓷砖、哑光黑、金属灰、深藏青/钴蓝，以及柔和的淡粉色点缀"
+  },
+  "photography_technical": {
+    "lens_characteristics": "等效 13mm 超广角手机镜头，伸出的手臂和小腿有明显的边缘拉伸和透视缩短",
+    "focus": "手机传感器典型的大景深，主体面部清晰锐利，背景健身器械仍清晰可辨，只有轻微的自然虚化",
+    "image_quality": "真实的手持手机拍摄，细微的高 ISO 数码颗粒，自然的皮肤毛孔，零人工磨皮或影棚修饰，真实的手机 HDR"
+  }
+}
+```
+
+**原文说明**：原文取自该帖 X 文章《How to Build a Dangerously Good AI UGC Factory》第 1 部分“starter character prompt”的代码块 [1]，英文 JSON 原文，逐字保留。同一文章代码块 [6] 是同一 JSON 的空行展开版，末尾带“[cite: 1]”，未单独入库。
+
+**可复用模板**
+
+```
+{
+  "meta": {"aspect_ratio": "{{画幅}}", "style": "{{风格}}", "camera_device": "{{设备}}", "shot_type": "{{景别与角度}}"},
+  "subject": {"demographics": "{{人物}}", "appearance": {...}, "pose": {...}, "outfit": {...}, "accessories": {...}},
+  "environment": {"location": "{{地点}}", "background_details": "{{背景}}"},
+  "lighting_and_color": {"lighting_type": "{{光线}}", "color_palette": "{{色板}}"},
+  "photography_technical": {"lens_characteristics": "{{镜头}}", "focus": "{{景深}}", "image_quality": "{{画质}}"}
+}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（文章所述）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C143 · 多轮编辑一次只改一处：三轮分别放入场景、只换上衣、只改姿势，每轮写明保持不变的内容
+
+- 作者：MAX @maxxmalist
+- 链接：https://x.com/maxxmalist/status/2130456123563991148
+- 发布时间：2026-12-09 08:14（Asia/Shanghai）
+- 互动快照：主帖 赞 387 · 收藏 1108 · 转 32 · 引用 7 · 回复 10（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：展示多轮图像编辑的“一次只改一个变量”：第 1 轮建立场景，第 2、3 轮各自只改上衣或姿势，并逐项列出保持一致的内容（脸、头发、光照、背景）。适合做同一角色的多场景首帧。
+
+**原文（原语言，逐字保留）**
+
+```
+Turn 1: place the woman from the anchor pack in a commercial gym next to the dumbbell rack, 9:16 iphone look
+
+Turn 2: change only her top to a faded sage cropped tank, keep her face, hair, lighting and background identical
+
+Turn 3: change only her pose so one hand rests on a black weight bench, keep everything else identical
+```
+
+**中文译文**
+
+```
+第 1 轮：把锚点包里的女性放到商业健身房的哑铃架旁，9:16 iPhone 质感
+
+第 2 轮：只把她的上衣换成褪色鼠尾草绿短款背心，保持她的脸、头发、光照和背景完全一致
+
+第 3 轮：只改变她的姿势，让一只手搭在黑色卧推凳上，其他一切保持完全一致
+```
+
+**原文说明**：原文取自该帖 X 文章第 2 部分的代码块 [5]，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+Turn 1: place the {{人物}} from the {{参考包}} in {{场景}}, {{画幅与风格}}
+
+Turn 2: change only {{要改的元素 1}} to {{新内容}}, keep {{保持不变的内容}} identical
+
+Turn 3: change only {{要改的元素 2}}, keep everything else identical
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　✓迭代
+
+**适用模型**：Nano Banana 3（多轮编辑，文章所述）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C179 · 叙事式场景描述：哑光陶瓷浓缩咖啡杯，写清主体、状态、台面环境、低角度构图和右侧留白
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：按官方“主体 + 动作 + 位置/环境 + 构图 + 风格/规格”的顺序写成完整句子，而不是关键词堆叠；明确留白位置用于放文案。
+
+**原文（原语言，逐字保留）**
+
+```
+A matte ceramic espresso cup with a thin gold rim, steam rising from fresh crema, resting solidly on a travertine counter in morning window light. Low angle, cup in the left third with clean space on the right for copy.
+```
+
+**中文译文**
+
+```
+一只哑光陶瓷浓缩咖啡杯，带一圈细金边，新鲜油脂上冒着热气，稳稳地放在晨光窗边的洞石台面上。低角度，杯子位于左侧三分之一处，右侧留出干净的空间用于放置文案。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“New to Nano Banana? The prompting basics”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+A {{主体}} {{状态}}, {{环境}}. {{角度}}, {{主体}} in the {{位置}} with clean space on the {{另一侧}} for copy.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C180 · 摄影师式真实感描述：中画幅 6x7 胶片相机、105mm、暖调 400 彩色负片、自然窗光，写可见皮肤毛孔和织物纹理，并列避免项
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：用相机、镜头、胶片、光线和不完美纹理来定义真实感，再用简短的 Avoid 清单排除磨皮、HDR、CGI 光泽和摆拍姿势。
+
+**原文（原语言，逐字保留）**
+
+```
+Shot on a medium-format 6x7 film camera, 105mm lens, warm 400-speed color negative film, natural window light. Visible skin pores, natural fabric weave, and creases. Avoid: airbrushed skin, HDR, CGI sheen, stock-photo posing.
+```
+
+**中文译文**
+
+```
+使用中画幅 6x7 胶片相机、105mm 镜头、暖调 400 感光度彩色负片拍摄，自然窗光。可见皮肤毛孔、自然的织物纹理和褶皱。避免：磨皮、HDR、CGI 光泽、摆拍式的图库照片姿势。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“New to Nano Banana? The prompting basics”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Shot on a {{相机}}, {{镜头}}, {{胶片}}, {{光线}}. {{真实纹理}}. Avoid: {{避免项}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C181 · 文字编辑：把钴蓝色沙发重新包成暖赤陶色羊羔绒（带 HEX 色值），更换大理石基座材质，并列出保持不变的物品、光线和角度
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：按“改动 + 目标 + 材质/颜色细节 + 保持条款”写编辑指令，用 HEX 色值指定颜色，结尾逐项列出保持一致的内容。
+
+**原文（原语言，逐字保留）**
+
+```
+Reupholster the cobalt sofa in this Milanese design gallery in warm terracotta bouclé (#C86D49) and swap the green marble plinth for honed travertine. Keep the amber Murano glass lamp, glass vessels, terrazzo floor, daylight, and camera angle identical.
+```
+
+**中文译文**
+
+```
+把这间米兰设计画廊里的钴蓝色沙发重新包上暖赤陶色羊羔绒（#C86D49），并把绿色大理石基座换成哑光洞石。保持琥珀色穆拉诺玻璃灯、玻璃器皿、水磨石地面、日光和拍摄角度完全一致。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“1. Precise edits: prompt, sketch, or mask”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+{{改动}} the {{目标}} in this {{场景}} in {{材质与 HEX 色值}} and {{另一处改动}}. Keep {{保持不变的内容}} identical.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C182 · 草图标注编辑：按蓝色虚线圈和箭头移动休闲椅，把红圈标出的木方块换成落地灯，移除所有手绘标记并匹配光线阴影
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：用颜色标记指代对象，说明每种标记的含义（圈选、箭头指向），要求移除标记并匹配原有日光和阴影。
+
+**原文（原语言，逐字保留）**
+
+```
+Move the cognac leather tubular-chrome lounge chair inside the dashed blue circle across to the sunlit window where the blue arrow points, angled inward toward the coffee table. Replace the wooden cube circled in red with an arched brushed-chrome floor lamp. Remove all drawn marks and match the room's daylight and shadows.
+```
+
+**中文译文**
+
+```
+把蓝色虚线圈内的干邑色皮革镀铬钢管休闲椅移到蓝色箭头所指的阳光窗边，朝向茶几内侧摆放。把红圈标出的木方块换成一盏弧形拉丝镀铬落地灯。移除所有手绘标记，并与房间的日光和阴影保持一致。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“1. Precise edits: prompt, sketch, or mask”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Move the {{对象}} inside the {{颜色}} circle {{目标位置}}. Replace the {{对象}} circled in {{颜色}} with {{新对象}}. Remove all drawn marks and match the {{光线与阴影}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C183 · 遮罩编辑：只把被遮罩的牛仔裤换成图 2 的黑色羊毛百褶中长裙，锁定风衣、姿势和台阶
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：限定只替换遮罩区域，指明参考图编号，并锁定不应改变的服装、姿势和背景。
+
+**原文（原语言，逐字保留）**
+
+```
+Replace only the masked jeans with the pleated black wool midi skirt from image 2. Keep the leather trench coat, pose, and concrete steps locked.
+```
+
+**中文译文**
+
+```
+只把被遮罩的牛仔裤换成图 2 中的黑色羊毛百褶中长裙。保持皮质风衣、姿势和混凝土台阶不变。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“1. Precise edits: prompt, sketch, or mask”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Replace only the masked {{区域}} with the {{替换物}} from image {{编号}}. Keep the {{保持不变的内容}} locked.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C184 · 原地提取：把街拍中的每件服装提取到透明背景，用幽灵模特方式重建被遮挡部分，边缘清晰、无投影
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：指定提取对象、透明背景、被遮挡部分的重建方式和边缘、阴影要求。
+
+**原文（原语言，逐字保留）**
+
+```
+Extract each apparel item from this candid street-style shot onto a transparent background, reconstructing hidden sections ghost-mannequin style with crisp edges and no cast shadow.
+```
+
+**中文译文**
+
+```
+把这张街拍抓拍照片中的每件服装分别提取到透明背景上，以幽灵模特方式重建被遮挡的部分，边缘清晰，不带投影。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“2. Transparent images and cutouts”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Extract each {{对象}} from this {{图片}} onto a transparent background, reconstructing hidden sections {{重建方式}} with crisp edges and no cast shadow.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C185 · 模切贴纸：瑞士网格圆形徽章，用 HEX 色值指定配色，写出贴纸文字、白色模切轮廓、边距、透明背景和无投影
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：写明用途、风格、HEX 配色、准确文字、边框轮廓、边距和透明背景，并排除投影。
+
+**原文（原语言，逐字保留）**
+
+```
+Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading "99.99% UPTIME" and "GLOBAL CLOUD", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.
+```
+
+**中文译文**
+
+```
+为云平台设计的模切哑光乙烯基贴纸：圆形瑞士网格风格徽章，采用电光钴蓝（#1626C7）和白色，配一个朱红（#FF4D00）圆点，文字为 "99.99% UPTIME" 和 "GLOBAL CLOUD"，外围是一圈粗细均匀的白色模切轮廓。边缘清晰，四周留有充足边距，置于透明背景上。无投影。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“2. Transparent images and cutouts”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Die-cut {{材质}} sticker for {{用途}}: {{徽章风格}} in {{HEX 配色}}, reading "{{文字}}", surrounded by a {{轮廓}}. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C186 · 图层分解：把 16:9 海报分解为 4 个对齐图层，修补背景、修复被遮挡的字母，各元素单独透明 PNG，保持原始位置和尺寸
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：逐层点名背景和各对象，要求修复被前景遮住的文字，并保持每层原始位置和尺寸，便于重新排版。
+
+**原文（原语言，逐字保留）**
+
+```
+Decompose this 16:9 poster into 4 aligned layers on the original canvas: Layer 1 clean inpainted warm plaster wall with the diagonal window shadow; Layer 2 transparent PNG of ONLY the giant bold "MOTION" headline with the hidden middle letters "O", "T", and "I" fully restored behind the shoe; Layer 3 transparent PNG of ONLY the floating sculptural running shoe; Layer 4 transparent PNG of the corner metadata text. Keep every layer at its exact original position and size.
+```
+
+**中文译文**
+
+```
+把这张 16:9 海报分解为原画布上的 4 个对齐图层：图层 1 为干净修补后的暖色灰泥墙，带斜向窗影；图层 2 为透明 PNG，只包含巨大粗体的 "MOTION" 标题，鞋子后面被遮住的中间字母 "O"、"T" 和 "I" 完整修复；图层 3 为透明 PNG，只包含漂浮的雕塑感跑鞋；图层 4 为透明 PNG，包含角落的元数据文字。保持每个图层的原始位置和尺寸完全不变。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“3. Layer decomposition”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Decompose this {{画幅}} {{图片}} into {{数量}} aligned layers on the original canvas: Layer 1 {{修补后的背景}}; Layer 2 transparent PNG of ONLY {{元素}} with {{被遮挡部分}} fully restored; ... Keep every layer at its exact original position and size.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C187 · 景深分层：把游戏主视觉分解为 4 个对齐景深图层用于 2.5D 视差，重建被遮挡的石拱，保持原始位置和比例
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：按景深平面分层，点名每层内容，重建被遮挡部分，保持位置和比例，适合视差动画。
+
+**原文（原语言，逐字保留）**
+
+```
+Decompose this 16:9 adventure-game key art into 4 aligned depth layers for 2.5D parallax: Layer 1 clean inpainted golden sky, mountains, and valley with the bridge, traveler, and pine trees removed; Layer 2 transparent PNG of ONLY the ancient sandstone viaduct with the hidden stone arch behind the traveler reconstructed; Layer 3 transparent PNG of ONLY the traveler in the orange cloak and mossy cliff ledge; Layer 4 transparent PNG of ONLY the right-edge foreground pine tree and ferns. Keep exact original positions and scale.
+```
+
+**中文译文**
+
+```
+把这张 16:9 冒险游戏主视觉分解为 4 个对齐的景深图层，用于 2.5D 视差效果：图层 1 为干净修补后的金色天空、山脉和山谷，移除桥、旅人和松树；图层 2 为透明 PNG，只包含古老的砂岩高架桥，旅人背后被遮住的石拱已重建；图层 3 为透明 PNG，只包含穿橙色斗篷的旅人和长满苔藓的崖壁岩架；图层 4 为透明 PNG，只包含右侧边缘前景的松树和蕨类。保持原始位置和比例完全不变。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“3. Layer decomposition”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Decompose this {{画幅}} {{图片}} into {{数量}} aligned depth layers for {{用途}}: Layer 1 {{修补后的背景}}; Layer 2 transparent PNG of ONLY {{中景}} with {{被遮挡部分}} reconstructed; ... Keep exact original positions and scale.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C188 · 分层广告：把人像变成带可编辑矢量文字图层的 16:9 广告，分别写出标题和副标题及其字体、颜色，保持主体和场景，不要其他文字
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：说明“分层”和“可编辑文字”，逐段引用文案并指定字体和 HEX 颜色，列出保持不变的内容并排除多余文字。
+
+**原文（原语言，逐字保留）**
+
+```
+Turn this editorial portrait wearing over-ear headphones into a layered 16:9 campaign ad with editable vector text layers. Left side in warm white (#FAF5EE) Google Sans Display: "In your own world."; smaller subline beneath: "Noise-canceling headphones". Keep the subject, burgundy knit polo, armchair, lamp, vinyl shelves, and warm wood lighting untouched. No other text.
+```
+
+**中文译文**
+
+```
+把这张戴头戴式耳机的编辑风人像，变成一张带可编辑矢量文字图层的 16:9 分层广告。左侧用暖白色（#FAF5EE）Google Sans Display 字体写："In your own world."；下方较小的副标题："Noise-canceling headphones"。保持主体、酒红色针织 Polo 衫、扶手椅、台灯、黑胶唱片架和暖色木质灯光不变。不要其他文字。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“4. Layered SVG with editable text”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Turn this {{图片}} into a layered {{画幅}} campaign ad with editable vector text layers. {{位置}} in {{颜色}} {{字体}}: "{{标题}}"; smaller subline beneath: "{{副标题}}". Keep {{保持不变的内容}} untouched. No other text.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C189 · 转换已有幻灯片为分层 SVG：标题、数据指标和标签为实时可编辑文字图层，照片单独一层
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：一句话说明输出格式、哪些文字可编辑以及照片所在图层。
+
+**原文（原语言，逐字保留）**
+
+```
+Rebuild this slide as a layered SVG with live editable text layers for the headline, stat, and labels, keeping the sourdough photograph on its own layer.
+```
+
+**中文译文**
+
+```
+把这张幻灯片重建为分层 SVG，标题、数据指标和标签作为实时可编辑的文字图层，酸面包照片保留在单独的图层上。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“4. Layered SVG with editable text”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Rebuild this slide as a layered SVG with live editable text layers for {{文字元素}}, keeping the {{图片}} on its own layer.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C190 · 包装贴标：把图 2 的标签包裹到图 1 的空白铝罐上，指定缎面油墨和文字 HEX 色值，露出罐盖，让字样随水珠弯曲
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：分别指明两张参考图的角色，描述曲面贴合、油墨质感和水珠下的字样弯曲。
+
+**原文（原语言，逐字保留）**
+
+```
+Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E2F13B ink with cobalt #1626C7 text, leaving the silver lid exposed and bending the wavy lettering under the water droplets.
+```
+
+**中文译文**
+
+```
+把图 2 的标签包裹到图 1 的空白铝罐上，使用缎面质感的 #E2F13B 油墨和钴蓝 #1626C7 文字，露出银色罐盖，并让波浪形字样随水珠弯曲。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“5. Brand control: exact colors, curved packaging typography, fonts, and localization”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Wrap the label from image {{编号}} around the {{空白产品}} in image {{编号}} in {{油墨质感与 HEX}} ink with {{HEX}} text, {{露出部分}} and {{曲面细节}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C191 · 从已确认主图分支口味：生成两种口味罐，以及一罐喝完、拉环打开并被横向挤压的罐子，字母随金属起皱
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：从主图一步分支变体，用 HEX 色值区分口味，并描述挤压后的几何和字样变形。
+
+**原文（原语言，逐字保留）**
+
+```
+Branch Tart Cherry (#E62429), Matcha Mint (#25B567), and a finished, popped-tab Wild Berry (#8C52FF) can be heavily squeezed sideways so every letter creases across the crushed metal.
+```
+
+**中文译文**
+
+```
+分支生成酸樱桃（#E62429）、抹茶薄荷（#25B567）两种口味，以及一罐已喝完、拉环已打开、被横向用力挤压的野莓（#8C52FF），让每个字母都随压扁的金属起皱。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“5. Brand control: exact colors, curved packaging typography, fonts, and localization”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Branch {{口味 1}} ({{HEX}}), {{口味 2}} ({{HEX}}), and {{变体描述}} ({{HEX}}) {{形态变化}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　✓迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C192 · 参考字体匹配：只把图 1 的两个标题词重排为图 2 的粗板衬线字体，保持高度、颜色、其他元素和光照
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：限定只改指定文字的字体，引用字体样张图，并列出保持不变的属性。
+
+**原文（原语言，逐字保留）**
+
+```
+Re-set only the headline words "NEXT" and "RISE" in image 1 to match the heavy slab-serif specimen in image 2, keeping height, color, milestones, and lighting identical.
+```
+
+**中文译文**
+
+```
+只把图 1 中标题词 "NEXT" 和 "RISE" 重新排版，使其与图 2 的粗板衬线字体样张一致，保持高度、颜色、里程碑和光照不变。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“5. Brand control: exact colors, curved packaging typography, fonts, and localization”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Re-set only the {{文字}} "{{词 1}}" and "{{词 2}}" in image 1 to match the {{字体}} specimen in image 2, keeping {{保持不变的内容}} identical.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C193 · 多语言本地化：把幻灯片英文全部译为西班牙语并逐条给出译文（含小字标签），保持网格、旋钮和阴影
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：给出目标语言并逐条引用译文，点名细小标签，列出保持不变的视觉元素。
+
+**原文（原语言，逐字保留）**
+
+```
+Localize all English text on this Swiss-grid cloud platform slide into Spanish ("PLATAFORMA CLOUD · 2026", "LANZA MÁS RÁPIDO. CERO CAÍDAS.", "12 ms red global · SLA 99.99%", and the tiny printed "RED GLOBAL" label on the white anodized aluminum telemetry dial). Keep the drafting grid, vermilion rotary knob, and studio shadow identical.
+```
+
+**中文译文**
+
+```
+把这张瑞士网格风格云平台幻灯片上的所有英文文字本地化为西班牙语（"PLATAFORMA CLOUD · 2026"、"LANZA MÁS RÁPIDO. CERO CAÍDAS."、"12 ms red global · SLA 99.99%"，以及白色阳极氧化铝遥测表盘上细小印刷的 "RED GLOBAL" 标签）。保持制图网格、朱红色旋钮和工作室阴影不变。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“5. Brand control: exact colors, curved packaging typography, fonts, and localization”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Localize all {{原语言}} text on this {{图片}} into {{目标语言}} ({{逐条译文}}). Keep {{保持不变的内容}} identical.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C194 · 搜索支撑的信息图：先搜索黑巧克力各阶段的典型时长和温度，再设计 16:9 五阶段流程图，每阶段下标注经核实的数据
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：按“来源 + 提取内容 + 视觉格式”先搜索再可视化，要求数据经核实，并指定画幅、阶段数、标题和卡片样式。
+
+**原文（原语言，逐字保留）**
+
+```
+Search for typical fermentation, roasting, conching, and tempering times and temperatures for single-origin dark chocolate, then design a 16:9 five-stage process slide titled "BEAN TO BAR" with rounded photo cards and verified timings and temperatures beneath each stage.
+```
+
+**中文译文**
+
+```
+搜索单一产地黑巧克力在发酵、烘焙、精炼和调温各阶段的典型时长和温度，然后设计一张 16:9 的五阶段流程幻灯片，标题为 "BEAN TO BAR"，使用圆角照片卡片，每个阶段下方标注经核实的时长和温度。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“7. 8K output and real-world grounding”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Search for {{要查的数据}}, then design a {{画幅}} {{图类型}} titled "{{标题}}" with {{样式}} and verified {{数据}} beneath each {{单元}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C195 · 从 PDF 生成幻灯片：总结 PDF 中第三季度的三个增长驱动因素，做成简洁的 16:9 高管幻灯片并指定两种 HEX 配色
+
+- 作者：Google 官方博客
+- 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- 发布时间：页面标注 December 9, 2026
+- 互动快照：官方博客，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：I 图像与图表
+
+**好在哪里**：附件材料生成幻灯片：写明从哪份材料提取什么、输出格式和配色。
+
+**原文（原语言，逐字保留）**
+
+```
+Summarize the three Q3 growth drivers from this PDF into a clean 16:9 executive slide in #1A73E8 and #1F1F1F.
+```
+
+**中文译文**
+
+```
+把这份 PDF 中第三季度的三个增长驱动因素总结成一张简洁的 16:9 高管幻灯片，配色为 #1A73E8 和 #1F1F1F。
+```
+
+**原文说明**：原文取自 Google Cloud 官方博客《The ultimate Nano Banana prompting guide》（页面标注 December 9, 2026）“7. 8K output and real-world grounding”一节的示例提示词，英文原文，逐字保留（页面上的引号是引用分隔符，未收入）。
+
+**可复用模板**
+
+```
+Summarize {{要提取的内容}} from this PDF into a clean {{画幅}} {{幻灯片类型}} in {{HEX 配色}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C209 · GPT Image 霓虹超近景人像：9:16 竖幅、脸占约 99% 画面、100mm 微距、背景完全虚化、暖色霓虹高光、真实皮肤抓拍质感
+
+- 作者：AIMI @Aimi_kute
+- 链接：https://x.com/Aimi_kute/status/2131934922814456137
+- 发布时间：2026-12-13 10:11（Asia/Shanghai）
+- 互动快照：主帖 赞 242 · 收藏 199 · 转 10（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 场景：I 图像与图表
+
+**好在哪里**：一段参数化的人像摄影提示词：画幅、景别（超近景、裁掉半边脸）、焦段与距离（100mm 微距、约 15cm）、机位角度、背景虚化程度、光线色调和质感（photorealistic candid snapshot）都写得很具体，并写明“不做姿势”。人物设定（年龄、发型、妆容）集中在第一句，方便替换。
+
+**原文（原语言，逐字保留）**
+
+```
+9:16, chân dung cực cận mặt, gương mặt lấp đầy khung. Cô gái Nhật Bản 22 tuổi, khuôn mặt đẹp hoàn hảo không tì vết, một mắt nâu đen sâu long lanh, hàng mi cong dày, má đầy ửng hồng.
+Môi đỏ bóng ẩm hơi hé lộ răng cửa nhẹ, da mịn màng, một sợi tóc vàng hoe vương trên má. Không tạo dáng.
+Máy áp sát góc nghiêng, 100mm macro, cách mặt khoảng 15cm, gương mặt chiếm khoảng 99% khung, crop một nửa mặt. Hậu cảnh đèn neon mờ hoàn toàn, không chi tiết.
+Ánh đèn neon ấm, màu trầm sang trọng, điểm sáng chạy trên môi ẩm và khóe mắt. Kết cấu da tự nhiên, photorealistic candid snapshot.
+```
+
+**中文译文**
+
+```
+9:16，脸部超近景特写，脸部充满画面。22 岁日本女孩，面容完美无瑕，一只深棕黑色的眼睛晶莹闪亮，睫毛卷翘浓密，脸颊饱满泛红。
+嘴唇红润水亮，微微张开，轻露门牙，皮肤细腻，一缕浅金色发丝落在脸颊上。不做姿势。
+相机贴近，斜角，100mm 微距，距脸约 15cm，脸部约占画面 99%，裁掉半边脸。背景霓虹灯光完全虚化，没有细节。
+暖色霓虹光，色调沉稳奢华，高光在湿润的嘴唇和眼角上流动。自然的皮肤纹理，照片级真实的抓拍快照。
+```
+
+**原文说明**：原文取自 @Aimi_kute 帖子正文 “GPTImage prompt ↓” 之后的全部内容，越南语原文逐字保留。
+
+**可复用模板**
+
+```
+{{画幅}}，脸部超近景特写，脸部充满画面。{{人物设定：年龄、国籍、五官、发型、妆容}}。不做姿势。
+相机贴近，斜角，{{焦段}} 微距，距脸约 {{距离}}，脸部约占画面 {{比例}}，裁掉半边脸。背景 {{灯光}} 完全虚化，没有细节。
+{{光线色调}}，高光在湿润的嘴唇和眼角上流动。自然的皮肤纹理，照片级真实的抓拍快照。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT Image（帖中标注 “GPTImage prompt”）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C210 · 数字人定妆照：用参考照片生成同一人的首帧图，JSON 写死身份、真实皮肤、无文字、无设备、闭嘴微笑、不遮脸，附负面提示词、场景和机位
+
+- 作者：Leaf Yeah! @leaf_sanren
+- 链接：https://x.com/leaf_sanren/status/2132104281272861177
+- 发布时间：2026-12-13 21:24（Asia/Shanghai）
+- 互动快照：主帖 赞 815 · 收藏 1533 · 转 115（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）
+- 场景：I 图像与图表
+
+**好在哪里**：为数字人口播准备干净首帧的结构化提示词：开头一句话锁定“同一位真实男性”，再用 JSON 把硬要求逐条写死（身份、真实皮肤不过度磨皮、无文字无界面、不出现手机麦克风、闭嘴微笑、双手不遮脸），并配负面提示词；场景和机位（竖屏 9:16、前置摄像头、约 60cm、中近景）单独列出。作者说明闭嘴、手放下是为了避免首帧口型影响第一句话，也提醒不要美颜过头。
+
+**原文（原语言，逐字保留）**
+
+```
+Generate one image of the SAME real man as in the reference photo, strictly following this JSON spec. Keep his identity unmistakable (same face shape, eyes, nose, mouth, ears, hairline, black thin-frame glasses).
+{"critical_constraints": [
+ "IDENTITY: exactly the man in the reference photo, not a lookalike",
+ "SKIN: real skin texture with visible pores, natural, mild under-eye shadow only, no heavy wrinkles emphasis",
+ "TEXT: no text, captions, logos or app interface anywhere; plain black T-shirt without print",
+ "PHONE: no phone, microphone, tripod or second device visible",
+ "EXPRESSION: mouth closed, relaxed slight smile, calm eyes, intensity 4 of 10",
+ "MEDIUM: must read as an unretouched phone video frame grab",
+ "HANDS: both hands below frame, nothing covering the face or chin"],
+"negative_prompt": ["8K, oversharpened, HDR, airbrushed, plastic skin, waxy, doll face", "motion blur, mouth open, hand in front of face, microphone", "text, captions, watermark"],
+"scene": "living room in the evening, light grey sofa, warm soft key light from front-left, no harsh top light",
+"camera": "vertical 9:16 phone front camera at eye level, about 60 cm away, medium close-up from mid-chest up"}
+```
+
+**中文译文**
+
+```
+生成一张与参考照片中同一位真实男性的图片，严格遵循这份 JSON 规格。让他的身份一眼可辨（相同的脸型、眼睛、鼻子、嘴、耳朵、发际线、黑色细框眼镜）。
+{"critical_constraints": [
+ "IDENTITY: 必须是参考照片中的那位男性本人，不是长相相似的人",
+ "SKIN: 真实皮肤纹理，可见毛孔，自然，只有轻微的眼下阴影，不要强调厚重的皱纹",
+ "TEXT: 画面任何地方都不要有文字、字幕、logo 或应用界面；纯黑色 T 恤，没有印花",
+ "PHONE: 不要出现手机、麦克风、三脚架或第二台设备",
+ "EXPRESSION: 闭嘴，放松的浅笑，眼神平静，强度 10 分中的 4 分",
+ "MEDIUM: 必须看起来像未经修图的手机视频截帧",
+ "HANDS: 双手在画面下方，没有任何东西遮住脸或下巴"],
+"negative_prompt": ["8K、过度锐化、HDR、磨皮、塑料皮肤、蜡质、娃娃脸", "运动模糊、张嘴、手挡在脸前、麦克风", "文字、字幕、水印"],
+"scene": "傍晚的客厅，浅灰色沙发，来自左前方的温暖柔和主光，没有刺眼的顶光",
+"camera": "竖屏 9:16 手机前置摄像头，与眼睛齐平，距离约 60 cm，从胸口中部往上的中近景"}
+```
+
+**原文说明**：原文取自 @leaf_sanren 的 X 文章《超详细｜GPT-6.3 + Google Pro零成本做数字人》中的代码块，逐字保留。该文章同时被 X 早报 2026-12-14 收录。 取第 03 节“定妆照”的代码块。
+
+**可复用模板**
+
+```
+生成一张与参考照片中同一位{{人物}}的图片，严格遵循这份 JSON 规格。让其身份一眼可辨（{{需保持的面部特征}}）。
+{"critical_constraints": [
+ "IDENTITY: 必须是参考照片中的本人，不是长相相似的人",
+ "SKIN: 真实皮肤纹理，可见毛孔，自然",
+ "TEXT: 画面任何地方都不要有文字、字幕、logo 或应用界面",
+ "EXPRESSION: 闭嘴，放松的浅笑",
+ "HANDS: 双手在画面下方，没有任何东西遮住脸"],
+"negative_prompt": ["{{负面词}}"],
+"scene": "{{场景与光线}}",
+"camera": "{{画幅、机位、距离、景别}}"}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（Google Flow 内置生图模型，作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+
+## C236 · JSON 结构化图像编辑提示词：海滩牵马高角度自拍，按人物、服装、配饰、马、姿势、环境、构图、光线、相机、调色分区，只把黑色比基尼改为浅粉并多处写关键要求
+
+- 作者：filip @filipugc
+- 链接：https://x.com/filipugc/status/2131189401749459095
+- 发布时间：2026-12-11 08:48（Asia/Shanghai）
+- 互动快照：主帖 赞 159 · 收藏 196 · 转 7 · 引用 2 · 回复 4（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：I 图像与图表
+
+**好在哪里**：一份很长的 JSON 图像编辑提示词，适合参考图局部修改。它按 image_type、subject、clothing、accessories、horse、pose、environment、composition、lighting、camera_settings、color_grading 分区，每个分区再细分到五官、妆容、发型、马具等字段，几乎把参考图逐项描述了一遍。修改目标只有一个：把黑色比基尼改成浅粉彩色，并给出色值 #F4B8CF，明确不要亮桃粉或霓虹粉。多个分区末尾都有 critical_requirement，反复强调保留发型、构图、光线和整体调色，且改色不能让皮肤、马、沙子带粉色偏色。原文 JSON 本身少了一个闭合花括号（color_grading 未闭合），按帖子原文保留。互动为赞 159、收藏 196，按收藏/赞比例条件过门槛。
+
+**原文（原语言，逐字保留）**
+
+```
+{
+  "image_type": "Ultra-photorealistic high-angle smartphone selfie captured on a sandy beach beside a saddled horse, authentic vacation lifestyle photography with soft natural daylight, realistic damp hair, natural skin texture and subtle consumer-camera processing.",
+  "aspect_ratio": "4:5 vertical",
+  "subject": {
+    "description": "Young adult woman with warm light-tan skin, damp blonde-highlighted hair, naturally defined feminine facial features and realistic body proportions, standing barefoot beside a light cream-colored horse at the edge of the ocean while taking a close-range overhead selfie.",
+    "face": {
+      "shape": "Soft elongated oval face with defined cheekbones, a gently tapered jawline and rounded chin.",
+      "eyes": "Almond-shaped light gray-green eyes with subtle blue undertones, realistic natural catchlights and direct eye contact with the elevated smartphone camera.",
+      "eyebrows": "Full medium ash-brown eyebrows with softly defined angular arches and naturally feathered inner edges.",
+      "nose": "Delicate straight nose with a narrow bridge, softly rounded tip and subtle natural daylight highlights.",
+      "lips": "Full naturally shaped lips with a defined Cupid's bow, muted rosy-pink coloring and a soft satin finish.",
+      "expression": "Calm, composed and relaxed expression with gently closed lips, neutral facial muscles and soft direct eye contact.",
+      "skin": "Warm light-tan complexion with subtle peach and rosy undertones, realistic pores, delicate freckles, natural imperfections and authentic tonal variations.",
+      "facial_details": "Natural facial asymmetry, softly flushed cheeks, realistic shadows around the eyes and subtle natural definition along the jawline."
+    },
+    "makeup": {
+      "style": "Minimal polished beach-day makeup with a fresh natural appearance.",
+      "foundation": "Very light natural-looking complexion coverage preserving realistic skin texture.",
+      "eyebrows": "Neatly groomed medium-brown eyebrows with subtle cosmetic definition.",
+      "eyelashes": "Naturally defined dark eyelashes with light mascara and subtle outward curling.",
+      "eyeshadow": "Soft neutral taupe and muted warm-beige eyeshadow.",
+      "eyeliner": "Delicate dark definition concentrated along the upper lash line.",
+      "blush": "Soft natural dusty-rose flush across the cheeks.",
+      "lips": "Muted rosy-pink lip tint with subtle natural definition.",
+      "overall_finish": "Fresh, slightly damp beach-day complexion without heavy contouring, excessive highlighter, artificial beauty filters or aggressive retouching."
+    },
+    "hair": {
+      "base_color": "Medium ash-brown and dark blonde natural roots.",
+      "highlights": "Prominent muted honey-blonde, beige-blonde and light champagne-blonde highlights.",
+      "length": "Medium-long hair extending slightly below the shoulders.",
+      "texture": "Naturally wavy hair with irregular loose bends and separated damp strands.",
+      "condition": "Visibly wet or damp beach hair, suggesting the woman has recently been swimming.",
+      "hairstyle": "Casually swept-back hairstyle with an irregular center-to-side part and naturally flattened wet roots.",
+      "face_framing": "Several thin damp blonde-highlighted strands fall loosely across the forehead, temples, cheeks and sides of the neck.",
+      "left_side_in_image": "Narrower sections of wet hair fall beside the cheek and across the shoulder.",
+      "right_side_in_image": "A thicker section of separated damp highlighted strands falls naturally around the ear, neck and shoulder.",
+      "details": "Individually visible wet hair strands, realistic dark-to-blonde color transitions, subtle natural frizz, irregular strand separation and physically plausible moisture-related reflections.",
+      "critical_requirement": "Preserve the original damp, slightly messy blonde-highlighted beach hairstyle. Avoid polished salon waves, excessive volume, completely dry hair or synthetic wig texture."
+    }
+  },
+  "clothing": {
+    "garment": "Matching light pastel-pink two-piece bikini with delicate string details.",
+    "bikini_top": {
+      "type": "Structured bikini top with curved fabric cups and thin adjustable shoulder straps.",
+      "primary_color": "Very light pastel baby pink with a delicate blush undertone.",
+      "color_reference": "#F4B8CF",
+      "construction": "Two softly structured curved fabric cups with narrow decorative edging and delicate connecting straps.",
+      "neckline": "Naturally curved neckline preserving the original black bikini's shape and coverage.",
+      "straps": "Thin matching light-pink shoulder straps following the exact original strap placement.",
+      "edge_details": "Narrow pastel-pink piping following the curved edges of the cups.",
+      "side_details": "Delicate matching pink strings extending naturally around the sides of the torso, preserving the original layered strap construction.",
+      "fabric": "Smooth opaque matte stretch swimwear material with realistic fine-knit texture, delicate stitching and natural elasticity.",
+      "fit": "Natural close-fitting silhouette preserving the original garment construction, coverage and proportions.",
+      "lighting_behavior": "Soft pale-pink highlights under diffused outdoor daylight, transitioning into subtle dusty-rose shadows along the seams and fabric folds.",
+      "branding": "Completely free of lettering, logos, printed graphics and decorative branding.",
+      "critical_requirement": "Replace the original black bikini fabric, edging and straps with soft light pastel pink. Preserve the exact original bikini construction, neckline, strap thickness, stitching, shape, coverage and fit."
+    },
+    "bikini_bottom": {
+      "type": "Matching minimalist light-pink side-tie string bikini bottoms.",
+      "primary_color": "Identical light pastel baby pink matching the bikini top.",
+      "construction": "Simple opaque swimwear fabric with thin adjustable side strings.",
+      "side_tie": "Small matching pastel-pink bow tied naturally at the hip, with delicate hanging string ends.",
+      "fabric": "Smooth matte stretch swimwear material with realistic stitching, subtle folds and authentic fabric tension.",
+      "visibility": "Partially visible from the steep overhead selfie perspective near the lower-center portion of the photograph.",
+      "critical_requirement": "Recolor the original black bikini bottoms and side-tie strings to matching light pastel pink without altering their construction or original coverage."
+    },
+    "global_clothing_instruction": "The bikini recoloring must be the only intentional clothing modification. Maintain the original design and use a soft, delicate light pink rather than bright hot pink, neon pink or dark magenta."
+  },
+  "accessories": {
+    "necklaces": {
+      "short_necklace": {
+        "type": "Delicate short beaded necklace.",
+        "design": "Numerous tiny alternating dark brown or black beads and pale ivory or metallic spacer beads.",
+        "placement": "Resting naturally around the base of the neck.",
+        "details": "Realistic individual bead shapes, subtle reflections and natural draping."
+      },
+      "long_necklace": {
+        "type": "Extremely fine gold-toned chain necklace.",
+        "design": "Minimalist delicate chain with a tiny understated central metallic detail.",
+        "placement": "Hanging slightly below the shorter beaded necklace.",
+        "details": "Subtle realistic metallic reflections and physically plausible chain positioning."
+      }
+    },
+    "fingernails": {
+      "length": "Medium-length manicured nails.",
+      "shape": "Soft almond shape with gently tapered tips.",
+      "color": "Natural pale nude-pink with subtle ivory undertones.",
+      "finish": "Smooth lightly glossy finish with realistic daylight reflections."
+    },
+    "toenails": {
+      "color": "Soft pale pink or milky ivory-white.",
+      "appearance": "Natural neatly maintained pedicure.",
+      "visibility": "Visible on the bare foot near the lower-center edge of the photograph."
+    },
+    "other": "No sunglasses, hat, prominent bracelets, footwear or additional distracting accessories."
+  },
+  "horse": {
+    "description": "Large mature light cream-colored horse standing calmly beside the woman on the sandy beach, with its head gently lowered toward the ground.",
+    "coat": {
+      "primary_color": "Warm pale cream and light sandy beige.",
+      "secondary_colors": "Subtle light gray, muted taupe and off-white variations around the face and muzzle.",
+      "texture": "Highly realistic short horse coat with individually visible fine hairs, natural directional hair growth and subtle tonal variations.",
+      "facial_marking": "Irregular narrow white marking extending down the center of the face toward the muzzle.",
+      "muzzle": "Soft muted gray-brown muzzle with pale natural markings, realistic fine whiskers and anatomically accurate nostrils."
+    },
+    "mane": {
+      "color": "Pale cream blonde and soft ivory-white.",
+      "texture": "Naturally coarse horsehair with long irregular strands.",
+      "placement": "Falls loosely along the upper neck and across portions of the forehead.",
+      "details": "Individually visible hairs, natural strand separation, subtle flyaways and realistic texture."
+    },
+    "ears": {
+      "position": "One prominent upright ear extending diagonally toward the center-left of the photograph, with the opposite ear partially obscured or cropped.",
+      "color": "Pale cream-beige outer fur with naturally darker inner shading.",
+      "shape": "Anatomically accurate elongated horse ears with gently pointed rounded tips.",
+      "details": "Fine short fur, realistic edge texture and natural orientation."
+    },
+    "head": {
+      "position": "Lowered calmly toward the sandy ground, occupying most of the left side of the frame.",
+      "orientation": "Angled diagonally downward from the upper-left background toward the lower-left foreground.",
+      "eyes": "Naturally positioned dark horse eyes, partially obscured by the angle, mane and bridle.",
+      "expression": "Calm, relaxed animal posture without signs of tension or distress.",
+      "anatomy": "Realistic equine facial structure, elongated muzzle, natural jaw contours and proportionate neck."
+    },
+    "tack": {
+      "bridle": {
+        "material": "Weathered dark brown leather.",
+        "design": "Traditional horse bridle with multiple narrow leather straps following the contours of the head and cheeks.",
+        "forehead_detail": "Small circular decorative metallic medallion attached to a dark leather browband.",
+        "hardware": "Subtle silver-toned metallic rings, buckles and realistic fastening points.",
+        "texture": "Natural worn leather grain, subtle creases and realistic signs of outdoor use."
+      },
+      "rope_halter": {
+        "material": "Thick coarse natural beige braided rope.",
+        "placement": "Wrapped naturally across the horse's muzzle and around the side of the head.",
+        "details": "Visible twisted fibers, realistic knots and physically plausible positioning against the horse's coat."
+      },
+      "reins": {
+        "type": "Combination of braided rope reins and traditional leather riding straps.",
+        "colors": "Muted pink, cream, dark brown and black.",
+        "placement": "Extending downward from the saddle area along the horse's neck and connecting naturally to the bridle.",
+        "details": "Realistic braided texture, natural hanging curves and subtle metallic connecting hardware."
+      },
+      "saddle": {
+        "type": "Traditional dark brown leather riding saddle.",
+        "placement": "Partially visible near the upper-center edge of the photograph, resting on the horse's back.",
+        "saddle_pad": "Thick pale beige or cream-colored padded fabric beneath the saddle.",
+        "construction": "Layered weathered leather, curved saddle surfaces and several hanging riding straps.",
+        "details": "Realistic worn material texture, natural creases, rope loops and physically accurate placement."
+      }
+    },
+    "interaction_with_subject": {
+      "description": "The woman gently rests her free hand flat against the side of the horse's upper neck.",
+      "hand_contact": "Natural palm-to-coat contact with softly curved fingers and subtle compression of the horse's short fur.",
+      "relative_position": "Horse stands immediately beside the woman, filling much of the left half of the image.",
+      "critical_requirement": "Preserve the exact calm lowered-head position, cream-colored coat, pale mane, traditional riding equipment and natural interaction between the woman and horse."
+    }
+  },
+  "pose": {
+    "body_position": "Standing barefoot on fine beach sand beside the horse, upper body angled diagonally toward an elevated smartphone camera.",
+    "head_position": "Head raised naturally toward the overhead camera, with a subtle three-quarter facial angle.",
+    "chin": "Chin held comfortably upward relative to the steep camera perspective.",
+    "gaze": "Looking directly into the smartphone camera lens.",
+    "shoulders": "Naturally relaxed and asymmetrical due to the elevated selfie arm.",
+    "selfie_arm": {
+      "position": "Arm on the right side of the image extends diagonally upward and outward toward the smartphone.",
+      "visibility": "The upper arm and part of the forearm occupy much of the lower-right foreground before continuing outside the frame.",
+      "perspective": "Natural foreground enlargement caused by the close-range overhead smartphone position."
+    },
+    "horse_contact_arm": {
+      "position": "Opposite arm extends naturally upward and toward the horse on the left side of the image.",
+      "elbow": "Bent gently at a relaxed angle.",
+      "hand": "Open palm resting gently against the side of the horse's neck.",
+      "fingers": "Naturally extended and slightly separated, following the contours of the horse's coat.",
+      "details": "Realistic finger positioning, delicate manicure and physically plausible contact with the animal."
+    },
+    "torso": "Relaxed upright posture with a subtle natural rotation toward the camera.",
+    "legs": "Standing naturally on the sand, with much of the lower body visually foreshortened by the overhead camera angle.",
+    "feet": "One bare foot clearly visible near the lower-center edge, toes resting naturally against the fine sand.",
+    "overall_feeling": "Spontaneous intimate vacation selfie taken during a relaxed beach horseback-riding experience."
+  },
+  "environment": {
+    "location": "Quiet sandy coastal beach immediately beside the ocean waterline.",
+    "beach": {
+      "material": "Fine natural pale beige sand.",
+      "colors": "Muted sandy cream, light taupe and subtle warm gray.",
+      "texture": "Highly realistic fine granular surface with scattered tiny darker mineral grains and subtle irregularities.",
+      "moisture": "Slightly damp compacted sand near the ocean, transitioning into lighter matte sand farther from the water.",
+      "placement": "Occupies most of the right side and lower background surrounding the woman and horse.",
+      "details": "Natural subtle depressions, faint footprints and authentic surface variation without excessive clutter."
+    },
+    "ocean": {
+      "position": "Visible only across the upper portion of the photograph behind the horse.",
+      "water_color": "Muted translucent gray-green and soft blue-gray.",
+      "surface": "Shallow gently moving seawater with realistic small ripples.",
+      "wave": "Thin irregular breaking wave washing across the sand near the upper-right background.",
+      "seafoam": "Natural white seafoam forming delicate branching patterns and irregular curved edges.",
+      "shoreline": "Gently diagonal boundary between the shallow water and exposed sandy beach.",
+      "details": "Physically realistic water transparency, fine foam bubbles, natural reflections and subtle wet-sand transitions."
+    },
+    "background_character": {
+      "sky": "Not visible due to the steep downward camera angle.",
+      "horizon": "Completely outside the frame.",
+      "architecture": "No buildings, hotels or artificial structures visible.",
+      "vegetation": "No palm trees or plants visible.",
+      "people": "No additional people visible.",
+      "objects": "No boats, umbrellas, vehicles or distracting beach equipment."
+    },
+    "atmosphere": "Peaceful, understated coastal vacation environment with muted natural colors, gentle ocean waves and an authentic horseback-riding experience."
+  },
+  "composition": {
+    "framing": "Tight vertical high-angle smartphone selfie showing the woman's face, upper body, partially visible lower body and bare foot alongside the horse's lowered head, neck and partially visible saddle.",
+    "subject_placement": "Woman positioned predominantly on the right side of the photograph, with her face occupying the central-right region.",
+    "horse_placement": "Horse occupies nearly the entire left half of the frame, with its neck extending from the upper-center edge and its lowered head reaching toward the lower-left foreground.",
+    "face_placement": "Woman's face centered approximately 61 percent across the image and 43 percent down from the top.",
+    "camera_angle": "Very steep elevated handheld smartphone angle looking diagonally downward toward both the woman and horse.",
+    "camera_distance": "Approximately 45-70 centimeters from the woman's face.",
+    "perspective": "Authentic close-range smartphone wide-angle perspective with natural foreshortening of the body and realistic foreground enlargement of the extended selfie arm.",
+    "foreground": "Woman's extended arm, light-pink bikini, damp highlighted hair, layered necklaces and the horse's lowered muzzle.",
+    "middle_ground": "Woman's face, supporting hand against the horse's neck, pale horse coat, mane, leather bridle and braided reins.",
+    "background": "Fine beige beach sand, shallow seawater, irregular white seafoam and partially visible riding saddle.",
+    "cropping": "The saddle extends beyond the upper boundary, portions of the horse's head and neck approach the left boundary, and the selfie arm exits the lower-right corner.",
+    "visual_structure": "Strong diagonal arrangement created by the horse's elongated neck and lowered head, the woman's extended selfie arm and the steep overhead camera perspective.",
+    "negative_space": "Open uninterrupted sandy beach visible primarily to the right of the horse and behind the woman's head.",
+    "depth_of_field": "Relatively deep natural smartphone focus, preserving detailed facial features, individual horse hairs, riding equipment, sand grains and ocean foam.",
+    "critical_requirement": "Preserve the exact steep overhead selfie perspective, original subject scale, horse placement and close diagonal composition. Do not replace the framing with an eye-level portrait or wide horseback-riding photograph."
+  },
+  "lighting": {
+    "primary_source": "Soft diffused natural coastal daylight, likely filtered through light cloud cover.",
+    "secondary_source": "Subtle reflected ambient daylight bouncing naturally from the pale beach sand and cream-colored horse coat.",
+    "direction": "Broad illumination arriving from above and slightly from the upper-left side of the photograph.",
+    "quality": "Soft natural outdoor lighting with gentle shadow transitions, restrained highlights and realistic even illumination.",
+    "facial_lighting": "Soft neutral-warm daylight illuminates the forehead, eyes, cheeks, nose and lips without harsh direct sunlight.",
+    "skin_lighting": "Natural muted peach and warm beige highlights across the face, shoulders and arms, preserving realistic skin texture.",
+    "hair_lighting": "Subtle neutral daylight reflections across the separated damp blonde-highlighted strands, with darker shadows around the wet roots.",
+    "bikini_lighting": "Soft diffused illumination reveals the delicate pastel-pink fabric, realistic fine texture, narrow seams and natural rose-colored shadows.",
+    "horse_lighting": "Gentle natural daylight illuminates the pale cream coat and blonde mane, revealing fine individual hairs and subtle natural tonal variations.",
+    "tack_lighting": "Subdued natural reflections across the weathered leather, braided rope and small metallic hardware.",
+    "background_lighting": "Even soft daylight across the beige sand, shallow gray-green seawater and pale white seafoam.",
+    "shadow_behavior": "Soft realistic shadows beneath the woman's hair, chin and jewelry, alongside natural contact shadows around the horse's bridle and riding equipment.",
+    "exposure": "Balanced natural outdoor exposure with preserved facial detail, realistic animal coat texture and subtle environmental highlights.",
+    "white_balance": "Neutral daylight white balance with slightly warm skin tones, muted beige environmental colors and soft cool-gray ocean undertones.",
+    "critical_requirement": "Preserve the original soft diffused coastal daylight, natural exposure, muted color grading, skin coloration and realistic shadow placement. Recoloring the bikini must not introduce a pink color cast into the skin, horse, sand or surrounding ocean."
+  },
+  "camera_settings": {
+    "device": "Modern premium smartphone front-facing camera.",
+    "capture_method": "Handheld steep high-angle arm's-length selfie.",
+    "focal_length_equivalent": "Approximately 24-26mm wide-angle lens.",
+    "aperture_equivalent": "Approximately f/2.2.",
+    "iso": "Low-to-moderate ISO appropriate for soft natural outdoor daylight.",
+    "shutter_speed": "Fast enough to preserve individual damp hair strands, fine horsehair, rope fibers and delicate ocean foam details.",
+    "focus": "Automatic smartphone focus prioritizing the woman's eyes and face while retaining recognizable detail across the nearby horse.",
+    "sharpness": "Natural smartphone-level detail with slight consumer-camera softness around very fine facial features.",
+    "dynamic_range": "Realistic smartphone dynamic range with restrained highlights, softly defined shadows and preserved pale horse-coat detail.",
+    "image_texture": "Subtle JPEG compression, fine digital texture and authentic smartphone computational photography.",
+    "resolution_character": "Authentic casually uploaded vacation selfie rather than pristine professional commercial photography.",
+    "processing": "Minimal automatic exposure and white-balance correction without excessive HDR, artificial portrait-mode background blur or aggressive skin smoothing."
+  },
+  "color_grading": {
+    "style": "Natural muted coastal vacation smartphone photography with earthy neutral tones, soft daylight and an understated authentic beach aesthetic.",
+    "palette": [
+      "Warm light-tan skin tones",
+      "Soft peach and rosy facial undertones",
+      "Muted natural rose-pink lips",
+      "Medium ash-brown hair roots",
+      "Muted honey-blonde and beige-blonde hair highlights",
+      "Soft light pastel baby-pink bikini",
+      "Delicate blush-pink fabric highlights",
+      "Muted dusty-rose fabric shadows",
+      "Pale cream-colored horse coat",
+      "Soft ivory-blonde horse mane",
+      "Weathered dark brown leather riding equipment",
+      "Natural beige braided rope",
+      "Subtle gold-toned jewelry",
+      "Fine pale beige beach sand",
+      "Muted gray-green seawater",
+      "Soft natural white seafoam"
+    ],
+    "contrast": "Low-to-medium natural contrast with soft tonal transitions and restrained shadows.",
+    "saturation": "Moderately subdued natural saturation, preserving the earthy neutral environmental palette and delicate light-pink swimwear.",
+    "highlights": "Soft neutral-warm daylight highlights with realistic texture retention across the skin, hair, horse coat and sand.",
+    "shadows": "Muted warm-brown, taupe and soft neutral-gray shadows without crushed black tones.",
+    "skin_tones": "Natural warm light-tan complexion with balanced peach and rosy undertones, avoiding excessive orange saturation.",
+    "processing": "Minimal stylized editing, no cinematic LUT, no artificial film grain, no exaggerated HDR and no heavy beauty retouching.",
+    "critical_requirement": "Maintain the reference photograph's original overall color grading completely. Introduce light pastel pink exclusively into the original black bikini fabric, edging, straps and side ties."
+}
+```
+
+**中文译文**
+
+```
+{
+  "image_type": "超写实的高角度智能手机自拍，在沙滩上、一匹备好鞍的马旁边拍摄，真实的度假生活风摄影，柔和的自然日光，逼真的湿发，自然的皮肤质感，轻微的消费级相机处理痕迹。",
+  "aspect_ratio": "4:5 竖幅",
+  "subject": {
+    "description": "一位年轻成年女性，暖调浅小麦色皮肤，湿润的金色挑染头发，自然立体的女性面部特征，真实的身体比例，赤脚站在海边一匹浅奶白色的马旁边，从近距离俯拍角度自拍。",
+    "face": {
+      "shape": "柔和的修长鹅蛋脸，颧骨分明，下颌线缓缓收窄，下巴圆润。",
+      "eyes": "杏仁形浅灰绿色眼睛，带淡淡的蓝色底调，真实自然的眼神光，与高处的智能手机镜头直接对视。",
+      "eyebrows": "浓密的中等灰棕色眉毛，眉峰柔和分明，眉头内侧自然呈羽毛状。",
+      "nose": "精致的直鼻，鼻梁窄，鼻尖柔和圆润，有细微的自然日光高光。",
+      "lips": "丰满、形状自然的双唇，唇峰清晰，柔和的玫瑰粉色，带柔软的缎面光泽。",
+      "expression": "平静、从容、放松的表情，双唇轻闭，面部肌肉自然，柔和地直视镜头。",
+      "skin": "暖调浅小麦色肤色，带细微的蜜桃和玫瑰色底调，真实的毛孔、细小雀斑、自然的瑕疵和真实的色调变化。",
+      "facial_details": "自然的面部不对称，脸颊微微泛红，眼周有真实阴影，下颌线有细微的自然轮廓。"
+    },
+    "makeup": {
+      "style": "简约精致的海滩日妆容，清新自然的外观。",
+      "foundation": "非常轻薄、看起来自然的肤色遮盖，保留真实的皮肤纹理。",
+      "eyebrows": "修剪整齐的中棕色眉毛，带细微的化妆修饰。",
+      "eyelashes": "自然分明的深色睫毛，刷了薄薄的睫毛膏，略向外卷。",
+      "eyeshadow": "柔和的中性灰褐色和柔和的暖米色眼影。",
+      "eyeliner": "沿上眼线集中的细致深色勾勒。",
+      "blush": "脸颊上柔和自然的灰玫瑰色红晕。",
+      "lips": "柔和的玫瑰粉色唇釉，带细微的自然轮廓。",
+      "overall_finish": "清新、微微湿润的海滩日肤感，没有厚重修容、过度高光、人工美颜滤镜或过度修图。"
+    },
+    "hair": {
+      "base_color": "中等灰棕色和深金色的自然发根。",
+      "highlights": "明显的柔和蜂蜜金、米金和浅香槟金挑染。",
+      "length": "中长发，略低于肩膀。",
+      "texture": "自然波浪发，弯曲松散而不规则，湿润的发丝彼此分开。",
+      "condition": "明显湿透或湿润的海滩头发，暗示这位女性刚游过泳。",
+      "hairstyle": "随意地向后拢的发型，中分偏侧的不规则分缝，湿润的发根自然贴平。",
+      "face_framing": "几缕细细的湿润金色挑染发丝松散地垂落在额头、太阳穴、脸颊和脖子两侧。",
+      "left_side_in_image": "较窄的几缕湿发垂在脸颊旁和肩上。",
+      "right_side_in_image": "较厚的一束分开的湿润挑染发丝自然地垂在耳朵、脖子和肩膀周围。",
+      "details": "清晰可见的单根湿发丝，从深色到金色的真实颜色过渡，细微的自然毛躁，不规则的发丝分离，以及符合物理规律的湿润反光。",
+      "critical_requirement": "保留原本湿润、略显凌乱的金色挑染海滩发型。避免精致的沙龙卷发、过度蓬松、完全干燥的头发或人造假发质感。"
+    }
+  },
+  "clothing": {
+    "garment": "配套的浅粉彩色两件式比基尼，带精致的系带细节。",
+    "bikini_top": {
+      "type": "有结构感的比基尼上衣，弧形布料罩杯和细可调节肩带。",
+      "primary_color": "非常浅的粉彩色婴儿粉，带细腻的腮红底调。",
+      "color_reference": "#F4B8CF",
+      "construction": "两个柔和有型的弧形布料罩杯，带窄窄的装饰包边和精致的连接带。",
+      "neckline": "自然弯曲的领口，保留原黑色比基尼的形状和覆盖范围。",
+      "straps": "细细的同色浅粉色肩带，完全沿用原来的肩带位置。",
+      "edge_details": "沿着罩杯弧边的窄窄粉彩色滚边。",
+      "side_details": "精致的同色粉色系带自然地绕过躯干两侧，保留原来的多层肩带结构。",
+      "fabric": "光滑不透明的哑光弹性泳装面料，带真实的细针织纹理、精致缝线和自然弹性。",
+      "fit": "自然贴身的轮廓，保留原来的服装结构、覆盖范围和比例。",
+      "lighting_behavior": "在漫射的户外日光下有柔和的浅粉色高光，沿缝线和布料褶皱过渡为细微的灰玫瑰色阴影。",
+      "branding": "完全没有文字、标志、印刷图案和装饰性品牌标识。",
+      "critical_requirement": "把原来的黑色比基尼面料、包边和肩带换成柔和的浅粉彩色。保留原来比基尼的结构、领口、肩带粗细、缝线、形状、覆盖范围和贴合度，分毫不差。"
+    },
+    "bikini_bottom": {
+      "type": "配套的简约浅粉色侧系带比基尼下装。",
+      "primary_color": "与比基尼上衣相同的浅粉彩色婴儿粉。",
+      "construction": "简单的不透明泳装面料，配细可调节侧系带。",
+      "side_tie": "胯部自然系着一个小小的同色粉彩色蝴蝶结，系带末端精致地垂下。",
+      "fabric": "光滑的哑光弹性泳装面料，带真实的缝线、细微褶皱和真实的面料张力。",
+      "visibility": "从陡峭的俯拍自拍视角看，在照片下部偏中间的位置部分可见。",
+      "critical_requirement": "把原来的黑色比基尼下装和侧系带改成配套的浅粉彩色，不改变它们的结构或原来的覆盖范围。"
+    },
+    "global_clothing_instruction": "比基尼改色必须是唯一有意的服装改动。保持原来的设计，使用柔和细腻的浅粉色，而不是亮桃粉、霓虹粉或深洋红。"
+  },
+  "accessories": {
+    "necklaces": {
+      "short_necklace": {
+        "type": "精致的短款珠串项链。",
+        "design": "许多极小的深棕或黑色珠子与浅象牙白或金属色间隔珠交替排列。",
+        "placement": "自然地贴在颈根处。",
+        "details": "真实的单颗珠子形状、细微反光和自然垂坠。"
+      },
+      "long_necklace": {
+        "type": "极细的金色链条项链。",
+        "design": "简约精致的链条，中央有一个小小的低调金属装饰。",
+        "placement": "垂在较短的珠串项链下方一点。",
+        "details": "细微真实的金属反光，链条位置符合物理规律。"
+      }
+    },
+    "fingernails": {
+      "length": "中等长度的修整指甲。",
+      "shape": "柔和的杏仁形，指尖缓缓收窄。",
+      "color": "自然的浅裸粉色，带细微的象牙白底调。",
+      "finish": "光滑、略带光泽的表面，有真实的日光反射。"
+    },
+    "toenails": {
+      "color": "柔和的浅粉色或乳白色。",
+      "appearance": "自然、打理整齐的足部美甲。",
+      "visibility": "在照片下缘偏中间处的赤脚上可见。"
+    },
+    "other": "没有太阳镜、帽子、显眼的手镯、鞋或其他分散注意力的配饰。"
+  },
+  "horse": {
+    "description": "一匹体型高大、成年的浅奶白色马，安静地站在沙滩上的女性旁边，头轻轻低向地面。",
+    "coat": {
+      "primary_color": "暖调浅奶油色和浅沙米色。",
+      "secondary_colors": "脸部和口鼻周围有细微的浅灰、柔和灰褐和米白变化。",
+      "texture": "高度真实的短马毛，单根细毛清晰可见，毛发生长方向自然，有细微的色调变化。",
+      "facial_marking": "一道不规则的窄白色斑纹，沿脸部中央向下延伸到口鼻。",
+      "muzzle": "柔和的灰棕色口鼻，带浅色自然斑纹，真实的细胡须和解剖结构准确的鼻孔。"
+    },
+    "mane": {
+      "color": "浅奶油金色和柔和的象牙白。",
+      "texture": "自然粗硬的马鬃毛，发丝长而不规则。",
+      "placement": "松散地垂在颈上部和部分额头上。",
+      "details": "单根毛发清晰可见，自然的毛束分离，细微的翘毛和真实的质感。"
+    },
+    "ears": {
+      "position": "一只明显竖起的耳朵斜向照片中左方向伸出，另一只耳朵部分被遮挡或被裁切。",
+      "color": "外侧是浅奶油米色的短毛，内侧自然偏暗。",
+      "shape": "解剖结构准确的修长马耳，耳尖圆润微尖。",
+      "details": "细短的毛、真实的边缘质感和自然的朝向。"
+    },
+    "head": {
+      "position": "平静地低向沙地，占据画面左侧的大部分。",
+      "orientation": "从左上方的背景斜向下朝向左下方的前景。",
+      "eyes": "位置自然的深色马眼，被角度、鬃毛和笼头部分遮挡。",
+      "expression": "平静、放松的动物姿态，没有紧张或不安的迹象。",
+      "anatomy": "真实的马面部结构、修长的口鼻、自然的下颌轮廓和比例协调的脖子。"
+    },
+    "tack": {
+      "bridle": {
+        "material": "风化的深棕色皮革。",
+        "design": "传统马笼头，多条窄皮带宽沿着头部和脸颊的轮廓。",
+        "forehead_detail": "深色皮质额带上附着一个小小的圆形装饰金属徽章。",
+        "hardware": "低调的银色金属环、扣环和真实的固定点。",
+        "texture": "自然磨损的皮革纹理、细微的折痕和真实的户外使用痕迹。"
+      },
+      "rope_halter": {
+        "material": "粗厚的天然米色编织绳。",
+        "placement": "自然地绕过马的口鼻并绕到头部侧面。",
+        "details": "可见的扭转纤维、真实的绳结，贴着马毛的位置符合物理规律。"
+      },
+      "reins": {
+        "type": "编织绳缰绳与传统皮质骑乘带的组合。",
+        "colors": "柔和的粉色、奶油色、深棕色和黑色。",
+        "placement": "从马鞍区域沿马颈向下延伸，自然地连接笼头。",
+        "details": "真实的编织纹理、自然垂挂的弧线和细微的金属连接件。"
+      },
+      "saddle": {
+        "type": "传统深棕色皮质骑乘马鞍。",
+        "placement": "在照片上缘偏中间处部分可见，放在马背上。",
+        "saddle_pad": "马鞍下方厚实的浅米色或奶油色衬垫布。",
+        "construction": "层层叠叠的风化皮革、弧形马鞍表面和几条垂下的骑乘带。",
+        "details": "真实的磨损材质纹理、自然折痕、绳圈和符合物理规律的位置。"
+      }
+    },
+    "interaction_with_subject": {
+      "description": "女性把空着的那只手轻轻平贴在马颈上部的侧面。",
+      "hand_contact": "自然的手掌与马毛接触，手指柔和弯曲，马的短毛被轻微压下。",
+      "relative_position": "马紧挨着女性站立，占据画面左半部分的大部分。",
+      "critical_requirement": "保留完全相同的平静低头姿势、奶油色毛、浅色鬃毛、传统骑乘装备，以及女性与马之间的自然互动。"
+    }
+  },
+  "pose": {
+    "body_position": "赤脚站在细沙滩上，在马旁边，上半身斜向高处的智能手机镜头。",
+    "head_position": "头部自然抬向俯拍的镜头，面部略呈四分之三侧角度。",
+    "chin": "相对于陡峭的镜头视角，下巴自然地微微抬起。",
+    "gaze": "直视智能手机镜头。",
+    "shoulders": "自然放松，因举起自拍手臂而不对称。",
+    "selfie_arm": {
+      "position": "画面右侧的手臂斜向上并向外伸向智能手机。",
+      "visibility": "上臂和部分前臂占据右下前景的大部分，然后延伸出画面外。",
+      "perspective": "由近距离俯拍的智能手机位置造成的自然前景放大。"
+    },
+    "horse_contact_arm": {
+      "position": "另一只手臂自然地向上伸向画面左侧的马。",
+      "elbow": "以放松的角度轻轻弯曲。",
+      "hand": "张开的手掌轻轻贴在马颈侧面。",
+      "fingers": "自然伸展并略微分开，顺着马毛的轮廓。",
+      "details": "真实的手指位置、精致的美甲，与动物的接触符合物理规律。"
+    },
+    "torso": "放松的直立姿势，身体自然地略微转向镜头。",
+    "legs": "自然地站在沙地上，由于俯拍角度，下半身大部分在视觉上被缩短。",
+    "feet": "一只赤脚在下缘偏中间处清晰可见，脚趾自然地踩在细沙上。",
+    "overall_feeling": "在一次轻松的海滩骑马体验中随手拍下的、亲密的度假自拍。"
+  },
+  "environment": {
+    "location": "紧邻海浪线的安静沙滩海岸。",
+    "beach": {
+      "material": "细腻的天然浅米色沙子。",
+      "colors": "柔和的沙奶油色、浅灰褐色和细微的暖灰色。",
+      "texture": "高度真实的细颗粒表面，散布着细小的深色矿物颗粒和细微的不规则处。",
+      "moisture": "靠近海的地方是略湿的压实沙子，离水更远的地方过渡为较浅的哑光沙子。",
+      "placement": "占据右侧和下方背景的大部分，环绕着女性和马。",
+      "details": "自然的细微凹陷、淡淡的脚印和真实的表面变化，不过分杂乱。"
+    },
+    "ocean": {
+      "position": "只在照片上部、马的身后可见。",
+      "water_color": "柔和的半透明灰绿色和柔和的蓝灰色。",
+      "surface": "浅浅的、缓缓流动的海水，带真实的细小波纹。",
+      "wave": "右上背景附近一道细而形状不规则的碎浪冲上沙滩。",
+      "seafoam": "天然的白色海泡沫，形成精致的分支图案和不规则的弧形边缘。",
+      "shoreline": "浅水与露出的沙滩之间略呈斜线的分界。",
+      "details": "符合物理规律的水的透明度、细小的泡沫气泡、自然的反射和细微的湿沙过渡。"
+    },
+    "background_character": {
+      "sky": "由于陡峭的向下镜头角度，天空不可见。",
+      "horizon": "完全在画面之外。",
+      "architecture": "看不到建筑、酒店或人造结构。",
+      "vegetation": "看不到棕榈树或植物。",
+      "people": "看不到其他人。",
+      "objects": "没有船只、遮阳伞、车辆或分散注意力的海滩设备。"
+    },
+    "atmosphere": "宁静、低调的海滨度假环境，柔和的自然色彩、轻柔的海浪和真实的骑马体验。"
+  },
+  "composition": {
+    "framing": "紧凑的竖幅高角度智能手机自拍，展示女性的脸、上半身、部分可见的下半身和赤脚，以及马低垂的头、脖子和部分可见的马鞍。",
+    "subject_placement": "女性主要位于照片右侧，她的脸位于中右区域。",
+    "horse_placement": "马几乎占据画面的整个左半部分，脖子从上缘偏中间处延伸下来，低垂的头伸向左下前景。",
+    "face_placement": "女性的脸大约位于画面横向 61%、距顶部 43% 的位置。",
+    "camera_angle": "非常陡峭的高举手持智能手机角度，斜向下看向女性和马。",
+    "camera_distance": "距离女性面部约 45-70 厘米。",
+    "perspective": "真实的近距离智能手机广角透视，身体自然缩短，伸出的自拍手臂在前景中真实放大。",
+    "foreground": "女性伸出的手臂、浅粉色比基尼、湿润的挑染头发、叠戴的项链和马低垂的口鼻。",
+    "middle_ground": "女性的脸、扶在马颈上的手、浅色马毛、鬃毛、皮质笼头和编织缰绳。",
+    "background": "细腻的米色沙滩、浅海水、不规则的白色海泡沫和部分可见的骑乘马鞍。",
+    "cropping": "马鞍伸出上边缘，马的头部和脖子部分接近左边缘，自拍手臂从右下角伸出画面。",
+    "visual_structure": "由马修长的脖子和低垂的头、女性伸出的自拍手臂以及陡峭的俯拍视角构成的强烈对角线布局。",
+    "negative_space": "主要在马的右侧和女性头部后方可见的开阔、不被打断的沙滩。",
+    "depth_of_field": "智能手机相对较深的自然对焦，保留细致的面部特征、单根马毛、骑乘装备、沙粒和海泡沫。",
+    "critical_requirement": "保留完全相同的陡峭俯拍自拍视角、原来的主体比例、马的位置和近距离对角线构图。不要把取景换成平视人像或宽幅骑马照片。"
+  },
+  "lighting": {
+    "primary_source": "柔和漫射的天然海滨日光，可能透过薄云过滤。",
+    "secondary_source": "从浅色沙滩和奶油色马毛上自然反射的细微环境日光。",
+    "direction": "光线从上方、略偏照片左上方大面积照射过来。",
+    "quality": "柔和的天然户外光，阴影过渡柔和，高光克制，照明真实均匀。",
+    "facial_lighting": "柔和的中性偏暖日光照亮额头、眼睛、脸颊、鼻子和嘴唇，没有刺眼的直射阳光。",
+    "skin_lighting": "脸部、肩膀和手臂上自然柔和的蜜桃色和暖米色高光，保留真实的皮肤纹理。",
+    "hair_lighting": "分开的湿润金色挑染发丝上有细微的中性日光反射，湿润的发根周围有较深的阴影。",
+    "bikini_lighting": "柔和的漫射光显现出细腻的粉彩色面料、真实的细纹理、窄缝线和自然的玫瑰色阴影。",
+    "horse_lighting": "柔和的自然日光照亮浅奶油色毛和金色鬃毛，显现出单根细毛和细微的自然色调变化。",
+    "tack_lighting": "风化皮革、编织绳和小金属件上低调的自然反光。",
+    "background_lighting": "米色沙滩、浅灰绿色海水和浅白色海泡沫上均匀柔和的日光。",
+    "shadow_behavior": "女性的头发、下巴和首饰下方有柔和真实的阴影，马的笼头和骑乘装备周围有自然的接触阴影。",
+    "exposure": "均衡的自然户外曝光，保留面部细节、真实的动物毛发质感和细微的环境高光。",
+    "white_balance": "中性日光白平衡，肤色略暖，环境色为柔和的米色，海洋带柔和的冷灰底调。",
+    "critical_requirement": "保留原来柔和漫射的海滨日光、自然曝光、柔和的调色、肤色和真实的阴影位置。比基尼改色不得给皮肤、马、沙子或周围的海水带来粉色偏色。"
+  },
+  "camera_settings": {
+    "device": "现代高端智能手机前置摄像头。",
+    "capture_method": "手持、陡峭高角度、一臂距离的自拍。",
+    "focal_length_equivalent": "约 24-26mm 广角镜头。",
+    "aperture_equivalent": "约 f/2.2。",
+    "iso": "适合柔和自然户外日光的低到中等 ISO。",
+    "shutter_speed": "足够快，能保留单根湿发丝、细马毛、绳纤维和细腻的海泡沫细节。",
+    "focus": "智能手机自动对焦，优先对准女性的眼睛和脸，同时保留附近马身上可辨认的细节。",
+    "sharpness": "自然的智能手机级别细节，极细的面部特征周围略有消费级相机的柔化。",
+    "dynamic_range": "真实的智能手机动态范围，高光克制，阴影柔和分明，保留浅色马毛的细节。",
+    "image_texture": "轻微的 JPEG 压缩、细微的数字纹理和真实的智能手机计算摄影处理。",
+    "resolution_character": "真实的、随手上传的度假自拍，而不是完美无瑕的专业商业摄影。",
+    "processing": "最少的自动曝光和白平衡校正，没有过度 HDR、人工人像模式背景虚化或过度磨皮。"
+  },
+  "color_grading": {
+    "style": "自然柔和的海滨度假智能手机摄影，大地色系中性色调，柔和日光，低调真实的海滩美感。",
+    "palette": [
+      "暖调浅小麦色肤色",
+      "柔和的蜜桃色和玫瑰色面部底调",
+      "柔和自然的玫瑰粉唇色",
+      "中等灰棕色发根",
+      "柔和的蜂蜜金和米金色头发挑染",
+      "柔和的浅粉彩色婴儿粉比基尼",
+      "细腻的腮红粉色面料高光",
+      "柔和的灰玫瑰色面料阴影",
+      "浅奶油色马毛",
+      "柔和的象牙白金色马鬃",
+      "风化的深棕色皮质骑乘装备",
+      "天然米色编织绳",
+      "低调的金色首饰",
+      "细腻的浅米色沙滩",
+      "柔和的灰绿色海水",
+      "柔和自然的白色海泡沫"
+    ],
+    "contrast": "低到中等的自然对比度，色调过渡柔和，阴影克制。",
+    "saturation": "适度降低的自然饱和度，保留大地色系中性的环境色调和细腻的浅粉色泳装。",
+    "highlights": "柔和的中性偏暖日光高光，皮肤、头发、马毛和沙子上的纹理真实保留。",
+    "shadows": "柔和的暖棕色、灰褐色和柔和的中性灰阴影，没有死黑。",
+    "skin_tones": "自然的暖调浅小麦色肤色，蜜桃和玫瑰色底调均衡，避免过度的橙色饱和。",
+    "processing": "最少的风格化编辑，不用电影 LUT，不加人工胶片颗粒，不做夸张 HDR，不做重度美颜修图。",
+    "critical_requirement": "完整保留参考照片原来的整体调色。只在原来的黑色比基尼面料、包边、肩带和侧系带上引入浅粉彩色。"
+  }
+}
+```
+
+**原文说明**：原文取自 @filipugc 帖子正文 “JSON prompt here:” 之后的 JSON，英文原文，逐字保留（含原文缺少 color_grading 闭合花括号的情况）。
+
+**可复用模板**
+
+```
+{
+  "image_type": "{{画面类型与质感}}",
+  "aspect_ratio": "{{比例}}",
+  "subject": { {{人物、五官、妆容、发型，末尾写 critical_requirement}} },
+  "clothing": { {{服装；唯一允许的改动写在 critical_requirement}} },
+  "accessories": { {{配饰}} },
+  "pose": { {{姿势}} },
+  "environment": { {{环境}} },
+  "composition": { {{构图，写明不得改变的取景}} },
+  "lighting": { {{光线，写明不得引入的偏色}} },
+  "camera_settings": { {{相机参数}} },
+  "color_grading": { {{调色与必须保留的原色}} }
+}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Nano Banana 3（帖子所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C237 · 哥特圣诞浪漫人像：带权重的英文标签提示词，严格侧面、手指搭唇、天鹅绒燕尾服、酒红丝带、白玫瑰与冬青、纯黑背景与局部深红着色
+
+- 作者：平和 @leftbypeace
+- 链接：https://x.com/leftbypeace/status/2132459571071557929
+- 发布时间：2026-12-14 20:55（Asia/Shanghai）
+- 互动快照：主帖 赞 271 · 收藏 226 · 转 33 · 引用 17 · 回复 0（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：I 图像与图表
+
+**好在哪里**：一条标签式图像提示词，展示了用数字权重控制重点的写法：“3::严格侧面视角……::”和“2.5::长酒红色丝带……::”分别加权构图姿态和道具花材。内容从景别、构图、姿态，到服装、道具、背景、光线、局部着色和留白，逐项列出；最后一行用四个抽象情绪词收束氛围。帖首注明“改変自由”（可自由修改）。
+
+**原文（原语言，逐字保留）**
+
+```
+upper body, landscape,3::strict side view, facing left, upright wrist, loosely curled fingers resting across lips, distant gaze::,black velvet tuxedo, white dress shirt, unfastened bow tie,2.5::long burgundy silk ribbons entwined around fingers, white roses and holly branches surrounding lower composition, scattered white petals::,solid pitch-black background, soft cool-toned lighting, selective crimson coloring, striking negative space,
+gothic Christmas romance, concealed affection, dangerous tenderness, decadent elegance
+```
+
+**中文译文**
+
+```
+上半身，横构图，3::严格侧面视角，面朝左，手腕直立，松松蜷起的手指搭在唇边，目光望向远处::，黑色天鹅绒燕尾服，白色正装衬衫，解开的领结，2.5::缠绕在手指间的长酒红色丝带，构图下方环绕着白玫瑰和冬青枝，散落的白色花瓣::，纯黑色背景，柔和的冷色调光线，局部深红色着色，强烈的留白，
+哥特式圣诞浪漫，隐藏的爱意，危险的温柔，颓靡的优雅
+```
+
+**原文说明**：原文取自 @leftbypeace 帖子正文 “☑️ 改変自由” 之后的提示词，英文原文（含权重语法），逐字保留。
+
+**可复用模板**
+
+```
+{{景别}}, {{构图}},{{权重}}::{{视角与姿态}}::,{{服装}},{{权重}}::{{道具与花材}}::,{{背景}}, {{光线}}, {{着色}}, {{留白}},
+{{氛围关键词}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：图像生成模型（帖子未写明）
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C247 · 概念图提示词：被废弃的 1980 年代水上夜总会，粉色霓虹、水下灯光、镜面天花板、缓缓旋转的迪斯科球，绝对不要音乐
+
+- 作者：Thomas Ricouard @Dimillian
+- 链接：https://x.com/Dimillian/status/2132459421989253364
+- 发布时间：2026-12-14 20:55（Asia/Shanghai）
+- 互动快照：主帖 赞 16 · 收藏 5 · 转 0 · 引用 0 · 回复 1（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-15 补录（互动未达门槛，早报收录作为入选理由）
+- 场景：I 图像与图表
+
+**好在哪里**：一条很短的概念图提示词，用五个具体视觉元素搭出场景：年代与场所、粉色霓虹、水下灯光、镜面天花板、缓缓旋转的迪斯科球；结尾“绝对不要音乐”是对概念氛围的反向限定。作者说明这是与模型来回讨论后用于 Imagen 生成概念图的提示词。互动未达门槛，因被 X 早报 2026-12-15 收录而入库。
+
+**原文（原语言，逐字保留）**
+
+```
+An abandoned 1980s aquatic nightclub. Pink neon, underwater lighting, mirrored ceilings, a slowly rotating disco ball. Absolutely no music.
+```
+
+**中文译文**
+
+```
+一家被废弃的 1980 年代水上夜总会。粉色霓虹灯，水下灯光，镜面天花板，一个缓缓旋转的迪斯科球。绝对不要音乐。
+```
+
+**原文说明**：原文取自 @Dimillian 回复 2132459421989253364 中引号内的提示词，去掉了外层引号，英文原文，逐字保留。该回复被 X 早报 2026-12-15 收录。
+
+**可复用模板**
+
+```
+一家{{状态}}的 {{年代}} {{场所}}。{{灯光元素}}，{{环境灯光}}，{{天花板}}，{{动态元素}}。绝对不要{{排除项}}。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Imagen（作者所述）
+
+**状态**：已入库（从早报周报补录：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C251 · 一张参考图生成三张角色参考表：FACE-01 八个面部角度、BODY-01 八个全身转面、HAIR-01 八种发型，灰底影棚光、4×2 网格、禁止美化换脸
+
+- 作者：沐 @zuohao144
+- 链接：https://x.com/zuohao144/status/2132581164628230440
+- 发布时间：2026-12-15 04:59（Asia/Shanghai）
+- 互动快照：主帖 赞 372 · 收藏 462 · 转 41 · 引用 4 · 回复 27（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 场景：I 图像与图表
+
+**好在哪里**：一条用于锁定角色一致性的生图提示词。它先声明上传图是“权威身份参考”，要求从参考图提取面部几何、五官比例、表观年龄、皮肤、头发、骨骼和身材比例，而不是重新创作角色。然后把输出拆成三张独立参考表：八个面部角度、八个全身转面、八种发型，并统一灰底、影棚光、透视、比例、网格和角度标签，让结果成为可逐格检查的资产。约束写得很具体：不预设性别、年龄、族裔等属性，保留原图媒介，不美化不重设计，每个类别只改受控变量，最后用三句“同一人”和“无身份漂移”反复锁定，并规定恰好输出三张、不许合并。原帖赞 372、收藏 462。另一篇实测文章（@EricBlock2100）逐格检查后指出：脸和发型守得住，身体表的裁切、身材比例和 45° 角度容易失守，需要逐格质检兜底。
+
+**原文（原语言，逐字保留）**
+
+```
+Use the uploaded images as the authoritative character identity references.
+Extract the original character's facial geometry, facial proportions, apparent age, skin characteristics, hair characteristics, skeletal structure, body proportions, and recognizable physical features.
+Reconstruct the same individual into three independent professional character reference sheets:
+1. FACE-01: Eight facial views, including front, left and right 45-degree views, left and right profiles, upward angle, downward angle, and a subtle smile.
+2. BODY-01: Eight full-body turnaround views at 45-degree rotational intervals, using neutral standing poses and simple opaque fitted reference clothing.
+3. HAIR-01: Eight hairstyle variations, including the original hairstyle and seven alternative hairstyles, with identical facial identity, expression, framing, and lighting.
+Use standardized neutral gray backgrounds, uniform soft studio lighting, consistent camera perspective, equal character scale, clear grid layouts, and accurate view labels.
+Preserve the original image's visual medium and rendering characteristics.
+All character-specific attributes must be extracted from the uploaded references. Do not predefine gender, age, ethnicity, facial features, hair color, height, body type, or artistic style.
+Do not beautify, redesign, idealize, or reinterpret the character. Reconstruct unseen details conservatively from available visual evidence.
+Change only the controlled variable within each reference category.
+Same individual, same face, same apparent age, same skeletal structure, same body proportions.
+No identity drift, no facial redesign, no body reshaping, no unwanted stylistic conversion.
+Output exactly three separate high-resolution images, one per reference category, each using a 4 × 2 grid. Do not combine the three categories into a single image.
+```
+
+**中文译文**
+
+```
+把上传的图片作为权威的角色身份参考。
+提取原角色的面部几何、五官比例、表观年龄、皮肤特征、发型特征、骨骼结构、身材比例以及可辨识的身体特征。
+把同一个人物重建为三张相互独立的专业角色参考表：
+1. FACE-01：八个面部视角，包括正面、左右 45 度、左右侧面、仰视、俯视，以及一个浅笑。
+2. BODY-01：八个全身转面视角，按 45 度旋转间隔，使用中性站姿和简单、不透明的贴身参考服装。
+3. HAIR-01：八种发型变化，包括原发型和七种替代发型，面部身份、表情、构图和光线保持一致。
+使用标准化的中性灰背景、均匀柔和的影棚光、一致的相机透视、相同的角色比例、清晰的网格布局和准确的视角标签。
+保留原图的视觉媒介和渲染特征。
+所有角色特有的属性都必须从上传的参考图中提取。不要预先设定性别、年龄、族裔、面部特征、发色、身高、体型或艺术风格。
+不要美化、重新设计、理想化或重新诠释这个角色。对看不见的细节，根据现有视觉证据保守地重建。
+在每个参考类别内，只改变受控变量。
+同一个人，同一张脸，同样的表观年龄，同样的骨骼结构，同样的身材比例。
+不要身份漂移，不要面部重设计，不要身材重塑，不要不必要的风格转换。
+恰好输出三张独立的高分辨率图片，每个参考类别一张，每张使用 4 × 2 网格。不要把三个类别合并成一张图片。
+```
+
+**原文说明**：原文取自 @zuohao144 帖子 2132581164628230440 “神仙🌟提示词（prompt）：”之后的全部内容，英文原文，逐字保留。该原帖由 @EricBlock2100 的 X 文章 2132729620533506460 引用并全文附上（引用版去掉了三张表前的编号），以原帖为准。
+
+**可复用模板**
+
+```
+Use the uploaded images as the authoritative character identity references.
+Extract the original character's {{需要提取的特征}}.
+Reconstruct the same individual into {{参考表数量}} independent professional character reference sheets:
+1. {{参考表1：视角与内容}}
+2. {{参考表2：视角与内容}}
+3. {{参考表3：变化项}}
+……
+Do not beautify, redesign, idealize, or reinterpret the character.
+……
+Output exactly {{数量}} separate high-resolution images, one per reference category, each using a {{网格}} grid.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Muse（作者所述实测）等图像生成模型
+
+**状态**：已入库（每日采集自动入库：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C295 · JSON 结构化人物图提示词：按面部几何、皮肤、眼睛、眉毛、鼻子、嘴唇、头发、妆容逐项写人物，要求保留参考图面部几何，再写服装、构图、光线、手机摄影参数和负面词
+
+- 作者：Sophie @SophieNavarrett
+- 链接：https://x.com/SophieNavarrett/status/2133506129997226418
+- 发布时间：2026-12-17 18:14（Asia/Shanghai）
+- 互动快照：主帖 赞 88 · 收藏 110 · 转 3 · 引用 2 · 回复 2（抓取于 2026-12-18 约 11:54–12:20（Asia/Shanghai））
+- 场景：I 图像与图表
+
+**好在哪里**：一条用 JSON 分区描述人物的图像提示词。人物部分先声明保留参考图的精确面部几何、不重新设计或美化，再把脸型、皮肤、眼睛、眉毛、鼻子、嘴唇、头发、妆容拆成细项逐一描述，颗粒度很细；皮肤部分写明“既不过分光滑也不人为粗糙”，并注明不修图；服装、构图、光线、摄影分别成组，摄影参数指定普通手机后置、等效 26mm、关闭后期、调色、美颜和磨皮，服务于真实随拍感；最后给出 28 条负面词，集中排除 AI 网红脸、五官变形、肤色异常和过度修饰。
+
+**原文（原语言，逐字保留）**
+
+```
+{
+  "subject": {
+    "gender": "female",
+    "age": 25,
+    "identity": "preserve the exact facial geometry of the original reference without redesigning or beautifying the face",
+    "facial_geometry": {
+      "face_shape": "soft oval face, widest across the upper cheeks, gradually narrowing toward the chin",
+      "forehead": "relatively broad smooth forehead with a rounded hairline",
+      "temples": "softly rounded temples",
+      "cheeks": "subtle natural cheek fullness without hollow areas",
+      "cheekbones": "soft lateral cheekbone definition",
+      "jaw": "gently tapered jaw with rounded contours",
+      "chin": "small rounded chin without pointed or angular features",
+      "midface": "balanced compact facial proportions",
+      "facial_asymmetry": "subtle authentic human asymmetry"
+    },
+    "skin": {
+      "base_color": "light natural ivory beige",
+      "undertone": "neutral cool pink",
+      "cheeks": "subtle muted pink coloration",
+      "texture": "fine authentic human skin texture visible at normal photographic distance",
+      "freckles": "a few barely visible scattered freckles",
+      "complexion": "healthy naturally even skin with realistic tonal transitions",
+      "highlights": "soft diffuse natural skin reflections",
+      "retouching": "none",
+      "important": "neither excessively smooth nor artificially rough, neither porcelain white nor heavily tanned"
+    },
+    "eyes": {
+      "color": "muted light grey-green",
+      "shape": "horizontally elongated almond-shaped eyes",
+      "size": "naturally medium-large",
+      "upper_eyelids": "visible delicate eyelid creases",
+      "outer_corners": "slightly elevated outer corners",
+      "lower_eyelids": "soft natural contours without pronounced eye bags",
+      "eyelashes": "defined dark upper lashes with delicate lower lashes",
+      "expression": "relaxed eyelids, calm direct gaze"
+    },
+    "eyebrows": {
+      "color": "natural medium brown",
+      "shape": "mostly straight with a gentle outer arch",
+      "thickness": "medium",
+      "texture": "natural individual hairs",
+      "position": "relatively close to the upper eyelids"
+    },
+    "nose": {
+      "bridge": "delicate narrow straight bridge",
+      "length": "moderately short",
+      "tip": "soft rounded tip with subtle upward rotation",
+      "alar_width": "narrow natural nose base",
+      "nostrils": "small and softly defined",
+      "contouring": "none"
+    },
+    "mouth": {
+      "width": "moderately narrow relative to the cheekbones",
+      "upper_lip": "naturally prominent central volume with a soft Cupid's bow",
+      "lower_lip": "full rounded lower lip",
+      "projection": "subtle forward lip projection",
+      "corners": "relaxed slightly downward mouth corners",
+      "color": "natural muted rosy pink",
+      "texture": "delicate natural lip lines",
+      "expression": "closed lips with a subtle pout, no smile"
+    },
+    "hair": {
+      "color": "deep neutral chestnut brown",
+      "roots": "dark brown",
+      "parting": "clean center part",
+      "style": "controlled loose S-shaped waves",
+      "volume": "moderate natural volume",
+      "length": "long hair extending below the chest",
+      "placement": "most hair falling over one shoulder",
+      "accessories": "two small silver oval hair clips"
+    },
+    "makeup": {
+      "style": "subtle elegant evening makeup",
+      "skin": "lightweight natural base",
+      "eyes": "fine black lash definition",
+      "cheeks": "very subtle cool pink blush",
+      "lips": "soft muted rose pink lip tint",
+      "contour": "none"
+    }
+  },
+  "outfit": {
+    "dress": "deep raspberry crimson corset mini dress",
+    "material": "structured matte satin",
+    "bodice": "fitted structured corset with visible curved seams",
+    "neckline": "soft sweetheart neckline",
+    "shoulder": "single asymmetric thin strap",
+    "decorations": "small sculptural pointed fabric flowers distributed along one side",
+    "skirt": "dense voluminous sculptural satin ruffles",
+    "jewelry": "ornate silver crystal necklace with a small pearl pendant"
+  },
+  "composition": {
+    "aspect_ratio": "9:16",
+    "framing": "head to upper thighs with generous space above the head",
+    "camera_position": "straight frontal view",
+    "pose": "standing upright with both arms loosely extended outward",
+    "movement": "slight natural hand motion blur",
+    "background": "warm beige hotel interior with a sofa, cushions and dark abstract painting"
+  },
+  "lighting": {
+    "style": "ordinary warm indoor ceiling lighting",
+    "face": "soft neutral frontal ambient light",
+    "background": "warm golden beige",
+    "shadows": "soft realistic facial shadows",
+    "exposure": "natural slightly subdued smartphone exposure",
+    "white_balance": "neutral skin with warm surroundings"
+  },
+  "photography": {
+    "device": "ordinary smartphone rear camera",
+    "lens": "26mm equivalent",
+    "style": "casual social media photograph",
+    "quality": "natural photographic detail with subtle sensor noise",
+    "sharpness": "moderate natural sharpness",
+    "post_processing": "none",
+    "color_grading": "none",
+    "beauty_filter": false,
+    "skin_smoothing": false
+  },
+  "negative_prompt": [
+    "generic AI influencer face",
+    "different person",
+    "elongated face",
+    "pointed chin",
+    "hollow cheeks",
+    "sharp jawline",
+    "oversized round eyes",
+    "excessively thick eyebrows",
+    "arched eyebrows",
+    "long nose",
+    "wide nose",
+    "thin lips",
+    "dark lipstick",
+    "smiling expression",
+    "orange skin",
+    "chalk-white skin",
+    "grey skin",
+    "heavy freckles",
+    "exaggerated skin pores",
+    "artificial skin imperfections",
+    "plastic skin",
+    "waxy face",
+    "excessive hair volume",
+    "studio beauty lighting",
+    "cinematic color grading",
+    "HDR",
+    "digital retouching",
+    "CGI"
+  ]
+}
+```
+
+**中文译文**
+
+```
+{
+  "subject": {
+    "gender": "女性",
+    "age": 25,
+    "identity": "保留原始参考图的精确面部几何结构，不重新设计或美化面部",
+    "facial_geometry": {
+      "face_shape": "柔和的鹅蛋脸，上脸颊处最宽，向下巴逐渐收窄",
+      "forehead": "相对宽阔平滑的额头，发际线圆润",
+      "temples": "柔和圆润的太阳穴",
+      "cheeks": "自然、轻微的脸颊饱满度，没有凹陷",
+      "cheekbones": "侧面颧骨轮廓柔和",
+      "jaw": "线条柔和下收的下颌，轮廓圆润",
+      "chin": "小而圆润的下巴，没有尖或棱角分明的特征",
+      "midface": "均衡紧凑的面部比例",
+      "facial_asymmetry": "轻微、真实的人类面部不对称"
+    },
+    "skin": {
+      "base_color": "浅淡自然的象牙米色",
+      "undertone": "中性偏冷的粉色",
+      "cheeks": "淡淡的柔和粉色",
+      "texture": "在正常拍摄距离下可见的细腻真实人类皮肤纹理",
+      "freckles": "几颗几乎看不见的零星雀斑",
+      "complexion": "健康、自然均匀的肤色，色调过渡真实",
+      "highlights": "柔和、漫射的自然皮肤反光",
+      "retouching": "无",
+      "important": "既不过分光滑也不人为粗糙，既不是瓷白也不是重度晒黑"
+    },
+    "eyes": {
+      "color": "柔和的浅灰绿色",
+      "shape": "横向拉长的杏眼",
+      "size": "自然的中等偏大",
+      "upper_eyelids": "可见的细腻上眼睑褶皱",
+      "outer_corners": "外眼角略微上扬",
+      "lower_eyelids": "柔和自然的轮廓，没有明显的眼袋",
+      "eyelashes": "清晰的深色上睫毛，下睫毛纤细",
+      "expression": "眼睑放松，平静地直视"
+    },
+    "eyebrows": {
+      "color": "自然的中棕色",
+      "shape": "基本平直，外侧略带弧度",
+      "thickness": "中等",
+      "texture": "自然的一根根眉毛",
+      "position": "相对靠近上眼睑"
+    },
+    "nose": {
+      "bridge": "纤细、窄而直的鼻梁",
+      "length": "中等偏短",
+      "tip": "柔和圆润的鼻尖，略微上翘",
+      "alar_width": "窄而自然的鼻翼基部",
+      "nostrils": "小而轮廓柔和",
+      "contouring": "无"
+    },
+    "mouth": {
+      "width": "相对于颧骨中等偏窄",
+      "upper_lip": "中央自然饱满，带柔和的唇峰",
+      "lower_lip": "饱满圆润的下唇",
+      "projection": "嘴唇轻微向前突出",
+      "corners": "放松、略微向下的嘴角",
+      "color": "自然柔和的玫瑰粉",
+      "texture": "细腻自然的唇纹",
+      "expression": "双唇闭合，略带嘟嘴，不笑"
+    },
+    "hair": {
+      "color": "深而中性的栗棕色",
+      "roots": "深棕色",
+      "parting": "干净的中分",
+      "style": "受控的松散 S 形波浪",
+      "volume": "中等的自然蓬松度",
+      "length": "长发，垂到胸部以下",
+      "placement": "大部分头发垂在一侧肩膀上",
+      "accessories": "两个小巧的银色椭圆形发夹"
+    },
+    "makeup": {
+      "style": "淡雅精致的晚妆",
+      "skin": "轻薄自然的底妆",
+      "eyes": "细细的黑色睫毛勾勒",
+      "cheeks": "非常淡的冷粉色腮红",
+      "lips": "柔和低饱和的玫瑰粉唇彩",
+      "contour": "无"
+    }
+  },
+  "outfit": {
+    "dress": "深树莓红的束腰迷你连衣裙",
+    "material": "挺括的哑光缎面",
+    "bodice": "合身挺括的束腰上衣，可见弧形缝线",
+    "neckline": "柔和的心形领口",
+    "shoulder": "单侧不对称细肩带",
+    "decorations": "沿一侧分布的小型立体尖角布艺花朵",
+    "skirt": "密集、蓬松、立体的缎面荷叶边",
+    "jewelry": "华丽的银色水晶项链，配一颗小珍珠吊坠"
+  },
+  "composition": {
+    "aspect_ratio": "9:16",
+    "framing": "从头部到大腿上部，头顶上方留有充足空间",
+    "camera_position": "正面平视",
+    "pose": "直立站姿，双臂放松地向两侧伸展",
+    "movement": "轻微自然的手部运动模糊",
+    "background": "温暖米色的酒店室内，有沙发、靠垫和深色抽象画"
+  },
+  "lighting": {
+    "style": "普通的暖色室内顶灯照明",
+    "face": "柔和、中性的正面环境光",
+    "background": "温暖的金米色",
+    "shadows": "柔和真实的面部阴影",
+    "exposure": "自然、略微压暗的智能手机曝光",
+    "white_balance": "肤色中性，周围环境偏暖"
+  },
+  "photography": {
+    "device": "普通智能手机后置摄像头",
+    "lens": "等效 26mm",
+    "style": "随手拍的社交媒体照片",
+    "quality": "自然的摄影细节，带轻微传感器噪点",
+    "sharpness": "中等的自然锐度",
+    "post_processing": "无",
+    "color_grading": "无",
+    "beauty_filter": false,
+    "skin_smoothing": false
+  },
+  "negative_prompt": [
+    "千篇一律的 AI 网红脸",
+    "不同的人",
+    "拉长的脸",
+    "尖下巴",
+    "凹陷的脸颊",
+    "锐利的下颌线",
+    "过大的圆眼睛",
+    "过粗的眉毛",
+    "拱形眉",
+    "长鼻子",
+    "宽鼻子",
+    "薄嘴唇",
+    "深色口红",
+    "微笑表情",
+    "橙色皮肤",
+    "粉笔白的皮肤",
+    "灰色皮肤",
+    "浓重的雀斑",
+    "夸张的皮肤毛孔",
+    "人为的皮肤瑕疵",
+    "塑料皮肤",
+    "蜡质面孔",
+    "过度蓬松的头发",
+    "影棚美妆灯光",
+    "电影感调色",
+    "HDR",
+    "数字修图",
+    "CGI"
+  ]
+}
+```
+
+**原文说明**：原文取自 @SophieNavarrett 帖子“JSON prompt here:”之后的 JSON 代码，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+{
+  "subject": {
+    "identity": "preserve the exact facial geometry of the original reference without redesigning or beautifying the face",
+    "facial_geometry": { ... },
+    "skin": { ... },
+    "eyes": { ... },
+    ...
+  },
+  "outfit": { ... },
+  "composition": { "aspect_ratio": "9:16", ... },
+  "lighting": { ... },
+  "photography": { "beauty_filter": false, "skin_smoothing": false },
+  "negative_prompt": [ ... ]
+}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT Images 2.5（帖子所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-18）　**复查日期**：2027-03-18
+
+---
+
+## C318 · 定格动画开发板：一张 9:16 图里同时放角色设定表和 8 格分镜，写清角色外观、环境、每格画面，并禁止文字和标注
+
+- 作者：Abhishek @HeyAbhishek
+- 链接：https://x.com/HeyAbhishek/status/2134986516783051264
+- 提示词所在页面：https://x.com/HeyAbhishek/status/2134986536370455025
+- 发布时间：2026-12-21 20:17（Asia/Shanghai）
+- 互动快照：主帖 赞 89 · 收藏 104 · 转 10 · 引用 1 · 回复 8（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-21
+- 场景：I 图像与图表
+
+**好在哪里**：把角色设定和分镜合在一张图里，作为下一步视频生成的视觉参考。角色部分写了两个角色的外观细节和多角度视图要求。8 格分镜逐格描述画面，顺序就是故事顺序。反复禁止文字、标签和边框，避免参考板的版式元素混进后续视频。
+
+**原文（原语言，逐字保留）**
+
+```
+Create a single vertical 9:16 professional stop-motion animation development board for an original emotional animated short film titled “The Little Red Umbrella.”
+
+The output must be ONE combined image containing two sections.
+
+1. Stop-motion character design sheet
+2. Cinematic storyboard with 8 fully rendered frames
+
+Create completely original characters with unique facial features, silhouettes and personalities.
+
+VISUAL STYLE
+
+Premium handcrafted theatrical stop-motion animation with physically constructed miniature environments, hand-sculpted puppets, needle-felted wool, realistic fabric textures, visible stitching, tiny handmade accessories, practical lighting, subtle imperfections and cinematic macro photography.
+
+Every element should look physically handcrafted and photographed on a real miniature film set.
+
+CHARACTER DESIGN SHEET
+
+Character 1: The Boy
+
+A charming 7-year-old boy with a slightly oversized sculpted head, large expressive brown eyes, round freckled cheeks, messy dark brown wool hair, a mustard-yellow raincoat with tiny buttons, navy shorts and yellow rubber boots.
+
+Character 2: The Puppy
+
+An adorable golden retriever puppy with soft golden needle-felted fur, oversized floppy ears, expressive dark eyes, a glossy black nose, tiny oversized paws and a teal fabric collar.
+
+Include front, side, three-quarter and rear views of both characters, facial expressions, material details and size comparisons.
+
+Include a bright crimson handmade fabric umbrella with a curved wooden handle.
+
+ENVIRONMENT
+
+A charming miniature European village during a rainy blue-hour evening. Handcrafted cottages, glowing bakery windows, wet cobblestone streets, tiny flower pots, reflective puddles, a weathered wooden bench and warm streetlights.
+
+CINEMATIC STORYBOARD
+
+Create exactly 8 fully rendered horizontal 16:9 cinematic frames arranged in a clean two-column, four-row grid.
+
+Frame 1: Cinematic medium-wide shot of the little boy sitting on a wooden bench holding a bright red umbrella above himself. His golden retriever puppy sits beside him, just outside the umbrella's coverage, getting wet in the rain.
+
+Frame 2: Close-up of the wet puppy sneezing as a raindrop lands on its nose, its floppy ears bouncing and tiny droplets scattering.
+
+Frame 3: Close-up of the boy turning toward the puppy with a concerned expression.
+
+Frame 4: Side view of the boy extending his arm and moving the umbrella entirely over the puppy, exposing himself to the rain.
+
+Frame 5: Emotional close-up of raindrops falling onto the boy's hair and cheeks as he smiles gently.
+
+Frame 6: The sheltered puppy looks up at the wet boy and curiously tilts its head.
+
+Frame 7: The puppy moves closer across the bench and carefully climbs into the boy's lap.
+
+Frame 8: The boy holds the umbrella above them both and lovingly cuddles the puppy as it licks his cheek. Warm village lights glow behind them.
+
+BOARD DESIGN
+
+Create a clean, purely visual character design sheet and cinematic storyboard. Use an elegant neutral background with eight fully rendered cinematic images.
+
+Keep every image completely free of text, numbers, labels, badges, arrows, annotations, decorative borders and graphic overlays.
+
+Do not include a visible film title or written production notes.
+
+Maintain a clear chronological visual sequence through the arrangement of images alone.
+
+Avoid glossy CGI, conventional 3D animation, flat illustrations, photorealistic humans and plastic-looking characters.
+```
+
+**中文译文**
+
+```
+为一部原创的情感动画短片《The Little Red Umbrella》（小红伞）创作一张竖版 9:16 的专业定格动画开发板。
+
+输出必须是一张包含两个部分的合成图。
+
+1. 定格动画角色设定表
+2. 包含 8 个完整渲染画面的电影分镜
+
+创作完全原创的角色，具有独特的面部特征、轮廓和个性。
+
+视觉风格
+
+高端手工剧场级定格动画，具有实体搭建的微缩环境、手工雕刻的偶、针刺羊毛、真实的织物纹理、可见的缝线、微小的手工配饰、实景灯光、细微的瑕疵和电影感微距摄影。
+
+每个元素都应看起来是实体手工制作的，并在真实的微缩片场拍摄。
+
+角色设定表
+
+角色 1：男孩
+
+一个可爱的 7 岁男孩，头部略大、经雕刻而成，有一双大大的、富有表现力的棕色眼睛，圆圆的长着雀斑的脸颊，凌乱的深棕色羊毛头发，一件带小纽扣的芥末黄雨衣，海军蓝短裤和黄色雨靴。
+
+角色 2：小狗
+
+一只可爱的金毛寻回犬幼犬，有柔软的金色针刺羊毛，过大的垂耳，富有表现力的深色眼睛，有光泽的黑色鼻子，小而偏大的爪子，以及一条青绿色布项圈。
+
+包括两个角色的正面、侧面、四分之三侧面和背面视图、面部表情、材质细节和尺寸对比。
+
+包括一把亮红色的手工布伞，带弯曲的木柄。
+
+环境
+
+蓝色时刻傍晚雨中的迷人微缩欧洲村庄。手工小屋、发光的面包店窗户、湿漉漉的鹅卵石街道、小花盆、反光的水洼、一张风化的木长椅和温暖的路灯。
+
+电影分镜
+
+创作恰好 8 个完整渲染的横版 16:9 电影画面，排列成整齐的两列四行网格。
+
+第 1 帧：电影感中远景，小男孩坐在木长椅上，撑着一把亮红色雨伞。他的金毛幼犬坐在他旁边，刚好在伞的覆盖范围之外，在雨中淋湿。
+
+第 2 帧：湿漉漉的小狗打喷嚏的特写，一滴雨落在它的鼻子上，它的垂耳弹跳，细小的水珠飞散。
+
+第 3 帧：男孩带着担忧的表情转向小狗的特写。
+
+第 4 帧：侧视图，男孩伸出手臂，把伞完全移到小狗上方，自己暴露在雨中。
+
+第 5 帧：情感特写，雨滴落在男孩的头发和脸颊上，他温柔地微笑。
+
+第 6 帧：被遮住雨的小狗抬头看着淋湿的男孩，好奇地歪着头。
+
+第 7 帧：小狗沿着长椅靠近，小心地爬进男孩的怀里。
+
+第 8 帧：男孩把伞撑在他们俩上方，深情地抱着小狗，小狗舔他的脸颊。温暖的村庄灯光在身后亮起。
+
+版面设计
+
+创作一张干净、纯视觉的角色设定表和电影分镜。使用优雅的中性背景，配八张完整渲染的电影图像。
+
+保持每张图像完全没有文字、数字、标签、徽章、箭头、注释、装饰边框和图形叠加。
+
+不要包含可见的影片标题或书面制作说明。
+
+仅通过图像的排列保持清晰的时间顺序。
+
+避免光亮的 CGI、传统 3D 动画、平面插画、照片级真实的人物和塑料感的角色。
+```
+
+**原文说明**：原文取自 @HeyAbhishek 作者自己的回复 2134986536370455025（主帖 2134986516783051264），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Create a single vertical 9:16 professional stop-motion animation development board for an original emotional animated short film titled “{{片名}}.”
+The output must be ONE combined image containing two sections.
+1. Stop-motion character design sheet
+2. Cinematic storyboard with {{N}} fully rendered frames
+...
+Keep every image completely free of text, numbers, labels, badges, arrows, annotations, decorative borders and graphic overlays.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　✓示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT Image 2.6（作者回复所述）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C328 · 参考图生成九宫格人物写真：严格保持人物一致，近距离强主体构图，九格各写一个「正经姿态突然破功」的动作和机位
+
+- 作者：aisima2046 @aisima2046
+- 链接：https://x.com/aisima2046/status/2135228334804009400
+- 发布时间：2026-12-22 12:18（Asia/Shanghai）
+- 互动快照：主帖 赞 220 · 收藏 229 · 转 22 · 引用 0 · 回复 3（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：I 图像与图表
+
+**好在哪里**：先用统一规则约束九格：人物一致、原场景、近距离强主体、允许破框裁切，并给出镜头焦段范围和要避免的畸变。再说明九宫格的核心是姿态与表情的反差。九格逐一写出身姿、表情转折和拍摄角度，变量清楚，便于替换人物后复用。
+
+**原文（原语言，逐字保留）**
+
+```
+九宫格，严格与图中人物保持一致。
+背景要求：原场景.
+其他要求：
+近距离、强主体、允许破框裁切、具有镜头交流感。以第一人称视角拍摄，模拟熟悉的闺蜜或专业私人摄影师与人物面对面交流时捕捉的自然瞬间。每格人物的视觉包围框占据画面80%—95%的面积，人物始终是绝对视觉主体。优先采用胸像、半身、腰部以上、大腿以上及紧凑七分身构图，不强制展示完整全身。允许根据动作自然裁切头顶少量区域、手臂末端、小腿、脚部或部分服装下摆。不得为了完整展示人物而主动拉远镜头。保留关键表情、动作支点及具有辨识度的身体轮廓。采用24mm—50mm近距离摄影镜头语言，根据动作智能调整焦距、距离与透视关系。允许适度的前景放大、近大远小、非对称构图、轻微画面倾斜及人物局部延伸出画框。避免过度广角畸变、面部变形及不合理的身体比例。
+
+九宫格的核心思路如下：姿态与表情反差、气场与动作反差、一本正经与突然破功。不只是可爱，而是让人觉得这个瞬间有趣、有个性。
+
+1. changepose，身体挺直站立，双臂交叉抱在胸前，下巴微微抬起，眉眼认真地直视镜头，突然一只手伸出做出小小的爱心手势，嘴角忍不住扬起，从略低机位的正面拍摄
+2. changepose，身体向后靠在椅背上，一只手搭在扶手上，另一只手托住下颌，双腿自然交叠，表情原本冷静从容，却突然鼓起脸颊，眼神带着不服气的意味，从正面略高角度拍摄
+3. changepose，上身微微前倾，双手撑在桌面上，手臂自然伸展，目光认真地看向镜头，随后突然歪头并轻轻眨眼，嘴角露出恶作剧般的笑意，从桌面高度的近距离角度拍摄
+4. changepose，身体侧坐在椅子上，一只手搭在椅背，另一只手自然放在膝上，上身保持优雅的扭转姿态，表情端庄地看向镜头，却偷偷伸出一只手比出胜利手势，从侧前方45度角拍摄
+5. changepose，身体双脚分开稳稳站立，双手叉腰，手肘自然向外打开，神情严肃地微微皱眉，随后上身突然向前探出，伸手轻轻戳向镜头，露出得逞般的笑容，从略低机位的正面拍摄
+6. changepose，身体自然盘腿坐在地面，一只手撑住身体，另一只手随意搭在膝上，上身挺直，眼神故意表现得冷静又成熟，却突然将双手捧到脸颊旁做出夸张的惊喜姿势，从略高机位的斜俯视角度拍摄
+7. changepose，身体向一侧倚靠在墙面上，一只手插在口袋里，另一只手自然垂落，下颌微抬，眼神冷淡地看向镜头，随后突然抬手在脸旁比出俏皮手势，表情瞬间变得明朗，从侧前方略低角度拍摄
+8. changepose，身体正准备从椅子上站起，一只手撑住座面，另一只手向镜头伸出，像是突然想起什么似的停下动作，眉毛微微扬起，嘴角露出惊讶又开心的笑容，从正面偏侧的平视角度抓拍
+9. changepose，身体自然向后舒展，一只手轻轻搭在腰侧，另一只手举到胸前，先摆出一副高冷的杂志模特姿态，随后突然转头冲镜头露出灿烂的笑容，双肩随笑意自然放松，从略低机位的侧前方拍摄
+```
+
+**中文译文**：原文为中文
+
+**原文说明**：原文取自 @aisima2046 帖子 2135228334804009400 正文中给出的提示词，中文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+九宫格，严格与图中人物保持一致。
+背景要求：{{背景}}.
+其他要求：
+近距离、强主体、允许破框裁切、具有镜头交流感。...
+
+九宫格的核心思路如下：{{核心思路}}
+
+1. changepose，{{姿态与表情转折}}，{{机位}}
+...
+9. ...
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　✓示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Nano Banana、GPT 图像模型（帖子称均已测试）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
 
 ---

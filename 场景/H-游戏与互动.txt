@@ -1,6 +1,6 @@
 # H 游戏与互动
 
-共 6 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 16 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C035 · 扮演新手玩家试玩前 60 秒，找出最可能流失的时刻并修最严重的 3 个
 
@@ -8,7 +8,8 @@
 - 链接：https://x.com/ashdev__/status/2125576142388105666
 - 提示词所在回复：https://x.com/ashdev__/status/2125576143168253979
 - 发布时间：2026-11-25 21:03（Asia/Shanghai）
-- 互动快照：主帖 赞 216 · 收藏 324 · 转 3；提示词所在回复 赞 56 · 收藏 118
+- 互动快照：主帖 赞 216 · 收藏 322 · 转 3 · 引用 0 · 回复 4；提示词所在回复 赞 56 · 收藏 117 · 转 3 · 引用 0 · 回复 1（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：H 游戏与互动
 
 **好在哪里**：一句话里角色（全新玩家）、范围（前 60 秒、基于我的脚本和 UI）、产出（所有会困惑/无聊/卡住的时刻）、排序标准（按会有多少玩家在那里离开）、行动（修前 3 个）都有。是「先诊断后行动」的紧凑样板。
@@ -44,7 +45,8 @@
 - 作者：Fini.Yang @FiniYang
 - 链接：https://x.com/FiniYang/status/2130626208320848377
 - 发布时间：2026-12-09 19:30（Asia/Shanghai）
-- 互动快照：主帖 赞 100 · 收藏 104 · 转 16（抓取于 2026-12-10 约 11:56–12:10（Asia/Shanghai））
+- 互动快照：主帖 赞 153 · 收藏 222 · 转 18 · 引用 4 · 回复 42（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：H 游戏与互动
 
 **好在哪里**：先把点子砍成“1 个操作 + 1 个即时爽点 + 1 个失败条件”再写；每条都写死 3 个主配色并排除荧光蓝紫、写清电脑和手机两种操控、要求开始界面到结算重开的完整闭环。结尾的“防崩双咒语”很实用：一次输出完整单文件代码，再内置全局错误捕获、出错在画面顶部弹中文红条，不会开 F12 的人也能把报错贴回去。迭代词一次只修一个问题、禁止重构，正是“迭代”这一项的好写法。
@@ -137,7 +139,8 @@
 - 作者：Thomas Ricouard @Dimillian
 - 链接：https://x.com/Dimillian/status/2131480908460957867
 - 发布时间：2026-12-12 04:07（Asia/Shanghai）
-- 互动快照：主帖 赞 965 · 收藏 534 · 转 71（抓取于 2026-12-12 约 12:01–12:06（Asia/Shanghai））
+- 互动快照：主帖 赞 1373 · 收藏 838 · 转 114 · 引用 56 · 回复 63；提示词所在回复 赞 65 · 收藏 52 · 转 3 · 引用 1 · 回复 7（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：H 游戏与互动
 
 **好在哪里**：只用三段话：第一段写范围与交互（16 条线、真实轨道车站、对应车型、实时数据、地图+HUD、乘客/驾驶两种模式），第二段把“好看”落到材质、纹理、动态光照，第三段把“像”落到四种具体声音。目标和验收标准都可感知，是交给长时间自主运行 Agent 的好开场。
@@ -187,7 +190,8 @@ And it should sound like the Métro, too. I want to hear the doors close, the mo
 - 作者：Sac @Saccc_c
 - 链接：https://x.com/Saccc_c/status/2130119428226568567
 - 发布时间：2026-12-08 09:57（Asia/Shanghai）
-- 互动快照：主帖 赞 346 · 收藏 509 · 转 39（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 347 · 收藏 511 · 转 39 · 引用 12 · 回复 30（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：H 游戏与互动
 
 **好在哪里**：三段提示词分别对应流水线的三步。路线视频要求一镜到底、追尾跟拍、按关键帧顺序、不硬切；场景搭建要求先抽帧、再搭场景，并“每轮完成后在同机位自动截图，与视频原帧并排对比，按偏差逐项修正”，把验收做成自动对照；动作视频限定固定机位、素色背景、全身入画、禁止慢动作和剪辑，方便动捕识别骨骼。
@@ -229,7 +233,8 @@ And it should sound like the Métro, too. I want to hear the doors close, the mo
 - 作者：Ming Yin @kalasoo
 - 链接：https://x.com/kalasoo/status/2131305734633841081
 - 发布时间：2026-12-11 16:30（Asia/Shanghai）
-- 互动快照：主帖 赞 532 · 收藏 1072 · 转 94（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 536 · 收藏 1081 · 转 94 · 引用 17 · 回复 38（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：H 游戏与互动
 
 **好在哪里**：把像素画的规矩写成可检查的数字和禁令：统一网格（640×360）、只按整数倍放大、一套 32–48 色调色板、光从左上方来、分层视差、逐帧动画不旋转拉伸、生成图先对齐网格。原则八把全部要求汇总成一份可直接复制的需求，并列出不要的元素（CRT 扫描线、霓虹雨等）。
@@ -287,7 +292,8 @@ And it should sound like the Métro, too. I want to hear the doors close, the mo
 - 作者：lauren @poteto
 - 链接：https://x.com/poteto/status/2131783153215766591
 - 发布时间：2026-12-13 00:08（Asia/Shanghai）
-- 互动快照：主帖 赞 9501 · 收藏 5051 · 转 401（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 11297 · 收藏 6285 · 转 502 · 引用 182 · 回复 548（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：H 游戏与互动
 
 **好在哪里**：语气夸张，内容是一套 Agent 集群工作法：并行做 5 个版本留最好的；派大量无头机器人把地图玩坏并把崩溃存成回放种子；找出退化策略；找出隐含不变式并证明或给反例；把每个 bug 变成永久性质测试；压测后精简代码；要求实际启动游戏验证。末尾附游戏设计术语清单，便于给集群下指令。其中“删一半代码”“性质测试”“隐含不变量”与 C002 的例子重合。
@@ -402,5 +408,587 @@ rageprompt like a super overlord
 **适用模型**：原帖未标注模型
 
 **状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C254 · 一口气要下整个 3D 圣诞滑雪游戏：描述玩起来的感觉而不是技术选型，要求手机可用、自己试玩并剪预告片，并写明细节、音效和音乐的高标准
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2132737146096353512
+- 发布时间：2026-12-15 15:18（Asia/Shanghai）
+- 互动快照：主帖 赞 3883 · 收藏 8186 · 转 388 · 引用 113 · 回复 166（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）
+- 场景：H 游戏与互动
+
+**好在哪里**：文章第 1 条建议“要有野心，把整件事都交给它”的示例提示词。它用一段话交代完整目标：3D 圣诞滑雪游戏、扮演 Clawd、从阳光山顶到北极光下的村庄；不提框架或物理引擎，而是描述玩起来的感觉（刻滑要快、大跳要壮观），作者解释“感觉”本身包含许多小决定，模型可以据此自行取舍。还写了平台约束（必须能在手机上运行）、验证方式（你自己玩一遍）和交付物（剪一段预告片），最后单独一段强调细节和质量的高标准以及音效和音乐。
+
+**原文（原语言，逐字保留）**
+
+```
+Build a 3D Christmas snowboarding game where I can ride as Clawd.
+Start on a sunny summit and finish in a village under the northern
+lights. Carving should feel fast and big jumps should feel huge. It
+has to work on my phone. Play it yourself, then cut me a trailer.
+
+
+Keep in mind that I need this to have an incredibly high bar for
+detail and quality. I want the sound effects and the music to be
+amazing.
+```
+
+**中文译文**
+
+```
+做一个 3D 圣诞滑雪游戏，我可以扮演 Clawd 滑行。
+从阳光照耀的山顶出发，在北极光下的村庄结束。刻滑（carving）要感觉快速，大跳要感觉非常壮观。它必须能在我的手机上运行。你自己玩一遍，然后给我剪一段预告片。
+
+
+请记住，我需要它对细节和质量有极高的标准。我希望音效和音乐都非常出色。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 4（从 0 起）。
+
+**可复用模板**
+
+```
+Build a {{类型}} game where I can {{玩家角色}}. Start on {{起点}} and finish in {{终点}}. {{玩起来的感觉}}. It has to work on {{平台}}. Play it yourself, then {{交付物}}.
+
+Keep in mind that I need this to have an incredibly high bar for detail and quality. {{质量要求}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Code（文章所述）
+
+**状态**：已入库（从早报周报补录：2026-12-16）　**复查日期**：2027-03-16
+
+---
+
+## C284 · 用 GAME.md 起步或修游戏：从零就做最小可玩版本，已有游戏就找第一个手感不对处并说明原因，用最省的办法修，给操作和两次测试方法，生成花费为零
+
+- 作者：PJ Ace @PJaccetturo
+- 链接：https://x.com/PJaccetturo/status/2133321658165539088
+- 发布时间：2026-12-17 06:01（Asia/Shanghai）
+- 互动快照：主帖 赞 407 · 收藏 881 · 转 24 · 引用 6 · 回复 27（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：H 游戏与互动
+
+**好在哪里**：一条配合经验文件 GAME.md 使用的游戏开发起步提示词。它区分两种情况：从零开始就做能真正玩起来的最小版本；已有游戏就找出玩的时候第一个感觉不对的地方并说明原因。之后要求用成本最低的办法在本机修复，给出操作方式和能测试两次的方法；并限制生成花费为零，若要用付费生成服务先说明原因并报价。
+
+**原文（原语言，逐字保留）**
+
+```
+Read GAME.md. If I'm starting from scratch, build the smallest version of my idea I can actually play. If I already have a game, find the first thing that feels wrong when you play it. Show me what's causing it. Try the cheapest fix you can on my machine. Give me the controls and a way to test it twice. Spend $0 on generation. If you'd use fal next, tell me why and get me a price first.
+```
+
+**中文译文**
+
+```
+阅读 GAME.md。如果我是从零开始，就做出我能真正玩起来的、我的想法的最小版本。如果我已经有一个游戏，就找出你玩的时候第一个感觉不对的地方。给我看是什么导致了它。在我的机器上尝试你能做到的成本最低的修复。给我操作方式，以及一种可以测试两次的方法。在生成上花费 0 美元。如果你接下来想用 fal，告诉我原因，并先给我报价。
+```
+
+**原文说明**：原文取自 @PJaccetturo 的 X 文章《I burned $1,000 on an Astra game in one night. It sucked. The 13M-view guy fixed it (copy this)》正文，英文原文，逐字保留。 位于“Copy and paste this 👇”之后。
+
+**可复用模板**
+
+```
+Read {{经验文件}}. If I'm starting from scratch, build the smallest version of my idea I can actually play. If I already have a game, find the first thing that feels wrong when you play it. Show me what's causing it. Try the cheapest fix you can on my machine. Give me the controls and a way to test it twice. Spend $0 on generation. If you'd use {{付费服务}} next, tell me why and get me a price first.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C285 · 用两次可操作的测试定义“门”是否完成：走进去一次、从旁边走过一次，镜头擅自进门就不算完成
+
+- 作者：PJ Ace @PJaccetturo
+- 链接：https://x.com/PJaccetturo/status/2133321658165539088
+- 发布时间：2026-12-17 06:01（Asia/Shanghai）
+- 互动快照：主帖 赞 407 · 收藏 881 · 转 24 · 引用 6 · 回复 27（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：H 游戏与互动
+
+**好在哪里**：一条用玩家行为定义验收标准的短提示词。它把角色放在离门固定距离，规定两次测试：第一次走进门，第二次从门旁走过；如果镜头在玩家没有进去时自行进门，就不算完成。把“做好了吗”变成可以实际操作、可以重复验证的判断。
+
+**原文（原语言，逐字保留）**
+
+```
+Put me ten feet from the door. The first time, I'll walk through it. The second time, I'm going to walk right past it. If the camera goes inside without me, we're not done.
+```
+
+**中文译文**
+
+```
+把我放在离门十英尺的地方。第一次，我会穿门而过。第二次，我会直接从门旁边走过去。如果镜头在我没有进去的情况下进了门，那我们就还没完成。
+```
+
+**原文说明**：原文取自 @PJaccetturo 的 X 文章《I burned $1,000 on an Astra game in one night. It sucked. The 13M-view guy fixed it (copy this)》正文，英文原文，逐字保留。 位于“Here's what I'd add to the prompt for that door.”之后。
+
+**可复用模板**
+
+```
+Put me {{距离}} from the {{交互对象}}. The first time, I'll {{动作1}}. The second time, I'm going to {{动作2}}. If {{不应发生的情况}}, we're not done.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C286 · 用一段问题录像修游戏：看标记时间点，找 GAME.md 中最接近的例子，先保存当前版本，本地只改一处，用相同镜头和操作对比两次结果，花钱先报
+
+- 作者：PJ Ace @PJaccetturo
+- 链接：https://x.com/PJaccetturo/status/2133321658165539088
+- 发布时间：2026-12-17 06:01（Asia/Shanghai）
+- 互动快照：主帖 赞 407 · 收藏 881 · 转 24 · 引用 6 · 回复 27（抓取于 2026-12-17 约 11:53–12:00（Asia/Shanghai））
+- 场景：H 游戏与互动
+
+**好在哪里**：一条基于录像反馈修游戏的提示词。它让人给出一段录像和出问题的时间点；要求在经验文件中找最接近的例子并说明别人做法的不同；先保存当前版本，便于回退；在本地只尝试一项改动，并用相同镜头和操作方式展示两次结果，便于对比；需要花钱时先停下报价。
+
+**原文（原语言，逐字保留）**
+
+```
+Watch this clip at the time I marked. Find the closest example in GAME.md. Tell me what that person did differently. Save my current version, try one change locally and show me both takes with the same camera and controls. If you need to spend money, stop and tell me how much first.
+```
+
+**中文译文**
+
+```
+观看这段视频中我标记的时间点。在 GAME.md 中找到最接近的例子。告诉我那个人做了什么不同的事。保存我当前的版本，在本地尝试一项改动，并用相同的镜头和操作方式给我看两次结果。如果需要花钱，先停下来告诉我要花多少。
+```
+
+**原文说明**：原文取自 @PJaccetturo 的 X 文章《I burned $1,000 on an Astra game in one night. It sucked. The 13M-view guy fixed it (copy this)》正文，英文原文，逐字保留。 位于“The prompt I'll probably use the most”一节。
+
+**可复用模板**
+
+```
+Watch this clip at the time I marked. Find the closest example in {{经验文件}}. Tell me what that person did differently. Save my current version, try one change locally and show me both takes with the same camera and controls. If you need to spend money, stop and tell me how much first.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-17）　**复查日期**：2027-03-17
+
+---
+
+## C305 · 用 Three.js 构建雨后日本住宅小巷的实时写实场景：按场景、光照、摄像机分段写细节，要求 HDR 全局光照，启动场景巡看截图修正，并用子 Agent 分工
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：H 游戏与互动
+
+**好在哪里**：用方括号标签把设定、光照、摄像机、工作流分开，每段只写一类要求。设定部分列出大量具体物件，并点明水洼镜面与半干哑光表面的对比。摄像机写明身体摄像机式的第一人称参数。工作流要求不只写代码，要启动、巡看、多角度截图并修正，直到接近参考图，还给出子 Agent 的分工。
+
+**原文（原语言，逐字保留）**
+
+```
+Using Three.js, build the most photorealistic, striking 3D scene possible
+that runs in real time in the browser, with HDR global illumination
+(indirect and bounce light). Full code.
+
+[SETTING] A narrow residential lane in Japan just after rain. Old two-storey
+houses with tile roofs, mortar and board walls, block fences, house-number
+plates, potted plants, AC units, gutters, U-shaped drains. Concrete poles
+and tangled overhead wires. A car with headlights on at the far curve.
+Cracked asphalt, rain streaks on walls, moss on fences. Stress the contrast
+between mirror-like puddles and matte drying surfaces.
+
+[LIGHT] Magic hour after rain, golden to blue. Sunlit cumulus in orange,
+pink and violet. Cool sky light vs warm streetlamps and windows, all
+stretched across the wet road.
+
+[CAMERA] First-person walk like a body camera: eye height, subtle head bob,
+wide-angle perspective, auto exposure, slight lens distortion, film grain.
+
+[WORKFLOW]
+- Fetch the reference images you need and use visual understanding tools.
+- Don't stop at code. Launch the scene, walk it, screenshot several angles,
+  and fix scale errors, blown or crushed lighting, floating objects and
+  anything that looks CG. Iterate until it matches the references.
+- Use as many sub-agents as you like: renderer + HDR/GI + sky shaders;
+  houses, road and drains; poles, wires, lamps, props, car; original
+  textures and roughness maps for wet asphalt and weathered walls.
+```
+
+**中文译文**
+
+```
+使用 Three.js，构建尽可能照片级真实、引人注目的 3D 场景，能在浏览器中实时运行，带有 HDR 全局光照（间接光和反弹光）。完整代码。
+[场景] 雨后不久的一条狭窄日本住宅小巷。带瓦屋顶的老式两层住宅、灰泥和木板墙、砌块围墙、门牌、盆栽、空调外机、檐沟、U 形排水沟。水泥电线杆和缠绕的架空电线。远处弯道处一辆开着前灯的汽车。开裂的沥青路面、墙上的雨水痕、围墙上的苔藓。强调如镜面般的水洼与正在变干的哑光表面之间的对比。
+[光照] 雨后的魔幻时刻，从金色过渡到蓝色。被阳光照亮的积云呈橙色、粉色和紫色。冷色的天光对比暖色的路灯和窗户，都倒映在湿润的路面上被拉长。
+[摄像机] 像随身摄像机一样的第一人称行走：眼睛高度、轻微的头部晃动、广角透视、自动曝光、轻微镜头畸变、胶片颗粒。
+[工作流程]
+- 获取你需要的参考图像，并使用视觉理解工具。
+- 不要止步于代码。启动场景，走进去，从多个角度截图，修复比例错误、过曝或死黑的光照、悬空物体以及任何看起来像 CG 的地方。反复迭代，直到与参考资料一致。
+- 可以使用任意数量的子 Agent：渲染器 + HDR/GI + 天空着色器；房屋、道路和排水沟；电线杆、电线、路灯、道具、汽车；为湿沥青和风化墙面制作原创纹理和粗糙度贴图。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 13 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Using Three.js, build the most photorealistic, striking 3D scene possible
+that runs in real time in the browser, with HDR global illumination
+(indirect and bounce light). Full code.
+
+[SETTING] {{场景}}
+
+[LIGHT] {{光照}}
+
+[CAMERA] {{摄像机}}
+
+[WORKFLOW]
+- Fetch the reference images you need and use visual understanding tools.
+- Don't stop at code. Launch the scene, walk it, screenshot several angles,
+  and fix ...
+- Use as many sub-agents as you like: {{分工}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C308 · 从空仓库完全独立构建废弃铁路终点站的写实第一人称浏览器体验：分美术方向、技术架构、制作三部分，写明渲染管线、离线路径追踪烘焙、性能目标和交付物，并列出禁止项
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：H 游戏与互动
+
+**好在哪里**：要求 clean-room 开发，不查看其他项目。美术方向用具体意象描述氛围，并要求每个可行走角度都有摄影感和构图。技术架构逐条列出引擎、几何、贴图、离线路径追踪烘焙参数和后期处理。制作部分要求先生成视觉目标，再对照实机画面迭代，给出 4K 和帧率目标。交付物和禁止项（预渲染背景、伪造玩法）写得明确。
+
+**原文（原语言，逐字保留）**
+
+```
+Build a photorealistic, playable first-person browser experience from
+scratch in an empty repository. Work entirely clean-room, without inspecting
+other projects.
+
+## Art Direction
+Create a hauntingly beautiful, abandoned railway terminal reclaimed by
+nature years after humanity disappeared. Capture the loneliness of I Am
+Legend. Golden morning sunlight through broken glass, overgrown vegetation,
+rusted trains, wet surfaces, suspended dust and subtle traces of former
+human life. Prioritize photographic realism, environmental storytelling and
+cinematic composition from every walkable angle.
+
+## Technical Architecture
+- Three.js r185 and WebGL 2 as the foundation for a custom rendering engine.
+- Seeded procedural geometry, spatial batching, collision and worker-based
+  debris distribution.
+- Original image-generated photorealistic textures, custom GLSL materials,
+  micro-normals, roughness, weathering and wetness.
+- Implement a custom offline C++ path tracer with BVH acceleration, 768
+  samples per texel and 5 diffuse bounces. Generate irradiance lightmaps and
+  directional volumetric probes from the same scene definition used by the
+  renderer.
+- Combine baked GI with real-time sunlight, filtered soft shadows, SSAO,
+  ray-marched volumetric lighting and planar reflections.
+- Temporal accumulation, adaptive exposure, bloom, cinematic color grading
+  and optional WebGPU HDR output.
+- Physically grounded first-person movement with subtle bodycam inertia,
+  head motion and lens distortion.
+
+## Production
+Generate an original visual target first. Build the environment in modular
+layers, capture actual gameplay at eye height, compare against the target
+and iterate aggressively. Target native 4K rendering and 60 FPS at 1080p on
+Apple Silicon. Measure real performance. Deliver a clean, documented
+repository with reproducible lighting and asset pipelines, offline tests and
+a 20-second cinematic 4K gameplay trailer. No pre-rendered backgrounds, fake
+gameplay or flashlight-dependent lighting. Let the world itself be the
+spectacle.
+```
+
+**中文译文**
+
+```
+在一个空仓库中从零开始构建一个照片级真实、可玩的第一人称浏览器体验。完全采用净室方式工作，不查看其他项目。
+## 美术方向
+创造一个美丽而令人不安的废弃铁路终点站，在人类消失多年后被自然重新占据。捕捉《我是传奇》式的孤独感。金色的晨光透过破碎的玻璃，茂盛的植被、锈蚀的列车、潮湿的表面、悬浮的灰尘，以及从前人类生活留下的细微痕迹。优先考虑摄影般的真实感、环境叙事，以及从每一个可行走角度看到的电影感构图。
+## 技术架构
+- 以 Three.js r185 和 WebGL 2 作为自定义渲染引擎的基础。
+- 带种子的程序化几何体、空间批处理、碰撞检测，以及基于 worker 的碎片分布。
+- 原创的图像生成照片级真实纹理、自定义 GLSL 材质、微法线、粗糙度、风化和湿润效果。
+- 实现一个自定义的离线 C++ 路径追踪器，带 BVH 加速，每个纹素 768 个采样，5 次漫反射反弹。用渲染器所用的同一份场景定义生成辐照度光照贴图和方向性体积探针。
+- 将烘焙 GI 与实时阳光、经过过滤的柔和阴影、SSAO、光线步进体积光和平面反射结合。
+- 时间累积、自适应曝光、泛光、电影级调色，以及可选的 WebGPU HDR 输出。
+- 基于物理的第一人称移动，带有细微的随身摄像机惯性、头部运动和镜头畸变。
+## 制作
+先生成一个原创的视觉目标。按模块分层构建环境，以眼睛高度录制真实游戏画面，与目标对比，并积极迭代。目标是原生 4K 渲染，并在 Apple Silicon 上以 1080p 达到 60 FPS。测量真实性能。交付一个干净、有文档的仓库，包含可复现的光照和素材管线、离线测试，以及一段 20 秒的电影感 4K 游戏预告片。不要预渲染背景、虚假游戏画面或依赖手电筒的照明。让世界本身成为看点。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 20 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Build a photorealistic, playable first-person browser experience from
+scratch in an empty repository. ...
+
+## Art Direction
+{{美术方向}}
+
+## Technical Architecture
+- {{技术要求}}
+...
+
+## Production
+Generate an original visual target first. ... Target {{性能目标}}. ... Deliver {{交付物}}. No {{禁止项}}.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C310 · 通过 MCP 连接 Unreal 5.9、Blender 和 fal 搭建可玩关卡：先白模并截图等用户意见，再按工具链制作主角道具和角色，每轮交截图和性能数据，限时 6 小时
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：H 游戏与互动
+
+**好在哪里**：开头说明可用的三个连接，明确工具范围。流程上先用简单网格做白模，从玩家出生点、高处远景和近景截图，并等待用户意见，设置了人工确认点。主角道具写明生成参考、建模、清理、导入的工具链，角色、散布和过场动画也指定了工具。每轮之后都要交截图和 stat unit 数据，并给出 6 小时时限。
+
+**原文（原语言，逐字保留）**
+
+```
+You're connected to my Unreal 5.9 editor through unreal-mcp, Blender
+through blender MCP and fal. Build [place, time, one event] as a playable
+level.
+
+Blockout first with simple meshes, then take viewport screenshots from
+the player start, a high wide and a close-up. Wait for my notes.
+Hero props: generate reference with fal, mesh with Tripo, clean in Blender,
+import as Nanite. Characters: MetaHuman with GASP locomotion.
+Use PCG for scatter, Sequencer for a 30-second flythrough.
+After every pass: screenshots + stat unit numbers. You have 6 hours.
+```
+
+**中文译文**
+
+```
+你已通过 unreal-mcp 连接到我的 Unreal 5.9 编辑器，通过 blender MCP 连接到 Blender，并连接了 fal。把 [地点、时间、一个事件] 构建成一个可玩的关卡。
+先用简单网格做白模，然后从玩家出生点、高处广角和近景截取视口截图。等我的意见。
+主要道具：用 fal 生成参考图，用 Tripo 生成网格，在 Blender 中清理，以 Nanite 形式导入。角色：使用带 GASP 移动系统的 MetaHuman。
+用 PCG 做散布，用 Sequencer 做一段 30 秒的飞越镜头。
+每一轮之后：截图 + stat unit 数据。你有 6 小时。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 5 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+You're connected to my {{引擎}} through {{MCP}}, Blender through blender MCP and fal. Build [{{地点、时间、一个事件}}] as a playable level.
+
+Blockout first with simple meshes, then take viewport screenshots from the player start, a high wide and a close-up. Wait for my notes.
+...
+After every pass: screenshots + {{性能指标}}. You have {{小时}} hours.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C311 · 可玩的 Three.js 僵尸场景：固定 120 Hz 模拟，保存初始状态和随机种子，逐 tick 记录输入与摄像机，用同一状态在白天和雨夜重放，找出首次接触的 tick 并排对比
+
+- 作者：Movez @0xMovez
+- 链接：https://x.com/0xMovez/status/2133949526553567667
+- 发布时间：2026-12-18 23:36（Asia/Shanghai）
+- 互动快照：主帖 赞 2011 · 收藏 4689 · 转 201 · 引用 43 · 回复 46（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18 补采
+- 场景：H 游戏与互动
+
+**好在哪里**：用固定频率、保存初始状态和种子、记录每 tick 输入的方式，让两次运行可以逐帧对比。雨有独立的随机流，避免天气改变其他随机结果。要求找出白天首次接触的那个 tick，在同一时刻暂停两种天气并排展示，验收点具体。
+
+**原文（原语言，逐字保留）**
+
+```
+Build a playable Three.js scene where a zombie grabs my shoulder. Run the
+simulation at 120 Hz. Save the initial state and seed. Log inputs, camera
+pose and FOV per tick.
+
+Replay from the same state in daylight and on a rainy night. Give rain its
+own random stream. Find the first tick his hand touches my shoulder in
+daylight. Pause both takes there and show them side by side.
+```
+
+**中文译文**
+
+```
+构建一个可玩的 Three.js 场景，其中一只僵尸抓住我的肩膀。以 120 Hz 运行模拟。保存初始状态和随机种子。每个 tick 记录输入、摄像机姿态和 FOV。
+从同一状态分别在白天和雨夜重放。给雨分配独立的随机流。找出白天那一遍中他的手第一次碰到我肩膀的 tick。在那里暂停两遍回放，并排展示。
+```
+
+**原文说明**：原文取自 @0xMovez 的 X 文章正文中的代码块（article.entities.code 第 9 个），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Build a playable Three.js scene where {{事件}}. Run the simulation at {{Hz}} Hz. Save the initial state and seed. Log inputs, camera pose and FOV per tick.
+
+Replay from the same state in {{条件 A}} and {{条件 B}}. Give {{随机因素}} its own random stream. Find the first tick {{关键时刻}} in {{条件 A}}. Pause both takes there and show them side by side.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章主题）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C334 · 让模型用鼠标拼 144 块无参考图的拼图：逐条写明拖动、滚轮旋转、拼接判定的距离和角度条件，建议像人一样先拼边框，并给出操作次数上限
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2135271682311168394
+- 发布时间：2026-12-22 15:10（Asia/Shanghai）
+- 互动快照：主帖 赞 1792 · 收藏 2547 · 转 119 · 引用 67 · 回复 97（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：H 游戏与互动
+
+**好在哪里**：先描述屏幕上的状态和目标，并说明没有参考图。操作规则逐条写清，包括旋转角度、拼接的距离和角度阈值、拼合后一起移动。建议按人的习惯先拼边框再拼认得的部分。写明可以随时调整、完成条件和 900 次操作上限。
+
+**原文（原语言，逐字保留）**
+
+```
+The screen shows a jigsaw puzzle of 144 pieces, lying loose on a table. Put it together, using the mouse. There is no picture of it to look at.
+- Drag a piece to move it.
+- Scroll over a piece to turn it: each scroll click turns it 15 degrees, down for clockwise, up for counterclockwise.
+- Two pieces that belong side by side click together when one is let go or turned within about a quarter of a piece's width of its place beside the other, and within 12 degrees of the same angle. From then on they move and turn as one. Pieces that don't belong side by side never click together.
+Do it the way a person would: the border first, then the parts you recognise, then fill in the rest. Any piece can be moved or turned again at any time, and the screen updates at once. Keep going until the whole picture is together. You can take up to 900 actions.
+```
+
+**中文译文**
+
+```
+屏幕上显示一个 144 块的拼图，散落在桌上。用鼠标把它拼好。没有可以参考的图片。
+- 拖动一块拼图来移动它。
+- 在一块拼图上滚动来转动它：每滚动一格转动 15 度，向下为顺时针，向上为逆时针。
+- 两块本应相邻的拼图，当其中一块在距离另一块旁边的正确位置约四分之一块宽度以内、且角度相差在 12 度以内时被放下或转动，就会咔哒合在一起。此后它们作为一个整体移动和转动。本不应相邻的拼图永远不会合在一起。
+像人一样去做：先拼边框，再拼你认得出来的部分，然后填满其余部分。任何一块都可以随时再次移动或转动，屏幕会立即更新。一直做到整幅图拼好为止。你最多可以使用 900 次操作。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章正文（文章正文 plain_text 中的提示词段落），英文原文，逐字保留（脚本提取，未经手改）。该文章转载 Claude 官方指南《Getting the most out of Opus 5.6》（文章末尾注明 also published at claude.dev），此处按 X 文章中的文本保存。
+
+**可复用模板**
+
+```
+The screen shows {{任务状态}}. {{目标}}
+- {{操作 1}}
+- {{操作 2}}
+- {{判定规则}}
+Do it the way a person would: {{建议顺序}}. ... Keep going until {{完成条件}}. You can take up to {{N}} actions.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Opus 5.6 / 5.5（官方指南对比所用）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C339 · 原创高写实第一人称僵尸射击游戏：废弃巴黎地铁站，自定义 WebGPU 引擎在桌面浏览器运行，按画面、枪战、玩法、执行四部分提要求，并要求持续试玩、截图录像评估、性能分析并迭代，交付可玩的本地版本
+
+- 作者：Thomas Ricouard @Dimillian
+- 链接：https://x.com/Dimillian/status/2135450206284214565
+- 提示词所在回复：https://x.com/Dimillian/status/2135453437533868283
+- 发布时间：2026-12-23 02:59（Asia/Shanghai）
+- 互动快照：主帖 赞 237 · 收藏 99 · 转 10 · 引用 0 · 回复 33；提示词所在回复 赞 32 · 收藏 48 · 转 3 · 引用 1 · 回复 3（抓取于 2026-12-23 约 06:58–07:00（Asia/Shanghai，早报补录读取））
+- 早报/周报：X 早报 2026-12-23「提示词与命令」收录；线程开篇 赞 237、收藏 99，提示词所在回复 赞 32、收藏 48，未达普通门槛，以早报收录作为入选理由
+- 场景：H 游戏与互动
+
+**好在哪里**：开头一句话交代类型、写实程度、视角、场景、原创要求和运行平台。正文按画面、枪战、玩法、执行四部分分开写，每部分给出具体要素，例如摄影测量资产、体积光、按部位计分、连击倍数。执行部分要求用并行 Agent、端到端完成。迭代部分要求实际试玩、截图录像、批判性评估、找薄弱处和性能分析，并持续到「令人觉得出色」。结尾要求交付可玩的本地版本。
+
+**原文（原语言，逐字保留）**
+
+```
+Build an original, highly photorealistic first-person zombie shooter set in an abandoned Paris subway station. Make it playable in a desktop browser using a custom WebGPU engine.
+
+Graphics — Aim for AAA-quality cinematic realism. Use physically based materials, photogrammetry assets, global illumination, HDR, volumetric lighting, realistic shadows and reflections. Fill the environment with destroyed trains, rubble, graffiti, exposed infrastructure, water, fire and environmental storytelling. Make it incredibly detailed, gritty and messy.
+
+Gunplay — Create a realistic bodycam experience with detailed weapons, anatomically correct hands, natural movement, convincing reloads, recoil, muzzle flashes, spatial audio and visceral enemy reactions. Study real-world video references for animation.
+
+Gameplay — Make it an addictive arcade high-score game with increasingly difficult waves, location-based damage and scoring, animated kill rewards, combo multipliers and leaderboards. Give it a distinctive, polished arcade UI.
+
+Execution — Use as many parallel agents as available. Source high-quality, generate original assets where needed. Build everything end to end.
+
+Continuously playtest the actual game, capture screenshots and videos, critically evaluate the results, improve weak areas and profile performance. Keep iterating on graphics, animation, gameplay and optimization until the result feels exceptional.
+
+Give me a playable local build. Surprise me with how good it is.
+```
+
+**中文译文**
+
+```
+做一个原创的、高度写实的第一人称僵尸射击游戏，场景设在一座废弃的巴黎地铁站。让它可以在桌面浏览器中使用自定义 WebGPU 引擎游玩。
+
+画面——以 AAA 级的电影级真实感为目标。使用基于物理的材质、摄影测量资产、全局光照、HDR、体积光、逼真的阴影和反射。让环境中布满损毁的列车、瓦砾、涂鸦、裸露的基础设施、水、火，并用环境讲故事。让它极其细致、粗粝、凌乱。
+
+枪战——打造逼真的随身摄像机体验，包括细致的武器、解剖结构正确的手、自然的动作、可信的换弹、后坐力、枪口火焰、空间音频和强烈的敌人反应。研究真实世界的视频参考来制作动画。
+
+玩法——做成一款令人上瘾的街机高分游戏，包含难度递增的波次、按部位的伤害与计分、动画化的击杀奖励、连击倍数和排行榜。给它一个独特、精致的街机界面。
+
+执行——使用尽可能多的并行 Agent。获取高质量素材，在需要时生成原创资产。端到端地构建全部内容。
+
+持续试玩实际的游戏，截取截图和视频，批判性地评估结果，改进薄弱之处，并分析性能。不断迭代画面、动画、玩法和优化，直到结果令人觉得出色。
+
+给我一个可玩的本地版本。用它有多好来给我惊喜。
+```
+
+**原文说明**：原文取自 @Dimillian 作者自己的回复 2135453437533868283（线程开篇 2135450206284214565），「The prompt」之后到「Give me a playable local build. Surprise me with how good it is.」为止；其后一句「And again, I steered a little bit as a played the build.」是作者的事后说明，未收入。英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Build an original, highly {{风格}} {{类型}} set in {{场景}}. Make it playable in {{运行平台}} using {{技术方案}}.
+
+Graphics — {{画面要求}}.
+
+Gunplay — {{操作与反馈要求}}.
+
+Gameplay — {{玩法与计分要求}}.
+
+Execution — Use as many parallel agents as available. ... Build everything end to end.
+
+Continuously playtest the actual game, capture screenshots and videos, critically evaluate the results, improve weak areas and profile performance. Keep iterating on {{迭代方面}} until the result feels exceptional.
+
+Give me a playable local build.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（线程开篇所述）
+
+**状态**：已入库（早报补录：2026-12-23）　**复查日期**：2027-03-23
 
 ---

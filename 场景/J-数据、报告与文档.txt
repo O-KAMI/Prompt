@@ -1,0 +1,345 @@
+# J 数据、报告与文档
+
+共 4 条 · 状态：已入库
+
+## C227 · 量化研究规则 RESEARCH.md：锁定最近 24 个月、成本假设、通过标准、数字只来自代码写出的文件、统一结论行、分支与 PR 交接、只做研究与模拟交易
+
+- 作者：Сarm1ne @carm1nee
+- 链接：https://x.com/carm1nee/status/2131759294018187717
+- 发布时间：2026-12-12 22:33（Asia/Shanghai）
+- 互动快照：主帖 赞 1103 · 收藏 2519 · 转 131 · 引用 7 · 回复 27（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：J 数据、报告与文档
+
+**好在哪里**：一份写给长时间无人值守量化研究 Agent 的规则文件。它先限定市场和可用数据源；规定最近 24 个月锁定，只在最后打开一次，用来防止过拟合；写明每笔交易成本，并要求所有结果扣除成本后报告。通过标准是四条可核对的条件（t 统计量、锁定期扣成本为正、成本翻倍仍为正、邻近参数保持一半夏普）。诚实条款要求数字只能来自代码写出的文件，不能凭记忆输入。每次运行必须以统一格式的结论行结束，并在新分支上提交、开 PR、绝不合并，方便人审。文件范围、只做研究与模拟交易、何时才停下问人，也都写清楚了。文章说明后面每一条持久运行提示词都会先读这份规则。
+
+**原文（原语言，逐字保留）**
+
+```
+RESEARCH RULES  (RESEARCH.md, read before every research run)
+
+MARKETS      [US ETFs and large US stocks]
+DATA         free daily data only: yfinance, Ken French library, FRED, Cboe
+LOCKED       the last 24 months are locked. Build and tune on everything
+             before them. Open the locked months once, at the very end
+COSTS        5 bps fees + 5 bps slippage per side on every trade.
+             Every result is reported after costs
+PASS BAR     t-stat of the mean monthly return above 2.0 on full history
+             positive after costs on the locked months
+             still positive with costs doubled
+             the 4 nearest settings keep at least half of the Sharpe
+HONESTY      never type a price, a return or a result from memory.
+             Every number comes from a file your own code wrote
+JOURNAL      every run appends its log to journal/research_log.md
+VERDICT      every run ends with one line:
+             STRATEGY | SURVIVES or DIES | SHARPE ALL / LOCKED | MAX DD |
+             T-STAT | WHAT HELD or WHAT KILLED IT | NEXT TEST
+HANDOFF      end every run on a new branch research/<strategy>-<date>.
+             Commit research/ and journal/, push it and open a pull
+             request titled with the verdict line. Never merge it
+FILES        work only in research/, journal/, orders/ and broker/.
+             Copy a strategy into research/ before you change it and
+             never edit strategies/, bots/ or skills/. For research runs
+             these file rules replace the ones in AGENTS.md
+LIMITS       research and paper trading only. No live order ever
+             leaves this folder without my written GO LIVE
+ESCALATION   stop and ask me only for a missing data source or a rule
+             you cannot follow. Everything else, decide within the rules
+```
+
+**中文译文**
+
+```
+研究规则  （RESEARCH.md，每次研究运行前阅读）
+
+市场        [美国 ETF 和美国大盘股]
+数据        只用免费日线数据：yfinance、Ken French 数据库、FRED、Cboe
+锁定        最近 24 个月是锁定的。用它们之前的全部数据构建和调参。
+            只在最后打开一次锁定月份
+成本        每笔交易单边 5 bps 手续费 + 5 bps 滑点。
+            所有结果都按扣除成本后报告
+通过标准    全历史月均收益的 t 统计量高于 2.0
+            在锁定月份扣除成本后为正
+            成本翻倍后仍为正
+            最接近的 4 组参数设置至少保留一半的夏普比率
+诚实        绝不凭记忆输入价格、收益或结果。
+            每个数字都来自你自己的代码写出的文件
+日志        每次运行都把日志追加到 journal/research_log.md
+结论        每次运行以一行结束：
+            策略 | 存活 或 淘汰 | 全期 / 锁定期夏普 | 最大回撤 |
+            T 统计量 | 什么成立了 或 什么导致失败 | 下一个测试
+交接        每次运行结束时新建分支 research/<策略>-<日期>。
+            提交 research/ 和 journal/，推送并以结论行作为标题
+            开一个 pull request。绝不合并它
+文件        只在 research/、journal/、orders/ 和 broker/ 中工作。
+            修改某个策略前先把它复制到 research/，
+            绝不编辑 strategies/、bots/ 或 skills/。对于研究运行，
+            这些文件规则取代 AGENTS.md 中的规则
+限制        仅限研究和模拟交易。没有我书面的 GO LIVE，
+            任何实盘订单都不会离开这个文件夹
+上报        只在缺少数据源或遇到无法遵守的规则时停下问我。
+            其他一切，都在规则范围内自行决定
+```
+
+**原文说明**：原文取自 @carm1nee 的 X 文章《How to Use Generational GPT-6.3 Astra to Find & Build Profitable Trading Strategies》中的代码块（第 24 个），英文原文，逐字保留。
+
+**可复用模板**
+
+```
+研究规则（RESEARCH.md，每次研究运行前阅读）
+
+市场        [{{市场}}]
+数据        {{允许的数据源}}
+锁定        最近 {{N}} 个月锁定，只在最后打开一次
+成本        {{单边成本假设}}，所有结果扣除成本后报告
+通过标准    {{可核对的通过条件}}
+诚实        每个数字都来自你自己的代码写出的文件
+日志        每次运行追加到 {{日志文件}}
+结论        每次运行以一行统一格式的结论结束
+交接        新分支提交并开 PR，绝不合并
+限制        仅限研究和模拟，没有书面许可不下实盘单
+上报        只在{{需要停下询问的情况}}时问我
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章标题所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C228 · 持久运行 1：按论文重建 AQR 时间序列动量策略，逐条引用论文原句，列出与论文的差异，扣成本回测，五种攻击测试全过才打开锁定月份，最后写结论
+
+- 作者：Сarm1ne @carm1nee
+- 链接：https://x.com/carm1nee/status/2131759294018187717
+- 发布时间：2026-12-12 22:33（Asia/Shanghai）
+- 互动快照：主帖 赞 1103 · 收藏 2519 · 转 131 · 引用 7 · 回复 27（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：J 数据、报告与文档
+
+**好在哪里**：一条按固定骨架组织的策略复现与检验提示词：来源、重建、测试、攻击、锁定、结论。来源要求读论文原文，并引用每条实现规则背后的原句；重建要求把现有技能复制到研究目录，逐行对照论文列出差异并记录改动；测试限定在锁定月份之前的历史、扣除成本，并指定报告指标和单独列出的危机年份；攻击列出五项具体变体（回看期、波动率目标、成本翻倍、逐个去掉资产类别、信号延迟一天）；只有所有攻击都通过才允许打开一次锁定月份；结论按规则文件的格式写，再加三句解释。
+
+**原文（原语言，逐字保留）**
+
+```
+PERSISTENT RUN 1 · AQR TIME SERIES MOMENTUM
+
+Read AGENTS.md and RESEARCH.md first. Stay on this until every step is done.
+
+SOURCE    Moskowitz, Ooi, Pedersen (2012) "Time Series Momentum".
+          Read the paper itself and quote the exact sentence behind
+          every rule you implement.
+REBUILD   Copy $aqr-tsmom into research/. Check its rules against the
+          paper line by line and list every place they differ.
+          Fix what is wrong and log every change.
+TEST      Run it on all history before the locked months, after costs.
+          Report CAGR, vol, Sharpe, max drawdown and t-stat.
+          Show 2008, 2020 and 2022 on their own lines.
+ATTACK    lookbacks of 1, 3, 6, 9 and 12 months
+          vol targets of 20%, 40% and 60%
+          costs doubled
+          each asset class removed one at a time
+          every signal traded one day late
+LOCKED    Only if every attack passes, run the locked months once.
+VERDICT   Write the verdict line from RESEARCH.md, then three sentences
+          on why this strategy works or fails today.
+```
+
+**中文译文**
+
+```
+持久运行 1 · AQR 时间序列动量
+
+先阅读 AGENTS.md 和 RESEARCH.md。持续进行，直到每一步都完成。
+
+来源      Moskowitz, Ooi, Pedersen (2012)《Time Series Momentum》。
+          阅读论文原文，并引用你实现的每条规则背后的原句。
+重建      把 $aqr-tsmom 复制到 research/。逐行对照论文检查它的规则，
+          列出每一处不同。
+          修正错误，并记录每一处改动。
+测试      在锁定月份之前的全部历史上运行，扣除成本。
+          报告 CAGR、波动率、夏普比率、最大回撤和 t 统计量。
+          把 2008、2020 和 2022 单独列行。
+攻击      回看期取 1、3、6、9 和 12 个月
+          波动率目标取 20%、40% 和 60%
+          成本翻倍
+          每次去掉一个资产类别
+          每个信号都延迟一天交易
+锁定      只有所有攻击都通过时，才运行一次锁定月份。
+结论      写出 RESEARCH.md 中的结论行，再用三句话说明
+          这个策略今天为什么有效或失效。
+```
+
+**原文说明**：原文取自 @carm1nee 的 X 文章《How to Use Generational GPT-6.3 Astra to Find & Build Profitable Trading Strategies》中的代码块（第 17 个），英文原文，逐字保留。文章中“持久运行 2–6”使用同一骨架，针对不同策略，未分别入库。
+
+**可复用模板**
+
+```
+持久运行 {{N}} · {{策略名}}
+
+先阅读 AGENTS.md 和 RESEARCH.md。持续进行，直到每一步都完成。
+
+来源    {{论文}}。阅读论文原文，并引用你实现的每条规则背后的原句。
+重建    把 {{策略技能}} 复制到 research/，逐行对照论文列出差异，修正并记录。
+测试    在锁定月份之前的全部历史上运行，扣除成本。报告 {{指标}}。
+攻击    {{攻击测试清单}}
+锁定    只有所有攻击都通过时，才运行一次锁定月份。
+结论    写出 RESEARCH.md 中的结论行，再用三句话说明原因。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（文章标题所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C229 · 持久运行 7：把通过检验且获批评者同意的策略组成组合，等风险加权，相关性过高只留一个，四分之一凯利控制仓位，锁定期只测一次，只写目标持仓文件不发送
+
+- 作者：Сarm1ne @carm1nee
+- 链接：https://x.com/carm1nee/status/2131759294018187717
+- 发布时间：2026-12-12 22:33（Asia/Shanghai）
+- 互动快照：主帖 赞 1103 · 收藏 2519 · 转 131 · 引用 7 · 回复 27（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：J 数据、报告与文档
+
+**好在哪里**：研究流程最后一步的组合构建提示词。选取条件同时要求研究结论为“存活”和批评者在 PR 上给出“同意”，把独立复核纳入门槛；收益只用锁定前月份；权重规则写明公式、波动率窗口和再平衡频率；相关性检查给出阈值和处理办法；仓位用四分之一凯利并设总敞口上限；组合在锁定期只测一次；报告规定表格列；订单只写到文件，不向任何地方发送。
+
+**原文（原语言，逐字保留）**
+
+```
+PERSISTENT RUN 7 · THE BOOK
+
+Read AGENTS.md and RESEARCH.md first.
+Read every verdict in journal/research_log.md.
+
+TAKE      only the strategies whose verdict says SURVIVES and whose
+          pull request carries a CRITIC | AGREE comment
+RETURNS   daily after-cost returns of each one, pre-locked months only
+WEIGHTS   equal risk: weight = (1/vol) / sum(1/vol), 60-day vol,
+          rebalanced once a month
+CHECK     the correlation matrix of the survivors. If two correlate
+          above 0.6, keep the one with the better locked result
+SIZE      Thorp's Kelly on the combined book, a quarter of it,
+          never above 1.5x gross
+TEST      the combined book on the locked months, once
+REPORT    one table: each strategy, its weight, its share of the risk,
+          the book's Sharpe and max drawdown next to SPY
+ORDERS    write tomorrow's target positions to orders/next_day.csv.
+          Send nothing anywhere.
+```
+
+**中文译文**
+
+```
+持久运行 7 · 组合
+
+先阅读 AGENTS.md 和 RESEARCH.md。
+阅读 journal/research_log.md 中的每一条结论。
+
+选取      只选结论为 SURVIVES（存活）、且 pull request
+          带有 CRITIC | AGREE 评论的策略
+收益      每个策略扣除成本后的日收益，只用锁定前的月份
+权重      等风险：权重 = (1/vol) / sum(1/vol)，60 日波动率，
+          每月再平衡一次
+检查      存活策略之间的相关矩阵。如果两个策略相关性
+          高于 0.6，保留锁定期结果更好的那个
+规模      对组合整体使用 Thorp 的凯利公式，取四分之一，
+          总敞口永不超过 1.5 倍
+测试      在锁定月份上测试组合，只测一次
+报告      一张表：每个策略、它的权重、它占风险的比例，
+          以及组合与 SPY 对比的夏普比率和最大回撤
+订单      把明天的目标持仓写入 orders/next_day.csv。
+          不向任何地方发送任何东西。
+```
+
+**原文说明**：原文取自 @carm1nee 的 X 文章《How to Use Generational GPT-6.3 Astra to Find & Build Profitable Trading Strategies》中的代码块（第 13 个），英文原文，逐字保留。
+
+**可复用模板**
+
+```
+持久运行 {{N}} · 组合
+
+先阅读 AGENTS.md 和 RESEARCH.md，阅读研究日志中的每一条结论。
+
+选取    只选{{通过条件}}的策略
+收益    {{收益口径}}
+权重    {{加权公式与再平衡频率}}
+检查    相关性高于 {{阈值}} 时只保留更好的一个
+规模    {{仓位方法与上限}}
+测试    在锁定月份上只测一次
+报告    {{表格列}}
+订单    只写入 {{文件}}，不向任何地方发送。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（文章标题所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C253 · 让最常用的 Agent 做「2026 年度报告」：把一年当成一部电影，七场回顾（制片数据、我的台词本、你的台词本、年度颁奖、原话精选、合作者评语、下一部开工单）
+
+- 作者：Eian @EianLu
+- 链接：https://x.com/EianLu/status/2132702192356266434
+- 发布时间：2026-12-15 13:00（Asia/Shanghai）
+- 互动快照：主帖 赞 11 · 收藏 1 · 转 1 · 引用 0 · 回复 6（抓取于 2026-12-16 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-16 补录（互动未达门槛：赞 11、收藏 1，早报收录作为入选理由）
+- 场景：J 数据、报告与文档
+
+**好在哪里**：一条年底让 Agent 回顾全年协作的报告提示词。它用“把我这一年当成一部电影，我是导演，你是一起干活的人”设定叙事框架，并先要求 Agent 说清楚能看到哪段时间的记录，避免在数据不全时硬凑结论。七个部分各有明确数量和要求：制片数据用真数字；台词本列出最常说的 5 个词并总结人物形象；年度颁奖 8 个奖项且得主必须是真事；原话精选 8 句一字不改并带日期；合作者评语要求像朋友一样说真话、不拍马屁；开工单的 5 条建议每条都要写依据和具体做法。规矩部分要求不编造、数据不准写“约”、不写隐私、短句大白话，最后做成网页或长图。互动未达门槛，因被 X 早报 2026-12-16 收录而入库。
+
+**原文（原语言，逐字保留）**
+
+```
+把我们今年所有的聊天记录、你记得的关于我的一切、你能看到的文件，都翻一遍，给我做一份「2026 年度报告」：把我这一年当成一部电影，我是导演，你是一起干活的人。
+
+先说清楚你能看到哪段时间的记录。
+
+一共七场：
+1. 制片数据：用真数字说我今年干了多少事（做成了几件、聊了多少条、最忙的是哪天、连续多少天、几点最活跃）。
+2. 我的台词本：我最常说的 5 个词或口头禅，带次数，然后总结一下在你眼中我是一个什么样子的人。
+3. 你的台词本：你说了多少次「你说得对」、认了多少次错、被我打断多少次。
+4. 年度颁奖：8 个奖项，得主必须是真事，每个配一句颁奖词。
+5. 原话精选：我说过的 8 句最有个性的话，或者你觉得最能代表我的话，一字不改，带日期。
+6. 合作者评语：给我起一个外号，说我 3 个优点、3 个缺点、3个你觉得我应该掌握但是目前我还没有掌握的点，要像朋友一样说真话，不拍马屁。
+7. 下一部的开工单：给我 5 条明年的建议，每条都要写出依据（今年的哪个数字或哪件事），还有具体怎么做
+
+规矩：
+- 只用真实的数据和事，不要编造，数据不准就写「约」。
+- 不写收入、账号、密码、地址这类隐私。
+- 短句、大白话，读起来要有趣。
+- 最后做成一个好看方便阅读的网页或长图。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @EianLu 帖子“下面是提示词：”之后的全部内容，中文原文，逐字保留。X 早报 2026-12-16「提示词与命令」收录。
+
+**可复用模板**
+
+```
+把我们{{时间范围}}所有的聊天记录、你记得的关于我的一切、你能看到的文件，都翻一遍，给我做一份「{{年份}} 年度报告」：把我这一年当成一部电影，我是导演，你是一起干活的人。
+
+先说清楚你能看到哪段时间的记录。
+
+一共七场：
+1. 制片数据：{{要求}}
+……
+7. 下一部的开工单：{{要求}}
+
+规矩：
+- 只用真实的数据和事，不要编造，数据不准就写「约」。
+- 不写收入、账号、密码、地址这类隐私。
+- {{文风要求}}
+- 最后做成{{输出形式}}。
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用 Agent（作者说发给“你用的最多的 Agent”）
+
+**状态**：已入库（从早报周报补录：2026-12-16）　**复查日期**：2027-03-16
+
+---

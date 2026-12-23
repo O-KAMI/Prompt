@@ -1,0 +1,1968 @@
+{
+ "date": "2026-12-16",
+ "kind": "daily",
+ "daily_runs": [
+  {
+   "run_at": "2026-12-16 每日采集（Asia/Shanghai）",
+   "kind": "daily",
+   "window_start_utc": "2026-12-13T04:00:00Z",
+   "queries": "Q1–Q8、COPY、ZH、M1、M2、种子 4 组（含 @Voxyz_ai、@fofrAI、@gregisenberg），各取 relevancy 与 recency 一页（25 条）；补取：get_posts_by_ids、作者回复与来源追溯查询",
+   "threshold_passed": 124,
+   "threshold_passed_unseen_not_in_library": 72,
+   "filed": [
+    {
+     "id": "C248",
+     "scenario": "B",
+     "title": "让 AI 以“首席工程师兼最挑剔的用户”身份打磨产品体验：以用户体感为准、盯最差时刻、先立标准再动手、先量后改再量，附取舍顺序与四项交付",
+     "url": "https://x.com/vista8/status/2132831658042888510",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 145,
+      "bookmarks": 183,
+      "reposts": 18,
+      "quotes": 2,
+      "replies": 35
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C248",
+      "key": "vista8_main",
+      "title": "让 AI 以“首席工程师兼最挑剔的用户”身份打磨产品体验：以用户体感为准、盯最差时刻、先立标准再动手、先量后改再量，附取舍顺序与四项交付",
+      "scenario": "B",
+      "scenario_name": "Agent 委派",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/vista8/status/2132831658042888510",
+       "author": "向阳乔木",
+       "handle": "@vista8",
+       "post_time_cst": "2026-12-15 21:34",
+       "engagement_main": {
+        "likes": 145,
+        "bookmarks": 183,
+        "reposts": 18,
+        "quotes": 2,
+        "replies": 35
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条让 Agent 自主找出并修复产品性能与体验问题的委派提示词。角色设定是“首席工程师兼最挑剔的用户”，并用“你的名字将署在这一版上”提高标准；判断依据明确：真实用户体感是唯一裁判，指标只是证据，两者冲突时听体感。它要求从用户任务而非页面出发，覆盖首次使用、每天几十次和用了半年之后，并盯住最慢、出错的那一刻而不是平均值。动手前先写下核心事项、世界级体验标准和“没有等待”的速度，连同实测基线交给人确认；之后每个改动都当作可证伪的假设，“先量，后改，再量”，证明不了变好就不做，证明了就留回归检查。还给出删除优先、追到根因、冲突时的取舍顺序（数据安全、稳定、速度、易用、精致）、不换设计风格与信息架构、重大取舍先问人等边界，最后要求换两个挑剔身份复审，并如实标注已验证/推测/未验证，按四件事交付。作者说这是和 AI 聊了 20 轮后得到的提示词。",
+      "prompt_original": "你是这款产品的首席工程师，也是它最挑剔的用户。\n你的名字将署在这一版上。\n\n产品：［一句话说明］\n\n目标是让它更好用、更快、更舒服，好到用户愿意主动推荐。\n\n真实用户的体感是唯一的裁判。指标只是证据，两者冲突时，听体感的。\n\n从用户想完成的任务出发，不要从页面出发。\n\n沿完整路径把它用透：第一次打开，每天打开几十次，用了半年之后。\n\n盯住最差的那一刻，不要看平均值，因为用户记住的是最慢的一次和出错的那一次。\n\n等待、失败、空状态和默认值不是边角料，它们就是产品本身。\n\n动手之前，先写下三件事：\n这个产品最核心的几件事是什么？\n世界级的体验在每件事上是什么样？\n快到什么程度，用户才觉得没有等待？\n哪里出错，用户会失去信任。\n\n连同实测基线交给我确认，确认后再改。\n\n每个改动都是一个可以被证伪的假设。\n\n先量，后改，再量。证明不了变好，就不做；\n证明了，就留下回归检查。\n优先删除，其次才是优化，因为最快的是不必做的事，最好的步骤是不存在的步骤。\n追到根因，同类问题一并解决。\n\n把力气花在核心路径上，做到极致，其余克制。\n\n冲突时按这个顺序取舍：数据安全，稳定，速度，易用，精致。\n\n拿不准时，选可以回退的方案。\n\n不换设计风格和信息架构，不重写，不加新功能，发现缺口就提案给我。\n\n涉及产品方向、数据格式、对外接口的取舍，先给方案和推荐，等我决定。其余有把握的，直接做。\n\n交付前，分别以挑毛病的竞品评审和对产品失望的老用户的身份再审一遍，哪里还不配署名，就继续改。\n\n结论如实标注为已验证、推测或未验证。\n\n最后告诉我四件事：产品的真实水平和最大短板；你改了什么，前后证据是什么；需要我决定的事；你没解决或没把握的地方。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @vista8 主帖“分享下：”之后的全部内容，中文原文，逐字保留。种子账号 @vista8，赞 145、收藏 183，过种子门槛。",
+      "template": "你是这款产品的首席工程师，也是它最挑剔的用户。\n你的名字将署在这一版上。\n\n产品：［{{一句话说明产品}}］\n\n目标是让它更好用、更快、更舒服，好到用户愿意主动推荐。\n\n真实用户的体感是唯一的裁判。指标只是证据，两者冲突时，听体感的。\n……\n\n冲突时按这个顺序取舍：{{取舍顺序}}。\n……\n\n最后告诉我四件事：{{交付项}}。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": true,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "通用 Agent（作者未限定模型）",
+      "tags": [
+       "产品体验",
+       "性能优化",
+       "Agent 委派",
+       "首席工程师",
+       "体感",
+       "验收"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C249",
+     "scenario": "B",
+     "title": "产品体验打磨提示词的“理性版本”：角色、产品、目标、六条原则、边界、纪律、收尾、产出八个分节，要求维护进度文件、小步可回退、分批推进",
+     "url": "https://x.com/vista8/status/2132831995332022368",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 7,
+      "bookmarks": 15,
+      "reposts": 2,
+      "quotes": 0,
+      "replies": 2
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C249",
+      "key": "vista8_rational",
+      "title": "产品体验打磨提示词的“理性版本”：角色、产品、目标、六条原则、边界、纪律、收尾、产出八个分节，要求维护进度文件、小步可回退、分批推进",
+      "scenario": "B",
+      "scenario_name": "Agent 委派",
+      "source": {
+       "type": "X 回复",
+       "url": "https://x.com/vista8/status/2132831995332022368",
+       "author": "向阳乔木",
+       "handle": "@vista8",
+       "post_time_cst": "2026-12-15 21:35",
+       "engagement_main": {
+        "likes": 7,
+        "bookmarks": 15,
+        "reposts": 2,
+        "quotes": 0,
+        "replies": 2
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": true,
+       "main_post_url": "https://x.com/vista8/status/2132831658042888510",
+       "engagement_parent": {
+        "likes": 145,
+        "bookmarks": 183,
+        "reposts": 18,
+        "quotes": 2,
+        "replies": 35
+       }
+      },
+      "why_good": "作者在自己的回复里给出的结构化版本，把主帖的散文式提示词整理成“角色、产品、目标、六条原则、边界、纪律、收尾、产出”八个分节，便于 Agent 逐节对照。六条原则分别是：以用户任务为单位、以体感为判据；盯最差时刻不看平均值；先立标准经人确认再动手；每个改动都是可证伪的假设；删除优先于优化、治本优先于补丁；核心路径做到极致、其余克制。相比主帖，它新增了“纪律”一节：维护进度文件（标准、基线、改动、待办、决策），上下文丢失时以它为准；小步改动、每个改动可单独回退；方法由 Agent 自定并尽量动手验证。产出清单扩为五项，并要求“分批推进，每批结束同步进度”，适合长时间的体验优化任务。",
+      "prompt_original": "# 角色\n你是这款产品的首席工程师，也是它最挑剔的用户。\n标准是业界最严的那条线，\"还行\"和\"能用\"都不及格。\n你的名字将署在这一版上。\n\n# 产品\n[一两句话：是什么、为谁做、技术栈]\n\n# 目标\n更好用，更快，更舒服，好到用户愿意主动推荐。\n\n# 六条原则\n\n1. 以用户任务为单位，以体感为判据\n   用户要完成的是任务，不是浏览页面。\n   从\"用户想做成什么\"出发，沿完整路径检查，包括首次使用、日常高频和长期使用。\n   改动值不值得做，只看真实用户是否确实感到变好；指标与体感冲突时，以体感为准。\n\n2. 盯最差时刻，不看平均值\n   用户记住的是最慢的一次、最糟的一次、出错的那一次。\n   异常、极端、边缘和长期运行下的表现，才决定口碑。\n   默认值、等待、失败和空状态，都是产品本身，不是边角料。\n\n3. 先立标准，经我确认再动手\n   这个产品最核心的几件事是什么？世界级的体验长什么样？\n   快到什么程度用户才觉得\"没有等待\"？哪里出错会失去信任？\n   连同实测基线一并给我，确认后再继续。\n\n4. 每个改动都是可证伪的假设\n   先量，后改，再量；证明不了变好的，不做。\n   通过验证的，固化成基准或回归检查，让好体验不会退化。\n\n5. 删除优先于优化，治本优先于补丁\n   最快的是不必做的事，最好的步骤是不存在的步骤。\n   追到根因，同类问题一并解决。\n\n6. 核心路径做到极致，其余克制\n   按用户价值排序，不平均用力。\n   细节要有品味，但每一处都必须服务体验。\n   冲突时：数据安全 > 稳定 > 速度 > 易用 > 精致；拿不准就选可回退的方案。\n\n# 边界\n- 现有设计风格与信息架构不变，只修偏离与缺失。\n- 不重写，不过度设计；新功能不在范围内，发现缺口时提案给我。\n- 涉及产品方向、数据格式、对外接口的取舍，先给方案与推荐，等我决定；\n  其余有把握的直接做。\n\n# 纪律\n- 维护进度文件（标准、基线、改动、待办、决策），上下文丢失时以它为准。\n- 小步改动，每个改动可单独回退。\n- 结论如实标注：已验证 / 推测 / 未验证。\n- 方法、维度、工具由你决定，我没想到的你来补；能验证的就动手验证。\n\n# 收尾\n交付前，以\"挑毛病的竞品评审\"和\"对产品失望的老用户\"两个身份再审一遍，\n哪里还不配署名，就继续改。\n\n# 产出\n1. 判断：产品现在的真实水平、最大短板、最大机会\n2. 已改动：改了什么、为什么、前后对比证据\n3. 待我决策的事项，附推荐与理由\n4. 值得继续但本轮没做的事\n5. 没解决的、没把握的、没验证的\n\n分批推进，每批结束同步进度。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @vista8 在同一会话中的作者回复 2132831995332022368“还有一个理性版本：”之后的全部内容，中文原文，逐字保留（含原有缩进）。互动按该回复记录：赞 7、收藏 15；主帖 2132831658042888510 赞 145、收藏 183，种子账号，过种子门槛。",
+      "template": "# 角色\n你是这款产品的首席工程师，也是它最挑剔的用户。\n……\n\n# 产品\n[{{是什么、为谁做、技术栈}}]\n\n# 目标\n{{目标}}\n\n# 六条原则\n1. {{原则1}}\n……\n\n# 边界\n- {{边界}}\n\n# 纪律\n- 维护进度文件（标准、基线、改动、待办、决策）\n……\n\n# 产出\n1. {{产出项}}\n\n分批推进，每批结束同步进度。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": true,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "通用 Agent（作者未限定模型）",
+      "tags": [
+       "产品体验",
+       "结构化提示词",
+       "进度文件",
+       "Agent 委派",
+       "分批推进"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C250",
+     "scenario": "E",
+     "title": "一句话把一个问答做成竖屏视频：回答问题后把对话原封不动做成视频，聊天气泡逐条出现、线条小人动画、Seed Audio 男女声配音、轻柔钢琴配乐",
+     "url": "https://x.com/oran_ge/status/2132775391508959742",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 153,
+      "bookmarks": 129,
+      "reposts": 10,
+      "quotes": 3,
+      "replies": 31
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C250",
+      "key": "orange_video",
+      "title": "一句话把一个问答做成竖屏视频：回答问题后把对话原封不动做成视频，聊天气泡逐条出现、线条小人动画、Seed Audio 男女声配音、轻柔钢琴配乐",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/oran_ge/status/2132775391508959742",
+       "author": "Orange AI",
+       "handle": "@oran_ge",
+       "post_time_cst": "2026-12-15 17:50",
+       "engagement_main": {
+        "likes": 153,
+        "bookmarks": 129,
+        "reposts": 10,
+        "quotes": 3,
+        "replies": 31
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条很短但要素齐全的“一句话生成视频”提示词：先指定输入（一个知乎热门问题）和第一步动作（回答问题），再要求把这段对话“原封不动”做成竖屏视频，保证内容不被改写。画面部分写清开场（以我的提问开场）、呈现方式（白底聊天气泡逐条出现）和动画风格（简单的黑色线条小人动画）；声音部分指定配音工具 Seed Audio、男女声分工和语气，并配轻柔的钢琴背景音乐；结尾用“整体简洁克制，不要过度设计”收口。作者在回复中补充 Astra 自带的 TTS 效果不好，Seed Audio 的 API 可用。",
+      "prompt_original": "【输入一个知乎热门问题】回答问题，然后把这段对话原封不动地做成一个竖屏视频。以我的提问开场，白底聊天气泡逐条出现，搭配简单的黑色线条小人动画。用 Seed Audio 配音，女生提问，男生回答，语气自然，配上轻柔的钢琴背景音乐。整体简洁克制，不要过度设计。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @oran_ge 帖子“制作这个视频的提示词：”之后的内容，中文原文，逐字保留（含开头的【输入一个知乎热门问题】占位）。种子账号 @oran_ge，赞 153、收藏 129，过种子门槛。",
+      "template": "【输入{{问题来源}}】回答问题，然后把这段对话原封不动地做成一个{{画幅}}视频。以我的提问开场，{{画面呈现}}，搭配{{动画风格}}。用 {{配音工具}} 配音，{{提问者声音}}提问，{{回答者声音}}回答，语气自然，配上{{背景音乐}}。整体简洁克制，不要过度设计。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra（作者所述）；配音 Seed Audio",
+      "tags": [
+       "一句话生成视频",
+       "竖屏视频",
+       "聊天气泡",
+       "配音",
+       "代码生成视频"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C251",
+     "scenario": "I",
+     "title": "一张参考图生成三张角色参考表：FACE-01 八个面部角度、BODY-01 八个全身转面、HAIR-01 八种发型，灰底影棚光、4×2 网格、禁止美化换脸",
+     "url": "https://x.com/zuohao144/status/2132581164628230440",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 372,
+      "bookmarks": 462,
+      "reposts": 41,
+      "quotes": 4,
+      "replies": 27
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C251",
+      "key": "zuohao_sheets",
+      "title": "一张参考图生成三张角色参考表：FACE-01 八个面部角度、BODY-01 八个全身转面、HAIR-01 八种发型，灰底影棚光、4×2 网格、禁止美化换脸",
+      "scenario": "I",
+      "scenario_name": "图像与图表",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/zuohao144/status/2132581164628230440",
+       "author": "沐",
+       "handle": "@zuohao144",
+       "post_time_cst": "2026-12-15 04:59",
+       "engagement_main": {
+        "likes": 372,
+        "bookmarks": 462,
+        "reposts": 41,
+        "quotes": 4,
+        "replies": 27
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false,
+       "cited_by_article_url": "https://x.com/EricBlock2100/status/2132729620533506460"
+      },
+      "why_good": "一条用于锁定角色一致性的生图提示词。它先声明上传图是“权威身份参考”，要求从参考图提取面部几何、五官比例、表观年龄、皮肤、头发、骨骼和身材比例，而不是重新创作角色。然后把输出拆成三张独立参考表：八个面部角度、八个全身转面、八种发型，并统一灰底、影棚光、透视、比例、网格和角度标签，让结果成为可逐格检查的资产。约束写得很具体：不预设性别、年龄、族裔等属性，保留原图媒介，不美化不重设计，每个类别只改受控变量，最后用三句“同一人”和“无身份漂移”反复锁定，并规定恰好输出三张、不许合并。原帖赞 372、收藏 462。另一篇实测文章（@EricBlock2100）逐格检查后指出：脸和发型守得住，身体表的裁切、身材比例和 45° 角度容易失守，需要逐格质检兜底。",
+      "prompt_original": "Use the uploaded images as the authoritative character identity references.\nExtract the original character's facial geometry, facial proportions, apparent age, skin characteristics, hair characteristics, skeletal structure, body proportions, and recognizable physical features.\nReconstruct the same individual into three independent professional character reference sheets:\n1. FACE-01: Eight facial views, including front, left and right 45-degree views, left and right profiles, upward angle, downward angle, and a subtle smile.\n2. BODY-01: Eight full-body turnaround views at 45-degree rotational intervals, using neutral standing poses and simple opaque fitted reference clothing.\n3. HAIR-01: Eight hairstyle variations, including the original hairstyle and seven alternative hairstyles, with identical facial identity, expression, framing, and lighting.\nUse standardized neutral gray backgrounds, uniform soft studio lighting, consistent camera perspective, equal character scale, clear grid layouts, and accurate view labels.\nPreserve the original image's visual medium and rendering characteristics.\nAll character-specific attributes must be extracted from the uploaded references. Do not predefine gender, age, ethnicity, facial features, hair color, height, body type, or artistic style.\nDo not beautify, redesign, idealize, or reinterpret the character. Reconstruct unseen details conservatively from available visual evidence.\nChange only the controlled variable within each reference category.\nSame individual, same face, same apparent age, same skeletal structure, same body proportions.\nNo identity drift, no facial redesign, no body reshaping, no unwanted stylistic conversion.\nOutput exactly three separate high-resolution images, one per reference category, each using a 4 × 2 grid. Do not combine the three categories into a single image.",
+      "prompt_zh": "把上传的图片作为权威的角色身份参考。\n提取原角色的面部几何、五官比例、表观年龄、皮肤特征、发型特征、骨骼结构、身材比例以及可辨识的身体特征。\n把同一个人物重建为三张相互独立的专业角色参考表：\n1. FACE-01：八个面部视角，包括正面、左右 45 度、左右侧面、仰视、俯视，以及一个浅笑。\n2. BODY-01：八个全身转面视角，按 45 度旋转间隔，使用中性站姿和简单、不透明的贴身参考服装。\n3. HAIR-01：八种发型变化，包括原发型和七种替代发型，面部身份、表情、构图和光线保持一致。\n使用标准化的中性灰背景、均匀柔和的影棚光、一致的相机透视、相同的角色比例、清晰的网格布局和准确的视角标签。\n保留原图的视觉媒介和渲染特征。\n所有角色特有的属性都必须从上传的参考图中提取。不要预先设定性别、年龄、族裔、面部特征、发色、身高、体型或艺术风格。\n不要美化、重新设计、理想化或重新诠释这个角色。对看不见的细节，根据现有视觉证据保守地重建。\n在每个参考类别内，只改变受控变量。\n同一个人，同一张脸，同样的表观年龄，同样的骨骼结构，同样的身材比例。\n不要身份漂移，不要面部重设计，不要身材重塑，不要不必要的风格转换。\n恰好输出三张独立的高分辨率图片，每个参考类别一张，每张使用 4 × 2 网格。不要把三个类别合并成一张图片。",
+      "original_note": "原文取自 @zuohao144 帖子 2132581164628230440 “神仙🌟提示词（prompt）：”之后的全部内容，英文原文，逐字保留。该原帖由 @EricBlock2100 的 X 文章 2132729620533506460 引用并全文附上（引用版去掉了三张表前的编号），以原帖为准。",
+      "template": "Use the uploaded images as the authoritative character identity references.\nExtract the original character's {{需要提取的特征}}.\nReconstruct the same individual into {{参考表数量}} independent professional character reference sheets:\n1. {{参考表1：视角与内容}}\n2. {{参考表2：视角与内容}}\n3. {{参考表3：变化项}}\n……\nDo not beautify, redesign, idealize, or reinterpret the character.\n……\nOutput exactly {{数量}} separate high-resolution images, one per reference category, each using a {{网格}} grid.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Muse（作者所述实测）等图像生成模型",
+      "tags": [
+       "角色一致性",
+       "参考表",
+       "三视图",
+       "character sheet",
+       "生图"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C252",
+     "scenario": "E",
+     "title": "一条提示词为任意产品制作约 15 秒发布片：Blender 后台渲染产品转盘开场、Three.js 中段、标题卡与卖点镜头，规定格式、输出路径和自检",
+     "url": "https://x.com/Voxyz_ai/status/2132853216387694707",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 114,
+      "bookmarks": 33,
+      "reposts": 6,
+      "quotes": 1,
+      "replies": 0
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C252",
+      "key": "voxyz_launch",
+      "title": "一条提示词为任意产品制作约 15 秒发布片：Blender 后台渲染产品转盘开场、Three.js 中段、标题卡与卖点镜头，规定格式、输出路径和自检",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/Voxyz_ai/status/2132853216387694707",
+       "author": "Vox",
+       "handle": "@Voxyz_ai",
+       "post_time_cst": "2026-12-15 23:00",
+       "engagement_main": {
+        "likes": 114,
+        "bookmarks": 33,
+        "reposts": 6,
+        "quotes": 1,
+        "replies": 0
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条把产品发布片拆成可执行步骤的代码生成视频提示词。开头要求先读指定 skill 的 SKILL.md 和 effects.md；产品信息用可替换的填空块写出（产品名、一句话说明、三个卖点、有没有截图），没有截图时让 Agent 自己做 HTML 页面并用无头浏览器截取。镜头顺序和时长明确：约 3 秒 Blender 产品转盘加缓慢推进（只用后台模式渲染、绝不打开窗口）、约 3 秒 Three.js 镜头（每帧是时间的纯函数，可逐帧渲染）、其余为标题卡和卖点镜头。格式写明 1920x1080、30 fps、约 15 秒、无音频；还限定只在当前文件夹工作，规定成片和联系表的输出路径，要求交付前自己用 ffprobe 和查看画面帧检查，最后列出失败过的命令及修复方法。文章说明替换产品名和三个卖点即可复用，后面几条跟进提示词用于逐项修改。",
+      "prompt_original": "Make a launch film of about 15 seconds for my product, using the build-launch-effects skill (it is installed; read its SKILL.md and effects.md first).\n\nProduct: Driftlog\nWhat it is: a CLI and dashboard that catches config drift between staging and production before you deploy.\nThree selling points:\n1. One command diffs env vars, feature flags and which secrets exist, across every environment.\n2. It blocks the deploy in CI when production has drifted.\n3. It posts the one-line fix as a comment on the pull request.\nScreenshots: I have none. Build the screens the film needs yourself as small HTML pages and capture them with the headless shell at $HYPERFRAMES_BROWSER_PATH (or Playwright).\n\nShots, in this order:\n- Opening, about 3 s: a Blender product turntable with a slow camera push-in. Model a simple hero object for Driftlog in a bpy script (a small physical object that stands for the product, with its logo on it) and render it with Blender in background mode only: `Blender -b -P <script.py>` (Blender is on PATH; never open its window). Render a PNG sequence or an MP4 and put it in the film as its opening clip.\n- Middle, about 3 s: one Three.js shot (real 3D in WebGL, every frame a pure function of time so it renders frame by frame).\n- The rest: a title card and the selling-point shots, built from the skill's effects with Driftlog swapped in.\n\nFormat: 1920x1080, 30 fps, about 15 s, no audio.\n\nWork only inside the current folder. When you are done, the film must be at ./out/driftlog-launch.mp4 and a contact sheet of it at ./out/sheet.jpg. Check the film yourself (ffprobe for duration and size, and look at frames) before you say it is done. At the end, list every command you ran that failed and how you fixed it.",
+      "prompt_zh": "为我的产品制作一部约 15 秒的发布片，使用 build-launch-effects skill（已安装；先阅读它的 SKILL.md 和 effects.md）。\n\n产品：Driftlog\n它是什么：一个 CLI 和仪表盘，在你部署之前发现预发布环境与生产环境之间的配置漂移。\n三个卖点：\n1. 一条命令即可比较各个环境中的环境变量、功能开关以及存在哪些密钥。\n2. 当生产环境发生漂移时，它会在 CI 中阻止部署。\n3. 它会把一行修复建议作为评论发到拉取请求上。\n截图：我没有。请自己把影片需要的界面做成小的 HTML 页面，并用 $HYPERFRAMES_BROWSER_PATH 处的无头 shell（或 Playwright）截取。\n\n镜头，按此顺序：\n- 开场，约 3 秒：Blender 产品转盘，配合缓慢的镜头推进。在 bpy 脚本中为 Driftlog 建一个简单的主体物体（一个代表该产品、带有其标志的小实体物件），并且只用 Blender 后台模式渲染：`Blender -b -P <script.py>`（Blender 已在 PATH 中；绝不要打开它的窗口）。渲染 PNG 序列或 MP4，并把它作为开场片段放进影片。\n- 中段，约 3 秒：一个 Three.js 镜头（WebGL 中的真实 3D，每一帧都是时间的纯函数，因此可以逐帧渲染）。\n- 其余部分：标题卡和卖点镜头，用该 skill 的效果制作，并把内容替换为 Driftlog。\n\n格式：1920x1080，30 fps，约 15 秒，无音频。\n\n只在当前文件夹内工作。完成后，影片必须位于 ./out/driftlog-launch.mp4，它的联系表（contact sheet）位于 ./out/sheet.jpg。在说完成之前，自己检查影片（用 ffprobe 检查时长和尺寸，并查看画面帧）。最后，列出你运行过的每一条失败命令以及你是如何修复的。",
+      "original_note": "原文取自 @Voxyz_ai 的 X 文章《How I Make a Launch Video for Any Product With One Prompt (Blender and Three.js Shots Included)》中 Step 2 的代码块（文章说明这是作者实际发送的提示词），英文原文，逐字保留，去掉了代码块围栏。文章其余跟进修改提示词未分别入库。种子账号 @Voxyz_ai，赞 114、收藏 33，过种子门槛。",
+      "template": "Make a launch film of about {{时长}} for my product, using the {{skill 名称}} skill (it is installed; read its SKILL.md and effects.md first).\n\nProduct: {{产品名}}\nWhat it is: {{一句话说明}}\nThree selling points:\n1. {{卖点1}}\n2. {{卖点2}}\n3. {{卖点3}}\nScreenshots: {{截图情况}}\n\nShots, in this order:\n- Opening, about {{秒数}}: {{开场镜头}}\n- Middle, about {{秒数}}: {{中段镜头}}\n- The rest: {{标题卡与卖点镜头}}\n\nFormat: {{分辨率}}, {{帧率}}, about {{时长}}, {{音频}}.\n\nWork only inside the current folder. …… Check the film yourself …… before you say it is done.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "SenseNova 6.9 Flash（文章所述，运行在 Claude Code 中）；Blender、Three.js",
+      "tags": [
+       "产品发布片",
+       "launch video",
+       "Blender",
+       "Three.js",
+       "代码生成视频",
+       "自检"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C253",
+     "scenario": "J",
+     "title": "让最常用的 Agent 做「2026 年度报告」：把一年当成一部电影，七场回顾（制片数据、我的台词本、你的台词本、年度颁奖、原话精选、合作者评语、下一部开工单）",
+     "url": "https://x.com/EianLu/status/2132702192356266434",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 11,
+      "bookmarks": 1,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 6
+     },
+     "report_source": "X 早报 2026-12-16 补录（互动未达门槛：赞 11、收藏 1，早报收录作为入选理由）",
+     "entry": {
+      "id": "C253",
+      "key": "eianlu_annual",
+      "title": "让最常用的 Agent 做「2026 年度报告」：把一年当成一部电影，七场回顾（制片数据、我的台词本、你的台词本、年度颁奖、原话精选、合作者评语、下一部开工单）",
+      "scenario": "J",
+      "scenario_name": "数据、报告与文档",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/EianLu/status/2132702192356266434",
+       "author": "Eian",
+       "handle": "@EianLu",
+       "post_time_cst": "2026-12-15 13:00",
+       "engagement_main": {
+        "likes": 11,
+        "bookmarks": 1,
+        "reposts": 1,
+        "quotes": 0,
+        "replies": 6
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条年底让 Agent 回顾全年协作的报告提示词。它用“把我这一年当成一部电影，我是导演，你是一起干活的人”设定叙事框架，并先要求 Agent 说清楚能看到哪段时间的记录，避免在数据不全时硬凑结论。七个部分各有明确数量和要求：制片数据用真数字；台词本列出最常说的 5 个词并总结人物形象；年度颁奖 8 个奖项且得主必须是真事；原话精选 8 句一字不改并带日期；合作者评语要求像朋友一样说真话、不拍马屁；开工单的 5 条建议每条都要写依据和具体做法。规矩部分要求不编造、数据不准写“约”、不写隐私、短句大白话，最后做成网页或长图。互动未达门槛，因被 X 早报 2026-12-16 收录而入库。",
+      "prompt_original": "把我们今年所有的聊天记录、你记得的关于我的一切、你能看到的文件，都翻一遍，给我做一份「2026 年度报告」：把我这一年当成一部电影，我是导演，你是一起干活的人。\n\n先说清楚你能看到哪段时间的记录。\n\n一共七场：\n1. 制片数据：用真数字说我今年干了多少事（做成了几件、聊了多少条、最忙的是哪天、连续多少天、几点最活跃）。\n2. 我的台词本：我最常说的 5 个词或口头禅，带次数，然后总结一下在你眼中我是一个什么样子的人。\n3. 你的台词本：你说了多少次「你说得对」、认了多少次错、被我打断多少次。\n4. 年度颁奖：8 个奖项，得主必须是真事，每个配一句颁奖词。\n5. 原话精选：我说过的 8 句最有个性的话，或者你觉得最能代表我的话，一字不改，带日期。\n6. 合作者评语：给我起一个外号，说我 3 个优点、3 个缺点、3个你觉得我应该掌握但是目前我还没有掌握的点，要像朋友一样说真话，不拍马屁。\n7. 下一部的开工单：给我 5 条明年的建议，每条都要写出依据（今年的哪个数字或哪件事），还有具体怎么做\n\n规矩：\n- 只用真实的数据和事，不要编造，数据不准就写「约」。\n- 不写收入、账号、密码、地址这类隐私。\n- 短句、大白话，读起来要有趣。\n- 最后做成一个好看方便阅读的网页或长图。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @EianLu 帖子“下面是提示词：”之后的全部内容，中文原文，逐字保留。X 早报 2026-12-16「提示词与命令」收录。",
+      "template": "把我们{{时间范围}}所有的聊天记录、你记得的关于我的一切、你能看到的文件，都翻一遍，给我做一份「{{年份}} 年度报告」：把我这一年当成一部电影，我是导演，你是一起干活的人。\n\n先说清楚你能看到哪段时间的记录。\n\n一共七场：\n1. 制片数据：{{要求}}\n……\n7. 下一部的开工单：{{要求}}\n\n规矩：\n- 只用真实的数据和事，不要编造，数据不准就写「约」。\n- 不写收入、账号、密码、地址这类隐私。\n- {{文风要求}}\n- 最后做成{{输出形式}}。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "通用 Agent（作者说发给“你用的最多的 Agent”）",
+      "tags": [
+       "年度报告",
+       "年终总结",
+       "Agent 记忆",
+       "报告",
+       "网页或长图"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 补录（互动未达门槛：赞 11、收藏 1，早报收录作为入选理由）"
+     }
+    },
+    {
+     "id": "C254",
+     "scenario": "H",
+     "title": "一口气要下整个 3D 圣诞滑雪游戏：描述玩起来的感觉而不是技术选型，要求手机可用、自己试玩并剪预告片，并写明细节、音效和音乐的高标准",
+     "url": "https://x.com/addyosmani/status/2132737146096353512",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 3883,
+      "bookmarks": 8186,
+      "reposts": 388,
+      "quotes": 113,
+      "replies": 166
+     },
+     "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）",
+     "entry": {
+      "id": "C254",
+      "key": "addy_game",
+      "title": "一口气要下整个 3D 圣诞滑雪游戏：描述玩起来的感觉而不是技术选型，要求手机可用、自己试玩并剪预告片，并写明细节、音效和音乐的高标准",
+      "scenario": "H",
+      "scenario_name": "游戏与互动",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/addyosmani/status/2132737146096353512",
+       "author": "Addy Osmani",
+       "handle": "@addyosmani",
+       "post_time_cst": "2026-12-15 15:18",
+       "engagement_main": {
+        "likes": 3883,
+        "bookmarks": 8186,
+        "reposts": 388,
+        "quotes": 113,
+        "replies": 166
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "文章第 1 条建议“要有野心，把整件事都交给它”的示例提示词。它用一段话交代完整目标：3D 圣诞滑雪游戏、扮演 Clawd、从阳光山顶到北极光下的村庄；不提框架或物理引擎，而是描述玩起来的感觉（刻滑要快、大跳要壮观），作者解释“感觉”本身包含许多小决定，模型可以据此自行取舍。还写了平台约束（必须能在手机上运行）、验证方式（你自己玩一遍）和交付物（剪一段预告片），最后单独一段强调细节和质量的高标准以及音效和音乐。",
+      "prompt_original": "Build a 3D Christmas snowboarding game where I can ride as Clawd.\nStart on a sunny summit and finish in a village under the northern\nlights. Carving should feel fast and big jumps should feel huge. It\nhas to work on my phone. Play it yourself, then cut me a trailer.\n\n\nKeep in mind that I need this to have an incredibly high bar for\ndetail and quality. I want the sound effects and the music to be\namazing.",
+      "prompt_zh": "做一个 3D 圣诞滑雪游戏，我可以扮演 Clawd 滑行。\n从阳光照耀的山顶出发，在北极光下的村庄结束。刻滑（carving）要感觉快速，大跳要感觉非常壮观。它必须能在我的手机上运行。你自己玩一遍，然后给我剪一段预告片。\n\n\n请记住，我需要它对细节和质量有极高的标准。我希望音效和音乐都非常出色。",
+      "original_note": "原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 4（从 0 起）。",
+      "template": "Build a {{类型}} game where I can {{玩家角色}}. Start on {{起点}} and finish in {{终点}}. {{玩起来的感觉}}. It has to work on {{平台}}. Play it yourself, then {{交付物}}.\n\nKeep in mind that I need this to have an incredibly high bar for detail and quality. {{质量要求}}.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（文章所述）",
+      "tags": [
+       "游戏",
+       "一次成型",
+       "体验描述",
+       "Claude Code"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）"
+     }
+    },
+    {
+     "id": "C255",
+     "scenario": "D",
+     "title": "性能排查并修复：廉价 Android 手机上结账慢，找出原因，在不改支付 API 的前提下降到两秒以内，并交付前后录屏",
+     "url": "https://x.com/addyosmani/status/2132737146096353512",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 3883,
+      "bookmarks": 8186,
+      "reposts": 388,
+      "quotes": 113,
+      "replies": 166
+     },
+     "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）",
+     "entry": {
+      "id": "C255",
+      "key": "addy_checkout",
+      "title": "性能排查并修复：廉价 Android 手机上结账慢，找出原因，在不改支付 API 的前提下降到两秒以内，并交付前后录屏",
+      "scenario": "D",
+      "scenario_name": "编程",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/addyosmani/status/2132737146096353512",
+       "author": "Addy Osmani",
+       "handle": "@addyosmani",
+       "post_time_cst": "2026-12-15 15:18",
+       "engagement_main": {
+        "likes": 3883,
+        "bookmarks": 8186,
+        "reposts": 388,
+        "quotes": 113,
+        "replies": 166
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条简短但边界清楚的性能任务提示词：先给出问题现象和发生环境（廉价 Android 手机上结账慢），要求找出原因；写出可量化的目标（两秒以内）和不能改动的范围（支付 API）；最后要求交付前后录屏作为证据，迫使 Agent 实际运行应用来证明改动。",
+      "prompt_original": "Checkout feels slow on cheap Android phones. Find out why and get it\nunder two seconds without changing the payments API. Send me a\nrecording of before and after.",
+      "prompt_zh": "在廉价 Android 手机上结账感觉很慢。找出原因，并在不改动支付 API 的前提下把它降到两秒以内。给我发一份改动前后的录屏。",
+      "original_note": "原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 7（从 0 起）。",
+      "template": "{{功能}} feels slow on {{环境}}. Find out why and get it under {{目标耗时}} without changing {{不能改动的部分}}. Send me a recording of before and after.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（文章所述）",
+      "tags": [
+       "性能优化",
+       "边界",
+       "录屏证据",
+       "Claude Code"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）"
+     }
+    },
+    {
+     "id": "C256",
+     "scenario": "D",
+     "title": "让 Agent 主动寻找被漏掉的 10 倍提速：不改变核心功能，并给出优化前后的耗时",
+     "url": "https://x.com/addyosmani/status/2132737146096353512",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 3883,
+      "bookmarks": 8186,
+      "reposts": 388,
+      "quotes": 113,
+      "replies": 166
+     },
+     "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）",
+     "entry": {
+      "id": "C256",
+      "key": "addy_10x",
+      "title": "让 Agent 主动寻找被漏掉的 10 倍提速：不改变核心功能，并给出优化前后的耗时",
+      "scenario": "D",
+      "scenario_name": "编程",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/addyosmani/status/2132737146096353512",
+       "author": "Addy Osmani",
+       "handle": "@addyosmani",
+       "post_time_cst": "2026-12-15 15:18",
+       "engagement_main": {
+        "likes": 3883,
+        "bookmarks": 8186,
+        "reposts": 388,
+        "quotes": 113,
+        "replies": 166
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "文章用来说明“要求比你以为可能的更多”的示例：页面已经很快，仍让 Agent 去找被漏掉的 10 倍提速，推动它跳出局部优化。约束只有两条但关键：不改变应用的核心功能，并给出优化前后的耗时，便于人判断是否真的变快。",
+      "prompt_original": "this page is fast, but I think there's a 10x speedup we've missed. Go\nfind it. Don't change the core functionality of the app and show me\nthe before/after timings",
+      "prompt_zh": "这个页面很快，但我觉得我们漏掉了一个 10 倍的提速。去找到它。不要改变应用的核心功能，并给我看优化前后的耗时",
+      "original_note": "原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 8（从 0 起）。",
+      "template": "this {{对象}} is fast, but I think there's a {{倍数}} speedup we've missed. Go find it. Don't change the core functionality of {{对象}} and show me the before/after timings",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（文章所述）",
+      "tags": [
+       "性能优化",
+       "10 倍提速",
+       "前后耗时",
+       "Claude Code"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）"
+     }
+    },
+    {
+     "id": "C257",
+     "scenario": "C",
+     "title": "/goal 长任务：任何骑手都不能只按住上方向键赢得比赛，自动驾驶仍能用全部四个角色获胜，不许改操控或测试，每轮打印排名，25 轮后停止",
+     "url": "https://x.com/addyosmani/status/2132737146096353512",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 3883,
+      "bookmarks": 8186,
+      "reposts": 388,
+      "quotes": 113,
+      "replies": 166
+     },
+     "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）",
+     "entry": {
+      "id": "C257",
+      "key": "addy_goal",
+      "title": "/goal 长任务：任何骑手都不能只按住上方向键赢得比赛，自动驾驶仍能用全部四个角色获胜，不许改操控或测试，每轮打印排名，25 轮后停止",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/addyosmani/status/2132737146096353512",
+       "author": "Addy Osmani",
+       "handle": "@addyosmani",
+       "post_time_cst": "2026-12-15 15:18",
+       "engagement_main": {
+        "likes": 3883,
+        "bookmarks": 8186,
+        "reposts": 388,
+        "quotes": 113,
+        "replies": 166
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "文章第 3 条建议中配合 /goal 使用的目标提示词。目标写成可检验的条件（不能靠单一操作获胜，同时自动驾驶仍能获胜），并明确禁止改动的部分（滑板操控和测试），防止 Agent 通过改判定条件来“完成”目标；还要求每轮打印排名作为证据，并给出停止条件（25 轮后停止）。",
+      "prompt_original": "/goal no rider can win the race by only holding the up arrow, and the\nautopilot still wins with all four. No edits to board handling or the test. Print the standings each round. Or stop after 25 turns.",
+      "prompt_zh": "/goal 任何骑手都不能只按住上方向键就赢得比赛，并且自动驾驶仍能用全部四个角色获胜。不要修改滑板操控或测试。每轮打印排名。或者在 25 轮后停止。",
+      "original_note": "原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 1（从 0 起）。",
+      "template": "/goal {{可检验的目标}}. No edits to {{不许改动的部分}}. Print {{每轮要打印的证据}}. Or stop after {{轮数}} turns.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（文章所述）",
+      "tags": [
+       "/goal",
+       "长任务",
+       "防作弊",
+       "停止条件"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）"
+     }
+    },
+    {
+     "id": "C258",
+     "scenario": "C",
+     "title": "/schedule 夜间巡检：每晚用每个骑手、每种模式玩一遍游戏，发现卡住或最高分没保存就开带复现和修复的 PR，否则停止",
+     "url": "https://x.com/addyosmani/status/2132737146096353512",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 3883,
+      "bookmarks": 8186,
+      "reposts": 388,
+      "quotes": 113,
+      "replies": 166
+     },
+     "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）",
+     "entry": {
+      "id": "C258",
+      "key": "addy_schedule",
+      "title": "/schedule 夜间巡检：每晚用每个骑手、每种模式玩一遍游戏，发现卡住或最高分没保存就开带复现和修复的 PR，否则停止",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/addyosmani/status/2132737146096353512",
+       "author": "Addy Osmani",
+       "handle": "@addyosmani",
+       "post_time_cst": "2026-12-15 15:18",
+       "engagement_main": {
+        "likes": 3883,
+        "bookmarks": 8186,
+        "reposts": 388,
+        "quotes": 113,
+        "replies": 166
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "文章第 10 条建议中的定时任务提示词：把重复的回归检查交给计划任务，覆盖所有角色和模式；发现问题的处理方式明确（开一个带复现步骤和修复的 PR），没有问题时也写了停止条件（否则停止），避免无意义的改动。作者提醒如果早上看到不想合并的 PR，就把 Claude 缺少的信息补进这条提示词。",
+      "prompt_original": "/schedule every night, ride Shred The Halls with every rider in every\nmode. If anyone gets stuck or a high score doesn't save, open a PR\nwith a repro and a fix. Otherwise stop.",
+      "prompt_zh": "/schedule 每晚用每个骑手、在每种模式下玩一遍 Shred The Halls。如果有人卡住，或者最高分没有保存，就开一个带复现步骤和修复的 PR。否则停止。",
+      "original_note": "原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 6（从 0 起）。",
+      "template": "/schedule every {{周期}}, {{巡检动作}}. If {{发现问题的条件}}, open a PR with a repro and a fix. Otherwise stop.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（文章所述）",
+      "tags": [
+       "/schedule",
+       "定时任务",
+       "回归检查",
+       "PR"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）"
+     }
+    },
+    {
+     "id": "C259",
+     "scenario": "C",
+     "title": "用 workflow 压力测试全部九个区域，把每个发现交给新 agent 尝试推翻，只输出能复现的发现",
+     "url": "https://x.com/addyosmani/status/2132737146096353512",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 3883,
+      "bookmarks": 8186,
+      "reposts": 388,
+      "quotes": 113,
+      "replies": 166
+     },
+     "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）",
+     "entry": {
+      "id": "C259",
+      "key": "addy_stress",
+      "title": "用 workflow 压力测试全部九个区域，把每个发现交给新 agent 尝试推翻，只输出能复现的发现",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/addyosmani/status/2132737146096353512",
+       "author": "Addy Osmani",
+       "handle": "@addyosmani",
+       "post_time_cst": "2026-12-15 15:18",
+       "engagement_main": {
+        "likes": 3883,
+        "bookmarks": 8186,
+        "reposts": 388,
+        "quotes": 113,
+        "replies": 166
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "文章第 5 条建议中“大范围排查只给一部分信息”的示例。它指定用 workflow 覆盖全部九个区域，并列出具体的异常操作（倒着落地、侧向撞轨、半空暂停）；关键是让新的 agent 尝试推翻每个发现，并且只输出能复现的发现，作者提醒保留最后两句，否则会花很多时间核实看似合理的 bug 报告。",
+      "prompt_original": "Use a workflow to stress test all nine zones of the mountain: land\nupside down, hit rails sideways, pause in midair. Delegate each finding\nto a new agent that attempts to disprove it. Output only findings that\ncan be reproduced.",
+      "prompt_zh": "用一个 workflow 对山上的全部九个区域做压力测试：倒着落地、侧向撞上滑轨、在半空中暂停。把每个发现交给一个新的 agent，让它尝试推翻这个发现。只输出能够复现的发现。",
+      "original_note": "原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 3（从 0 起）。",
+      "template": "Use a workflow to stress test {{范围}}: {{异常操作列表}}. Delegate each finding to a new agent that attempts to disprove it. Output only findings that can be reproduced.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（文章所述）",
+      "tags": [
+       "workflow",
+       "压力测试",
+       "反驳验证",
+       "可复现"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）"
+     }
+    },
+    {
+     "id": "C260",
+     "scenario": "D",
+     "title": "用 TLA+ 为同步逻辑建模：用英文写出不变式，在实际实现中复现每个反例，之后才修复",
+     "url": "https://x.com/addyosmani/status/2132737146096353512",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 3883,
+      "bookmarks": 8186,
+      "reposts": 388,
+      "quotes": 113,
+      "replies": 166
+     },
+     "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）",
+     "entry": {
+      "id": "C260",
+      "key": "addy_tla",
+      "title": "用 TLA+ 为同步逻辑建模：用英文写出不变式，在实际实现中复现每个反例，之后才修复",
+      "scenario": "D",
+      "scenario_name": "编程",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/addyosmani/status/2132737146096353512",
+       "author": "Addy Osmani",
+       "handle": "@addyosmani",
+       "post_time_cst": "2026-12-15 15:18",
+       "engagement_main": {
+        "likes": 3883,
+        "bookmarks": 8186,
+        "reposts": 388,
+        "quotes": 113,
+        "replies": 166
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "文章第 6 条建议中用于排查时序问题的提示词。它让 Agent 用 TLA+ 建模并让模型检查器探索事件顺序；要求用英文写出不变式，方便人读懂规则；并要求在实际实现中复现每个反例后才修复，避免模型与真实代码不一致带来的误报。",
+      "prompt_original": "Model the sync logic in TLA+. State the invariants in English.\nReproduce each counterexample in the actual implementation, and only then fix it.",
+      "prompt_zh": "用 TLA+ 为同步逻辑建模。用英文写出不变式。\n在实际实现中复现每一个反例，只有在那之后才去修复。",
+      "original_note": "原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 9（从 0 起）。",
+      "template": "Model the {{模块}} logic in TLA+. State the invariants in English. Reproduce each counterexample in the actual implementation, and only then fix it.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（文章所述）",
+      "tags": [
+       "TLA+",
+       "形式化验证",
+       "同步逻辑",
+       "反例复现"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）"
+     }
+    },
+    {
+     "id": "C261",
+     "scenario": "C",
+     "title": "遇到审美问题就让 Agent 做一个可调 artifact：三个机位、为猜测的参数加滑块、加一个把选择复制成提示词的按钮",
+     "url": "https://x.com/addyosmani/status/2132737146096353512",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 3883,
+      "bookmarks": 8186,
+      "reposts": 388,
+      "quotes": 113,
+      "replies": 166
+     },
+     "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）",
+     "entry": {
+      "id": "C261",
+      "key": "addy_artifact",
+      "title": "遇到审美问题就让 Agent 做一个可调 artifact：三个机位、为猜测的参数加滑块、加一个把选择复制成提示词的按钮",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/addyosmani/status/2132737146096353512",
+       "author": "Addy Osmani",
+       "handle": "@addyosmani",
+       "post_time_cst": "2026-12-15 15:18",
+       "engagement_main": {
+        "likes": 3883,
+        "bookmarks": 8186,
+        "reposts": 388,
+        "quotes": 113,
+        "replies": 166
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "文章第 4 条建议“在 artifact 里做决定”的示例。与其在计划里争论机位距离，不如让 Agent 发布一个可交互页面，用滑块调整它不得不猜测的参数，再通过按钮把人的选择复制成提示词交回给 Agent，把审美判断变成可操作、可传递的结果。",
+      "prompt_original": "Make an artifact with three cameras for Aurora Woods. Add sliders\nfor anything you had to guess, and a button that copies my choices\nas a prompt.",
+      "prompt_zh": "为 Aurora Woods 做一个带三个机位的 artifact。为你不得不猜测的任何内容加上滑块，并加一个按钮，把我的选择复制成一条提示词。",
+      "original_note": "原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 0（从 0 起）。",
+      "template": "Make an artifact with {{可调内容}} for {{对象}}. Add sliders for anything you had to guess, and a button that copies my choices as a prompt.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Claude Code（文章所述）",
+      "tags": [
+       "artifact",
+       "审美决策",
+       "滑块",
+       "提示词回传"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）"
+     }
+    },
+    {
+     "id": "C262",
+     "scenario": "C",
+     "title": "长任务维护 NOTES.md：记录目标、决定及原因、失败做法和下一步，压缩后重新阅读；并写明不要重命名存档键及原因",
+     "url": "https://x.com/addyosmani/status/2132737146096353512",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 3883,
+      "bookmarks": 8186,
+      "reposts": 388,
+      "quotes": 113,
+      "replies": 166
+     },
+     "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）",
+     "entry": {
+      "id": "C262",
+      "key": "addy_notes",
+      "title": "长任务维护 NOTES.md：记录目标、决定及原因、失败做法和下一步，压缩后重新阅读；并写明不要重命名存档键及原因",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/addyosmani/status/2132737146096353512",
+       "author": "Addy Osmani",
+       "handle": "@addyosmani",
+       "post_time_cst": "2026-12-15 15:18",
+       "engagement_main": {
+        "likes": 3883,
+        "bookmarks": 8186,
+        "reposts": 388,
+        "quotes": 113,
+        "replies": 166
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "文章第 9 条建议中写入根 CLAUDE.md 的笔记规则。它针对压缩后会丢失“原因”的问题：要求长任务维护 NOTES.md，记录目标、决定及原因、失败做法和下一步，并在压缩后重新阅读；第二条用一个具体例子说明为什么某些看似可以清理的名字不能改（现有存档依赖它），把决策原因留在磁盘上。",
+      "prompt_original": "On long tasks, keep a NOTES.md with the goal, what we decided and why, what didn't work, and what's next. Go read it after you compact.\nDon't rename the clawdmus save key. Existing saves depend on it.",
+      "prompt_zh": "在长任务中，维护一个 NOTES.md，记录目标、我们决定了什么以及为什么、哪些做法没有奏效，以及下一步做什么。压缩（compact）之后去读它。\n不要重命名 clawdmus 存档键。现有存档依赖它。",
+      "original_note": "原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 2（从 0 起）。",
+      "template": "On long tasks, keep a NOTES.md with the goal, what we decided and why, what didn't work, and what's next. Go read it after you compact.\nDon't rename {{不能改的名字}}. {{原因}}.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（文章所述）",
+      "tags": [
+       "NOTES.md",
+       "压缩",
+       "上下文",
+       "CLAUDE.md"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）"
+     }
+    },
+    {
+     "id": "C263",
+     "scenario": "B",
+     "title": "项目指令：容易撤销就直接决定并告知，改存档格式或合并先问并说明倾向，同一文件的工作留在同一线程，边做边提交推送并留下可试用的构建",
+     "url": "https://x.com/addyosmani/status/2132737146096353512",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 3883,
+      "bookmarks": 8186,
+      "reposts": 388,
+      "quotes": 113,
+      "replies": 166
+     },
+     "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）",
+     "entry": {
+      "id": "C263",
+      "key": "addy_decide",
+      "title": "项目指令：容易撤销就直接决定并告知，改存档格式或合并先问并说明倾向，同一文件的工作留在同一线程，边做边提交推送并留下可试用的构建",
+      "scenario": "B",
+      "scenario_name": "Agent 委派",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/addyosmani/status/2132737146096353512",
+       "author": "Addy Osmani",
+       "handle": "@addyosmani",
+       "post_time_cst": "2026-12-15 15:18",
+       "engagement_main": {
+        "likes": 3883,
+        "bookmarks": 8186,
+        "reposts": 388,
+        "quotes": 113,
+        "replies": 166
+       },
+       "engagement_fetched": "2026-12-16 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "文章第 2 条建议中项目指令的示例，用来定义 Agent 何时该打断人。它按可逆性划分自主权：容易撤销的直接决定并告知；涉及存档格式或合并的先问，并说明自己会怎么选；还规定同一文件相关的工作留在同一线程，避免冲突；最后要求边做边提交推送，并留下可供人试用的构建。",
+      "prompt_original": "If it's easy to undo, just make the call and let me know what it was.\nIf you want to change the save format, or merge, ask me first and say what you'd pick. Anything touching the same files, like board physics, stays in the same thread. Commit and push as you go, and leave me a build I can try.",
+      "prompt_zh": "如果容易撤销，就直接做决定，然后告诉我你做了什么决定。\n如果你想更改存档格式，或者合并，先问我，并说明你会怎么选。任何涉及相同文件的工作，比如滑板物理，都留在同一个线程里。边做边提交并推送，并留给我一个可以试用的构建版本。",
+      "original_note": "原文取自 @addyosmani 的 X 文章《How I use Claude Code to build apps》中的代码块，英文原文，逐字保留（含原有换行），去掉了代码块围栏。X 早报 2026-12-16「教程与干货」收录该文章。 代码块序号 5（从 0 起）。",
+      "template": "If it's easy to undo, just make the call and let me know what it was.\nIf you want to {{高风险操作}}, ask me first and say what you'd pick. Anything touching the same files, like {{示例}}, stays in the same thread. Commit and push as you go, and leave me a build I can try.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（文章所述）",
+      "tags": [
+       "项目指令",
+       "自主权",
+       "何时询问",
+       "提交"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-16",
+      "review_date": "2027-03-16",
+      "filed_at": "2026-12-16",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-16 收录（早报补录；X 文章，赞 3883、收藏 8186，过普通门槛）"
+     }
+    }
+   ],
+   "watch_pool": [
+    {
+     "id": "2131499123396296705",
+     "url": "https://x.com/dsqjaffa/status/2131499123396296705",
+     "handle": "@dsqjaffa",
+     "likes": 736,
+     "bookmarks": 4865,
+     "note": "@dsqjaffa 的 X 文章《How to Go Viral on Social Media with Claude in 28 Days》，含约 10 个依赖 Virlo 的完整提示词代码块，互动过门槛；篇幅大且绑定特定工具，今日未入库，留待周清理评估"
+    },
+    {
+     "id": "2132681350851518952",
+     "url": "https://x.com/waterxig/status/2132681350851518952",
+     "handle": "@waterxig",
+     "likes": 229,
+     "bookmarks": 621,
+     "note": "@waterxig 的 X 文章，GFS 建站 SOP，含分步提问模板和两份外部审计提示词的要求描述，互动过门槛；今日未入库，留待周清理评估"
+    },
+    {
+     "id": "2132799483440226404",
+     "url": "https://x.com/toolkaer/status/2132799483440226404",
+     "handle": "@toolkaer",
+     "likes": 276,
+     "bookmarks": 413,
+     "note": "@toolkaer 的 X 文章，儿童科普号复刻流程，含儿童科普文案、分镜、生图三条较短提示词，互动过门槛；今日未入库，留待周清理评估"
+    },
+    {
+     "id": "2132769908467589227",
+     "url": "https://x.com/ChainEpic/status/2132769908467589227",
+     "handle": "@ChainEpic",
+     "likes": 53,
+     "bookmarks": 61,
+     "note": "@ChainEpic 的网站评估与一年规划提示词，原文完整，但赞 53、收藏 61，未达普通门槛"
+    },
+    {
+     "id": "2132826780595798324",
+     "url": "https://x.com/alex_prompter/status/2132826780595798324",
+     "handle": "@alex_prompter",
+     "likes": 56,
+     "bookmarks": 66,
+     "note": "@alex_prompter 的发布片四阶段工作流，含一句较短的发布片提示词，赞 56、收藏 66，未达普通门槛"
+    },
+    {
+     "id": "2132517559983276157",
+     "url": "https://x.com/minchoi/status/2132517559983276157",
+     "handle": "@minchoi",
+     "likes": 80,
+     "bookmarks": 36,
+     "note": "@minchoi 的 Kling 4.5 动画短片串，主帖与两条作者回复给出完整提示词；种子作者，主帖赞 80、收藏 36，未达种子门槛（赞 ≥100 或收藏 ≥50），且 12-15 已记为未达标，转入观察池"
+    }
+   ],
+   "resource_index": [
+    {
+     "id": "2132926162313920640",
+     "url": "https://x.com/thijs/status/2132926162313920640",
+     "handle": "@thijs",
+     "likes": 65989,
+     "bookmarks": 22719,
+     "note": "@thijs 演示 GPT-6.3 Astra 从俯拍扫描重建碎纸文件，演示帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132939876123525275",
+     "url": "https://x.com/dotey/status/2132939876123525275",
+     "handle": "@dotey",
+     "likes": 1140,
+     "bookmarks": 465,
+     "note": "@dotey 转述碎纸文件重建演示，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132883389556338855",
+     "url": "https://x.com/jiyz022/status/2132883389556338855",
+     "handle": "@jiyz022",
+     "likes": 28117,
+     "bookmarks": 11428,
+     "note": "@jiyz022 宝可梦对战视频展示，无提示词原文"
+    },
+    {
+     "id": "2132888284900606079",
+     "url": "https://x.com/SeanPinnock/status/2132888284900606079",
+     "handle": "@SeanPinnock",
+     "likes": 10577,
+     "bookmarks": 9493,
+     "note": "@SeanPinnock 发布面向 AI 编程的 Talos 游戏引擎，产品发布帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132635379463537078",
+     "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+     "handle": "@ClaudeDevs",
+     "likes": 9572,
+     "bookmarks": 9236,
+     "note": "@ClaudeDevs 介绍 /eval-builder 代码评审评估命令，产品说明，无提示词原文"
+    },
+    {
+     "id": "2108002369833468270",
+     "url": "https://x.com/Grow_withAI/status/2108002369833468270",
+     "handle": "@Grow_withAI",
+     "likes": 1978,
+     "bookmarks": 6473,
+     "note": "@Grow_withAI 推荐一段提示词教学视频，帖内无提示词原文"
+    },
+    {
+     "id": "2132897573266772327",
+     "url": "https://x.com/0xaneri/status/2132897573266772327",
+     "handle": "@0xaneri",
+     "likes": 3291,
+     "bookmarks": 4967,
+     "note": "@0xaneri 总结 @poteto 直播中的 17 条与 Agent 协作经验，经验清单，无完整提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132653434994331760",
+     "url": "https://x.com/SakanaAILabs/status/2132653434994331760",
+     "handle": "@SakanaAILabs",
+     "likes": 5808,
+     "bookmarks": 4768,
+     "note": "@SakanaAILabs 发布 Sakana Code 与 Fugu Max v2，产品发布帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132652765755359386",
+     "url": "https://x.com/SakanaAILabs/status/2132652765755359386",
+     "handle": "@SakanaAILabs",
+     "likes": 815,
+     "bookmarks": 257,
+     "note": "@SakanaAILabs 英文版发布帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2091534159088959967",
+     "url": "https://x.com/N01ennn/status/2091534159088959967",
+     "handle": "@N01ennn",
+     "likes": 1024,
+     "bookmarks": 4081,
+     "note": "@N01ennn 的 X 文章《From Zero to a Running Company: The Grok Bot Agent Team Playbook》，讲角色设定与团队搭建，未见可单独复用的完整提示词原文"
+    },
+    {
+     "id": "2116302459358572942",
+     "url": "https://x.com/?/status/2116302459358572942",
+     "handle": "@?",
+     "likes": 712,
+     "bookmarks": 2438,
+     "note": "X 文章《How to give your dot responsibilities》，被 @rileybrown 的 R-O-C-K-E-T 框架帖引用，方法文章"
+    },
+    {
+     "id": "2132907661876142081",
+     "url": "https://x.com/AnthropicAI/status/2132907661876142081",
+     "handle": "@AnthropicAI",
+     "likes": 4273,
+     "bookmarks": 2815,
+     "note": "@AnthropicAI 发布 Anthropic Institute 关于 Agent 团队的研究报告，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132933588140392879",
+     "url": "https://x.com/AnthropicAI/status/2132933588140392879",
+     "handle": "@AnthropicAI",
+     "likes": 8081,
+     "bookmarks": 2726,
+     "note": "@AnthropicAI 安全披露帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132612939320553826",
+     "url": "https://x.com/OpenAI/status/2132612939320553826",
+     "handle": "@OpenAI",
+     "likes": 5704,
+     "bookmarks": 2411,
+     "note": "@OpenAI 关于保持人类理解的文章，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132963443158511930",
+     "url": "https://x.com/OpenAI/status/2132963443158511930",
+     "handle": "@OpenAI",
+     "likes": 2666,
+     "bookmarks": 851,
+     "note": "@OpenAI 披露 GPT-6 Cyber 自适应利用能力，安全研究披露，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132955991616741488",
+     "url": "https://x.com/OfficialLoganK/status/2132955991616741488",
+     "handle": "@OfficialLoganK",
+     "likes": 7768,
+     "bookmarks": 2184,
+     "note": "@OfficialLoganK 发布 Gemini Decision 2，产品发布帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132956254595322110",
+     "url": "https://x.com/_philschmid/status/2132956254595322110",
+     "handle": "@_philschmid",
+     "likes": 442,
+     "bookmarks": 153,
+     "note": "@_philschmid 介绍 Gemini Decision 2，产品发布帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132869189526512018",
+     "url": "https://x.com/NVIDIAAI/status/2132869189526512018",
+     "handle": "@NVIDIAAI",
+     "likes": 1235,
+     "bookmarks": 615,
+     "note": "@NVIDIAAI 发布 Nemotron 3.5 Decision，产品发布帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132898781733761348",
+     "url": "https://x.com/GoogleDeepMind/status/2132898781733761348",
+     "handle": "@GoogleDeepMind",
+     "likes": 3686,
+     "bookmarks": 1416,
+     "note": "@GoogleDeepMind 发布音乐模型 Lyria 4，产品发布帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132898784363618376",
+     "url": "https://x.com/GoogleDeepMind/status/2132898784363618376",
+     "handle": "@GoogleDeepMind",
+     "likes": 192,
+     "bookmarks": 85,
+     "note": "@GoogleDeepMind 列出 Lyria 4 新功能，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132914804335772129",
+     "url": "https://x.com/demishassabis/status/2132914804335772129",
+     "handle": "@demishassabis",
+     "likes": 2076,
+     "bookmarks": 595,
+     "note": "@demishassabis 介绍 Lyria 4，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132966147548983793",
+     "url": "https://x.com/dotey/status/2132966147548983793",
+     "handle": "@dotey",
+     "likes": 38,
+     "bookmarks": 36,
+     "note": "@dotey 整理 Lyria 4 发布信息，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132915468659052919",
+     "url": "https://x.com/claudeai/status/2132915468659052919",
+     "handle": "@claudeai",
+     "likes": 4077,
+     "bookmarks": 794,
+     "note": "@claudeai 宣布 Claude Science 并入 Claude，产品公告，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132962348159676551",
+     "url": "https://x.com/claudeai/status/2132962348159676551",
+     "handle": "@claudeai",
+     "likes": 1987,
+     "bookmarks": 694,
+     "note": "@claudeai 宣布 Salesforce in Claude 正式可用，产品公告，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132955232338424057",
+     "url": "https://x.com/ChatGPT/status/2132955232338424057",
+     "handle": "@ChatGPT",
+     "likes": 4439,
+     "bookmarks": 1596,
+     "note": "@ChatGPT 宣布 Plus 用户可领取 dot 邮箱，产品公告，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132955234834272260",
+     "url": "https://x.com/ChatGPT/status/2132955234834272260",
+     "handle": "@ChatGPT",
+     "likes": 141,
+     "bookmarks": 26,
+     "note": "@ChatGPT 介绍 dot 邮箱用途，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132636472658596060",
+     "url": "https://x.com/ChatGPT/status/2132636472658596060",
+     "handle": "@ChatGPT",
+     "likes": 4387,
+     "bookmarks": 582,
+     "note": "@ChatGPT 宣布 Skydive 上线范围与速度档位，产品公告，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132943121143239029",
+     "url": "https://x.com/thsottiaux/status/2132943121143239029",
+     "handle": "@thsottiaux",
+     "likes": 7368,
+     "bookmarks": 440,
+     "note": "@thsottiaux 展示 Skydive + GPT-6.3 Astra 持久模式，演示帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132689288680845613",
+     "url": "https://x.com/xiaohuiyuan/status/2132689288680845613",
+     "handle": "@xiaohuiyuan",
+     "likes": 534,
+     "bookmarks": 256,
+     "note": "@xiaohuiyuan 体验 Skydive 一小时的反馈，体验帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132799766807355847",
+     "url": "https://x.com/xiaohuiyuan/status/2132799766807355847",
+     "handle": "@xiaohuiyuan",
+     "likes": 131,
+     "bookmarks": 75,
+     "note": "@xiaohuiyuan 演示 Skydive 操作电脑，演示帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132872613022044549",
+     "url": "https://x.com/dotey/status/2132872613022044549",
+     "handle": "@dotey",
+     "likes": 105,
+     "bookmarks": 28,
+     "note": "@dotey 评论 Skydive 的定位，观点帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132744948785234236",
+     "url": "https://x.com/ameliax111/status/2132744948785234236",
+     "handle": "@ameliax111",
+     "likes": 47,
+     "bookmarks": 6,
+     "note": "@ameliax111 让 Skydive 玩王者荣耀，演示帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132791366522708098",
+     "url": "https://x.com/ameliax111/status/2132791366522708098",
+     "handle": "@ameliax111",
+     "likes": 8,
+     "bookmarks": 2,
+     "note": "@ameliax111 谈 Skydive 抢鼠标键盘的问题，体验帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132701294515425760",
+     "url": "https://x.com/op7418/status/2132701294515425760",
+     "handle": "@op7418",
+     "likes": 37,
+     "bookmarks": 16,
+     "note": "@op7418 让 Skydive 玩游戏，演示帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132898744165392806",
+     "url": "https://x.com/drfeifei/status/2132898744165392806",
+     "handle": "@drfeifei",
+     "likes": 2339,
+     "bookmarks": 698,
+     "note": "@drfeifei 的 X 文章《Could You Patent the Sun?》，观点长文，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132687416939204944",
+     "url": "https://x.com/Khazix0918/status/2132687416939204944",
+     "handle": "@Khazix0918",
+     "likes": 568,
+     "bookmarks": 277,
+     "note": "@Khazix0918 的 X 文章《聊聊为何我如此喜欢GPT-6.3 Astra》，随笔，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132612411911979127",
+     "url": "https://x.com/emollick/status/2132612411911979127",
+     "handle": "@emollick",
+     "likes": 926,
+     "bookmarks": 183,
+     "note": "@emollick 谈随新模型变小的 AI 使用难题，观点帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132866483365835141",
+     "url": "https://x.com/emollick/status/2132866483365835141",
+     "handle": "@emollick",
+     "likes": 530,
+     "bookmarks": 166,
+     "note": "@emollick 评论 Anthropic 报告中的效率图表，观点帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132638863810261275",
+     "url": "https://x.com/Lonely__MH/status/2132638863810261275",
+     "handle": "@Lonely__MH",
+     "likes": 20,
+     "bookmarks": 4,
+     "note": "@Lonely__MH 提醒升级 Antigravity v2.40.1，产品更新帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132702711493910741",
+     "url": "https://x.com/Lonely__MH/status/2132702711493910741",
+     "handle": "@Lonely__MH",
+     "likes": 43,
+     "bookmarks": 54,
+     "note": "@Lonely__MH 总结多 Bot 并发的 3 条省额度经验，经验帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132763532651556912",
+     "url": "https://x.com/Lonely__MH/status/2132763532651556912",
+     "handle": "@Lonely__MH",
+     "likes": 4,
+     "bookmarks": 2,
+     "note": "@Lonely__MH 介绍一条 xcrun agent skills export 命令导出苹果官方 AI Skill，属命令，记资源索引（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132709062257025529",
+     "url": "https://x.com/dotey/status/2132709062257025529",
+     "handle": "@dotey",
+     "likes": 37,
+     "bookmarks": 26,
+     "note": "@dotey 讲修性能 Bug 的四步（先复现、找根因、自己验证、补 e2e 测试），流程描述，帖内没有可直接复用的提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132702740862148776",
+     "url": "https://x.com/dotey/status/2132702740862148776",
+     "handle": "@dotey",
+     "likes": 55,
+     "bookmarks": 42,
+     "note": "@dotey 讲评论批注功能的做法（与 Fable 写方案、Fable 指挥 Opus、人工验证），流程描述，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132746729594212854",
+     "url": "https://x.com/miles_mazy/status/2132746729594212854",
+     "handle": "@miles_mazy",
+     "likes": 39,
+     "bookmarks": 74,
+     "note": "@miles_mazy 推荐 Addy Osmani 的文章，推荐帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132850781275505054",
+     "url": "https://x.com/Dimillian/status/2132850781275505054",
+     "handle": "@Dimillian",
+     "likes": 343,
+     "bookmarks": 131,
+     "note": "@Dimillian 让 GPT-6.3 Astra 看参考视频学习动画，演示帖，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132721194067435730",
+     "url": "https://x.com/Dimillian/status/2132721194067435730",
+     "handle": "@Dimillian",
+     "likes": 174,
+     "bookmarks": 171,
+     "note": "@Dimillian 建议问模型“该实现什么技术让它更好”，一句话建议，无完整提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132815440275747089",
+     "url": "https://x.com/EianLu/status/2132815440275747089",
+     "handle": "@EianLu",
+     "likes": 81,
+     "bookmarks": 80,
+     "note": "@EianLu 拆解机甲风卡点混剪流程，只给出出图提示词的固定开头、结尾和几句运镜写法，属片段而非完整提示词（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132839493111844867",
+     "url": "https://x.com/Lonely__MH/status/2132839493111844867",
+     "handle": "@Lonely__MH",
+     "likes": 8,
+     "bookmarks": 8,
+     "note": "@Lonely__MH 的“真人感提示词配方”：皮肤、光影、眼神、相机、声音五条写法要点，是提示词写作要点而非一条完整提示词（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132807054905495966",
+     "url": "https://x.com/emilkowalski/status/2132807054905495966",
+     "handle": "@emilkowalski",
+     "likes": 569,
+     "bookmarks": 516,
+     "note": "@emilkowalski 列出课程专属 skills 的名称和用途，skill 清单，帖内无 skill 全文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132929517748642068",
+     "url": "https://x.com/addyosmani/status/2132929517748642068",
+     "handle": "@addyosmani",
+     "likes": 941,
+     "bookmarks": 1216,
+     "note": "@addyosmani 讲解 evals 与 hill climbing，提到 /claude-api build-eval、/eval-builder 等命令，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132881795163336759",
+     "url": "https://x.com/kunchenguid/status/2132881795163336759",
+     "handle": "@kunchenguid",
+     "likes": 1144,
+     "bookmarks": 1665,
+     "note": "@kunchenguid 发布 REAV skill（反向拆解任意视频），帖内只有一句调用示例，skill 链接在作者回复中，无完整提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2131960149325783486",
+     "url": "https://x.com/kunchenguid/status/2131960149325783486",
+     "handle": "@kunchenguid",
+     "likes": 1091,
+     "bookmarks": 1987,
+     "note": "@kunchenguid 分享 agentic engineering 工作方式视频，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132683442626142254",
+     "url": "https://x.com/dotey/status/2132683442626142254",
+     "handle": "@dotey",
+     "likes": 161,
+     "bookmarks": 171,
+     "note": "@dotey 介绍 GPT 6.3 Astra 开发的网页游戏，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132728127982031196",
+     "url": "https://x.com/dotey/status/2132728127982031196",
+     "handle": "@dotey",
+     "likes": 7,
+     "bookmarks": 2,
+     "note": "@dotey 回复“谢谢补充”，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132825960663925102",
+     "url": "https://x.com/HeLi8866/status/2132825960663925102",
+     "handle": "@HeLi8866",
+     "likes": 836,
+     "bookmarks": 1473,
+     "note": "@HeLi8866 本周 GitHub 涨星 AI 仓库前十，仓库清单"
+    },
+    {
+     "id": "2132396855409680890",
+     "url": "https://x.com/jonson_coder/status/2132396855409680890",
+     "handle": "@jonson_coder",
+     "likes": 150,
+     "bookmarks": 141,
+     "note": "@jonson_coder 推荐 20 个动效相关 GitHub 仓库，仓库清单"
+    },
+    {
+     "id": "2132446493634101346",
+     "url": "https://x.com/zhouluobo/status/2132446493634101346",
+     "handle": "@zhouluobo",
+     "likes": 101,
+     "bookmarks": 139,
+     "note": "@zhouluobo 推荐 9 个代码视频开源仓库，仓库清单"
+    },
+    {
+     "id": "2132888424721911861",
+     "url": "https://x.com/Y0urDumble/status/2132888424721911861",
+     "handle": "@Y0urDumble",
+     "likes": 58,
+     "bookmarks": 70,
+     "note": "@Y0urDumble 推荐 20 个动效仓库，仓库清单"
+    },
+    {
+     "id": "2132148689875395043",
+     "url": "https://x.com/0xPromptz/status/2132148689875395043",
+     "handle": "@0xPromptz",
+     "likes": 57,
+     "bookmarks": 66,
+     "note": "@0xPromptz 推荐动效仓库清单"
+    },
+    {
+     "id": "2132605628354908580",
+     "url": "https://x.com/WhaleTwits/status/2132605628354908580",
+     "handle": "@WhaleTwits",
+     "likes": 56,
+     "bookmarks": 88,
+     "note": "@WhaleTwits 推荐动效工具清单"
+    },
+    {
+     "id": "2132934545221603619",
+     "url": "https://x.com/734/status/2132934545221603619",
+     "handle": "@734",
+     "likes": 3675,
+     "bookmarks": 1298,
+     "note": "Kling 4.5 试用展示，无提示词原文"
+    },
+    {
+     "id": "2131840960309141947",
+     "url": "https://x.com/Eshika43/status/2131840960309141947",
+     "handle": "@Eshika43",
+     "likes": 1839,
+     "bookmarks": 637,
+     "note": "@Eshika43 Seedance 2.5 生成的对战视频展示，无提示词原文"
+    },
+    {
+     "id": "2132271587298566639",
+     "url": "https://x.com/techhalla/status/2132271587298566639",
+     "handle": "@techhalla",
+     "likes": 315,
+     "bookmarks": 123,
+     "note": "@techhalla Kling 4.5 动画展示，无提示词原文"
+    },
+    {
+     "id": "2132577679430037902",
+     "url": "https://x.com/kevin_t_ngo/status/2132577679430037902",
+     "handle": "@kevin_t_ngo",
+     "likes": 3216,
+     "bookmarks": 1743,
+     "note": "@kevin_t_ngo 展示 three.js 对战游戏，演示帖，无提示词原文"
+    },
+    {
+     "id": "2132674806629949762",
+     "url": "https://x.com/SaurabhDub28465/status/2132674806629949762",
+     "handle": "@SaurabhDub28465",
+     "likes": 488,
+     "bookmarks": 666,
+     "note": "@SaurabhDub28465 AI 工程学习路线图，无提示词原文"
+    },
+    {
+     "id": "2132959089391247430",
+     "url": "https://x.com/HaoruXue/status/2132959089391247430",
+     "handle": "@HaoruXue",
+     "likes": 674,
+     "bookmarks": 460,
+     "note": "@HaoruXue 发布机器人模型 ROMA，无提示词原文"
+    },
+    {
+     "id": "2132993375737684270",
+     "url": "https://x.com/jomatech/status/2132993375737684270",
+     "handle": "@jomatech",
+     "likes": 1280,
+     "bookmarks": 270,
+     "note": "@jomatech 讨论游戏设计，观点帖，无提示词原文"
+    },
+    {
+     "id": "2132784872095703511",
+     "url": "https://x.com/Leviwoyun/status/2132784872095703511",
+     "handle": "@Leviwoyun",
+     "likes": 173,
+     "bookmarks": 269,
+     "note": "@Leviwoyun 的 X 文章，AI 视频形式与工具介绍，未见完整提示词原文"
+    },
+    {
+     "id": "2132969661713064120",
+     "url": "https://x.com/rileybrown/status/2132969661713064120",
+     "handle": "@rileybrown",
+     "likes": 141,
+     "bookmarks": 268,
+     "note": "@rileybrown 的 R-O-C-K-E-T 框架：框架内容在图片里，正文和作者回复只有说明与链接，未取得文字原文"
+    },
+    {
+     "id": "2132212022893015459",
+     "url": "https://x.com/boringcompany/status/2132212022893015459",
+     "handle": "@boringcompany",
+     "likes": 3501,
+     "bookmarks": 252,
+     "note": "@boringcompany 矿机视频，与提示词无关"
+    },
+    {
+     "id": "2132847079060119813",
+     "url": "https://x.com/canva/status/2132847079060119813",
+     "handle": "@canva",
+     "likes": 425,
+     "bookmarks": 228,
+     "note": "@canva 发布 Dream Lab，产品发布帖，无提示词原文"
+    },
+    {
+     "id": "2132668595100627443",
+     "url": "https://x.com/Hamburgerai/status/2132668595100627443",
+     "handle": "@Hamburgerai",
+     "likes": 109,
+     "bookmarks": 189,
+     "note": "@Hamburgerai 的 X 文章，整理 51 个设计“专家咒语”词汇和 3 步翻译法，是术语清单而非完整提示词"
+    },
+    {
+     "id": "2132885781815468410",
+     "url": "https://x.com/rileybrown/status/2132885781815468410",
+     "handle": "@rileybrown",
+     "likes": 3475,
+     "bookmarks": 184,
+     "note": "@rileybrown 设想 Google 产品合并，观点帖，无提示词原文"
+    },
+    {
+     "id": "2132681553679462909",
+     "url": "https://x.com/HYhongyu8/status/2132681553679462909",
+     "handle": "@HYhongyu8",
+     "likes": 120,
+     "bookmarks": 180,
+     "note": "@HYhongyu8 汇总 9 个设计资源链接，附一句让 Muse 学习这些资源的短指令，以资源清单为主"
+    },
+    {
+     "id": "2132912541135159610",
+     "url": "https://x.com/GoogleAIStudio/status/2132912541135159610",
+     "handle": "@GoogleAIStudio",
+     "likes": 479,
+     "bookmarks": 151,
+     "note": "@GoogleAIStudio 的 Lyria 4 文章，产品介绍，无提示词原文"
+    },
+    {
+     "id": "2132936493136261612",
+     "url": "https://x.com/GoogleAIStudio/status/2132936493136261612",
+     "handle": "@GoogleAIStudio",
+     "likes": 280,
+     "bookmarks": 85,
+     "note": "@GoogleAIStudio 的 AI Studio 更新文章，产品介绍，无提示词原文"
+    },
+    {
+     "id": "2132932071475519984",
+     "url": "https://x.com/coolerwave/status/2132932071475519984",
+     "handle": "@coolerwave",
+     "likes": 82,
+     "bookmarks": 139,
+     "note": "@coolerwave 分享涨粉方法，无提示词原文"
+    },
+    {
+     "id": "2131867546303271345",
+     "url": "https://x.com/WhaleTwits/status/2131867546303271345",
+     "handle": "@WhaleTwits",
+     "likes": 38,
+     "bookmarks": 117,
+     "note": "@WhaleTwits 的 X 文章《10 ways to make money with AI》，赚钱方法清单，附几条通用短提示词，以清单为主"
+    },
+    {
+     "id": "2132765889770684441",
+     "url": "https://x.com/double_burger_2/status/2132765889770684441",
+     "handle": "@double_burger_2",
+     "likes": 99,
+     "bookmarks": 104,
+     "note": "@double_burger_2 的 X 文章，实测 Kling 4.5 动漫打斗，未取得文章正文"
+    },
+    {
+     "id": "2132784249308672285",
+     "url": "https://x.com/ModengSir/status/2132784249308672285",
+     "handle": "@ModengSir",
+     "likes": 67,
+     "bookmarks": 121,
+     "note": "@ModengSir 的 X 文章，AI 数字人房产带看工作流复盘，未见完整提示词原文"
+    },
+    {
+     "id": "2132399008857669924",
+     "url": "https://x.com/0xlangeai/status/2132399008857669924",
+     "handle": "@0xlangeai",
+     "likes": 103,
+     "bookmarks": 104,
+     "note": "@0xlangeai 的 Mira 上手文章，工具教程，无提示词原文"
+    },
+    {
+     "id": "2132569132830765070",
+     "url": "https://x.com/ClaudeCodeLog/status/2132569132830765070",
+     "handle": "@ClaudeCodeLog",
+     "likes": 302,
+     "bookmarks": 102,
+     "note": "@ClaudeCodeLog 的 Claude Code 2.1.347 更新日志，无提示词原文"
+    },
+    {
+     "id": "2132497161552380251",
+     "url": "https://x.com/Sumus_Os/status/2132497161552380251",
+     "handle": "@Sumus_Os",
+     "likes": 687,
+     "bookmarks": 92,
+     "note": "@Sumus_Os 称“Full prompt below”，正文与作者回复中未见提示词原文"
+    },
+    {
+     "id": "2132558744408191141",
+     "url": "https://x.com/Mashiro_0619/status/2132558744408191141",
+     "handle": "@Mashiro_0619",
+     "likes": 2397,
+     "bookmarks": 391,
+     "note": "@Mashiro_0619 展示模型识别提示词注入，无提示词原文"
+    },
+    {
+     "id": "2132238759802675613",
+     "url": "https://x.com/thsottiaux/status/2132238759802675613",
+     "handle": "@thsottiaux",
+     "likes": 6403,
+     "bookmarks": 526,
+     "note": "@thsottiaux 回顾发放测试码，无提示词原文"
+    },
+    {
+     "id": "2132702949541618061",
+     "url": "https://x.com/emollick/status/2132702949541618061",
+     "handle": "@emollick",
+     "likes": 232,
+     "bookmarks": 64,
+     "note": "@emollick 展示一句话生成游戏的结果，只有一句起手语"
+    },
+    {
+     "id": "2132677255033987158",
+     "url": "https://x.com/oran_ge/status/2132677255033987158",
+     "handle": "@oran_ge",
+     "likes": 55,
+     "bookmarks": 78,
+     "note": "@oran_ge 介绍一个理清需求的 skill，帖内无提示词原文"
+    },
+    {
+     "id": "2132807895301464160",
+     "url": "https://x.com/Voxyz_ai/status/2132807895301464160",
+     "handle": "@Voxyz_ai",
+     "likes": 59,
+     "bookmarks": 61,
+     "note": "@Voxyz_ai 再次发布 SDLC 重塑提示词，与库内 C224 原文相同，重复不入库"
+    },
+    {
+     "id": "2132729620533506460",
+     "url": "https://x.com/EricBlock2100/status/2132729620533506460",
+     "handle": "@EricBlock2100",
+     "likes": 54,
+     "bookmarks": 67,
+     "note": "@EricBlock2100 的 X 文章，实测并逐句拆解 @zuohao144 的三张角色参考表提示词；原帖已入库"
+    },
+    {
+     "id": "2132956441120309701",
+     "url": "https://x.com/OfficialLoganK/status/2132956441120309701",
+     "handle": "@OfficialLoganK",
+     "likes": 206,
+     "bookmarks": 42,
+     "note": "@OfficialLoganK 补充 Decision API 调用量数据，无提示词原文（X 早报 2026-12-16 收录）"
+    },
+    {
+     "id": "2132881802096472309",
+     "url": "https://x.com/kunchenguid/status/2132881802096472309",
+     "handle": "@kunchenguid",
+     "likes": 93,
+     "bookmarks": 164,
+     "note": "@kunchenguid 的 REAV skill 开源链接回复，无提示词原文"
+    },
+    {
+     "id": "2132881796840980744",
+     "url": "https://x.com/kunchenguid/status/2132881796840980744",
+     "handle": "@kunchenguid",
+     "likes": 34,
+     "bookmarks": 42,
+     "note": "@kunchenguid 的 REAV skill 演示回复，无提示词原文"
+    },
+    {
+     "id": "2132158134961512519",
+     "url": "https://x.com/mintzdev/status/2132158134961512519",
+     "handle": "@mintzdev",
+     "likes": 48,
+     "bookmarks": 86,
+     "note": "@mintzdev 推荐仓库清单，无提示词原文"
+    },
+    {
+     "id": "2132336231996608909",
+     "url": "https://x.com/leolindaily/status/2132336231996608909",
+     "handle": "@leolindaily",
+     "likes": 55,
+     "bookmarks": 62,
+     "note": "@leolindaily 整理 7 套开源 Skill 仓库，仓库清单"
+    },
+    {
+     "id": "2132193200668332298",
+     "url": "https://x.com/RealMarvelX/status/2132193200668332298",
+     "handle": "@RealMarvelX",
+     "likes": 33,
+     "bookmarks": 36,
+     "note": "@RealMarvelX 推荐 14 个动效 GitHub 仓库，仓库清单"
+    },
+    {
+     "id": "2132600164325962233",
+     "url": "https://x.com/rvaniaaaa/status/2132600164325962233",
+     "handle": "@rvaniaaaa",
+     "likes": 28,
+     "bookmarks": 31,
+     "note": "@rvaniaaaa 推荐 20 个 GitHub 仓库，仓库清单"
+    },
+    {
+     "id": "2131980582489915832",
+     "url": "https://x.com/dr_cintas/status/2131980582489915832",
+     "handle": "@dr_cintas",
+     "likes": 37,
+     "bookmarks": 48,
+     "note": "@dr_cintas 介绍 Cloudflare 安全审计 Skill，工具介绍，无提示词原文"
+    },
+    {
+     "id": "2132460609266766128",
+     "url": "https://x.com/Voxyz_ai/status/2132460609266766128",
+     "handle": "@Voxyz_ai",
+     "likes": 38,
+     "bookmarks": 36,
+     "note": "@Voxyz_ai 介绍 anydoc 文档解析工具，工具介绍，无提示词原文"
+    },
+    {
+     "id": "2132826517868785755",
+     "url": "https://x.com/0xFunky1/status/2132826517868785755",
+     "handle": "@0xFunky1",
+     "likes": 33,
+     "bookmarks": 31,
+     "note": "@0xFunky1 印尼语动效 skill 推荐，链接汇总，无提示词原文"
+    },
+    {
+     "id": "2133022792153022536",
+     "url": "https://x.com/fomoebka/status/2133022792153022536",
+     "handle": "@fomoebka",
+     "likes": 29,
+     "bookmarks": 30,
+     "note": "@fomoebka 转述 Anthropic 精简 harness 论文，无提示词原文"
+    }
+   ],
+   "excluded": [
+    {
+     "id": "2132910727107080670",
+     "reason": "隐私类：演示让模型对无声视频中的真人读唇并还原对话；帖内无提示词，仅留 ID"
+    },
+    {
+     "id": "2132977906200518722",
+     "reason": "隐私类：同一作者回复读唇演示的请求；帖内无提示词，仅留 ID"
+    }
+   ],
+   "reports_check": "已核对 X 早报 2026-12-16（本地 /workspace/x-zaobao/briefs/2026-12-16.json 与归档全文 /workspace/x-zaobao/archive/staging/2026-12-16/早报/2026-12-16.md）。/workspace/x-zaobao/weekly/ 仍只有 src-08..src-11，无新周报。补录 C253–C263。",
+   "notes": "16 条新入库来自 6 个原帖/文章。未遇到 429。"
+  }
+ ]
+}

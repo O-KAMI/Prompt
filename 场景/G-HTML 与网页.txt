@@ -1,13 +1,14 @@
 # G HTML 与网页
 
-共 8 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 21 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C029 · 给空状态页加一个有情绪价值的小彩蛋（SVG 动画）
 
 - 作者：向阳乔木 @vista8
 - 链接：https://x.com/vista8/status/2122370293352309235
 - 发布时间：2026-11-17 00:44（Asia/Shanghai）
-- 互动快照：主帖 赞 193 · 收藏 169 · 转 15
+- 互动快照：主帖 赞 193 · 收藏 170 · 转 15 · 引用 7 · 回复 46；提示词所在回复 赞 193 · 收藏 170 · 转 15 · 引用 7 · 回复 46（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：G HTML 与网页
 
 **好在哪里**：场景具体（没配置模型时的空页面），目标情绪明确（温馨、有趣），并指定了手段（SVG 动画）。作者还解释了为什么值得做（类比 Chrome 的小恐龙），这个「动机」可以直接当作背景写进你自己的提示词。
@@ -40,6 +41,7 @@
 - 链接：https://code.claude.com/docs/en/best-practices
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：G HTML 与网页
 
 **好在哪里**：把「做到什么程度」说成可检查的清单（空状态、错误态、保存流程接通、键盘导航），而不是一句「做得好一点」；开头点明依据（设计稿）。官方文档把它放在「想要更丰富的结果就要说明」的位置。
@@ -76,6 +78,7 @@ build the {{页面}} from the {{依据}}. be ambitious: {{必须覆盖的状态�
 - 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：本机 curl 被重定向到地区不可用页（claude.com/app-unavailable-in-region），属本机出口限制；网页读取工具能读到正文，页面仍在
 - 场景：G HTML 与网页
 
 **好在哪里**：官方的对照例子：只说「做一个分析仪表盘」会得到保守版本，多加一句要丰富功能和交互、超出基础就明显不同。教训：想要丰富，就要明说。
@@ -112,6 +115,7 @@ Create {{产物}}. Include as many relevant features and interactions as possibl
 - 链接：https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：本机 curl 被重定向到地区不可用页（claude.com/app-unavailable-in-region），属本机出口限制；网页读取工具能读到正文，页面仍在
 - 场景：G HTML 与网页
 
 **好在哪里**：先点出模型的倾向（会收敛到「泛泛分布」的输出），再按排版、色彩与主题、动效、背景四个维度给具体做法，最后列出要避免的清单（Inter/Roboto/Arial、白底紫渐变、可预测布局），并提醒模型「你仍会收敛到 Space Grotesk 之类」。反例清单 + 点名模型惯性，是它有效的原因。
@@ -204,6 +208,7 @@ Avoid generic AI-generated aesthetics:
 - 链接：https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：本机 curl 返回 403（出口限制），网页读取工具能读到正文，页面仍在
 - 场景：G HTML 与网页
 
 **好在哪里**：让模型先为「世界级一次成型网页应用」建 5–7 类评分细则，并要求不展示给用户；再用它内部迭代，任一类没拿高分就重来。把验收标准变成模型自己的工作步骤，是第 8 要素的有趣做法。
@@ -252,6 +257,7 @@ Avoid generic AI-generated aesthetics:
 - 链接：https://platform.openai.com/docs/guides/prompt-engineering
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：本机 curl 返回 403（出口限制），网页读取工具能读到正文，页面仍在
 - 场景：G HTML 与网页
 
 **好在哪里**：角色 + 四步流程：建评分细则 → 列出世界级一次成型的要素并保持隐藏 → 迭代到最高标准 → 追求简单并避免 Next.js、React 等外部依赖。其中「反依赖」约束让产物能单文件运行。注意：文本取自官方页面的网页转换结果，使用前请对照原页。
@@ -301,7 +307,8 @@ Step 4: Aim for simplicity while fully achieving the goal, and avoid {{不想要
 - 作者：fofr @fofrAI
 - 链接：https://x.com/fofrAI/status/2130387363301879969
 - 发布时间：2026-12-09 03:41（Asia/Shanghai）
-- 互动快照：主帖 赞 5395 · 收藏 7665 · 转 355（抓取于 2026-12-10 约 11:56–12:10（Asia/Shanghai））
+- 互动快照：主帖 赞 5627 · 收藏 7988 · 转 379 · 引用 82 · 回复 125（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：G HTML 与网页
 
 **好在哪里**：一段话把要造的应用写成了完整闭环：上传照片 → 选视角和动作 → 并行生成精灵表 → 在干净画布上试玩 → 导出透明 PNG 和 JSON 图集。它直接写出要用的接口参数（response_format.background、mime_type），模型不用猜 API；还管到了信息架构（示例收进抽屉，不进主导航）和排除项（试玩画布不要游戏背景）。缺验收和停止条件，交给 Agent 时可以自己补一句“做完先跑一遍再交回”。
@@ -339,7 +346,8 @@ Build a fast, simple, finessed web app showcasing {{模型名与型号}} {{要�
 - 作者：Vox @Voxyz_ai
 - 链接：https://x.com/Voxyz_ai/status/2130377748552003651
 - 发布时间：2026-12-09 03:03（Asia/Shanghai）
-- 互动快照：主帖 赞 1662 · 收藏 2635 · 转 86（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 互动快照：主帖 赞 1664 · 收藏 2645 · 转 86 · 引用 12 · 回复 57（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：G HTML 与网页
 
 **好在哪里**：只有一句话，但顺序写对了：先“reimagine this page”出设计，再“implement it”实现，避免编程模型直接凭默认审美写界面。指定了通过 Gemini API 调用图像模型，Agent 知道素材从哪来。作者说明这样能拿到透明背景图标、logo 和可编辑文字的分层 SVG，编程模型就不用自己手画 SVG。它没有写验收标准，也没有限定哪些部分不能改，实际用时可以补一句“保留现有内容和结构”。
@@ -369,5 +377,650 @@ Use {{图像模型}} through the {{对应 API}} to reimagine this {{页面/界�
 **适用模型**：Claude Code（帖子针对的场景）+ Nano Banana 3 via Gemini API；作者说在 Antigravity 中也可用
 
 **状态**：已入库（每日采集自动入库：2026-12-11）　**复查日期**：2027-03-11
+
+---
+
+## C104 · 本地商家单页网站：点明服务和城市的标题、点击拨号、3 张带起步价的服务卡片、4 问 FAQ、报价表单、评价占位区和页脚，移动端优先
+
+- 作者：Parker 🐐 @DotComParker
+- 链接：https://x.com/DotComParker/status/2131390518462705732
+- 发布时间：2026-12-11 22:07（Asia/Shanghai）
+- 互动快照：主帖 赞 1891 · 收藏 7573 · 转 283 · 引用 132 · 回复 88（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：G HTML 与网页
+
+**好在哪里**：用一张清单把本地服务类单页网站的必备区块列全：标题要点明服务和城市，配点击拨号按钮、带起步价的服务卡片、FAQ、含姓名电话和需求描述的报价表单、评价占位区（标明之后由人替换）和营业时间地址页脚；并要求移动端优先、速度快。
+
+**原文（原语言，逐字保留）**
+
+```
+Build a one-page website for [business name], a [trade] in [city]. Include: a headline that names the service and the city, a click-to-call button, 3 service cards with starting prices, a 4-question FAQ, a quote request form with name, phone and job description, a section for 3 customer reviews with placeholder text I'll replace, and a footer with hours and address. Mobile-first and fast.
+```
+
+**中文译文**
+
+```
+为 [商家名称] 做一个单页网站，它是 [城市] 的一家 [行业]。包括：一个点明服务和城市的标题、一个点击拨号按钮、3 张带起步价的服务卡片、一个 4 问的常见问题、一个包含姓名、电话和需求描述的报价请求表单、一个放 3 条客户评价的区块（用占位文字，之后由我替换），以及一个写有营业时间和地址的页脚。移动端优先，速度要快。
+```
+
+**原文说明**：原文取自该帖 X 文章“8. Websites and apps for local businesses”一节 “Copy-paste prompt:” 之后的一段，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+Build a one-page website for [{{商家名称}}], a [{{行业}}] in [{{城市}}]. Include: a headline that names the service and the city, a click-to-call button, {{数量}} service cards with starting prices, a {{数量}}-question FAQ, a quote request form with {{字段}}, a section for {{数量}} customer reviews with placeholder text I'll replace, and a footer with hours and address. Mobile-first and fast.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用对话模型或网页生成工具（文章称从免费 AI 聊天开始）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C113 · 设计简报模板：产品、受众与情境、三个词描述感觉、一个真实参考，第一屏放真实产品而非营销，完成前截图检查桌面端和手机端
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：G HTML 与网页
+
+**好在哪里**：短模板，体现文章“描述受众、产品和感觉，给一个真实参考”的设计提示原则：用三个词写感觉，只给一个真实参考；规定第一屏是真实产品而不是营销内容；完成前用 Playwright 截取桌面端和 390px 手机端截图，自己查看并修正重叠和千篇一律的地方，最后把两张截图交出来。
+
+**原文（原语言，逐字保留）**
+
+```
+Build [product] for [audience] who [situation].
+It should feel [3 words]. Reference: [one real image or site].
+First screen = the real product, not marketing.
+Before finishing: Playwright screenshots on desktop + 390px mobile,
+look at them, fix overlaps and anything generic. Show me both.
+```
+
+**中文译文**
+
+```
+为 [受众] 构建 [产品]，他们 [所处情境]。
+它应该给人 [3 个词] 的感觉。参考：[一张真实的图片或一个网站]。
+第一屏 = 真实的产品，而不是营销内容。
+完成之前：用 Playwright 分别截取桌面端和 390px 手机端的截图，
+查看它们，修正重叠和任何显得千篇一律的地方。把两张都给我看。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[5]，“Build [product] for [audience] who [situation].”开头），英文原文，逐字保留；数据中末尾粘着的“Copy”已确认是复制按钮文字，未计入原文。
+
+**可复用模板**
+
+```
+Build [{{产品}}] for [{{受众}}] who [{{情境}}].
+It should feel [{{3 个词}}]. Reference: [{{一个真实图片或网站}}].
+First screen = the real product, not marketing.
+Before finishing: Playwright screenshots on desktop + {{手机宽度}} mobile, look at them, fix overlaps and anything generic. Show me both.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex；文章所述），也适用于其他编程 Agent
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C122 · 落地页实例：为葡萄牙冲浪者的潮汐应用 Tidepool 做落地页，写清受众、感觉和真实参考照片，第一屏放真实预报，生成真实图片，截图检查桌面端和手机端
+
+- 作者：Codez @0xCodez
+- 链接：https://x.com/0xCodez/status/2131667061084446925
+- 发布时间：2026-12-12 16:26（Asia/Shanghai）
+- 互动快照：主帖 赞 1062 · 收藏 2236 · 转 100 · 引用 40 · 回复 74（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：G HTML 与网页
+
+**好在哪里**：设计简报模板的填好实例：受众具体到“早上 6 点用手机查看海况的当地人”，感觉用“平静、带咸味、对数据有点书呆子气”，参考是一张真实照片；要求第一屏就是真实预报，生成真实图片而不用图库风格的填充图，完成前截图检查桌面端和手机端。
+
+**原文（原语言，逐字保留）**
+
+```
+Build the landing page for Tidepool, a tide-tracking app for
+surfers in Portugal. Audience: locals who check conditions at 6am
+on their phone. Feeling: calm, salty, a bit nerdy about data.
+Reference: the attached photo of Nazaré at dawn.
+
+Make the first screen the actual forecast, not marketing.
+Generate real images, no stock-looking filler.
+Before you finish, screenshot desktop and mobile with Playwright,
+look at them, fix anything that overlaps or feels generic.
+```
+
+**中文译文**
+
+```
+为 Tidepool 做一个落地页，这是一款给
+葡萄牙冲浪者用的潮汐追踪应用。受众：早上 6 点在手机上
+查看海况的当地人。感觉：平静、带咸味、对数据有点书呆子气。
+参考：附上的那张纳扎雷黎明的照片。
+
+让第一屏就是真实的预报，而不是营销内容。
+生成真实的图片，不要看起来像图库素材的填充图。
+完成之前，用 Playwright 截取桌面端和手机端的截图，
+查看它们，修正任何重叠或显得千篇一律的地方。
+```
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[22]，“Build the landing page for Tidepool”开头），英文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+Build the landing page for {{产品名}}, a {{产品描述}}.
+Audience: {{受众}}.
+Feeling: {{感觉}}.
+Reference: {{真实参考}}.
+
+Make the first screen the actual {{产品核心内容}}, not marketing.
+Generate real images, no stock-looking filler.
+Before you finish, screenshot desktop and mobile with Playwright, look at them, fix anything that overlaps or feels generic.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（Codex；文章所述），也适用于其他编程 Agent
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C213 · 根据参考图用纯代码做可交互 3D 场景网页：Three.js、GLSL，还原构图光影色彩氛围，可旋转缩放，加入符合意境的交互，少用 UI 和文字
+
+- 作者：歸藏(guizang.ai) @op7418
+- 链接：https://x.com/op7418/status/2132042011633144070
+- 发布时间：2026-12-13 17:16（Asia/Shanghai）
+- 互动快照：主帖 赞 367 · 收藏 583 · 转 60（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）
+- 场景：G HTML 与网页
+
+**好在哪里**：从一张参考图出发做 3D 网页的起步提示词：点明用纯代码（Three.js、GLSL 等），要求还原原图的构图、光影、色彩和氛围，场景必须是可旋转缩放的真三维；允许模型自由发挥、加入符合场景意境的交互；要求少用 UI 和文字引导，把成品定位成“有审美、有情绪表达的数字艺术作品”。作者提醒：给它氛围好的参考效果好，从零开始则每个地方都差一点。
+
+**原文（原语言，逐字保留）**
+
+```
+用纯代码，就是 Three.js、GLSL 等你能想到的所有 3D 网页技术，根据这张图帮我创建一个有着生长动画、可以自由交互的 3D 场景网页。尽可能还原原图的构图、光影、色彩和氛围，整个场景应该是真正的三维空间，可以旋转和缩放。用你能想到的所有方法去增强它的表现力、真实感和趣味性。你可以自由发挥，增加一些符合场景意境的交互，让用户在探索的过程中发现变化。尽量少用 UI 和文字引导，整个东西应该是一个有审美、有情绪表达的数字艺术作品。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @op7418 的 X 文章《藏师傅的 6.3 Astra 玩法和提示词大全》正文，中文原文。该文章同时被 X 早报 2026-12-14 收录。 取“网页 3D 动画”一节“其实该怎么做 3D……所以我的提示词就相当简单：”之后的一段。
+
+**可复用模板**
+
+```
+用纯代码，就是 Three.js、GLSL 等你能想到的所有 3D 网页技术，根据这张图帮我创建一个有着{{动画效果}}、可以自由交互的 3D 场景网页。尽可能还原原图的构图、光影、色彩和氛围，整个场景应该是真正的三维空间，可以旋转和缩放。用你能想到的所有方法去增强它的表现力、真实感和趣味性。你可以自由发挥，增加一些符合场景意境的交互。尽量少用 UI 和文字引导，整个东西应该是一个有审美、有情绪表达的数字艺术作品。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：GPT-6.3 Astra（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C214 · 3D 场景网页第二轮细化：打开网页截图对照参考图，打磨模型、材质、光影、景深、反射，交互加入惯性和回弹，反复截图检查闪烁与清晰度
+
+- 作者：歸藏(guizang.ai) @op7418
+- 链接：https://x.com/op7418/status/2132042011633144070
+- 发布时间：2026-12-13 17:16（Asia/Shanghai）
+- 互动快照：主帖 赞 367 · 收藏 583 · 转 60（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）
+- 场景：G HTML 与网页
+
+**好在哪里**：第一版不满意时的细化指令：要求“实际打开网页截图，对照参考图”，把改进建立在可见结果上；列出具体打磨对象（模型细节、程序化材质、光影层次、环境遮蔽、景深、反射、自然运动），并给出可选技术（多通道渲染、自定义 Shader、4× MSAA、2048 阴影贴图）；交互要求按真实接触位置、方向和力度变化，带惯性、延迟和回弹；反复截图检查旋转闪烁、清晰度和动画自然度，并要求保留已做好的部分。
+
+**原文（原语言，逐字保留）**
+
+```
+帮我进一步提升整个场景的精细度和真实感。实际打开网页截图，对照我提供的参考图，看看还有哪些地方可以做得更好。重点打磨模型细节、程序化材质、光影层次、环境遮蔽、景深、反射以及自然运动的细节。可以尝试多通道渲染、自定义 Shader、4× MSAA、2048 × 2048 阴影贴图等技术。交互也可以再发散一下，让物体根据真实的接触位置、方向和力度产生变化，具有自然的惯性、延迟和回弹。请反复截图检查和调整，尤其注意旋转时的闪烁、画面清晰度和动画的自然程度，保留已经做得好的部分。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @op7418 的 X 文章《藏师傅的 6.3 Astra 玩法和提示词大全》正文，中文原文。该文章同时被 X 早报 2026-12-14 收录。 取“如果内容第一次你觉得不太满意，可以给它第二段提示词……：”之后的一段。
+
+**可复用模板**
+
+```
+帮我进一步提升整个场景的精细度和真实感。实际打开网页截图，对照我提供的参考图，看看还有哪些地方可以做得更好。重点打磨{{打磨对象清单}}。可以尝试{{可选技术}}。交互也可以再发散一下，让物体根据真实的接触位置、方向和力度产生变化，具有自然的惯性、延迟和回弹。请反复截图检查和调整，尤其注意{{重点检查项}}，保留已经做得好的部分。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+
+## C225 · Three.js 雨后日本住宅区小巷写实 3D 场景：HDR 全局光照，写清舞台细节、黄昏光照与色温对比、第一人称步行镜头，要求浏览器截图评估反复改进并让子 Agent 分工
+
+- 作者：norio @norio
+- 链接：https://x.com/norio/status/2132064425373016086
+- 发布时间：2026-12-13 18:45（Asia/Shanghai）
+- 互动快照：主帖 赞 2804 · 收藏 2835 · 转 265 · 引用 33 · 回复 36（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：G HTML 与网页
+
+**好在哪里**：日文的 Three.js 写实场景提示词，把画面目标写成可检查的细节清单。舞台部分点名瓦屋顶、水泥砖墙、排水沟、电线杆和电线、花盆、室外机等生活细节，并特别要求湿路面镜面反射与哑光材质之间的粗糙度对比；光照部分限定“雨后黄昏的魔幻时刻”，要求冷色天空环境光与暖色路灯、窗光的色温对比，以及它们在积水中的反射；镜头部分规定第一人称步行、头部摆动、广角透视、自动曝光、镜头畸变和胶片颗粒。开发流程部分要求不只写代码，而是在浏览器里实际行走、多视角截图评估，找出比例、过曝、悬浮等问题并反复做 lookdev；还给出子 Agent 的四类分工（渲染基础与天空着色器、建筑与路面、细节道具、纹理与粗糙度贴图）。作者称由 GPT-6.3 Astra (max) 用时 33 分钟完成。
+
+**原文（原语言，逐字保留）**
+
+```
+Three.js を使用し、HDR対応のグローバルイルミネーション（間接光・バウンスライト）を用いて、ブラウザ上でリアルタイムに動作する可能な限りフォトリアリスティックで印象的な3Dシーンを完全なコードで実装してください。
+
+【舞台・モチーフ】
+舞台は雨上がりの日本の住宅街の細い路地（生活道路）にしてください。両側には瓦屋根やモルタル壁・板張りの古い2階建て日本家屋が密集して並び、ブロック塀や木製の塀、門柱と番地プレート、玄関先の植木鉢や植え込み、エアコンの室外機、雨樋、側溝（U字溝）など、日常の生活感が漂うディテールを徹底的に作り込んでください。
+頭上にはコンクリートの電柱と複雑に交差する電線・引き込み線を張り巡らせ、家々の間からは大きな庭木（松や広葉樹）が路地へ張り出すように配置してください。緩やかにカーブする路地の奥には、ヘッドライトを点灯させた車が1台見える構成にしてください。
+空間は均一にせず、アスファルトのひび割れや摩耗、外壁の雨だれ・汚れ、塀の苔や風化といったリアルな使用感を表現してください。特に、雨上がりの濡れたアスファルト路面と随所にできた水たまりによる強い鏡面反射と、乾きかけた舗装面・モルタル・木材などのマットな質感とのラフネス差によるコントラストを強調し、実写的な説得力を持たせてください。
+
+【ライティングと大気表現】
+時間帯は雨上がりの夕暮れ時（ゴールデンアワーからブルーアワーへ移り変わるマジックアワー）としてください。空には夕日に照らされてオレンジ・ピンク・紫から深い青へとグラデーションする立体的な積雲（入道雲）を配置し、大きな庭木や電線・屋根のシルエットを際立たせてください。
+冷たく澄んだ夕暮れの空の環境光（アンビエント・スカイライト）と、路地沿いのレトロな街灯、民家の窓や玄関から漏れる暖色の室内光、奥の車のヘッドライトといった人工照明との鮮やかな色温度コントラストを作り出してください。それらの空の色と街灯・窓の明かりが、濡れた路面と水たまりに長く伸びて映り込む美しいリフレクションとバウンスライトを表現してください。
+
+【カメラと体験設計】
+リアルな一人称視点の歩行体験としてプレイできるようにしてください。ボディカメラを装着して雨上がりの路地を歩き回っているような感覚を目指し、適切なアイレベル（目線の高さ）、歩行時の微細な揺れ（ヘッドボブ）、広角レンズ特有のパース感、露出の自動調整（Auto Exposure）、わずかなレンズ歪みやフィルムグレインなど、生々しく（グリッティで）実写映像に近いカメラワークとポストプロセスを実装してください。
+
+【開発ワークフローと品質基準】
+- 必要な参考画像を積極的に取得し、視覚理解ツールを活用してください。
+- コードを書くだけで終わらせず、実際にブラウザ上でシーンを起動・歩行し、複数の視点からスクリーンショットを撮影して視覚的に評価してください。スケール感の破綻、ライティングの白飛び・黒つぶれ、オブジェクトの浮き、CG特有の不自然さを検知し、リファレンスに近づくまで反復的に改善（ルックデブ）を行ってください。
+- サブエージェントは好きなだけ活用し、「レンダリング基盤・HDR/GI・空と雲のシェーダー」「住宅街の建築シェル・路面と側溝」「電柱・電線・街灯・室外機・植木鉢・車両などの細部プロップ」「濡れたアスファルトや風化した壁のオリジナルテクスチャ・ラフネスマップ生成」などを適切に分業・並列化して、圧倒的な情報密度を実現してください。
+```
+
+**中文译文**
+
+```
+请使用 Three.js，借助支持 HDR 的全局光照（间接光、反弹光），用完整的代码实现一个在浏览器中实时运行、尽可能照片级真实且令人印象深刻的 3D 场景。
+
+【舞台・主题】
+舞台请设为雨后日本住宅区的一条狭窄小巷（生活道路）。两侧请密集排列铺着瓦屋顶、砂浆墙或木板外墙的老旧两层日式住宅，并彻底刻画水泥砖墙和木栅栏、门柱与门牌、玄关前的花盆与绿植、空调室外机、雨水管、排水沟（U 形沟）等充满日常生活气息的细节。
+头顶请架设混凝土电线杆和纵横交错的电线、入户线，并让大树（松树或阔叶树）从房屋之间伸向小巷。在缓缓弯曲的小巷深处，请安排一辆亮着前灯的汽车。
+空间不要做得千篇一律，要表现出柏油路面的裂缝与磨损、外墙的雨痕与污渍、围墙上的苔藓与风化等真实的使用痕迹。尤其要强调雨后湿润的柏油路面和各处积水形成的强烈镜面反射，与尚未干透的铺装面、砂浆、木材等哑光质感之间的粗糙度差异所形成的对比，让画面具有实拍般的说服力。
+
+【光照与大气表现】
+时间请设为雨后的黄昏（从黄金时段过渡到蓝调时段的魔幻时刻）。天空中请布置被夕阳照亮、从橙、粉、紫渐变到深蓝的立体积云（积雨云），并突出大树、电线和屋顶的剪影。
+请营造出清冷澄澈的黄昏天空环境光（ambient skylight），与沿巷的复古路灯、从民居窗户和玄关透出的暖色室内光、远处汽车前灯等人工照明之间鲜明的色温对比。请表现出这些天空色彩与路灯、窗光在湿润路面和积水中被拉长映出的美丽反射与反弹光。
+
+【镜头与体验设计】
+请做成可以作为真实第一人称视角步行体验来游玩的形式。目标是营造出像佩戴随身摄像头在雨后小巷中走动的感觉，并实现合适的视线高度、步行时细微的晃动（头部摆动）、广角镜头特有的透视感、自动曝光调整（Auto Exposure）、轻微的镜头畸变与胶片颗粒等，生猛（粗粝）、接近实拍影像的镜头运动与后期处理。
+
+【开发流程与质量标准】
+- 请积极获取所需的参考图片，并利用视觉理解工具。
+- 不要只写完代码就结束，请实际在浏览器中启动场景并行走，从多个视角截图进行视觉评估。检测比例失调、光照过曝或死黑、物体悬浮、CG 特有的不自然之处，并反复改进（lookdev），直到接近参考。
+- 请随意使用子 Agent，把「渲染基础・HDR/GI・天空与云的着色器」「住宅区建筑外壳・路面与排水沟」「电线杆・电线・路灯・室外机・花盆・车辆等细节道具」「湿润柏油路与风化墙壁的原创纹理・粗糙度贴图生成」等合理分工并并行处理，实现压倒性的信息密度。
+```
+
+**原文说明**：原文取自 @norio 帖子正文 “プロンプト：” 之后的全部内容，日文原文，逐字保留。
+
+**可复用模板**
+
+```
+请使用 Three.js，借助支持 HDR 的全局光照，用完整的代码实现一个在浏览器中实时运行、尽可能照片级真实的 3D 场景。
+
+【舞台・主题】
+{{场景与必须出现的细节清单}}；强调{{材质对比，如湿润镜面反射与哑光质感}}
+
+【光照与大气表现】
+{{时间段}}；{{环境光与人工光的色温对比}}；{{反射与反弹光}}
+
+【镜头与体验设计】
+{{视角}}；{{镜头运动与后期处理}}
+
+【开发流程与质量标准】
+- 获取参考图并使用视觉理解工具。
+- 在浏览器中实际运行并截图评估，反复改进直到接近参考。
+- 让子 Agent 按{{分工}}并行处理。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：GPT-6.3 Astra (max)（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C242 · UI 打磨检查：在不同宽度、触控模拟和限速 3G 下用浏览器测试，修复看起来坏掉或感觉不对的地方，每处修复保存前后截图并最后总结
+
+- 作者：Emil Kowalski @emilkowalski
+- 链接：https://x.com/emilkowalski/status/2132451577638044081
+- 提示词所在页面：https://aiforui.dev/prompts
+- 发布时间：2026-12-14 20:24（Asia/Shanghai）
+- 互动快照：主帖 赞 2189 · 收藏 3510 · 转 92 · 引用 15 · 回复 33（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）
+- 场景：G HTML 与网页
+
+**好在哪里**：一句式的 UI 打磨提示词，把测试条件写具体：不同宽度、触控模拟、限速 3G；修复范围是“看起来坏掉或感觉不对”；验收方式是每处修复都保存前后截图，最后给总结，方便人核对改动。
+
+**原文（原语言，逐字保留）**
+
+```
+Test this in the browser at different widths, with touch emulation, and on a throttled 3G connection. Fix anything that looks broken or feels off. Save a before and after screenshot for every fix and send me a summary afterwards.
+```
+
+**中文译文**
+
+```
+在浏览器中以不同宽度、开启触控模拟、在限速的 3G 连接下测试它。修复任何看起来坏掉或感觉不对的地方。每处修复都保存前后截图，最后给我一份总结。
+```
+
+**原文说明**：原文取自 @emilkowalski 帖子链接的页面 https://aiforui.dev/prompts（页面标题 “Prompts for Building Better Interfaces”）第 01 条 “Polish pass”，该条在页面上标注作者为 @emilkowalski，英文原文，逐字保留。该帖与页面被 X 早报 2026-12-15 收录。
+
+**可复用模板**
+
+```
+在浏览器中以不同宽度、开启触控模拟、在限速的 3G 连接下测试{{页面}}。修复任何看起来坏掉或感觉不对的地方。每处修复都保存前后截图，最后给我一份总结。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：编码 Agent（页面说明适用于 Claude Code、Codex 和 Cursor）
+
+**状态**：已入库（从早报周报补录：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C243 · 修复布局偏移：慢速网络禁用缓存下按移动端和桌面端加载每个页面，记录字体、图片、数据到达和交互后的跳动，修原因不修症状，每处修复录前后对比视频
+
+- 作者：Emil Kowalski @emilkowalski
+- 链接：https://x.com/emilkowalski/status/2132451577638044081
+- 提示词所在页面：https://aiforui.dev/prompts
+- 发布时间：2026-12-14 20:24（Asia/Shanghai）
+- 互动快照：主帖 赞 2189 · 收藏 3510 · 转 92 · 引用 15 · 回复 33（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）
+- 场景：G HTML 与网页
+
+**好在哪里**：针对布局偏移的完整排查与修复提示词。测试条件明确（慢速网络、禁用缓存、两种宽度）；要求记录的偏移类型举例具体，包括字体图片数据到达时的跳动、点击前移动的按钮、数字更新时宽度变化的文字；还要求走完主要流程检查交互后的偏移；修复原则是“修原因不修症状”，并列出预留空间、设置尺寸、等宽数字、骨架屏同尺寸等做法；验收要求每处修复录前后对比视频，并列出改了什么和为什么。
+
+**原文（原语言，逐字保留）**
+
+```
+Load every page in my app with a slow connection and cache disabled, at mobile and desktop widths.
+Record every layout shift: content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates.
+Then click through the main flows and check for shifts after interaction too, not just on load. Fix the cause of each one, not the symptom. Reserve space, set dimensions, use tabular numbers, and keep skeletons the same size as the content they stand in for.
+Record a before and after video of every fix so I can see the jump is gone, and send me a list of what you changed and why.
+```
+
+**中文译文**
+
+```
+在慢速网络并禁用缓存的情况下，以移动端和桌面端宽度加载我应用中的每个页面。
+记录每一次布局偏移：字体、图片或数据到达时跳动的内容，在你点击之前移动的按钮，数字更新时宽度变化的文字。
+然后点击走完主要流程，检查交互之后是否也有偏移，而不只是加载时。修复每一处偏移的原因，而不是症状。预留空间、设置尺寸、使用等宽数字，并让骨架屏与它所替代的内容保持相同大小。
+为每处修复录制前后对比视频，让我看到跳动已经消失，并给我一份清单，说明你改了什么以及为什么。
+```
+
+**原文说明**：原文取自 @emilkowalski 帖子链接的页面 https://aiforui.dev/prompts（页面标题 “Prompts for Building Better Interfaces”）第 02 条 “Fix layout shift”，该条在页面上标注作者为 @emilkowalski，英文原文，逐字保留。该帖与页面被 X 早报 2026-12-15 收录。
+
+**可复用模板**
+
+```
+在慢速网络并禁用缓存的情况下，以移动端和桌面端宽度加载{{应用}}中的每个页面。
+记录每一次布局偏移：{{偏移类型}}
+然后点击走完主要流程，检查交互之后是否也有偏移。修复每一处偏移的原因，而不是症状。{{修复做法}}
+为每处修复录制前后对比视频，并给我一份清单，说明你改了什么以及为什么。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　✓示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：编码 Agent（页面说明适用于 Claude Code、Codex 和 Cursor）
+
+**状态**：已入库（从早报周报补录：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C244 · 只用键盘测试应用的无障碍：Tab 遍历每个界面、打开并提交菜单弹窗表单，列出焦点消失、被困、跳过或不可见的位置，用真正的按钮、标签和可见焦点框修复
+
+- 作者：Emil Kowalski @emilkowalski
+- 链接：https://x.com/emilkowalski/status/2132451577638044081
+- 提示词所在页面：https://aiforui.dev/prompts
+- 发布时间：2026-12-14 20:24（Asia/Shanghai）
+- 互动快照：主帖 赞 2189 · 收藏 3510 · 转 92 · 引用 15 · 回复 33（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）
+- 场景：G HTML 与网页
+
+**好在哪里**：一条键盘无障碍检查提示词。测试方法是只用键盘走完每个界面和各类交互控件并提交；问题类型列得具体：焦点消失、被困、跳过控件、落在看不见的地方；修复方式限定为语义正确的做法（真正的按钮、标签、可见焦点框），并排除 tabindex 取巧和 div 点击处理。
+
+**原文（原语言，逐字保留）**
+
+```
+use this app with the keyboard only. tab through every screen, open every menu, modal and form, and submit each one without touching the mouse. list every spot where focus disappears, gets trapped, skips a control, or lands somewhere you can't see. fix each one with real buttons, labels and a visible focus ring, not tabindex hacks or click handlers on divs.
+```
+
+**中文译文**
+
+```
+只用键盘使用这个应用。用 Tab 键遍历每个界面，打开每个菜单、弹窗和表单，并在不碰鼠标的情况下逐一提交。列出每一个焦点消失、被困住、跳过某个控件或落在看不见的地方的位置。用真正的按钮、标签和可见的焦点框修复每一处，不要用 tabindex 这类取巧做法，也不要在 div 上挂点击处理。
+```
+
+**原文说明**：原文取自 @emilkowalski 帖子链接的页面 https://aiforui.dev/prompts（页面标题 “Prompts for Building Better Interfaces”）第 04 条 “Keyboard only”，该条在页面上标注作者为 @MohakBajaj5，英文原文，逐字保留。该帖与页面被 X 早报 2026-12-15 收录。
+
+**可复用模板**
+
+```
+只用键盘使用{{应用}}。用 Tab 键遍历每个界面，打开每个菜单、弹窗和表单，并在不碰鼠标的情况下逐一提交。列出每一个焦点消失、被困住、跳过某个控件或落在看不见的地方的位置。用真正的按钮、标签和可见的焦点框修复每一处，不要用 tabindex 这类取巧做法，也不要在 div 上挂点击处理。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：编码 Agent（页面说明适用于 Claude Code、Codex 和 Cursor）
+
+**状态**：已入库（从早报周报补录：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C245 · 按统一尺度重建界面：自己在 Chrome 打开每个页面截图，先列 5 个最大的层级与密度问题，定义间距尺度、字体尺度和最多 5 个颜色 token，只用这些重建，不用渐变，在 1440 与 390 宽度截图修正
+
+- 作者：Emil Kowalski @emilkowalski
+- 链接：https://x.com/emilkowalski/status/2132451577638044081
+- 提示词所在页面：https://aiforui.dev/prompts
+- 发布时间：2026-12-14 20:24（Asia/Shanghai）
+- 互动快照：主帖 赞 2189 · 收藏 3510 · 转 92 · 引用 15 · 回复 33（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）
+- 场景：G HTML 与网页
+
+**好在哪里**：用约束逼 Agent 整体考虑设计的界面重建提示词。先要求自己打开页面截图，而不是只读代码；先诊断再动手，列出 5 个最大的层级和密度问题；然后限定设计系统：间距尺度、字体尺度、最多 5 个颜色 token，并且只能用这些重建、不用渐变；最后在桌面 1440 和手机 390 两个宽度截图并修正。
+
+**原文（原语言，逐字保留）**
+
+```
+Run my app, open every page in Chrome yourself and screenshot it. List the 5 biggest hierarchy and density problems first. Then define a spacing scale, type scale and max 5 color tokens. Rebuild using only those. No gradients. Screenshot at 1440 and 390, fix what looks off
+```
+
+**中文译文**
+
+```
+运行我的应用，自己在 Chrome 中打开每个页面并截图。先列出 5 个最大的层级和密度问题。然后定义一套间距尺度、字体尺度和最多 5 个颜色 token。只使用这些来重建。不要渐变。在 1440 和 390 宽度下截图，修复看起来不对的地方
+```
+
+**原文说明**：原文取自 @emilkowalski 帖子链接的页面 https://aiforui.dev/prompts（页面标题 “Prompts for Building Better Interfaces”）第 07 条 “Rebuild on a scale”，该条在页面上标注作者为 @Voxyz_ai，英文原文，逐字保留。该帖与页面被 X 早报 2026-12-15 收录。
+
+**可复用模板**
+
+```
+运行{{应用}}，自己在 Chrome 中打开每个页面并截图。先列出 5 个最大的层级和密度问题。然后定义一套间距尺度、字体尺度和最多 5 个颜色 token。只使用这些来重建。不要渐变。在 1440 和 390 宽度下截图，修复看起来不对的地方
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：编码 Agent（页面说明适用于 Claude Code、Codex 和 Cursor）
+
+**状态**：已入库（从早报周报补录：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C246 · 加快网页字体加载且不改变外观：不动 font-display 和后备字体，先测量字体体积，按实际使用的字符、字重和特性裁剪，拆成预加载核心文件与按需扩展文件，像素对比并报告前后字节数
+
+- 作者：Emil Kowalski @emilkowalski
+- 链接：https://x.com/emilkowalski/status/2132451577638044081
+- 提示词所在页面：https://aiforui.dev/prompts
+- 发布时间：2026-12-14 20:24（Asia/Shanghai）
+- 互动快照：主帖 赞 2189 · 收藏 3510 · 转 92 · 引用 15 · 回复 33（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）
+- 场景：G HTML 与网页
+
+**好在哪里**：一条带约束和验证步骤的性能优化提示词。目标同时要求“更快”和“外观不变”，并明确禁止改 font-display 和后备字体；流程先测量再动手；裁剪依据是网站实际使用的字符、字重、轴范围和 OpenType 特性；方案具体到拆成预加载的核心文件和按 unicode-range 按需加载的扩展文件；验证用前后像素对比并要求解释每一处可见差异；交付时按字体和页面报告前后字节数。
+
+**原文（原语言，逐字保留）**
+
+```
+Make this site's web fonts load faster without changing how anything looks. Don't touch font-display or the fallback fonts.
+Measure first: the size of each font file and the font bytes each page loads. Then find out what the site actually uses, which characters, weights, axis ranges and OpenType features, and cut each font down to that.
+Split each font into two files: a small core that gets preloaded, and an extended file behind unicode-range that only downloads when a page needs it.
+Pixel-diff the pages before and after and explain every visible difference. When you're done, tell me the bytes before and after, per font and per page.
+```
+
+**中文译文**
+
+```
+让这个网站的网页字体加载更快，同时不改变任何东西的外观。不要动 font-display 或后备字体。
+先测量：每个字体文件的大小，以及每个页面加载的字体字节数。然后弄清网站实际用到了什么，包括哪些字符、字重、轴范围和 OpenType 特性，并把每个字体裁剪到只用这些。
+把每个字体拆成两个文件：一个会被预加载的小型核心文件，以及一个放在 unicode-range 之后、只在页面需要时才下载的扩展文件。
+对修改前后的页面做像素差异对比，并解释每一处可见差异。完成后，告诉我每个字体和每个页面修改前后的字节数。
+```
+
+**原文说明**：原文取自 @emilkowalski 帖子链接的页面 https://aiforui.dev/prompts（页面标题 “Prompts for Building Better Interfaces”）第 12 条 “Faster web fonts”，该条在页面上标注作者为 @shuding，英文原文，逐字保留。该帖与页面被 X 早报 2026-12-15 收录。 页面注明完整版在原作者帖子中，这里收录的是页面上给出的版本。
+
+**可复用模板**
+
+```
+让{{网站}}的网页字体加载更快，同时不改变任何东西的外观。不要动 font-display 或后备字体。
+先测量：{{测量项}}
+然后弄清网站实际用到了什么，{{使用情况}}，并把每个字体裁剪到只用这些。
+把每个字体拆成两个文件：{{核心文件}}和{{按需扩展文件}}。
+对修改前后的页面做像素差异对比，并解释每一处可见差异。完成后，告诉我{{前后字节数}}。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：编码 Agent（页面说明适用于 Claude Code、Codex 和 Cursor）
+
+**状态**：已入库（从早报周报补录：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C329 · 根据旧建筑修缮图纸做一个可交互的投标页面：可旋转的 3D 模型加投标工作表，点击条目高亮对应部位，指出图纸不一致处，单文件离线运行，并把数量以指定 JSON 结构写进页面
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2135271682311168394
+- 发布时间：2026-12-22 15:10（Asia/Shanghai）
+- 互动快照：主帖 赞 1792 · 收藏 2547 · 转 119 · 引用 67 · 回复 97（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：G HTML 与网页
+
+**好在哪里**：开头交代图纸来源和投标目的。页面要求写清两部分内容和联动方式：点击投标条目时高亮房屋对应部位，还要求指出图纸中不一致的地方。交付形式限定为单文件 HTML、离线可用、不用外部库，并要求整段放在一个代码块里。最后给出 JSON 的位置和字段结构，方便机器读取核对数量。
+
+**原文（原语言，逐字保留）**
+
+```
+These are the National Park Service's drawings for a repair job on an old meeting house in Philadelphia, with the bid sheet that comes with them. I want to bid on the job.
+Please build me one interactive page: a 3D model of the house that I can turn around, true to the drawings from every side, and beside it a bid worksheet. It should have the quantity of everything that gets roofed, repaired or painted, a box for my price on each, and the total in the lines of the bid sheet. When I click a line, light up that part of the house. Also tell me what in the drawings doesn't match up.
+Make it look good. Give me buttons for Front, Back, Left, Right, Top and Corner, with the Front being the side with the main door. Make it a single HTML file that works offline, with no outside libraries or files. Put the whole HTML in your reply, in one code block.
+Please also put your numbers in the page as JSON, in <script type="application/json" id="takeoff">, like this: { "roof_length_ft": 0, "roof_width_ft": 0, "roof_rise_per_12": 0, "roof_area_sqft": 0, "cornice_repair_east_ft": 0, "cornice_repair_west_ft": 0, "joists_repair": 0, "joists_short_repair": 0, "rafters_repair": 0, "windows": [ { "id": "101", "side": "east", "width_in": 0, "height_in": 0, "shutters": false }, ... ], "doors": [ { "id": "201", "side": "east", "width_in": 0, "height_in": 0 }, ... ], "does_not_match": [ "..." ] }
+```
+
+**中文译文**
+
+```
+这些是美国国家公园管理局为一座费城老聚会所的修缮工程绘制的图纸，以及随附的报价单。我想投标这个工程。
+请为我做一个交互式页面：一个我可以转动查看的房屋 3D 模型，从每一面看都忠实于图纸，旁边是一张报价工作表。它应包含所有需要铺屋顶、修缮或粉刷的东西的数量，每一项有一个填写我的价格的框，以及报价单各行的合计。当我点击某一行时，点亮房屋的对应部分。还要告诉我图纸中有哪些地方对不上。
+让它看起来好看。给我 Front、Back、Left、Right、Top 和 Corner 按钮，其中 Front 是有正门的那一面。做成一个可离线使用的单一 HTML 文件，不使用外部库或文件。把整个 HTML 放在你的回复中，放在一个代码块里。
+另外请把你的数字以 JSON 形式放进页面，放在 <script type="application/json" id="takeoff"> 中，像这样：{ "roof_length_ft": 0, "roof_width_ft": 0, "roof_rise_per_12": 0, "roof_area_sqft": 0, "cornice_repair_east_ft": 0, "cornice_repair_west_ft": 0, "joists_repair": 0, "joists_short_repair": 0, "rafters_repair": 0, "windows": [ { "id": "101", "side": "east", "width_in": 0, "height_in": 0, "shutters": false }, ... ], "doors": [ { "id": "201", "side": "east", "width_in": 0, "height_in": 0 }, ... ], "does_not_match": [ "..." ] }
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章正文（文章正文 plain_text 中的提示词段落），英文原文，逐字保留（脚本提取，未经手改）。该文章转载 Claude 官方指南《Getting the most out of Opus 5.6》（文章末尾注明 also published at claude.dev），此处按 X 文章中的文本保存。
+
+**可复用模板**
+
+```
+These are {{图纸来源}}. I want to bid on the job.
+Please build me one interactive page: a 3D model of {{对象}} that I can turn around, true to the drawings from every side, and beside it a bid worksheet. ... When I click a line, light up that part of {{对象}}. Also tell me what in the drawings doesn't match up.
+...
+Make it a single HTML file that works offline, with no outside libraries or files. ...
+Please also put your numbers in the page as JSON, in <script type="application/json" id="takeoff">, like this: {{JSON 结构}}
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　✓示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude Opus 5.6 / 5.5（官方指南对比所用）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C333 · 社区花园种植计划表：输入周数后整幅花园插画随之重绘，要求绘本跨页风格、三张清单和实时公式，并附一段逐条写明改进方向的追问，最后逐周检查
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2135271682311168394
+- 发布时间：2026-12-22 15:10（Asia/Shanghai）
+- 互动快照：主帖 赞 1792 · 收藏 2547 · 转 119 · 引用 67 · 回复 97（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：G HTML 与网页
+
+**好在哪里**：先说明使用者是谁、第一眼看到什么，再描述输入周数后画面如何变化。风格要求用「像绘本跨页而不是图表」这样的比照，并列出不要的效果。数据和异常输入的处理也有规定。追问部分不说「改进」，而是逐条写出改进方向；最后要求按周顺序全尺寸检查，并保持原有功能。
+
+**原文（原语言，逐字保留）**
+
+```
+Build our community garden's planner as a Claude Sheet, from notes.txt and beds.csv.
+The first thing a volunteer sees is one big cell for the week and, beside it, a gorgeous illustrated picture of our garden: every bed to scale and in its real place, north at the top. They type a week and the whole picture redraws: bare soil, seedlings, full growth, harvest. Each crop should be recognisable from its picture alone, and you should feel the season change around the beds too. Going from one week to another should be obvious and delightful within a second.
+Make it look like a double page from a beautiful picture book, not a diagram: sharp, rich and full of light, with real depth, and lots of small things to discover. Never bland, fuzzy or muddy. Beside it, three short lists: sow, growing, pick.
+On other sheets: a season calendar and plant counts. Every derived figure is a live formula. A week that is blank, text or out of season shows a friendly message and never breaks the picture.
+Set it to week 18. sheet_facts.txt says which files to save, what a Claude Sheet can do, and how to check yours.
+Few words, large type, nothing crowded, clipped or overlapping. Everyone and everything is fictional, so use no real brands, logos or landmarks, and don't invent any figures.
+--- Follow-up ---
+This is lovely. Let's take it further.
+1. Make every crop look good enough to eat. Bigger, closer, glossy and ripe at harvest, so each one is obvious at a glance, even on a phone.
+2. Give each part of the season its own light and mood: frost and long shadows in late winter, blossom and a passing shower in spring, high bright sun in summer, gold and low light at the end. You should know the time of year before you read the number.
+3. Add a dozen little stories that move on as the weeks go by, the kind a child would go looking for.
+4. Cleared beds should look cared for, not dead.
+5. The panel on the left should look as finished as the picture.
+Then go through weeks 8 to 30 in order at full size. Fix anything crowded, clipped, floating or overlapping, and any two neighbouring weeks that look the same. Keep the facts, the formulas and the friendly messages working as they do now.
+```
+
+**中文译文**
+
+```
+用 notes.txt 和 beds.csv，把我们社区花园的规划器做成一个 Claude Sheet。
+志愿者首先看到的是一个表示周数的大单元格，旁边是一幅精美的花园插画：每个花坛按比例并在真实位置，上方为北。他们输入一个周数，整幅图就会重绘：裸土、幼苗、茂盛生长、收获。每种作物都应仅凭图像就能辨认，并且你应该也能感受到花坛周围季节的变化。从一周切换到另一周应该在一秒内显得明显而令人愉悦。
+让它看起来像一本美丽图画书的跨页，而不是一张示意图：清晰、丰富、充满光线，有真实的纵深，以及许多值得发现的小细节。绝不平淡、模糊或浑浊。旁边放三个简短的列表：播种、生长中、采摘。
+在其他工作表上：季节日历和植物数量。每个推导出的数字都是实时公式。空白、文字或超出季节的周数显示友好的提示信息，并且绝不破坏画面。
+把它设为第 18 周。sheet_facts.txt 说明要保存哪些文件、Claude Sheet 能做什么，以及如何检查你的作品。
+文字少，字号大，没有任何拥挤、裁切或重叠。所有人和物都是虚构的，所以不要使用真实的品牌、标志或地标，也不要编造任何数字。
+--- 后续 ---
+这很可爱。让我们更进一步。
+1. 让每种作物看起来好吃到想吃。收获时更大、更近、有光泽且成熟，即使在手机上也能一眼看出是什么。
+2. 让季节的每个阶段有自己的光线和氛围：深冬的霜和长长的影子，春天的花和一阵过路雨，夏天高悬明亮的太阳，季末金色而低垂的光。你应该在读到数字之前就知道是什么时节。
+3. 加入十几个随着周数推移而发展的小故事，那种孩子会去寻找的故事。
+4. 清理过的花坛应该看起来被照料过，而不是死气沉沉。
+5. 左侧面板应该看起来和画面一样精致。
+然后按顺序以完整尺寸逐一查看第 8 到 30 周。修复任何拥挤、裁切、悬空或重叠的地方，以及任何相邻两周看起来一样的情况。保持事实、公式和友好提示像现在一样正常工作。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章正文（文章正文 plain_text 中的提示词段落），英文原文，逐字保留（脚本提取，未经手改）。该文章转载 Claude 官方指南《Getting the most out of Opus 5.6》（文章末尾注明 also published at claude.dev），此处按 X 文章中的文本保存。 含原提示词与随后的追问（Follow-up），按 orig/ 保存。
+
+**可复用模板**
+
+```
+Build {{产品}} from {{输入文件}}.
+The first thing {{使用者}} sees is {{首屏}}. ...
+Make it look like {{风格参照}}, not {{不要的风格}}: ...
+...
+--- Follow-up ---
+This is lovely. Let's take it further.
+1. {{改进方向 1}}
+...
+Then go through {{检查范围}} in order at full size. Fix anything {{问题类型}}. Keep {{需保持的功能}} working as they do now.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：Claude Opus 5.6（官方指南；Claude Sheet）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
 
 ---

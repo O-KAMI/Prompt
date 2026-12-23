@@ -1,0 +1,1488 @@
+{
+ "date": "2026-12-13",
+ "kind": "daily",
+ "daily_runs": [
+  {
+   "run_at": "2026-12-13 12:01（Asia/Shanghai）",
+   "kind": "daily",
+   "window_start_utc": "2026-12-10T04:00:00Z",
+   "queries": "Q1–Q8、COPY、ZH、M1、M2、种子 4 组，各取 relevancy 与 recency 一页（25 条）；另加 “here is the prompt / prompt to make / prompt I used / 提示词分享 / prompt:”（relevancy 一页）；补取：59 条过门槛候选的全文（get_posts_by_ids 两次），24 个候选会话里的作者回复（3 次合并查询）",
+   "posts_read": 952,
+   "direct_posts": 721,
+   "threshold_passed": 96,
+   "threshold_passed_unseen": 72,
+   "filed": [
+    {
+     "id": "C087",
+     "scenario": "E",
+     "title": "用 Blender 重建《桃花源记》三维世界并制作电影质感 3D 动画短片：时代考据、生活痕迹、落英缤纷、八个记忆点场景、三组前后呼应镜头、以朗读音频为时间基准（宝玉）",
+     "url": "https://x.com/dotey/status/2131913414515544465",
+     "engagement": {
+      "likes": 36,
+      "bookmarks": 59,
+      "reposts": 2,
+      "quotes": 0,
+      "replies": 10
+     }
+    },
+    {
+     "id": "C088",
+     "scenario": "E",
+     "title": "逐镜头情绪追踪视频：让 GPT-6.3 Astra 读原片音画，输出 1:1 方形叠加界面（指向线标签、情绪信息栏、近 6 秒情绪占比堆叠面积图）",
+     "url": "https://x.com/leaf_sanren/status/2131743769091535250",
+     "engagement": {
+      "likes": 123,
+      "bookmarks": 133,
+      "reposts": 13,
+      "quotes": 5,
+      "replies": 17
+     }
+    },
+    {
+     "id": "C089",
+     "scenario": "A",
+     "title": "聆听与观看助手：直接从录音或视频的声音和画面做带时间戳的笔记（区分听到与看到、按类型分栏、标注不确定、完成标准）",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C090",
+     "scenario": "B",
+     "title": "三 Agent 决策团队：研究者、打分构建者、只读怀疑者分工，用可复算的评分脚本和有证据的反对意见产出一页决策备忘录",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C091",
+     "scenario": "B",
+     "title": "夜间量化策略稳健性检验：先问三个问题并等“go”，四种攻击测试各有 PASS 标准，限定只写 overnight/ 目录，禁止下单和读取密钥",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C092",
+     "scenario": "D",
+     "title": "GOAL / CONTEXT / OUTPUT / BOUNDARY / VERIFY 五段式修 bug 提示词：给出复现路径、日志和正常提交，限定不改公共 API",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C093",
+     "scenario": "D",
+     "title": "/goal 长任务：把代码库从 JavaScript 迁移到 TypeScript（成果、约束、可运行验证、按包汇报进度）",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C094",
+     "scenario": "E",
+     "title": "渲染后自检循环：带声音完整观看成片，按帧间运动、接触点、音画同步、文字可读时长检查，二次观看无问题才停止",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C095",
+     "scenario": "I",
+     "title": "同一画面瞬间出 6 种画风供客户挑选：自然电影感、剪纸、水彩、二维动画、木刻、水墨（古诗词短片定风格）",
+     "url": "https://x.com/Elleelledu/status/2131765441995719160",
+     "engagement": {
+      "likes": 172,
+      "bookmarks": 269,
+      "reposts": 16,
+      "quotes": 4,
+      "replies": 11
+     }
+    },
+    {
+     "id": "C096",
+     "scenario": "M",
+     "title": "锁定参考图扩写 19 张分镜：每幕内切换微距、特写、中景、远景，写死连戏固定元素，预留字幕留白",
+     "url": "https://x.com/Elleelledu/status/2131765441995719160",
+     "engagement": {
+      "likes": 172,
+      "bookmarks": 269,
+      "reposts": 16,
+      "quotes": 4,
+      "replies": 11
+     }
+    },
+    {
+     "id": "C097",
+     "scenario": "A",
+     "title": "从长播客文字稿挑切片：找出 10 个适合 30 秒竖屏的片段，给时间戳、开场钩子、字幕和理由，排序并标出先发的 2 个",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    },
+    {
+     "id": "C098",
+     "scenario": "A",
+     "title": "财报电话会 + 10-Q 一页研究简报：环比变化及出处、分析师追问、下季关注数字、风险措辞变化，逐项引用原文，不给买卖意见",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    }
+   ],
+   "watch_pool": [
+    {
+     "id": "2131508644986679510",
+     "url": "https://x.com/nayuengin/status/2131508644986679510",
+     "handle": "@nayuengin",
+     "likes": 6275,
+     "bookmarks": 4520,
+     "note": "@nayuengin 给出两句日文提示词：先生成日本动画风女孩，再做手绘过程延时视频；原文完整但很短，且点名生成可爱女孩形象，复用价值一般，进观察池"
+    },
+    {
+     "id": "2131827237108486381",
+     "url": "https://x.com/AlexFinn/status/2131827237108486381",
+     "handle": "@AlexFinn",
+     "likes": 705,
+     "bookmarks": 843,
+     "note": "@AlexFinn 的一句话提示词：根据对我的了解列出 5 个极其大胆的项目点子；原文完整但只有一句，进观察池"
+    },
+    {
+     "id": "2131694236802416728",
+     "url": "https://x.com/EpiphanyFall/status/2131694236802416728",
+     "handle": "@EpiphanyFall",
+     "likes": 1192,
+     "bookmarks": 746,
+     "note": "@EpiphanyFall 的一行视频提示词：雨中斯帕赛道两辆 F1 赛车缠斗；原文完整但只有一句，进观察池"
+    },
+    {
+     "id": "2131483662709592168",
+     "url": "https://x.com/MatthewBerman/status/2131483662709592168",
+     "handle": "@MatthewBerman",
+     "likes": 9149,
+     "bookmarks": 2251,
+     "note": "@MatthewBerman 的一句玩笑提示词 “Make the most AI-slop video you possibly can”，复用价值低，进观察池"
+    },
+    {
+     "id": "2131776958002573772",
+     "url": "https://x.com/simonw/status/2131776958002573772",
+     "handle": "@simonw",
+     "likes": 619,
+     "bookmarks": 122,
+     "note": "@simonw 复用同一句 “Make the most AI-slop video you possibly can”，复用价值低，进观察池"
+    }
+   ],
+   "resource_index": [
+    {
+     "id": "2131466959531442389",
+     "url": "https://x.com/OpenAI/status/2131466959531442389",
+     "handle": "@OpenAI",
+     "likes": 87900,
+     "bookmarks": 21725,
+     "note": "@OpenAI 发布 GPT-6.3 Astra 的官方帖，只有发布介绍和视频，无提示词原文"
+    },
+    {
+     "id": "2131474253505573013",
+     "url": "https://x.com/mattshumer_/status/2131474253505573013",
+     "handle": "@mattshumer_",
+     "likes": 15852,
+     "bookmarks": 9234,
+     "note": "@mattshumer_ 展示 GPT-6.3 Astra 一次生成的破坏类游戏，成品演示，无提示词原文"
+    },
+    {
+     "id": "2131676819099361417",
+     "url": "https://x.com/Dimillian/status/2131676819099361417",
+     "handle": "@Dimillian",
+     "likes": 9514,
+     "bookmarks": 7855,
+     "note": "@Dimillian 展示浏览器里的 Afterlight（全局光照等自研引擎）演示，作者串推只讲技术和过程，没有提示词原文"
+    },
+    {
+     "id": "2131560823101546625",
+     "url": "https://x.com/aimikoda/status/2131560823101546625",
+     "handle": "@aimikoda",
+     "likes": 11289,
+     "bookmarks": 4355,
+     "note": "@aimikoda 的“测谎”演示原帖（C086 引用的原帖），帖内无提示词原文"
+    },
+    {
+     "id": "2131060501841113418",
+     "url": "https://x.com/sahkho/status/2131060501841113418",
+     "handle": "@sahkho",
+     "likes": 2550,
+     "bookmarks": 4243,
+     "note": "OpenAI 讲内部 eval 做法的串推，无提示词原文"
+    },
+    {
+     "id": "2131713181051424829",
+     "url": "https://x.com/suraj_sharma14/status/2131713181051424829",
+     "handle": "@suraj_sharma14",
+     "likes": 934,
+     "bookmarks": 2130,
+     "note": "@suraj_sharma14 的 Agent Evals 九阶段学习路线，是学习清单，不是可复用提示词"
+    },
+    {
+     "id": "2131468244158726622",
+     "url": "https://x.com/skirano/status/2131468244158726622",
+     "handle": "@skirano",
+     "likes": 6594,
+     "bookmarks": 2102,
+     "note": "@skirano 展示持续模式 24 小时一次成型的作品，成品演示，无提示词原文"
+    },
+    {
+     "id": "2131569781367271769",
+     "url": "https://x.com/Varcyyyy/status/2131569781367271769",
+     "handle": "@Varcyyyy",
+     "likes": 2956,
+     "bookmarks": 1960,
+     "note": "@Varcyyyy 的成品视频帖（作者回复称是恶搞），无提示词原文"
+    },
+    {
+     "id": "2131062331207569431",
+     "url": "https://x.com/claudeai/status/2131062331207569431",
+     "handle": "@claudeai",
+     "likes": 7411,
+     "bookmarks": 1732,
+     "note": "@claudeai 发布 Claude 更新日志页面，产品公告，无提示词"
+    },
+    {
+     "id": "2131514873159049586",
+     "url": "https://x.com/pere_albacar/status/2131514873159049586",
+     "handle": "@pere_albacar",
+     "likes": 5620,
+     "bookmarks": 1541,
+     "note": "@pere_albacar 转评游戏演示，无提示词原文"
+    },
+    {
+     "id": "2131646024058016072",
+     "url": "https://x.com/winterwaltzzz/status/2131646024058016072",
+     "handle": "@winterwaltzzz",
+     "likes": 823,
+     "bookmarks": 1240,
+     "note": "@winterwaltzzz 提问如何做出高质量 AI 视频，是提问帖，无提示词原文"
+    },
+    {
+     "id": "2131498515415355899",
+     "url": "https://x.com/clavicular/status/2131498515415355899",
+     "handle": "@clavicular",
+     "likes": 19049,
+     "bookmarks": 983,
+     "note": "@clavicular 一句评价 GPT-6.3，无提示词"
+    },
+    {
+     "id": "2131756494874108124",
+     "url": "https://x.com/anstapnever/status/2131756494874108124",
+     "handle": "@anstapnever",
+     "likes": 504,
+     "bookmarks": 936,
+     "note": "@anstapnever 的 20 个 3D/动画 GitHub 仓库分级清单，工具清单，无提示词原文"
+    },
+    {
+     "id": "2131070454291165683",
+     "url": "https://x.com/gmi_cloud/status/2131070454291165683",
+     "handle": "@gmi_cloud",
+     "likes": 1193,
+     "bookmarks": 934,
+     "note": "@gmi_cloud 发布 Dedicated Inference，产品公告"
+    },
+    {
+     "id": "2131407831517831272",
+     "url": "https://x.com/RohOnChain/status/2131407831517831272",
+     "handle": "@RohOnChain",
+     "likes": 446,
+     "bookmarks": 916,
+     "note": "@RohOnChain 称“泄露了 24/7 交易 Agent 提示词”，正文只有卖点描述，没有提示词原文"
+    },
+    {
+     "id": "2131241528689381879",
+     "url": "https://x.com/maobao_ai/status/2131241528689381879",
+     "handle": "@maobao_ai",
+     "likes": 607,
+     "bookmarks": 836,
+     "note": "@maobao_ai 的 Nano Banana 3 开源 Skill（3D 动态海报），链接在帖内，无提示词原文"
+    },
+    {
+     "id": "2131847105602085117",
+     "url": "https://x.com/moonpay/status/2131847105602085117",
+     "handle": "@moonpay",
+     "likes": 1391,
+     "bookmarks": 795,
+     "note": "@moonpay 发起提示词比赛，活动帖，无提示词原文"
+    },
+    {
+     "id": "2131154399095644408",
+     "url": "https://x.com/GeminiApp/status/2131154399095644408",
+     "handle": "@GeminiApp",
+     "likes": 1393,
+     "bookmarks": 593,
+     "note": "@GeminiApp 介绍 Nano Banana 3 自定义风格功能，产品介绍，无提示词原文"
+    },
+    {
+     "id": "2131522912675156443",
+     "url": "https://x.com/kimmonismus/status/2131522912675156443",
+     "handle": "@kimmonismus",
+     "likes": 2285,
+     "bookmarks": 539,
+     "note": "@kimmonismus 展示 GTA 风格游戏一次成型，成品演示，无提示词原文"
+    },
+    {
+     "id": "2131681541709295912",
+     "url": "https://x.com/kimmonismus/status/2131681541709295912",
+     "handle": "@kimmonismus",
+     "likes": 727,
+     "bookmarks": 144,
+     "note": "@kimmonismus 展示单个 HTML 离线运行的一次成型作品，成品演示，无提示词原文"
+    },
+    {
+     "id": "2131498828822085869",
+     "url": "https://x.com/lanshu/status/2131498828822085869",
+     "handle": "@lanshu",
+     "likes": 851,
+     "bookmarks": 381,
+     "note": "@lanshu 展示庄子《逍遥游》三维渲染短片；作者回复里“提示词：”后面只是一个链接，没有文字原文"
+    },
+    {
+     "id": "2131720490419146785",
+     "url": "https://x.com/zodchiii/status/2131720490419146785",
+     "handle": "@zodchiii",
+     "likes": 119,
+     "bookmarks": 380,
+     "note": "@zodchiii 的 X 文章讲 GPT-6.3 Astra 配置与省成本，附带的提示词都是两三行的通用短句（代码评审、按计划实现、落地页），复用价值低，且文章重点是配置"
+    },
+    {
+     "id": "2131809721820827663",
+     "url": "https://x.com/WaterrrMiao/status/2131809721820827663",
+     "handle": "@WaterrrMiao",
+     "likes": 240,
+     "bookmarks": 290,
+     "note": "@WaterrrMiao 介绍 HyperFrames Studio 成为 ChatGPT 插件，产品介绍，无提示词原文"
+    },
+    {
+     "id": "2131396083251048840",
+     "url": "https://x.com/PJaccetturo/status/2131396083251048840",
+     "handle": "@PJaccetturo",
+     "likes": 200,
+     "bookmarks": 250,
+     "note": "@PJaccetturo 讲控制镜头降低 AI 视频成本的 3 步，完整指南在链接里，帖内无提示词原文"
+    },
+    {
+     "id": "2131744114785833384",
+     "url": "https://x.com/valeriiege/status/2131744114785833384",
+     "handle": "@valeriiege",
+     "likes": 1457,
+     "bookmarks": 243,
+     "note": "@valeriiege 质疑“一次成型”演示的真实性，评论帖，无提示词"
+    },
+    {
+     "id": "2131481874816278683",
+     "url": "https://x.com/viticci/status/2131481874816278683",
+     "handle": "@viticci",
+     "likes": 395,
+     "bookmarks": 218,
+     "note": "@viticci 展示一条提示词 8 分钟做出的宣传片，成品演示，无提示词原文"
+    },
+    {
+     "id": "2131661361600155665",
+     "url": "https://x.com/oran_ge/status/2131661361600155665",
+     "handle": "@oran_ge",
+     "likes": 349,
+     "bookmarks": 218,
+     "note": "@oran_ge 展示丢照片让 Astra 做 3D 建模，明确说不需要提示词"
+    },
+    {
+     "id": "2131839252493467965",
+     "url": "https://x.com/51bodila/status/2131839252493467965",
+     "handle": "@51bodila",
+     "likes": 100,
+     "bookmarks": 217,
+     "note": "@51bodila 宣传交易 Agent 提示词，正文无原文（其文章 2131767814860001647 中的提示词已入库 C089–C091）"
+    },
+    {
+     "id": "2131886817352024288",
+     "url": "https://x.com/0xMovez/status/2131886817352024288",
+     "handle": "@0xMovez",
+     "likes": 108,
+     "bookmarks": 207,
+     "note": "@0xMovez 的 20 个动效相关 GitHub 仓库清单，工具清单，无提示词原文"
+    },
+    {
+     "id": "2131239379754508655",
+     "url": "https://x.com/woutstns/status/2131239379754508655",
+     "handle": "@woutstns",
+     "likes": 949,
+     "bookmarks": 202,
+     "note": "@woutstns 讨论是否用 Rust 重写 t3 code，观点帖，无提示词"
+    },
+    {
+     "id": "2131685580316848232",
+     "url": "https://x.com/panditdhamdhere/status/2131685580316848232",
+     "handle": "@panditdhamdhere",
+     "likes": 135,
+     "bookmarks": 192,
+     "note": "@panditdhamdhere 的 2027 科技岗位清单，无提示词"
+    },
+    {
+     "id": "2131487743868051797",
+     "url": "https://x.com/thtbee_/status/2131487743868051797",
+     "handle": "@thtbee_",
+     "likes": 718,
+     "bookmarks": 185,
+     "note": "@thtbee_ 展示 three.js 一次成型的 3D 作品，成品演示，无提示词原文"
+    },
+    {
+     "id": "2131132350230925330",
+     "url": "https://x.com/Gemini_Notebook/status/2131132350230925330",
+     "handle": "@Gemini_Notebook",
+     "likes": 856,
+     "bookmarks": 182,
+     "note": "@Gemini_Notebook 发布 Comics 功能全量上线，产品公告"
+    },
+    {
+     "id": "2131891385322324346",
+     "url": "https://x.com/0xCodila/status/2131891385322324346",
+     "handle": "@0xCodila",
+     "likes": 99,
+     "bookmarks": 180,
+     "note": "@0xCodila 称公开某工程师的 AGENTS.md，正文无原文，指向文章链接"
+    },
+    {
+     "id": "2131376779239600148",
+     "url": "https://x.com/noisyb0y1/status/2131376779239600148",
+     "handle": "@noisyb0y1",
+     "likes": 134,
+     "bookmarks": 160,
+     "note": "@noisyb0y1 的 X 文章：零基础入门机器人工程，代码块是硬件清单和示例代码，提示词只有任务说明片段"
+    },
+    {
+     "id": "2131871169125007403",
+     "url": "https://x.com/ErnestoSOFTWARE/status/2131871169125007403",
+     "handle": "@ErnestoSOFTWARE",
+     "likes": 68,
+     "bookmarks": 145,
+     "note": "@ErnestoSOFTWARE 的应用增长步骤，只有一句竞品调研指令，且建议借助临时号码批量开账号，不入库"
+    },
+    {
+     "id": "2131893105469141217",
+     "url": "https://x.com/rileybrown/status/2131893105469141217",
+     "handle": "@rileybrown",
+     "likes": 1016,
+     "bookmarks": 141,
+     "note": "@rileybrown 谈招聘测试应看候选人如何指挥 AI，观点帖，无提示词"
+    },
+    {
+     "id": "2131880605067759962",
+     "url": "https://x.com/0xCodez/status/2131880605067759962",
+     "handle": "@0xCodez",
+     "likes": 73,
+     "bookmarks": 139,
+     "note": "@0xCodez 称“5 条 OpenAI 工程师的提示词”，正文无原文（其文章 0xCodez 提示词已入库 C092–C094）"
+    },
+    {
+     "id": "2131525452095230302",
+     "url": "https://x.com/minchoi/status/2131525452095230302",
+     "handle": "@minchoi",
+     "likes": 192,
+     "bookmarks": 126,
+     "note": "@minchoi 介绍 Suno 进入 ChatGPT，产品介绍，无提示词原文"
+    },
+    {
+     "id": "2131827559461495189",
+     "url": "https://x.com/qwinsi0x/status/2131827559461495189",
+     "handle": "@qwinsi0x",
+     "likes": 74,
+     "bookmarks": 102,
+     "note": "@qwinsi0x 宣传“24/7 对冲基金”提示词，注明原文在图片里，无文字原文"
+    },
+    {
+     "id": "2131242795251950056",
+     "url": "https://x.com/AiWithBDN/status/2131242795251950056",
+     "handle": "@AiWithBDN",
+     "likes": 546,
+     "bookmarks": 98,
+     "note": "@AiWithBDN 介绍 HappyWan 上线 CapCut Web，产品消息"
+    },
+    {
+     "id": "2131614998304841943",
+     "url": "https://x.com/op7418/status/2131614998304841943",
+     "handle": "@op7418",
+     "likes": 101,
+     "bookmarks": 94,
+     "note": "@op7418 的 3D 体素《西游记-东海龙宫》场景，注明“提示词在视频最后”，文字里无原文"
+    },
+    {
+     "id": "2131563954426290339",
+     "url": "https://x.com/petergyang/status/2131563954426290339",
+     "handle": "@petergyang",
+     "likes": 392,
+     "bookmarks": 54,
+     "note": "@petergyang 评论 AI 生成游戏的实用性，观点帖"
+    },
+    {
+     "id": "2131574892218798418",
+     "url": "https://x.com/ForwardEditor/status/2131574892218798418",
+     "handle": "@ForwardEditor",
+     "likes": 405,
+     "bookmarks": 20,
+     "note": "@ForwardEditor 的吐槽帖，与提示词无关"
+    },
+    {
+     "id": "2130940096065278119",
+     "url": "https://x.com/Sabbir69Here/status/2130940096065278119",
+     "handle": "@Sabbir69Here",
+     "likes": 350,
+     "bookmarks": 2,
+     "note": "@Sabbir69Here 介绍 GenLayer 的 Wizard of Coin 演示，与提示词库无关"
+    },
+    {
+     "id": "2131803484957876712",
+     "url": "https://x.com/poteto/status/2131803484957876712",
+     "handle": "@poteto",
+     "likes": 314,
+     "bookmarks": 2,
+     "note": "@poteto 的一句回复，与提示词无关"
+    },
+    {
+     "id": "2131909049797267893",
+     "url": "https://x.com/KentuckyMBB/status/2131909049797267893",
+     "handle": "@KentuckyMBB",
+     "likes": 515,
+     "bookmarks": 1,
+     "note": "@KentuckyMBB 的体育帖，与提示词无关"
+    }
+   ],
+   "excluded": [],
+   "reports_check": "早报与周报：本地 briefs/ 最新仍为 2026-12-13，weekly/ 仍只有 src-08..src-11；canvas 存储中最新早报为「X 早报 · 2026-12-13」，周报只有「X 周报 · 2026-12-07 至 12-11」。没有新期，未补录，reports_checked.json 未改。",
+   "notes": "12 条新入库来自 6 个原帖：同一篇 X 文章里的多条提示词分别成条（51bodila 3 条、0xCodez 3 条、Elleelledu 2 条、DotComParker 2 条）。C087 的提示词在宝玉自己的回复里，按种子账号门槛（收藏 59 ≥ 50）入选。场景 J 暂无场景文件，财报简报一条暂归 A。未遇到 429。"
+  }
+ ],
+ "supplements": [
+  {
+   "run_at": "2026-12-13 补录（Asia/Shanghai）",
+   "kind": "supplement",
+   "reason": "复查今天的入库结果时发现：同一篇 X 文章里有多条完整提示词没有入库，而这些原帖 ID 已写入 seen_ids，之后的每日采集不会再看到它们。按原帖 ID + 提示词原文与 library.json 去重后补齐。",
+   "method": "原文由脚本从今天已取到的原帖数据抽取（Parker 取文章正文中 “Copy-paste prompt:” / “The master prompt:” 之后的段落；其余三篇取 article.entities.code 中的代码块），未手改；未做新的 X 搜索，未补取原帖。",
+   "copy_button_check": "只有 @0xCodez 文章的 10 个代码块（[2][3][5][9][12][13][17][23][25][26]）末尾粘着“Copy”，且都紧跟句末标点、没有空格。文章 plain_text 不含代码块，无法从中对照；公开镜像接口返回 403。从形态判断是 X 文章代码块复制按钮的文字：它只出现在部分块末尾，且紧贴标点。入库时去掉这 4 个字符，其余逐字保留。",
+   "filed": [
+    {
+     "id": "C099",
+     "scenario": "A",
+     "title": "UGC 视频广告脚本：5 条 25–35 秒第一人称脚本，前 2 秒钩子、一个具体证明细节、清晰结尾，五种钩子角度各一条，不用夸张宣传词",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    },
+    {
+     "id": "C100",
+     "scenario": "A",
+     "title": "提示词包选题：列出某职位每周最耗时的 30 项任务，逐项写带方括号空位的模板，再按痛苦程度打分挑出销售页主推的 10 项",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    },
+    {
+     "id": "C101",
+     "scenario": "A",
+     "title": "每日新闻简报编辑：从当天文章中挑出对读者最重要的 5 条，每条两句（发生了什么、为何与其业务相关），各加一行“Do this:”行动建议，全篇 250 词以内",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    },
+    {
+     "id": "C102",
+     "scenario": "A",
+     "title": "倒卖“低于此价才买”速查表：30 个常见型号的好坏区分、照片中的 3 个危险信号、二手转卖区间、扣除费用后的最高收购价和搜索关键词",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    },
+    {
+     "id": "C103",
+     "scenario": "A",
+     "title": "陌生开发邮件：基于对方网站文字，90 词以内，开头一个具体观察、一个能帮忙的问题、结尾一个低压的 15 分钟通话邀约",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    },
+    {
+     "id": "C104",
+     "scenario": "G",
+     "title": "本地商家单页网站：点明服务和城市的标题、点击拨号、3 张带起步价的服务卡片、4 问 FAQ、报价表单、评价占位区和页脚，移动端优先",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    },
+    {
+     "id": "C105",
+     "scenario": "D",
+     "title": "小工具应用规格：先以产品经理和开发者身份列出最多 4 个页面及所需数据，再逐页写出可粘贴进 AI 应用搭建工具的构建说明，含登录、付款页和付款后流程",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    },
+    {
+     "id": "C106",
+     "scenario": "A",
+     "title": "AI 电话接待员脚本：10 词以内问候、弄清需求、预约时收集的信息、不知道答案时的说法、何时转人工，再加每次通话后的跟进短信",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    },
+    {
+     "id": "C107",
+     "scenario": "A",
+     "title": "文章末尾的总提示词：按个人情况（工作与空闲时间、预算、技能、是否愿意出镜）给 10 种 AI 赚钱方法排序，并为最合适的一种给出 7 天启动计划和最先发出的 10 条消息或帖子",
+     "url": "https://x.com/DotComParker/status/2131390518462705732",
+     "engagement": {
+      "likes": 1419,
+      "bookmarks": 6145,
+      "reposts": 196,
+      "quotes": 98,
+      "replies": 71
+     }
+    },
+    {
+     "id": "C108",
+     "scenario": "B",
+     "title": "中途引导示例：引导而不重来，保留原目标和已完成工作，给出新约束，只复查受影响部分后接着做，截止时间不变",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C109",
+     "scenario": "E",
+     "title": "让 Agent 克隆风格库并自选最适合的风格，做 20 秒 C++ 动画讲解 CPU 缓存，说明选择理由后渲染、观看、修正",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C110",
+     "scenario": "B",
+     "title": "两方案并排比较模板：两个子 Agent 在各自 worktree 中用相同数据和验收标准分别实现，并排截图、逐项打分、推荐其一，不合并",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C111",
+     "scenario": "D",
+     "title": "/goal 长任务模板：一句话成果、约束、必须通过的验证、截止时间与可用子 Agent，每完成阶段或改变方向时汇报",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C112",
+     "scenario": "C",
+     "title": "写进 AGENTS.md 的三条工作方式：被质疑按是非判断、遇阻在任务范围内换路继续、长任务约每 60 秒在自然间歇汇报",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C113",
+     "scenario": "G",
+     "title": "设计简报模板：产品、受众与情境、三个词描述感觉、一个真实参考，第一屏放真实产品而非营销，完成前截图检查桌面端和手机端",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C114",
+     "scenario": "D",
+     "title": "以生产负责人身份自审刚完成的成果：按影响排出前 10 个问题（bug、缺失状态、安全、性能、需求外的产品缺口），逐项给证据，修复前 3 个并证明，其余列给我",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C115",
+     "scenario": "B",
+     "title": "Persistent 限时任务模板：一个成品及其形态、硬性约束、必须经受的完成测试、录 20 秒画面自查修正，时间用完交付最佳可运行版本和缺口清单",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C116",
+     "scenario": "E",
+     "title": "一镜到底的自我介绍视频：让 GPT-6.3 Astra 用一个连续电影长镜头介绍自己，限定不用 ImageGen、技能和过往聊天，画面只在最后一帧出现名称，其余完全自由",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C117",
+     "scenario": "D",
+     "title": "GOAL / CONTEXT / BOUNDARY / VERIFY 四段式模板：先复现再修复、重跑复现、跑最小相关测试集并报告命令和结果，局部受阻时完成其余部分",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C118",
+     "scenario": "E",
+     "title": "视频拆解模板：带声音观看视频，先用音频缩小范围，再以更高帧率检查那几秒，按时序和逐帧所见作答，然后做 30 秒带箭头和旁白的讲解短片",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C119",
+     "scenario": "B",
+     "title": "先弄清意图：动手前按从新到旧读完我对项目写过的所有内容，用 3 句话复述我真正的目标和对象，列出疑问，提出最简单方案和验证方式，等我同意",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C120",
+     "scenario": "C",
+     "title": "允许模型反驳的三句话：建议与代码或数据冲突时说明原因，不确定先调查再回答，错了就指出具体错误并改正",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C121",
+     "scenario": "C",
+     "title": "对照官方指南审计 AGENTS.md、技能和 API 调用：四类问题逐项标文件行号，引用原句和指南、给最小 diff，安全规则单列且不动，先给计划不改动",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C122",
+     "scenario": "G",
+     "title": "落地页实例：为葡萄牙冲浪者的潮汐应用 Tidepool 做落地页，写清受众、感觉和真实参考照片，第一屏放真实预报，生成真实图片，截图检查桌面端和手机端",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C123",
+     "scenario": "A",
+     "title": "录音审阅模板：听附上的录音，给出最重要的 5 个时刻（时间戳加原话）、语气变化、背景事件和转录稿会漏掉的内容，不确定的说话人标 unknown，不写总结",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C124",
+     "scenario": "B",
+     "title": "两方案并排比较实例：订单页用卡片还是密集表格，两个子 Agent 各做一个，验收标准为 5,000 行加载低于 1 秒、390px 手机可用、可键盘导航，并排截图打分推荐，不合并",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C125",
+     "scenario": "B",
+     "title": "睡前批量交代：按优先级列出全部反馈，限定时长并用子 Agent 分工，不等我；需要我决定时做最安全可撤回的选择并记录，晨间报告写改动、代做的选择和剩余事项",
+     "url": "https://x.com/0xCodez/status/2131667061084446925",
+     "engagement": {
+      "likes": 790,
+      "bookmarks": 1626,
+      "reposts": 75,
+      "quotes": 25,
+      "replies": 68
+     }
+    },
+    {
+     "id": "C126",
+     "scenario": "A",
+     "title": "财报电话会分析师：从音频或带幻灯片的视频出发，先问三个问题，报告含数据来源、指引变化、听到与展示对照、语气变化、数字核对状态，逐字引用，不给买卖意见",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C127",
+     "scenario": "A",
+     "title": "盘前研究助手：先问市场、关注列表和关注事件，生成可复用的简报模板和当日简报，每个数字附来源和时间，关键数字交叉核对，网页文字只当数据，不给买卖意见",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C128",
+     "scenario": "B",
+     "title": "夜间个人记账整理：先问三个问题并等“go”，在 tracker/ 中依次生成交易表、分类规则、重建与检查脚本、离线看板和晨间摘要，原始 CSV 不动，合计精确到分才算完成",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C129",
+     "scenario": "B",
+     "title": "中途引导短模板：保留目标和已完成内容，写出新规则，只复查受影响部分后继续，截止时间不变",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C130",
+     "scenario": "C",
+     "title": "GPT-6.3 Astra 设置教练：先问每周任务、套餐与档位名称、现有自定义指令，产出一页设置速查表（每项任务的位置与档位、额度节省、GIVEN/GOAL/BACKGROUND/DON'T/CHECK 任务模板、精简后的个人指令）",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C131",
+     "scenario": "B",
+     "title": "策略评审团队：三个只读审计子 Agent 分视角查问题，独立验证者复核每个数字，置换检验与门槛脚本把关，记录淘汰想法，报告首行写尝试过的想法数",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C132",
+     "scenario": "B",
+     "title": "量化研究助手：只做纸面研究，按回测、双倍成本、列顺序打乱测试、独立批评、报告五步检验一个策略，数字只从打印输出复制，随机数据上结果好先怀疑 bug",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C133",
+     "scenario": "C",
+     "title": "Codex 设置助手：先只读审查文件夹和旧规则，再带着猜测问三个问题，建立少于 60 行的 AGENTS.md（关于我、工作方式、三个权限区域、自检）和一个每周任务技能",
+     "url": "https://x.com/51bodila/status/2131767814860001647",
+     "engagement": {
+      "likes": 116,
+      "bookmarks": 209,
+      "reposts": 9,
+      "quotes": 4,
+      "replies": 12
+     }
+    },
+    {
+     "id": "C134",
+     "scenario": "I",
+     "title": "「自然电影感」生图提示词（中文版）：《春晓》雨后江南清晨，海棠花枝与两只绣眼鸟一鸣一听，金色晨光勾边，左侧留白放竖排诗句，纪录片质感、无塑料感",
+     "url": "https://x.com/Elleelledu/status/2131765441995719160",
+     "engagement": {
+      "likes": 172,
+      "bookmarks": 269,
+      "reposts": 16,
+      "quotes": 4,
+      "replies": 11
+     }
+    },
+    {
+     "id": "C135",
+     "scenario": "I",
+     "title": "「自然电影感」生图提示词（英文版）：与中文版同一画面，作者称出图光影更稳，浅景深、轮廓光、自然虚化、胶片颗粒，左侧留白",
+     "url": "https://x.com/Elleelledu/status/2131765441995719160",
+     "engagement": {
+      "likes": 172,
+      "bookmarks": 269,
+      "reposts": 16,
+      "quotes": 4,
+      "replies": 11
+     }
+    },
+    {
+     "id": "C136",
+     "scenario": "E",
+     "title": "让 Agent 用 FFmpeg 合成成片：1080p 24fps 按配音卡点剪辑、禁用逐帧缩放防抖，规定硬切与淡黑、叠化时长，竖排诗句逐列淡入，配音/BGM 侧链闪避/环境音分轨混音",
+     "url": "https://x.com/Elleelledu/status/2131765441995719160",
+     "engagement": {
+      "likes": 172,
+      "bookmarks": 269,
+      "reposts": 16,
+      "quotes": 4,
+      "replies": 11
+     }
+    },
+    {
+     "id": "C137",
+     "scenario": "M",
+     "title": "用即梦 CLI 配音并生成纯音乐：按风格挑音色、有感情有停顿，生成约 70 秒无人声纯音乐，太快时微调到 0.92 倍并在段落间留白，总时长控制到指定值",
+     "url": "https://x.com/Elleelledu/status/2131765441995719160",
+     "engagement": {
+      "likes": 172,
+      "bookmarks": 269,
+      "reposts": 16,
+      "quotes": 4,
+      "replies": 11
+     }
+    },
+    {
+     "id": "C138",
+     "scenario": "F",
+     "title": "让浏览器 Agent 在 Google Flow 批量图生视频：指定 Veo 3.1 - Lite 的画幅、分辨率、时长和数量，优先单首帧、只在少数情况用首尾帧，动作克制，保留原生环境音",
+     "url": "https://x.com/Elleelledu/status/2131765441995719160",
+     "engagement": {
+      "likes": 172,
+      "bookmarks": 269,
+      "reposts": 16,
+      "quotes": 4,
+      "replies": 11
+     }
+    }
+   ],
+   "block_judgements": {
+    "2131390518462705732 @DotComParker": [
+     {
+      "block": "“Copy-paste prompt:” 第 1 处（1. AI clipping pages）",
+      "decision": "已在库",
+      "entry": "C097"
+     },
+     {
+      "block": "“Copy-paste prompt:” 第 2 处（2. AI UGC video ads）",
+      "decision": "补录入库",
+      "entry": "C099",
+      "reason": "完整、可复用的提示词原文"
+     },
+     {
+      "block": "“Copy-paste prompt:” 第 3 处（3. Prompt packs and templates）",
+      "decision": "补录入库",
+      "entry": "C100",
+      "reason": "完整、可复用的提示词原文"
+     },
+     {
+      "block": "“Copy-paste prompt:” 第 4 处（4. AI newsletters）",
+      "decision": "补录入库",
+      "entry": "C101",
+      "reason": "完整、可复用的提示词原文"
+     },
+     {
+      "block": "“Copy-paste prompt:” 第 5 处（5. AI market research briefs）",
+      "decision": "已在库",
+      "entry": "C098"
+     },
+     {
+      "block": "“Copy-paste prompt:” 第 6 处（6. AI reselling research）",
+      "decision": "补录入库",
+      "entry": "C102",
+      "reason": "完整、可复用的提示词原文"
+     },
+     {
+      "block": "“Copy-paste prompt:” 第 7 处（7. AI lead gen and appointment setting）",
+      "decision": "补录入库",
+      "entry": "C103",
+      "reason": "完整、可复用的提示词原文"
+     },
+     {
+      "block": "“Copy-paste prompt:” 第 8 处（8. Websites and apps for local businesses）",
+      "decision": "补录入库",
+      "entry": "C104",
+      "reason": "完整、可复用的提示词原文"
+     },
+     {
+      "block": "“Copy-paste prompt:” 第 9 处（9. AI-built apps and micro-tools）",
+      "decision": "补录入库",
+      "entry": "C105",
+      "reason": "完整、可复用的提示词原文"
+     },
+     {
+      "block": "“Copy-paste prompt:” 第 10 处（10. AI agents and automations sold to businesses）",
+      "decision": "补录入库",
+      "entry": "C106",
+      "reason": "完整、可复用的提示词原文"
+     },
+     {
+      "block": "文章末尾 “The master prompt:” 之后一段",
+      "decision": "补录入库",
+      "entry": "C107",
+      "reason": "完整、可复用的提示词原文；不属于 10 处 “Copy-paste prompt:”，但是同一篇文章里的另一条完整提示词"
+     }
+    ],
+    "2131667061084446925 @0xCodez": [
+     {
+      "block": "[0]",
+      "decision": "补录入库",
+      "entry": "C108",
+      "reason": "完整的中途引导提示词（带具体例子的示范）"
+     },
+     {
+      "block": "[1]",
+      "decision": "补录入库",
+      "entry": "C109",
+      "reason": "完整、可复用的代码动画提示词"
+     },
+     {
+      "block": "[2]",
+      "decision": "补录入库",
+      "entry": "C110",
+      "reason": "短但完整的两方案比较模板；末尾“Copy”为按钮文字，未计入"
+     },
+     {
+      "block": "[3]",
+      "decision": "补录入库",
+      "entry": "C111",
+      "reason": "短但完整的 /goal 模板；末尾“Copy”为按钮文字，未计入"
+     },
+     {
+      "block": "[4]",
+      "decision": "补录入库",
+      "entry": "C112",
+      "reason": "完整的 AGENTS.md 工作方式片段；与 C064 同一组三条规则，但 C064 是 OpenAI 指南原文，本条为作者改写版"
+     },
+     {
+      "block": "[5]",
+      "decision": "补录入库",
+      "entry": "C113",
+      "reason": "短但完整的设计简报模板；末尾“Copy”为按钮文字，未计入"
+     },
+     {
+      "block": "[6]",
+      "decision": "补录入库",
+      "entry": "C114",
+      "reason": "完整的自审提示词"
+     },
+     {
+      "block": "[7]",
+      "decision": "补录入库",
+      "entry": "C115",
+      "reason": "短但完整的 Persistent 限时任务模板"
+     },
+     {
+      "block": "[8]",
+      "decision": "不入库",
+      "reason": "模型迁移的命令与配置说明（$openai-docs、模型名和参数改法），不是提示词"
+     },
+     {
+      "block": "[9]",
+      "decision": "不入库",
+      "reason": "[6] 自审提示词的缩写版，与本次补录的完整版实质相同"
+     },
+     {
+      "block": "[10]",
+      "decision": "已在库",
+      "entry": "C092"
+     },
+     {
+      "block": "[11]",
+      "decision": "补录入库",
+      "entry": "C116",
+      "reason": "完整的一镜到底视频提示词（文章注明略有改写）"
+     },
+     {
+      "block": "[12]",
+      "decision": "补录入库",
+      "entry": "C117",
+      "reason": "短但完整的 GOAL/CONTEXT/BOUNDARY/VERIFY 模板；与 C092 同一写法，C092 是实例、本条是空模板；末尾“Copy”为按钮文字，未计入"
+     },
+     {
+      "block": "[13]",
+      "decision": "补录入库",
+      "entry": "C118",
+      "reason": "短但完整的视频拆解模板；末尾“Copy”为按钮文字，未计入"
+     },
+     {
+      "block": "[14]",
+      "decision": "不入库",
+      "reason": "Responses API 调用音频的 Python 代码，其中的提问是嵌在代码里的示例"
+     },
+     {
+      "block": "[15]",
+      "decision": "已在库",
+      "entry": "C094"
+     },
+     {
+      "block": "[16]",
+      "decision": "已在库",
+      "entry": "C093"
+     },
+     {
+      "block": "[17]",
+      "decision": "补录入库",
+      "entry": "C119",
+      "reason": "完整的“先弄清意图”提示词；末尾“Copy”为按钮文字，未计入"
+     },
+     {
+      "block": "[18]",
+      "decision": "不入库",
+      "reason": "Responses API 调用视频的 Python 代码，其中的提问是嵌在代码里的示例"
+     },
+     {
+      "block": "[19]",
+      "decision": "不入库",
+      "reason": "Codex CLI 安装与切换模型的命令"
+     },
+     {
+      "block": "[20]",
+      "decision": "补录入库",
+      "entry": "C120",
+      "reason": "短但完整的行为约定（允许模型反驳）"
+     },
+     {
+      "block": "[21]",
+      "decision": "补录入库",
+      "entry": "C121",
+      "reason": "完整的 AGENTS.md 审计提示词（完整版）"
+     },
+     {
+      "block": "[22]",
+      "decision": "补录入库",
+      "entry": "C122",
+      "reason": "完整的落地页设计提示词（设计简报模板的实例）"
+     },
+     {
+      "block": "[23]",
+      "decision": "补录入库",
+      "entry": "C123",
+      "reason": "短但完整的录音审阅模板；末尾“Copy”为按钮文字，未计入"
+     },
+     {
+      "block": "[24]",
+      "decision": "不入库",
+      "reason": "[21] AGENTS.md 审计提示词的缩写版，与本次补录的完整版实质相同"
+     },
+     {
+      "block": "[25]",
+      "decision": "补录入库",
+      "entry": "C124",
+      "reason": "完整的两方案比较实例；末尾“Copy”为按钮文字，未计入"
+     },
+     {
+      "block": "[26]",
+      "decision": "补录入库",
+      "entry": "C125",
+      "reason": "短但完整的睡前批量交代模板；末尾“Copy”为按钮文字，未计入"
+     }
+    ],
+    "2131767814860001647 @51bodila": [
+     {
+      "block": "[0]",
+      "decision": "已在库",
+      "entry": "C091"
+     },
+     {
+      "block": "[1]",
+      "decision": "补录入库",
+      "entry": "C126",
+      "reason": "完整的财报电话会分析提示词"
+     },
+     {
+      "block": "[2]",
+      "decision": "补录入库",
+      "entry": "C127",
+      "reason": "完整的盘前研究简报提示词"
+     },
+     {
+      "block": "[3]",
+      "decision": "补录入库",
+      "entry": "C128",
+      "reason": "完整的夜间记账整理提示词"
+     },
+     {
+      "block": "[4]",
+      "decision": "已在库",
+      "entry": "C089"
+     },
+     {
+      "block": "[5]",
+      "decision": "不入库",
+      "reason": "交易仓库的克隆、安装和运行命令"
+     },
+     {
+      "block": "[6]",
+      "decision": "补录入库",
+      "entry": "C129",
+      "reason": "短但完整的中途引导模板"
+     },
+     {
+      "block": "[7]",
+      "decision": "已在库",
+      "entry": "C090"
+     },
+     {
+      "block": "[8]",
+      "decision": "不入库",
+      "reason": "讲解 AGENTS.md 与技能目录结构的说明文字和目录示意，不是提示词"
+     },
+     {
+      "block": "[9]",
+      "decision": "补录入库",
+      "entry": "C130",
+      "reason": "完整的设置教练提示词"
+     },
+     {
+      "block": "[10]",
+      "decision": "补录入库",
+      "entry": "C131",
+      "reason": "完整的策略评审团队提示词（研究性检验，明确禁止下单）"
+     },
+     {
+      "block": "[11]",
+      "decision": "补录入库",
+      "entry": "C132",
+      "reason": "完整的量化研究助手提示词（研究用途，明确禁止下单）"
+     },
+     {
+      "block": "[12]",
+      "decision": "不入库",
+      "reason": "Codex 安装和克隆仓库的命令"
+     },
+     {
+      "block": "[13]",
+      "decision": "补录入库",
+      "entry": "C133",
+      "reason": "完整的 Codex 设置助手提示词"
+     }
+    ],
+    "2131765441995719160 @Elleelledu": [
+     {
+      "block": "[0]",
+      "decision": "已在库",
+      "entry": "C095"
+     },
+     {
+      "block": "[1]",
+      "decision": "补录入库",
+      "entry": "C134",
+      "reason": "完整的中文生图提示词"
+     },
+     {
+      "block": "[2]",
+      "decision": "补录入库",
+      "entry": "C136",
+      "reason": "完整的 FFmpeg 剪辑合成指令（写给 Agent 的提示词）"
+     },
+     {
+      "block": "[3]",
+      "decision": "补录入库",
+      "entry": "C137",
+      "reason": "完整的即梦 CLI 配音与配乐指令"
+     },
+     {
+      "block": "[4]",
+      "decision": "已在库",
+      "entry": "C096"
+     },
+     {
+      "block": "[5]",
+      "decision": "补录入库",
+      "entry": "C135",
+      "reason": "完整的英文生图提示词（与中文版同一画面，英文原文，另附中文译文）"
+     },
+     {
+      "block": "[6]",
+      "decision": "不入库",
+      "reason": "让 Agent 检查并安装即梦 CLI、登录授权的安装步骤，不是创作类提示词；所属文章已作为入库来源，资源索引不再重复记"
+     },
+     {
+      "block": "[7]",
+      "decision": "补录入库",
+      "entry": "C138",
+      "reason": "完整的 Google Flow 批量图生视频指令"
+     }
+    ]
+   },
+   "other_posts_check": [
+    "今天已入库的另外两个原帖：@dotey 2131909617349480880（提示词在作者回复 2131913414515544465，只有一条长提示词，已入 C087）；@leaf_sanren 2131743769091535250（正文只有一条提示词，已入 C088）。两者的作者回复里没有其他提示词。",
+    "引用 @leaf_sanren 的 @CopperForgeAI 2131788169511371058 给出了情绪追踪提示词的扩写版，但赞 26、收藏 31，未过门槛，不在本次范围。",
+    "@zodchiii 文章 2131720490419146785 今天被记入资源索引，没有入库任何一条；其中有几条两三行到几行的短提示词，但不属于“只入了一部分”，本次未改。",
+    "@noisyb0y1 文章 2131376779239600148 今天记入资源索引，代码块多为清单和示例代码，末尾有一条任务说明，未入库。",
+    "今天搜索结果里作为引用/被引用帖出现、但本身不在采集窗口内的旧文章（如 @kaijucode 2127382946260586752、Harness/Loop/Graph 文章 2129927765109416007、@choopyplug1 2124533429123322065、@s4yonnara 2119777956423700863 等）含多条提示词或 Bot 指令，今天没有处理，也没有写入 seen_ids；本次未入库，留待之后评估。"
+   ],
+   "seen_ids": "无变化",
+   "resource_index": "无变化",
+   "backup": "/workspace/prompt-library/backup/pre-supplement-2026-12-13/"
+  }
+ ]
+}

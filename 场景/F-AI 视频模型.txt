@@ -1,6 +1,6 @@
 # F AI 视频模型
 
-共 6 条 · 状态：已入库
+共 14 条 · 状态：已入库
 
 ## C049 · 15 秒日漫动作片：按秒切 9 段的单条视频提示词（Grok Imagine）
 
@@ -8,7 +8,8 @@
 - 链接：https://x.com/minchoi/status/2129440088258118035
 - 提示词所在回复：https://x.com/minchoi/status/2129440314985255295
 - 发布时间：2026-12-06 12:57（Asia/Shanghai）
-- 互动快照：主帖 赞 219 · 收藏 113 · 转 16；提示词所在回复 赞 29 · 收藏 45 · 转 5（抓取于 2026-12-09 约 11:58–12:05（Asia/Shanghai））
+- 互动快照：主帖 赞 228 · 收藏 122 · 转 17 · 引用 8 · 回复 44；提示词所在回复 赞 31 · 收藏 50 · 转 5 · 引用 2 · 回复 4（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：F AI 视频模型
 
 **好在哪里**：开头一行把时长、画幅、帧率、画风和“不要文字/标志/水印”全部定下；场景、主角、敌人分块写外观，并明确“脸、服装、刀全程一致”；动作按 0–1 秒到 14–15 秒逐段写镜头和动作，节奏有起伏（9–10 秒留一拍寂静）；最后单列镜头语言和音效，音效段写清“不要音乐、对白、旁白”。
@@ -116,7 +117,8 @@ AUDIO: {{音效清单}}. No music, no dialogue, no voiceover.
 - 作者：岚叔 @lanshu
 - 链接：https://x.com/lanshu/status/2129969467157623154
 - 发布时间：2026-12-08 00:01（Asia/Shanghai）
-- 互动快照：主帖 赞 80 · 收藏 112 · 转 10（抓取于 2026-12-09 约 11:58–12:05（Asia/Shanghai））
+- 互动快照：主帖 赞 83 · 收藏 120 · 转 11 · 引用 7 · 回复 14（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：F AI 视频模型
 
 **好在哪里**：这是一篇三家视频模型横评用的统一提示词，每条都写到可检验的细节：动作发生在第几秒、几滴液珠、绕拍多少度、哪只手握棍、屏幕上必须出现哪几个字且不能乱码、全程不要 BGM。这些可检验的点正好是作者用来打分的依据，写法值得学：把“想要的效果”写成能逐项核对的事件。
@@ -179,7 +181,8 @@ Young Chinese male swordsman standing in three-quarter knee-up pose on a clean s
 - 作者：Eric @LiEvancool
 - 链接：https://x.com/LiEvancool/status/2130585091932045487
 - 发布时间：2026-12-09 16:47（Asia/Shanghai）
-- 互动快照：主帖 赞 688 · 收藏 953 · 转 71（抓取于 2026-12-10 约 11:56–12:10（Asia/Shanghai））
+- 互动快照：主帖 赞 983 · 收藏 1461 · 转 100 · 引用 35 · 回复 91（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：F AI 视频模型
 
 **好在哪里**：作者先统计了 205 条爆款词、用 ffprobe 实测了 8 条成片，母版的写法都从实测出发：时长统一写“严格 10 秒、24fps”（文章实测 Muse 不认 15 秒 4K 之类的规格）；每条按秒分 3-4 个动作节拍；用参考图锁定人物，多段剧情用逐字复用的“恒定主角与道具锁定”段防换脸；带货母版锁死产品标签文字、不许镜像；每条都以“禁止”清单收尾。最后两段把流派选择和素材体检也写成了指令。
@@ -358,7 +361,8 @@ Forbidden: model-like glamorous face, heavy makeup, warped product label, mirror
 - 作者：Eris Create Lab @Eris_Create_Lab
 - 链接：https://x.com/Eris_Create_Lab/status/2131225609489793165
 - 发布时间：2026-12-11 11:12（Asia/Shanghai）
-- 互动快照：主帖 赞 734 · 收藏 649 · 转 87（抓取于 2026-12-12 约 12:01–12:06（Asia/Shanghai））
+- 互动快照：主帖 赞 939 · 收藏 929 · 转 114 · 引用 72 · 回复 17（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：F AI 视频模型
 
 **好在哪里**：先把参考图当“角色标准资料”并逐项列出要保持的特征，防止角色漂移；再按 0–15 秒分段写动作、镜头和转场，用 BPM150 和“闪切对齐重音”给出剪辑节奏；结尾用“不要”清单（CG 人偶感、形变、换装、远景）收口。九要素里目标、输入、约束、格式都很完整，附 15 秒成片可对照。
@@ -672,7 +676,8 @@ Experimental Electro, Hyperpop, Glitch Hop, Industrial Bass, Breakbeat.
 - 作者：Eian @EianLu
 - 链接：https://x.com/EianLu/status/2129928160615801086
 - 发布时间：2026-12-07 21:17（Asia/Shanghai）
-- 互动快照：主帖 赞 30 · 收藏 30 · 转 8（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 30 · 收藏 30 · 转 8 · 引用 1 · 回复 11（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：F AI 视频模型
 
 **好在哪里**：首尾帧模式下把中间过程写死：先描述首帧和尾帧，再规定“从头到尾都是同样的东西，设计一样，朝向也一样”，镜头只做一个平稳动作（推近并下降），时间线按 0.0–1.0、1.0–4.5、4.5–6.0 秒分段写画面变化，最后用限制清单限定人数、动物、不要变形和不要文字水印。
@@ -727,7 +732,8 @@ Experimental Electro, Hyperpop, Glitch Hop, Industrial Bass, Breakbeat.
 - 作者：Kōda @aimikoda
 - 链接：https://x.com/aimikoda/status/2131835172991443284
 - 发布时间：2026-12-13 03:34（Asia/Shanghai）
-- 互动快照：主帖 赞 275 · 收藏 185 · 转 18（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 830 · 收藏 588 · 转 66 · 引用 6 · 回复 45（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：F AI 视频模型
 
 **好在哪里**：先锁定参考图为角色身份和最终外观的唯一依据；把“冲击”定为全片原则，逐段写部件如何高速飞入、碰撞、带动身体反应；镜头被同一股力量影响，并规定冲击瞬间的镜头反应；写清升级节奏、结尾姿势，最后用一长串负面清单排除剪辑、慢动作、漂浮组装、损伤、文字、标志和背景音乐。
@@ -853,5 +859,688 @@ No cuts, no slow motion, {{其他负面清单}}
 **适用模型**：HappyWan（原帖）；作者说最适合穿盔甲的角色
 
 **状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C138 · 让浏览器 Agent 在 Google Flow 批量图生视频：指定 Veo 3.1 - Lite 的画幅、分辨率、时长和数量，优先单首帧、只在少数情况用首尾帧，动作克制，保留原生环境音
+
+- 作者：图图 Elle @Elleelledu
+- 链接：https://x.com/Elleelledu/status/2131765441995719160
+- 发布时间：2026-12-12 22:57（Asia/Shanghai）
+- 互动快照：主帖 赞 248 · 收藏 408 · 转 27 · 引用 4 · 回复 19（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：F AI 视频模型
+
+**好在哪里**：把图生视频的操作经验和参数一起写给 Agent：明确模型、画幅、分辨率、时长和生成数量；根据作者实测，优先只用开始帧、结束留空，只有少数同机位简单推进或拉焦才用首尾帧；列出要避免的多余动作（满屏花瓣雨、蜡烛浓烟、无关生物飞入），并要求保留原生环境音。
+
+**原文（原语言，逐字保留）**
+
+```
+分镜图已经拖进 Google Flow 的「上传的内容」了。
+请用 Veo 3.1 - Lite（16:9、720p、8 秒、x1）批量生成并下载到本地：
+1. 优先只填「开始」单首帧、「结束」留空，
+只有极少数同机位简单推进或拉焦才用首尾帧；
+2. 动作克制自然，不要满屏假花瓣雨、不要蜡烛冒浓烟、
+不要多飞进来无关生物；
+3. 保留原生环境音。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[7]，附录第 4 条“拖完图后让浏览器 Agent 批量跑 Google Flow”），中文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+分镜图已经拖进 Google Flow 的「上传的内容」了。
+请用 {{模型}}（{{画幅}}、{{分辨率}}、{{时长}}、{{数量}}）批量生成并下载到本地：
+1. 优先只填「开始」单首帧、「结束」留空，只有{{例外情况}}才用首尾帧；
+2. 动作克制自然，{{不要出现的画面}}；
+3. 保留原生环境音。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Google Flow（Veo 3.1 - Lite），经 Antigravity 浏览器 Agent 调用（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C142 · 10 秒竖屏健身房 UGC 视频：用 @image1 锁定人物身份，按 0:00-0:03.5 等时间段写三个节拍和硬切，末尾列出声音与排除项
+
+- 作者：MAX @maxxmalist
+- 链接：https://x.com/maxxmalist/status/2130456123563991148
+- 发布时间：2026-12-09 08:14（Asia/Shanghai）
+- 互动快照：主帖 赞 387 · 收藏 1108 · 转 32 · 引用 7 · 回复 10（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：F AI 视频模型
+
+**好在哪里**：参考图生视频的写法很完整：先给参考图分配角色（@image1 只负责脸、雀斑、身材、发型、服装，忽略背景），再按时间段写节拍，每段一个动作、镜头几乎不动，最后分别写画面质感、环境声和一串“no …”排除项。可按文章建议替换场景、动作和声音。
+
+**原文（原语言，逐字保留）**
+
+```
+realistic 10-second vertical 9:16 iphone gym clip featuring the woman from @image1. @image1 = exclusive reference for her face, freckles, body proportions, messy ponytail and outfit, ignore its background. setting: real commercial gym with dark walls, black rubber flooring, dumbbell racks, wall mirrors and overhead fluorescent lights reflecting off metal frames. 0:00-0:03.5: medium handheld shot, camera nearly still. she stands beside a black dumbbell rack, wipes a light trace of sweat near her collarbone with the back of her wrist and shifts her weight onto one hip while catching her breath. 0:03.5-0:07.5: hard cut to a slightly closer static angle. she grips a single matte black hex dumbbell and does two slow, controlled hammer curls with natural forearm tension and subtle fabric creasing across her ribs. 0:07.5-0:10: hard cut to a wider static shot. she sets the dumbbell down on a black bench, exhales and glances briefly toward the camera as the clip ends. visuals: unpolished smartphone footage, real pores, light perspiration on her shoulders, natural shadows, imperfect framing. audio: realistic gym ambience, low ventilation hum, distant weight plates clinking, shoe rubber scuffs, fabric rustling, natural breathing. no dialogue, no music, no captions, no text, no logos, no beauty filters, no skin smoothing.
+```
+
+**中文译文**
+
+```
+真实感的 10 秒竖屏 9:16 iPhone 健身房短片，主角是 @image1 中的女性。@image1 = 她的脸、雀斑、身体比例、凌乱马尾和服装的唯一参考，忽略它的背景。场景：真实的商业健身房，深色墙面、黑色橡胶地面、哑铃架、墙面镜子，头顶的日光灯在金属框架上反光。0:00-0:03.5：中景手持镜头，镜头几乎不动。她站在黑色哑铃架旁，用手背擦去锁骨附近的一点汗，重心移到一侧胯部，同时喘着气。0:03.5-0:07.5：硬切到稍近一些的固定角度。她握着一只哑光黑色六角哑铃，做两次缓慢、受控的锤式弯举，前臂自然用力，肋骨处的衣物有细微褶皱。0:07.5-0:10：硬切到更宽的固定镜头。她把哑铃放在黑色长凳上，呼出一口气，短片结束时朝镜头短暂一瞥。画面：不加修饰的手机拍摄画面，真实毛孔，肩上有轻微汗水，自然阴影，构图不完美。声音：真实的健身房环境声，低沉的通风声，远处杠铃片的碰撞声，鞋底橡胶的摩擦声，衣物窸窣声，自然的呼吸声。无对白，无音乐，无字幕，无文字，无标志，无美颜滤镜，无磨皮。
+```
+
+**原文说明**：原文取自该帖 X 文章第 3 部分“full 10-second gym prompt”的代码块 [4]，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+realistic {{时长}}-second vertical {{画幅}} iphone {{场景}} clip featuring the {{人物}} from @image1. @image1 = exclusive reference for {{身份要素}}, ignore its background. setting: {{场景细节}}. 0:00-{{t1}}: {{节拍 1}}. {{t1}}-{{t2}}: hard cut to {{节拍 2}}. {{t2}}-{{结束}}: hard cut to {{节拍 3}}. visuals: {{画面质感}}. audio: {{环境声}}. no dialogue, no music, no captions, no text, no logos, no beauty filters, no skin smoothing.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：HappyWan（Higgsfield，参考模式，文章所述）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C144 · TVC 流体与固态微距镜头的 5 块通用公式：1000fps 微距慢动作与顶部留白、主体与真实质地、8 秒内单一连续动作、硬性禁词、控音后缀，附奶浪和切苹果糖两个范例
+
+- 作者：Serena 木瓜 @369Serena
+- 链接：https://x.com/369Serena/status/2129845197198827522
+- 另见于：@noahduck283 https://x.com/noahduck283/status/2129909889636114584（观察池中引用该原文章的帖子）
+- 发布时间：2026-12-07 15:47（Asia/Shanghai）
+- 互动快照：主帖 赞 2187 · 收藏 4519 · 转 271 · 引用 77 · 回复 132（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：F AI 视频模型
+
+**好在哪里**：把商业微距镜头拆成五块可替换的结构：画幅与背景留白、主体质地、单一动作、排除项（无手、杯、文字、水印）和只保留拟音的声音要求；两个范例分别展示饮品与固体食物的写法，并写明卫生细节（戴手套、不接触食物）。
+
+**原文（原语言，逐字保留）**
+
+```
+【5 块通用公式】
+[1000fps 微距慢动作 + 比例 + 高反差哑光底 + 顶部留白 26% 放字] + [主体与真实质地] + [8 秒内只做 1 个单一连续动作] + [硬性禁词：ZERO hands/cups/text/watermarks] + [控音后缀]
+
+【饮品奶浪范例（9:16 · x1）】
+Commercial 1000fps macro slow-motion beverage shot, 9:16 vertical. Warm muted cream-sandstone matte backdrop with 45-degree side light, clean uncluttered top 26% for typography. A massive, glossy pure ivory fresh milk wave surges smoothly upward from a continuous bottom milk base under real gravity, filling 70% of the frame with crisp droplets. STRICTLY NOT white-on-white, ZERO bottles, ZERO cups, ZERO hands, no text, no watermarks. Pure close-up dry ASMR foley ONLY: lush thick milk wave surge and soft droplets, strictly NO background music, NO piano, NO voices.
+
+【固体切苹果糖范例（9:16 · x3）】
+Single unbroken 1000fps macro slow-motion food shot, 9:16 vertical. Deep crimson matte backdrop, clean top 26% for text, 100% bone-dry pale maple wood board. A whole red Fuji candied apple with perfectly smooth mirror-glossy ruby hard sugar glaze on a long wooden stick. A hand wearing a clean food-grade disposable glove grips ONLY the very top end of the stick with a 6cm air gap — ZERO contact with the apple. A stainless-steel chef knife makes ONE clean off-center vertical slice, shattering the thin glass sugar shell and revealing pure white seedless apple flesh. ZERO bare skin, ZERO nails, ZERO apple seeds, ZERO bumpy glaze, no text. Pure close-up ASMR foley ONLY: loud glassy sugar crack and crisp fresh apple slice, strictly NO music, NO piano, NO voices.
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @369Serena 原帖 X 文章《真干货 | Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片》的“精细提示词 #3”代码块，中文原文，逐字保留。观察池里由 @noahduck283 的帖 https://x.com/noahduck283/status/2129909889636114584 引用该原文章（2026-12-09 进观察池），本次从原作者处入库。
+
+**可复用模板**
+
+```
+【5 块通用公式】
+[1000fps 微距慢动作 + {{画幅}} + {{背景底色}} + 顶部留白 {{比例}} 放字] + [主体与真实质地] + [{{时长}} 内只做 1 个单一连续动作] + [硬性禁词：ZERO {{排除项}}] + [控音后缀]
+
+【{{产品}}范例（{{画幅}} · {{数量}}）】
+{{按公式写出的完整英文提示词}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　✓示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Google Flow（Veo 3.1，作者所述）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C211 · 数字人口播视频：竖屏 9:16 手机自拍一镜到底，写清语气、语速、手势、中文台词只说一遍且一字不差，禁止字幕水印和背景音乐
+
+- 作者：Leaf Yeah! @leaf_sanren
+- 链接：https://x.com/leaf_sanren/status/2132104281272861177
+- 发布时间：2026-12-13 21:24（Asia/Shanghai）
+- 互动快照：主帖 赞 815 · 收藏 1533 · 转 115（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）
+- 场景：F AI 视频模型
+
+**好在哪里**：让定妆照开口说话的表演提示词：场景和表演用英文写、台词用中文写且不加引号（作者踩过“中文写场景会被烧成字幕”的坑）；规定情绪、语速、手势，台词“只说一遍，一字不差，不添加任何内容”，说完微笑保持不动；固定取景、真实皮肤、无美颜、只有室内声；结尾集中列出禁止项（文字、字幕、水印、背景音乐）。
+
+**原文（原语言，逐字保留）**
+
+```
+Vertical 9:16 phone selfie talking-head video, one continuous shot. The man from the first frame sits on his sofa and talks directly to his phone's front camera like a casual Chinese creator vlog, relaxed and genuine, medium pace, with a small natural smile and one easy hand gesture rising into frame. Natural casual Mandarin Chinese male voice, warm, conversational, with tiny natural pauses between phrases. The person says exactly, in Mandarin Chinese: 会员每个月送的积分，其实能直接做数字人。今天我就用谷歌全家桶，给大家跑一遍。 The speaker says the line exactly once, word for word, nothing added, then smiles and holds still. Static phone framing with tiny natural micro-movements, real skin, no beauty filter, natural room sound only. Absolutely no text, no captions, no subtitles, no watermark, no background music.
+```
+
+**中文译文**
+
+```
+竖屏 9:16 手机自拍口播视频，一个连续镜头。第一帧中的男子坐在自己的沙发上，对着手机前置摄像头说话，像一个随意的中文创作者 vlog，放松而真诚，语速中等，带着自然的浅笑，一只手自然地抬入画面做手势。自然随意的中文男声，温暖、像聊天，短语之间有细小的自然停顿。人物用普通话准确地说：会员每个月送的积分，其实能直接做数字人。今天我就用谷歌全家桶，给大家跑一遍。说话人把这句台词只说一遍，一字不差，不添加任何内容，然后微笑并保持不动。手机固定取景，带细微的自然微动，真实皮肤，无美颜滤镜，只有自然的室内声音。绝对不要文字、不要字幕、不要说明文字、不要水印、不要背景音乐。
+```
+
+**原文说明**：原文取自 @leaf_sanren 的 X 文章《超详细｜GPT-6.3 + Google Pro零成本做数字人》中的代码块，逐字保留。该文章同时被 X 早报 2026-12-14 收录。 取第 04 节“Flow 出片”的代码块。
+
+**可复用模板**
+
+```
+竖屏 9:16 手机自拍口播视频，一个连续镜头。第一帧中的{{人物}}坐在{{场景}}，对着手机前置摄像头说话，像一个随意的{{语言}}创作者 vlog，{{情绪}}，语速{{速度}}，带着自然的浅笑，{{手势}}。{{声音描述}}。人物用{{语言}}准确地说：{{台词}}。说话人把这句台词只说一遍，一字不差，不添加任何内容，然后微笑并保持不动。固定取景，带细微的自然微动，真实皮肤，无美颜滤镜。绝对不要文字、不要字幕、不要水印、不要背景音乐。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Omni 1.2 Flash（Google Flow 首帧生视频，作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+## C218 · HappyWan / Seedance 2.5 角色展示 45 秒一镜到底：角色参考图锁定外观，连续姿态编排，高速环绕与反向运动制造视差，结尾英雄构图，禁止剪切变形等
+
+- 作者：Kōda @aimikoda
+- 链接：https://x.com/aimikoda/status/2132052401653711352
+- 发布时间：2026-12-13 17:57（Asia/Shanghai）
+- 互动快照：主帖 赞 210 · 收藏 118 · 转 16（抓取于 2026-12-14 约 12:00（Asia/Shanghai））
+- 早报/周报：X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）
+- 场景：F AI 视频模型
+
+**好在哪里**：角色展示长镜头的完整提示词：开头用 @[character ref] 锁定唯一外观参考并列出会漂移的各项特征；把角色动作写成连续编排，并要求头发衣物随动量反应；镜头部分按时间顺序写开场、中段和结尾，列举多种高速运镜，要求镜头与角色动作同步、反向运动制造视差；控制节奏（短暂停留后突然加速），结尾给出英雄构图和直视镜头；最后集中列出禁止项。与库内 C085（同作者的盔甲组装变身长镜头）是同一写法的不同主题。
+
+**原文（原语言，逐字保留）**
+
+```
+Use @[character ref] as the exact and only appearance reference for the character. Preserve the face, hairstyle, body proportions, outfit, accessories, materials, colors and overall visual style exactly.
+
+Create an extremely kinetic and cinematic character showcase in a seamless, minimal three-dimensional space. The character is fully formed from the beginning.
+
+The character performs a continuous, evolving choreography of distinctive and visually striking poses. Sharp body turns, fluid weight shifts, expressive arm movements, deliberate hand gestures, dynamic footwork, shoulder rotations, head tilts and changes in gaze. Every pose flows naturally into the next. Adapt the choreography to the character's personality, appearance and existing accessories. Hair and clothing react dynamically to physical momentum.
+
+Begin immediately with a high-speed ground-level camera sweep past the character's feet, spiraling upward around the body into a dramatic full-body composition. As the character shifts weight and changes pose, the camera abruptly redirects into an extreme Dutch-angle counter-orbit, rapidly closing the distance toward the face before sweeping past the shoulder.
+
+Continuously alternate between explosive acceleration, precise reframing, momentary compositional emphasis and immediate redirection. Combine high-speed orbital sweeps, worm's-eye rises, overhead dives, tight corkscrew trajectories, aggressive push-ins, rapid pullbacks, lateral fly-bys and dramatic perspective shifts.
+
+Synchronize camera trajectories with the character's movements. Counter-orbit against body rotations, accelerate along extended limbs, sweep beneath expressive gestures and reverse direction as the character changes orientation. Use opposing movements to generate intense parallax and exaggerated spatial depth.
+
+Explore the character from constantly evolving perspectives. Rapidly transition between full-body silhouettes, extreme low-angle portraits, overhead compositions, profile views, intimate facial close-ups and macro details of the eyes, hands, hair, clothing and accessories. Approach surfaces at high speed, skim past intricate details and immediately pull away into expansive compositions.
+
+The character actively interacts with the moving camera, following it with their eyes, turning toward it, looking away and reconnecting through unexpected angles. Alternate between elegant, powerful, playful, mysterious and confident poses as appropriate to the character's personality. Maintain expressive facial animation and natural physical transitions.
+
+Use brief moments of compositional clarity to emphasize particularly striking poses, followed by sudden bursts of camera acceleration. Never linger unnecessarily. Camera speed remains exceptionally high, with controlled deceleration only when needed to establish a strong composition.
+
+Continuously reinvent the spatial relationship between the character and the camera. Vary orbital radius, rotational direction, elevation, proximity, camera roll and movement intensity. Avoid predictable circular paths and repeated compositions. Every movement reveals a new aspect of the character's design or personality.
+
+Gradually escalate the complexity and intensity of the choreography. Combine rapid character turns with opposing camera spirals, sweeping gestures with extreme perspective changes and expressive poses with dramatic close-range fly-bys. Maintain relentless visual variety throughout the entire 45 seconds.
+
+Finish with an explosive low-to-high counter-orbit, a rapid close-up sweep across the character's face and a dramatic pullback into a powerful full-body hero composition. The character strikes a distinctive signature pose and establishes direct eye contact with the camera at peak momentum.
+
+One continuous, uninterrupted shot. Extremely fast camera choreography, expressive character animation, seamless spatial transitions, powerful parallax and precise composition. Preserve exact character identity and anatomical consistency from every angle.
+
+No cuts, no slow motion, no repetitive turntable rotation, no prolonged static poses, no passive mannequin behavior, no random camera shake, no teleportation, no morphing, no duplicated limbs, no extra props, no character redesign, no text, no logos and no background music.
+```
+
+**中文译文**
+
+```
+使用 @[character ref] 作为该角色精确且唯一的外观参考。严格保留面部、发型、身体比例、服装、配饰、材质、颜色和整体视觉风格。
+
+在一个无缝、极简的三维空间中，创作一段极具动感和电影感的角色展示。角色从一开始就是完整成形的。
+
+角色表演一段连续、不断变化的编排，由独特而引人注目的姿势组成。利落的转身、流畅的重心转移、富有表现力的手臂动作、有意图的手势、动态的步法、肩部转动、头部倾斜和目光变化。每个姿势都自然地过渡到下一个。根据角色的性格、外观和已有配饰调整编排。头发和衣物随身体动量动态反应。
+
+开场立即以高速贴地镜头掠过角色脚边，沿身体螺旋上升，形成一个戏剧性的全身构图。当角色转移重心、变换姿势时，镜头突然转向一次极端荷兰角的反向环绕，迅速拉近到面部，然后掠过肩头。
+
+持续在爆发式加速、精确重构图、短暂的构图强调和立即转向之间交替。结合高速环绕掠过、虫视角度上升、俯冲、紧凑的螺旋轨迹、猛烈推近、快速拉远、横向飞掠和戏剧性的透视变化。
+
+让镜头轨迹与角色动作同步。逆着身体旋转做反向环绕，沿伸展的肢体加速，从富有表现力的手势下方掠过，并在角色改变朝向时反向。利用相反方向的运动制造强烈的视差和夸张的空间纵深。
+
+从不断变化的视角探索角色。在全身剪影、极低角度肖像、俯视构图、侧脸、亲密的面部特写，以及眼睛、手、头发、服装和配饰的微距细节之间快速切换。高速接近表面，掠过精巧的细节，随即拉远进入开阔的构图。
+
+角色主动与移动的镜头互动，用目光跟随它、转向它、移开视线，再从意想不到的角度重新建立联系。根据角色性格，在优雅、有力、俏皮、神秘和自信的姿势之间交替。保持富有表现力的面部动画和自然的身体过渡。
+
+用短暂的构图清晰时刻强调特别出彩的姿势，随后镜头突然爆发加速。绝不无谓停留。镜头速度始终极高，只在需要建立有力构图时才有控制地减速。
+
+不断重新定义角色与镜头之间的空间关系。变化环绕半径、旋转方向、高度、距离、镜头滚转和运动强度。避免可预测的圆形路径和重复的构图。每一次运动都展现角色设计或性格的新一面。
+
+逐步提升编排的复杂度和强度。把角色的快速转身与反向的镜头螺旋结合，把大幅手势与极端透视变化结合，把富有表现力的姿势与戏剧性的近距离飞掠结合。在整个 45 秒内保持不停歇的视觉变化。
+
+以一次爆发性的由低到高反向环绕、一次快速掠过角色面部的特写，以及一次戏剧性的拉远收尾，停在有力的全身英雄构图上。角色摆出独特的标志性姿势，并在动量最高点与镜头直接对视。
+
+一个连续、不间断的镜头。极快的镜头编排、富有表现力的角色动画、无缝的空间过渡、强烈的视差和精确的构图。从每个角度都保持角色身份和身体结构完全一致。
+
+不要剪切，不要慢动作，不要重复的转盘式旋转，不要长时间静止的姿势，不要被动的人体模型式行为，不要随机镜头抖动，不要瞬移，不要变形，不要重复的肢体，不要多余的道具，不要重新设计角色，不要文字，不要 logo，不要背景音乐。
+```
+
+**原文说明**：原文取自 @aimikoda 帖子正文 “Prompt:” 之后的全部内容，英文原文。该帖同时被 X 早报 2026-12-14 收录。
+
+**可复用模板**
+
+```
+使用 @[character ref] 作为该角色精确且唯一的外观参考。严格保留面部、发型、身体比例、服装、配饰、材质、颜色和整体视觉风格。
+
+在一个无缝、极简的三维空间中，创作一段极具动感和电影感的{{展示类型}}。
+
+角色表演一段连续、不断变化的编排，由{{动作类型}}组成。
+
+开场立即以{{开场运镜}}。中段持续在{{运镜方式}}之间交替，让镜头轨迹与角色动作同步。
+
+逐步提升编排的复杂度和强度，在整个 {{时长}} 秒内保持视觉变化。
+
+以{{结尾运镜}}收尾，停在{{结尾构图}}。
+
+一个连续、不间断的镜头。从每个角度都保持角色身份和身体结构完全一致。
+
+不要剪切，不要慢动作，不要变形，不要重复的肢体，不要文字，不要 logo，不要背景音乐。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：HappyWan / Seedance 2.5（帖中标注）
+
+**状态**：已入库（每日采集自动入库：2026-12-14）　**复查日期**：2027-03-14
+
+---
+
+## C288 · Muse Video 2 参考图锁脸：长相发型妆容服装全部照参考图，10 秒一镜到底按秒分段写镜头，甩镜转场不许推迟，全程只有一个人物，附负面词
+
+- 作者：Lonely @Lonely__MH
+- 链接：https://x.com/Lonely__MH/status/2133468463574528289
+- 提示词所在页面：https://x.com/Lonely__MH/status/2133468467932381640
+- 发布时间：2026-12-17 15:44（Asia/Shanghai）
+- 互动快照：主帖 赞 215 · 收藏 202 · 转 18 · 引用 2 · 回复 31（抓取于 2026-12-18 约 11:54–12:20（Asia/Shanghai））；互动快照为主帖（演示帖）；提示词所在的作者回复赞 25、收藏 35
+- 早报/周报：X 早报 2026-12-18「提示词与命令」收录（补录；赞 215、收藏 202）
+- 场景：F AI 视频模型
+
+**好在哪里**：一条用参考图锁定人物一致性的单镜头视频提示词。开头就把长相、发型、妆容、服装全部绑定到参考图，并禁止额外妆容、换脸和改脸型；然后按 0–2s、2–3s、3–5s、5–10s 分段写镜头角度、动作和转场，特别说明 360° 甩镜时旋转的只是镜头和背景、人物保持同一人连续转过去，避免转场变成换人；再规定手持感、景深、皮肤质感和唯一人物，最后给出画幅帧率和一串负面词（复制人、双人、重影、换脸等）。
+
+**原文（原语言，逐字保留）**
+
+```
+一张参考图定人：长相、发型、妆容、服装全部照参考图来，不额外添加妆容细节，不换脸、不改脸型。场景：海边木栈道，日落前金色逆光，海面波光、栏杆与远处灯塔虚化成背景。10 秒一镜到底、绝不切镜：0–2s 低角度仰拍，沿栈道边走边摆；2–3s 卡在音乐重拍上甩手机 360° 旋转转场，带强运动模糊且不许推迟——旋转的只是镜头和背景，人物始终是同一个人、同一个身体连续转过去；3–5s 侧面跟拍与低角度仰拍交替；5–10s 转前置自拍，微笑拨头发，最后看向镜头收尾。全程手持轻微晃动、真实手机抓拍感、浅景深；皮肤保留毛孔与自然油光、不磨皮，海风吹动发丝和衣摆。全程画面里有且只有一个人物。卡点音乐，甩镜瞬间卡重拍。9:16、30fps。负面词：复制人、双人、重影、换脸、服装变化、甩镜推迟、手指错乱、硬切、水印、字幕。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @Lonely__MH 在自己演示帖评论区的回复（“提示词：”之后），中文原文，逐字保留。互动快照记的是演示主帖 https://x.com/Lonely__MH/status/2133468463574528289 （赞 215、收藏 202），回复本身赞 25、收藏 35。X 早报 2026-12-18「提示词与命令」收录。
+
+**可复用模板**
+
+```
+一张参考图定人：长相、发型、妆容、服装全部照参考图来，不额外添加妆容细节，不换脸、不改脸型。场景：[{{场景与光线}}]。10 秒一镜到底、绝不切镜：0–2s [{{镜头与动作}}]；2–3s [{{转场}}]；3–5s [{{镜头}}]；5–10s [{{结尾动作}}]。全程手持轻微晃动、真实手机抓拍感、浅景深；皮肤保留毛孔与自然油光、不磨皮。全程画面里有且只有一个人物。9:16、30fps。负面词：复制人、双人、重影、换脸、服装变化、手指错乱、硬切、水印、字幕。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Muse Video 2（作者所述）
+
+**状态**：已入库（从早报周报补录：2026-12-18）　**复查日期**：2027-03-18
+
+---
+
+## C290 · Kling 4.5 以两张分镜图为首尾帧生成 45 秒手绘 2D 打斗：72 个关键姿势，写明视觉特征、FPV 式镜头、按秒分段的动作与冲击画面切换，以及声音
+
+- 作者：Yun @Yun_HDY
+- 链接：https://x.com/Yun_HDY/status/2133541561375817912
+- 提示词所在页面：https://x.com/Yun_HDY/status/2133541565742428224
+- 发布时间：2026-12-17 20:35（Asia/Shanghai）
+- 互动快照：主帖 赞 940 · 收藏 1006 · 转 70 · 引用 11 · 回复 15（抓取于 2026-12-18 约 11:54–12:20（Asia/Shanghai））
+- 场景：F AI 视频模型
+
+**好在哪里**：一条把分镜图转成连续动作视频的视频模型提示词。它先规定两张分镜图分别对应 00–22 秒和 22–45 秒、各 36 个姿势，阅读顺序为从左到右六列六行，并把 72 幅画定义为关键姿势，让模型据此补全动作；视觉特征部分写清画风、色彩、场景和两个角色的外形与体型差；镜头部分把摄影机设定为“无所畏惧的 FPV 特技飞行员”，说明追逐、冲过头、甩镜等运动方式；动作按 00–07s 到 37–45s 分段，写明每一拍的攻防、方位和画面风格切换（单色撞击画面、石墨笔触、航拍恢复色彩），并精确到 41.65s、43.25s；最后列出声音元素。
+
+**原文（原语言，逐字保留）**
+
+```
+MONSTER RUMBLE — 45-second original hand-drawn 2D action animation. Animate the illustrated choreography as a single immersive full-screen 16:9 fight. The Start frame storyboard contains 36 sequential poses for 00–22s. The End frame storyboard contains 36 sequential poses for 22–45s. Read each sheet left to right, six columns and six rows. Treat all 72 drawings as animation key poses. Expand each pose into an individual full-screen world with fluid connecting action. Begin immediately in close combat and finish in a distant view of the devastated arena.
+
+[VISUAL IDENTITY]
+Raw expressive hand-drawn action animation, broken black ink contours, overlapping pencil construction, powerful gesture poses, dry-brush colour masses, extreme foreshortening. Burning orange sunset, coral clouds, golden fractured stone, indigo spectator stands, monumental stone pillars around a circular arena. Accumulate damage throughout the fight. Dust, cloth and falling rubble retain their momentum. Kai is a compact athletic adult human, spiky ivory hair, sharp focused eyes, bare torso, loose white martial arts trousers, bare feet, long crimson waist sash. Calm, precise, understated expression, clearly drawn eyes, nose and mouth. Brutus is a gigantic muscular upright brown rhinoceros fighter, three times Kai's height, massive shoulders, enormous fists, one curved ivory nasal horn, broad muzzle, fierce eyes and crimson waist cloth. He moves with shocking speed and enormous weight. Maintain recognizable faces and consistent proportions.
+
+[ACTION & CAMERA]
+Dense continuous exchanges in a small number of long connected tracking shots. Every action creates an immediate physical response. Attacks overlap, guards redirect force, bodies compress before launching, cloth follows through. Violent acceleration alternating with abrupt stops, stretched action poses, hard contact and brief impact holds. Camera behaves like a fearless FPV stunt pilot inside the fight: chase at ground level, react a fraction late, overshoot, whip around and accelerate to catch up. Let huge fists and falling stones sweep across the foreground. Use carefully timed viewpoint changes for recognition, danger and decisive contact. Emphasize readable body mechanics and dramatic changes of scale.
+
+[00–07s]
+Open inches from Kai as Brutus's huge right fist misses his face. Kai leans away, ducks the incoming left hook and dives inside. A right body blow flows directly into a left rib hook. Brutus absorbs both and drives his knee upward into Kai's crossed forearms, launching him. Chase the rising Kai. Brutus throws a straight at him midair. Kai plants both soles on the advancing knuckles, compresses his knees, springs off and twists into a spinning heel kick. Brutus blocks beside his jaw. Kai rebounds sideways.
+
+[07–14s]
+Kai touches down, turns sharply and accelerates around Brutus's blind side. Track his feet, then rise behind the giant. Kai lands a right fist against the left ribs, ducks a backward elbow, sprints around the back and kicks the opposite flank. Brutus swings through empty air. Suddenly he stops chasing and anticipates the pattern. Kai repeats his low entry toward the left ribs. Brutus catches Kai's right forearm in his open left hand. Violent stop; the crimson sash and dust continue past them.
+
+[14–22s]
+Brutus hoists Kai by that arm, pivots and slams him into stone. A brief black, ivory and crimson impact drawing. Maintaining the grip, Brutus sprints while dragging Kai through the slabs, carving a trench. Kai braces with his free hand. Brutus plants a foot, rotates and releases Kai toward a massive pillar. Kai crashes through its center. Fly through the opening behind him as the column collapses. Brutus launches past the camera, overtakes airborne Kai and joins both fists overhead. A downward hammer strike drives Kai vertically toward the floor. Plunge after him.
+
+[22–31s]
+Kai hits the ground, creating a circular crater. Brutus lands beside him and punches down through the dust. Sound drops away. Reveal Kai crouching, stopping the giant right fist with his left palm. Stone chips fall in the stillness. He slowly stands beneath the pressure, lifts his head and smiles faintly for the first time. His toes grip fractured stone. Kai redirects the fist outward, slips inside and explodes upward with a right uppercut. Black pencil and white paper, crimson sash accent at contact. Colour returns as Brutus lifts completely off the ground. Kai pursues.
+
+[31–37s]
+Kai throws a left straight in the air. Brutus deflects it and counters with a right elbow. Kai arches away and kicks off his chest with both feet. Both land and immediately launch again. Kai parries a right straight, punches the body, blocks a left hook and converts the skid into a spinning back kick. Brutus blocks. Their right fists collide head-on in a stark monochrome impact drawing. The ground splits radially. Brutus skids left, Kai right.
+
+[37–45s]
+Quiet breathing. Brutus opens his left hand to repeat the earlier catch. Kai lowers his shoulder. Both charge at 39s. Kai deliberately repeats the same right-hand entry, then retracts it just before the fingers close. Slip under the empty grasp, plant the lead foot, rotate through the hips and drive the decisive right punch into the solar plexus at 41.65s. Switch to raw graphite and crimson, invert the silhouettes, dissolve into white. At 43.25s restore sunset colour in a vast aerial view. Brutus lands on the distant left, Kai lowers his fist at center-right. A delayed circular shockwave tears through the ruined arena. Hold the aftermath.
+
+[SOUND]
+sharp air displacement, cloth snaps, heavy body impacts, cracking stone, falling rubble, breath, sudden quiet and thunderous final impact.
+```
+
+**中文译文**
+
+```
+MONSTER RUMBLE — 45 秒原创手绘 2D 动作动画。把图示的动作编排做成一场沉浸式的全屏 16:9 打斗。起始帧分镜图包含 00–22 秒的 36 个连续姿势。结束帧分镜图包含 22–45 秒的 36 个连续姿势。每张图从左到右阅读，六列六行。把全部 72 幅画当作动画关键姿势。把每个姿势扩展成一个独立的全屏世界，并用流畅的衔接动作连接。一开始就进入近身搏斗，最后以被摧毁的竞技场的远景结束。
+
+[视觉特征]
+原始、富有表现力的手绘动作动画，断裂的黑色墨线轮廓，重叠的铅笔构稿线，有力的动态姿势，干刷色块，极端的透视缩短。炽热的橙色日落、珊瑚色云朵、金色的碎裂石块、靛蓝色的观众席、环绕圆形竞技场的巨大石柱。打斗过程中伤害不断累积。尘土、衣物和坠落的碎石保持其运动惯性。Kai 是一名身材紧凑、健壮的成年人类，象牙白的刺猬头，锐利专注的眼睛，赤裸上身，宽松的白色武术裤，赤脚，系着长长的深红色腰带。神情平静、精准、内敛，眼睛、鼻子和嘴清晰可辨。Brutus 是一头巨大、肌肉发达、直立的棕色犀牛斗士，身高是 Kai 的三倍，肩膀宽厚，拳头巨大，鼻上有一只弯曲的象牙色角，口鼻宽阔，眼神凶狠，系着深红色腰布。它的动作快得惊人，同时分量极重。保持可辨认的面部和一致的比例。
+
+[动作与镜头]
+在少数几个连续的长跟拍镜头中进行密集、不间断的交锋。每个动作都会立刻引发身体上的反应。攻击相互重叠，防守改变力的方向，身体在发力前先压缩，衣物随之甩动。猛烈的加速与突然的停顿交替，拉伸的动作姿势，猛烈的撞击和短暂的冲击定格。镜头像一位无所畏惧的 FPV 特技飞行员置身打斗之中：贴地追逐，反应慢半拍，冲过头，猛地转身再加速追上。让巨大的拳头和坠落的石块从前景扫过。在需要识别、制造危险和决定性接触的时刻，使用精心把握时机的视角切换。强调清晰可读的身体力学和戏剧性的尺度变化。
+
+[00–07 秒]
+从距 Kai 几英寸处开场，此时 Brutus 巨大的右拳擦过他的脸。Kai 侧身躲开，低头避过随之而来的左勾拳，俯身冲进内线。一记右拳击腹直接接一记左勾拳打肋。Brutus 硬扛下两拳，抬膝顶向 Kai 交叉的前臂，把他击飞。追逐上升中的 Kai。Brutus 朝半空中的他打出一记直拳。Kai 双脚踩在迎面而来的指节上，屈膝压缩，借力弹起，转身旋出一记回旋后踢。Brutus 在下颌旁挡住。Kai 向侧面反弹开。
+
+[07–14 秒]
+Kai 落地，急转身，加速绕到 Brutus 的盲侧。跟拍他的脚，然后升到巨人背后。Kai 右拳击中左侧肋骨，低头躲过一记后肘，绕到背后冲刺，踢向另一侧腰腹。Brutus 挥空。突然，它停止追击，预判了这个套路。Kai 再次低身切入，攻向左侧肋骨。Brutus 张开左手抓住 Kai 的右前臂。猛然停住；深红腰带和尘土继续向前掠过他们。
+
+[14–22 秒]
+Brutus 抓着那条手臂把 Kai 拎起来，转身把他砸向石头。一个短暂的黑、象牙白和深红的撞击画面。它保持抓握，一边冲刺一边拖着 Kai 碾过石板，犁出一道沟。Kai 用空着的手撑住。Brutus 站定一只脚，旋转，把 Kai 甩向一根巨大的石柱。Kai 撞穿石柱中部。跟在他身后飞过那个缺口，柱子随之坍塌。Brutus 从镜头旁跃过，追上腾空的 Kai，双手握拳举过头顶。一记向下的锤击把 Kai 竖直砸向地面。跟着他俯冲下去。
+
+[22–31 秒]
+Kai 砸到地面，形成一个圆形弹坑。Brutus 落在他旁边，穿过尘土向下挥拳。声音消失。画面显出 Kai 蹲着，用左掌挡住巨人的右拳。寂静中石屑落下。他在压力下缓缓站起，抬起头，第一次露出淡淡的微笑。他的脚趾抠住碎裂的石头。Kai 把拳头向外拨开，闪身进入内线，向上爆发一记右勾拳。黑铅笔与白纸，接触处点缀深红腰带。Brutus 整个被打离地面时色彩恢复。Kai 追击。
+
+[31–37 秒]
+Kai 在空中打出一记左直拳。Brutus 挡开并回以一记右肘。Kai 向后仰身避开，双脚蹬在它胸口借力弹开。两人落地后立刻再次跃起。Kai 挡开一记右直拳，击打躯干，挡住一记左勾拳，并把滑行转化为一记回旋背踢。Brutus 挡住。两人的右拳正面相撞，形成一幅鲜明的单色撞击画面。地面呈放射状裂开。Brutus 向左滑开，Kai 向右滑开。
+
+[37–45 秒]
+平静的呼吸。Brutus 张开左手，重复之前的抓握。Kai 压低肩膀。双方在 39 秒时同时冲锋。Kai 故意重复同样的右手切入，然后在手指合拢之前收回。他从落空的抓握下方滑过，站稳前脚，以髋部带动旋转，在 41.65 秒把决定性的右拳打进心窝。切换为原始石墨笔触和深红色，反转剪影，溶入白色。43.25 秒时在广阔的航拍视角中恢复日落色彩。Brutus 落在远处左侧，Kai 在中右侧放下拳头。一道延迟的环形冲击波撕裂被毁的竞技场。定格在事后的场面。
+
+[声音]
+尖锐的破空声、衣物的抽打声、沉重的身体撞击声、石头碎裂声、坠落的碎石声、呼吸声、突然的寂静和雷鸣般的最后一击。
+```
+
+**原文说明**：原文取自 @Yun_HDY 在自己主帖下的回复（“full prompt used in kling 4.5 (2 storyboard sheets as start & end frames):”之后），英文原文，逐字保留。来源链接指向该回复；互动快照记主帖。
+
+**可复用模板**
+
+```
+[{{标题}}] — {{时长}}-second original hand-drawn 2D action animation. ... The Start frame storyboard contains {{N}} sequential poses for {{时间段}}. The End frame storyboard contains {{N}} sequential poses for {{时间段}}. Read each sheet left to right, {{列}} columns and {{行}} rows. Treat all {{总数}} drawings as animation key poses. ...
+
+[VISUAL IDENTITY]
+...
+
+[ACTION & CAMERA]
+...
+
+[00–07s]
+...
+
+[SOUND]
+...
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Kling 4.5（作者回复所述；主帖提到用 GPT-6.3 Astra 在 cozyclay 中制作分镜）
+
+**状态**：已入库（每日采集自动入库：2026-12-18）　**复查日期**：2027-03-18
+
+---
+
+## C291 · Muse Video 2 超写实 UGC 护发油视频（印度女生版）：固定手机机位、生活化卧室、真实皮肤细节，按 5–6 秒时间戳写动作和台词，加真人小失误和手机收音
+
+- 作者：muku @mukuarchives
+- 链接：https://x.com/mukuarchives/status/2133423510684930343
+- 提示词所在页面：https://x.com/mukuarchives/status/2133555505939554796
+- 发布时间：2026-12-17 12:46（Asia/Shanghai）
+- 互动快照：主帖 赞 1150 · 收藏 1729 · 转 64 · 引用 19 · 回复 56（抓取于 2026-12-18 约 11:54–12:20（Asia/Shanghai））
+- 场景：F AI 视频模型
+
+**好在哪里**：一条按“真人拿手机自拍”的逻辑写的 UGC 视频提示词。它先固定机位（支在梳妆台、胸口高度、基本静止）并声明“不是广告”；场景写生活化的卧室和手机画质特征（轻微锐化、平淡 HDR、噪点、压缩），避免画面过于干净而暴露 AI；人物描述强调真实皮肤质感、几乎不化妆和发尾毛躁；脚本按 0-6s 到 28.5-30s 分段，每段写动作和带引号的原话；再加入叼发夹说话、碰倒水瓶等小失误和眨眼、呼吸等真人细节；音频限定只有人声和环境声、不要音乐。作者在 X 文章中把这套结构归纳为机位、场景、人物、脚本、瑕疵、音频六部分。
+
+**原文（原语言，逐字保留）**
+
+```
+Vertical 9:16 ultra-realistic UGC video, 30 seconds, filmed on a phone propped up on a dresser at chest height, completely static except tiny wobbles when she bumps the dresser. Looks like a real TikTok from a normal household girl, not an ad.
+
+Setting: a modest, lived-in Indian middle-class bedroom in the afternoon. A ceiling fan turns steadily overhead, its moving shadow flickering softly across the wall and her face. Faded floral curtains move slightly in the fan breeze. Clothes on a chair, a steel water bottle, a small wooden table to her side. Warm natural daylight from a window, slightly overexposed. Phone-camera quality: mild sharpening, flat HDR, slight noise, a little compression.
+
+Her: a really beautiful young woman in her early 20s, warm brown skin with real texture, visible pores, a few tiny bumps on her forehead, natural shine on her nose. Big dark expressive eyes, thick natural brows, full lips. Almost no makeup, just kajal and lip balm. Long thick dark wavy hair, a little frizzy at the ends. She wears a loose faded mustard cotton kurti top and a thin black hair tie on her wrist.
+
+0-6s: She is mid-action as the clip starts, both hands up, gathering her hair into a messy high ponytail, a hair clip held between her teeth. She talks around it, casual and a bit annoyed: "Okay, so humidity has declared war on my hair." She takes the clip out of her mouth and laughs. "Like personally. It's personal now."
+
+6-12s: She keeps twisting and fixing her hair with both hands, looking between the camera and her reflection off-screen. "I've tried everything. Mom's coconut oil, the expensive serum my cousin swore by... my hair just looks at them and says no."
+
+12-17s: She drops her hair, turns and reaches to the side table without looking, knocks the water bottle, catches it, mutters "sorry, sorry", then picks up a small amber glass bottle of hair oil with a plain unbranded white label and holds it up near her face toward the lens. "Then my friend gave me this, and I was like, ugh, another one."
+
+17-24s: She unscrews the dropper, puts a few drops in her palm, rubs her hands together and runs them through the lengths of her hair, scrunching the ends. She tilts her head, shakes her hair out in the fan breeze, the strands catch the light, soft and frizz-free. Her eyebrows go up. "Wait. Wait wait. Look at that. It's just... chilling. It's behaving." She laughs genuinely.
+
+24-28.5s: She leans toward the camera, lowers her voice like a secret, TikTok style: "Don't tell my cousin. She's gonna be so mad." She smiles, does a small wave: "Okay, bye bye!"
+
+28.5-30s: She reaches toward the phone to stop recording, pauses mid-reach, looks off to the side as if someone called her name, says "haan, coming!", and the video cuts off abruptly mid-motion.
+
+Human details: natural blinking, small breaths between lines, uneven pacing, little hesitations, hair strands falling across her face, eyes flicking to her reflection, a quick lip press before speaking. Lip movement matches speech exactly.
+
+Audio: her voice only, recorded on a phone mic in a small room with slight echo. Ceiling fan whir throughout, faint street noise and a distant pressure-cooker whistle outside, the soft clink of the bottle. No music.
+```
+
+**中文译文**
+
+```
+竖屏 9:16 超写实 UGC 视频，30 秒，用一部支在梳妆台上、与胸口同高的手机拍摄，除了她碰到梳妆台时的轻微晃动外完全静止。看起来像一个普通家庭女孩拍的真实 TikTok，而不是广告。
+
+场景：午后一间朴素、有生活痕迹的印度中产卧室。头顶的吊扇持续转动，它移动的影子柔和地在墙上和她脸上闪动。褪色的碎花窗帘在吊扇的风中轻微摆动。椅子上放着衣服，一个钢制水瓶，她旁边有一张小木桌。窗户透进温暖的自然日光，略微过曝。手机拍摄画质：轻微锐化、平淡的 HDR、轻微噪点、一点压缩。
+
+她：一位二十出头、非常漂亮的年轻女性，温暖的棕色皮肤有真实质感，毛孔可见，额头上有几颗小凸起，鼻头有自然的油光。又大又深邃、富有表现力的眼睛，浓密的自然眉毛，饱满的嘴唇。几乎不化妆，只有眼线和润唇膏。浓密的深色长卷发，发尾略有毛躁。她穿着一件宽松、褪色的芥末黄棉质库尔蒂上衣，手腕上戴着一根细黑色发圈。
+
+0-6 秒：视频一开始她就处于动作中途，双手举起，把头发拢成一个凌乱的高马尾，嘴里叼着一个发夹。她含着发夹说话，随意又有点烦躁：“Okay, so humidity has declared war on my hair.”她把发夹从嘴里拿出来，笑了。“Like personally. It's personal now.”
+
+6-12 秒：她继续用双手拧着、整理头发，目光在镜头和画面外的镜子之间来回。“I've tried everything. Mom's coconut oil, the expensive serum my cousin swore by... my hair just looks at them and says no.”
+
+12-17 秒：她放下头发，转身不看就伸手去够旁边的小桌，碰倒了水瓶，又接住，嘟囔着“sorry, sorry”，然后拿起一小瓶琥珀色玻璃瓶装的护发油，瓶子上贴着朴素的无品牌白色标签，举到脸旁对着镜头。“Then my friend gave me this, and I was like, ugh, another one.”
+
+17-24 秒：她拧开滴管，滴几滴在掌心，双手搓开，抹过头发的发梢部分，揉搓发尾。她歪着头，在吊扇的风中甩开头发，发丝映着光，柔软、不毛躁。她眉毛一挑。“Wait. Wait wait. Look at that. It's just... chilling. It's behaving.”她由衷地笑了。
+
+24-28.5 秒：她凑近镜头，像说秘密一样压低声音，TikTok 风格：“Don't tell my cousin. She's gonna be so mad.”她笑着，小幅度挥手：“Okay, bye bye!”
+
+28.5-30 秒：她伸手去够手机想停止录制，伸到一半停住，像是有人叫她名字一样看向旁边，说“haan, coming!”，视频在动作中途突然切断。
+
+真人细节：自然眨眼，句子之间的轻微呼吸，不均匀的节奏，小小的迟疑，发丝落到脸上，眼睛瞟向镜子，开口前快速抿一下嘴唇。口型与说话完全同步。
+
+音频：只有她的声音，用手机麦克风在小房间里录制，带轻微回声。吊扇的呼呼声贯穿始终，隐约的街道噪音，外面远处的压力锅哨声，瓶子轻轻的碰撞声。没有音乐。
+```
+
+**原文说明**：原文取自 @mukuarchives 在自己主帖下的回复 中“PROMPT 1:”之后、“PROMPT 2:”之前的内容，英文原文，逐字保留。同一段文字也出现在作者的 X 文章《how to make hyper realistic AI UGC Ads with Muse Video 2 (guide for NOOBS)》代码块中。互动快照记主帖。
+
+**可复用模板**
+
+```
+Vertical 9:16 ultra-realistic UGC video, 30 seconds, filmed on a phone propped up on a dresser at chest height, completely static except tiny wobbles when she bumps the dresser. Looks like a real TikTok from a normal household girl, not an ad.
+
+Setting: {{场景与光线、手机画质特征}}
+
+Her: {{人物外形、皮肤质感、妆容、发型、服装}}
+
+0-6s: {{动作与台词}}
+...
+28.5-30s: {{结尾}}
+
+Human details: natural blinking, small breaths between lines, uneven pacing, little hesitations, ... Lip movement matches speech exactly.
+
+Audio: her voice only, recorded on a phone mic in a small room with slight echo. {{环境声}}. No music.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Muse Video 2（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-18）　**复查日期**：2027-03-18
+
+**合并说明**：2026-12-23（Asia/Shanghai），按 LiFaFa 决定（08:53 经 Moss 转达：两对都合并），C292 已并入本条 C291。C292 的原文、中文译文、来源链接、作者和互动快照完整附在下方，未删改。
+
+#### 并入条目 C292 · Muse Video 2 超写实 UGC 护发油视频（中国女生版）：同一套六段结构换人物与房间，要求与真实居家 TikTok 无法区分，不要美颜、磨皮和塑料感
+
+- 作者：muku @mukuarchives
+- 链接：https://x.com/mukuarchives/status/2133423510684930343
+- 提示词所在页面：https://x.com/mukuarchives/status/2133555505939554796
+- 发布时间：2026-12-17 12:46（Asia/Shanghai）
+- 互动快照：主帖 赞 1150 · 收藏 1729 · 转 64 · 引用 19 · 回复 56（抓取于 2026-12-18 约 11:54–12:20（Asia/Shanghai））
+- 场景：F AI 视频模型
+
+**好在哪里**：与上一条同一结构的第二个版本，便于对照“换人物和场景、保留脚本与时间戳”的改法。作者只改了房间、人物和少量措辞，台词和时间点保持一致；人物部分更细地写了皮肤质感（毛孔、自然泛红、小痣、额头光泽）和淡妆；“真人细节”一段额外加入“不要美颜滤镜、不要磨皮、不要塑料感”，直接针对 AI 常见的过度修饰。
+
+**原文（原语言，逐字保留）**
+
+```
+Vertical 9:16 ultra-realistic UGC video, 30 seconds, filmed on an iPhone propped up on a dresser at chest height, static except tiny wobbles when she bumps the dresser. It must look like a genuine TikTok filmed at home, indistinguishable from real footage, not an ad and not AI.
+
+Setting: a small, lived-in apartment bedroom in the afternoon. A ceiling fan turns steadily overhead, its moving shadow flickering softly across the wall and her face. Sheer white curtains drift in the fan breeze. A cardigan thrown over a chair, a glass of water, a small wooden side table next to her with a few skincare bottles. Soft warm daylight from a window, slightly overexposed. True phone-camera quality: mild sharpening, flat HDR, slight noise in the shadows, light compression, natural colors.
+
+Her: a strikingly beautiful Chinese woman in her early 20s with a soft, delicate face, high cheekbones, clear fair skin with real texture (visible pores, faint natural redness on the cheeks and nose, a tiny mole near her jaw, slight shine on the forehead). Large dark almond eyes with natural lashes, soft straight brows, full pink lips. Barely-there makeup: just lip balm and a hint of blush. Long, thick, glossy black hair, slightly wavy and a little frizzy at the ends. She wears an oversized soft cream cotton t-shirt, a thin black hair tie on her wrist.
+
+0-6s: She is mid-action as the clip starts, both hands up gathering her hair into a messy high ponytail, a claw clip held between her teeth. She talks around it, casual and a bit annoyed: "Okay, so humidity has declared war on my hair." She takes the clip out of her mouth and laughs. "Like, personally. It's personal now."
+
+6-12s: She keeps twisting and fixing her hair with both hands, glancing between the camera and her reflection off-screen. "I've tried everything. My mom's rice water, the expensive serum my cousin swore by... my hair just looks at them and says no."
+
+12-17s: She drops her hair, turns and reaches to the side table without looking, knocks the water glass, catches it, mutters "sorry, sorry", then picks up a small amber glass bottle of hair oil with a plain unbranded white label and holds it up near her face toward the lens. "Then my friend gave me this, and I was like... ugh, another one."
+
+17-24s: She unscrews the dropper, puts a few drops in her palm, rubs her hands together and runs them through the lengths of her hair, scrunching the ends. She tilts her head and shakes her hair out in the fan breeze; the strands catch the light, soft, glossy and frizz-free. Her eyebrows go up. "Wait. Wait wait. Look at that. It's just... chilling. It's behaving." She laughs genuinely.
+
+24-28.5s: She leans toward the camera and lowers her voice like a secret, TikTok style: "Don't tell my cousin. She's gonna be so mad." She smiles and does a small wave: "Okay, bye bye!"
+
+28.5-30s: She reaches toward the phone to stop recording, pauses mid-reach, looks off to the side as if someone called her, says "coming!", and the video cuts off abruptly mid-motion.
+
+Human details: natural blinking, small breaths between lines, uneven conversational pacing, little hesitations, hair strands falling across her face, eyes flicking to her reflection, a quick lip press before speaking. Lip movement matches speech exactly. No beauty filter, no airbrushed skin, no plastic look.
+
+Audio: her voice only, recorded on a phone mic in a small room with slight echo. Ceiling fan whir throughout, faint traffic outside, the soft clink of the glass and bottle. No music.
+```
+
+**中文译文**
+
+```
+竖屏 9:16 超写实 UGC 视频，30 秒，用一部支在梳妆台上、与胸口同高的 iPhone 拍摄，除了她碰到梳妆台时的轻微晃动外保持静止。必须看起来像在家里拍的真实 TikTok，与真实画面无法区分，不是广告，也不是 AI。
+
+场景：午后一间小而有生活痕迹的公寓卧室。头顶的吊扇持续转动，它移动的影子柔和地在墙上和她脸上闪动。白色纱帘在吊扇的风中飘动。一件开衫搭在椅子上，一杯水，她旁边有一张小木边几，上面放着几瓶护肤品。窗户透进柔和温暖的日光，略微过曝。真实的手机拍摄画质：轻微锐化、平淡的 HDR、阴影中的轻微噪点、轻度压缩、自然的色彩。
+
+她：一位二十出头、非常漂亮的中国女性，脸庞柔和精致，颧骨较高，白皙清透的皮肤有真实质感（毛孔可见，脸颊和鼻子有淡淡的自然泛红，下颌附近有一颗小痣，额头略有光泽）。大大的深色杏眼，自然的睫毛，柔和的平眉，饱满的粉色嘴唇。几乎看不出的淡妆：只有润唇膏和一点腮红。浓密亮泽的黑色长发，略带波浪，发尾有点毛躁。她穿着一件宽松柔软的奶油色棉质 T 恤，手腕上戴着一根细黑色发圈。
+
+0-6 秒：视频一开始她就处于动作中途，双手举起，把头发拢成一个凌乱的高马尾，嘴里叼着一个抓夹。她含着抓夹说话，随意又有点烦躁：“Okay, so humidity has declared war on my hair.”她把抓夹从嘴里拿出来，笑了。“Like, personally. It's personal now.”
+
+6-12 秒：她继续用双手拧着、整理头发，目光在镜头和画面外的镜子之间来回。“I've tried everything. My mom's rice water, the expensive serum my cousin swore by... my hair just looks at them and says no.”
+
+12-17 秒：她放下头发，转身不看就伸手去够旁边的小桌，碰倒了水杯，又接住，嘟囔着“sorry, sorry”，然后拿起一小瓶琥珀色玻璃瓶装的护发油，瓶子上贴着朴素的无品牌白色标签，举到脸旁对着镜头。“Then my friend gave me this, and I was like... ugh, another one.”
+
+17-24 秒：她拧开滴管，滴几滴在掌心，双手搓开，抹过头发的发梢部分，揉搓发尾。她歪着头，在吊扇的风中甩开头发；发丝映着光，柔软、亮泽、不毛躁。她眉毛一挑。“Wait. Wait wait. Look at that. It's just... chilling. It's behaving.”她由衷地笑了。
+
+24-28.5 秒：她凑近镜头，像说秘密一样压低声音，TikTok 风格：“Don't tell my cousin. She's gonna be so mad.”她笑着，小幅度挥手：“Okay, bye bye!”
+
+28.5-30 秒：她伸手去够手机想停止录制，伸到一半停住，像是有人叫她一样看向旁边，说“coming!”，视频在动作中途突然切断。
+
+真人细节：自然眨眼，句子之间的轻微呼吸，不均匀的对话节奏，小小的迟疑，发丝落到脸上，眼睛瞟向镜子，开口前快速抿一下嘴唇。口型与说话完全同步。不要美颜滤镜，不要磨皮，不要塑料感。
+
+音频：只有她的声音，用手机麦克风在小房间里录制，带轻微回声。吊扇的呼呼声贯穿始终，外面隐约的车流声，玻璃杯和瓶子轻轻的碰撞声。没有音乐。
+```
+
+**原文说明**：原文取自 @mukuarchives 在自己主帖下的回复中“PROMPT 2:”之后的内容，英文原文，逐字保留。同一段文字也出现在作者的 X 文章代码块中。互动快照记主帖。
+
+**可复用模板**
+
+```
+Vertical 9:16 ultra-realistic UGC video, 30 seconds, filmed on an iPhone propped up on a dresser at chest height, static except tiny wobbles when she bumps the dresser. It must look like a genuine TikTok filmed at home, indistinguishable from real footage, not an ad and not AI.
+
+Setting: {{场景}}
+
+Her: {{人物}}
+
+{{按时间戳的动作与台词，沿用第一版}}
+
+Human details: ... No beauty filter, no airbrushed skin, no plastic look.
+
+Audio: ... No music.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Muse Video 2（作者所述）
+
+**合并前状态**：已入库（每日采集自动入库：2026-12-18）　**复查日期**：2027-03-18
+
+---
+
+## C292 · 【已并入 C291】Muse Video 2 超写实 UGC 护发油视频（中国女生版）：同一套六段结构换人物与房间，要求与真实居家 TikTok 无法区分，不要美颜、磨皮和塑料感
+
+- 作者：muku @mukuarchives
+- 链接：https://x.com/mukuarchives/status/2133423510684930343
+- 提示词所在页面：https://x.com/mukuarchives/status/2133555505939554796
+- 发布时间：2026-12-17 12:46（Asia/Shanghai）
+- 互动快照：主帖 赞 1150 · 收藏 1729 · 转 64 · 引用 19 · 回复 56（抓取于 2026-12-18 约 11:54–12:20（Asia/Shanghai））
+- 场景：F AI 视频模型
+
+**好在哪里**：与上一条同一结构的第二个版本，便于对照“换人物和场景、保留脚本与时间戳”的改法。作者只改了房间、人物和少量措辞，台词和时间点保持一致；人物部分更细地写了皮肤质感（毛孔、自然泛红、小痣、额头光泽）和淡妆；“真人细节”一段额外加入“不要美颜滤镜、不要磨皮、不要塑料感”，直接针对 AI 常见的过度修饰。
+
+**原文（原语言，逐字保留）**
+
+```
+Vertical 9:16 ultra-realistic UGC video, 30 seconds, filmed on an iPhone propped up on a dresser at chest height, static except tiny wobbles when she bumps the dresser. It must look like a genuine TikTok filmed at home, indistinguishable from real footage, not an ad and not AI.
+
+Setting: a small, lived-in apartment bedroom in the afternoon. A ceiling fan turns steadily overhead, its moving shadow flickering softly across the wall and her face. Sheer white curtains drift in the fan breeze. A cardigan thrown over a chair, a glass of water, a small wooden side table next to her with a few skincare bottles. Soft warm daylight from a window, slightly overexposed. True phone-camera quality: mild sharpening, flat HDR, slight noise in the shadows, light compression, natural colors.
+
+Her: a strikingly beautiful Chinese woman in her early 20s with a soft, delicate face, high cheekbones, clear fair skin with real texture (visible pores, faint natural redness on the cheeks and nose, a tiny mole near her jaw, slight shine on the forehead). Large dark almond eyes with natural lashes, soft straight brows, full pink lips. Barely-there makeup: just lip balm and a hint of blush. Long, thick, glossy black hair, slightly wavy and a little frizzy at the ends. She wears an oversized soft cream cotton t-shirt, a thin black hair tie on her wrist.
+
+0-6s: She is mid-action as the clip starts, both hands up gathering her hair into a messy high ponytail, a claw clip held between her teeth. She talks around it, casual and a bit annoyed: "Okay, so humidity has declared war on my hair." She takes the clip out of her mouth and laughs. "Like, personally. It's personal now."
+
+6-12s: She keeps twisting and fixing her hair with both hands, glancing between the camera and her reflection off-screen. "I've tried everything. My mom's rice water, the expensive serum my cousin swore by... my hair just looks at them and says no."
+
+12-17s: She drops her hair, turns and reaches to the side table without looking, knocks the water glass, catches it, mutters "sorry, sorry", then picks up a small amber glass bottle of hair oil with a plain unbranded white label and holds it up near her face toward the lens. "Then my friend gave me this, and I was like... ugh, another one."
+
+17-24s: She unscrews the dropper, puts a few drops in her palm, rubs her hands together and runs them through the lengths of her hair, scrunching the ends. She tilts her head and shakes her hair out in the fan breeze; the strands catch the light, soft, glossy and frizz-free. Her eyebrows go up. "Wait. Wait wait. Look at that. It's just... chilling. It's behaving." She laughs genuinely.
+
+24-28.5s: She leans toward the camera and lowers her voice like a secret, TikTok style: "Don't tell my cousin. She's gonna be so mad." She smiles and does a small wave: "Okay, bye bye!"
+
+28.5-30s: She reaches toward the phone to stop recording, pauses mid-reach, looks off to the side as if someone called her, says "coming!", and the video cuts off abruptly mid-motion.
+
+Human details: natural blinking, small breaths between lines, uneven conversational pacing, little hesitations, hair strands falling across her face, eyes flicking to her reflection, a quick lip press before speaking. Lip movement matches speech exactly. No beauty filter, no airbrushed skin, no plastic look.
+
+Audio: her voice only, recorded on a phone mic in a small room with slight echo. Ceiling fan whir throughout, faint traffic outside, the soft clink of the glass and bottle. No music.
+```
+
+**中文译文**
+
+```
+竖屏 9:16 超写实 UGC 视频，30 秒，用一部支在梳妆台上、与胸口同高的 iPhone 拍摄，除了她碰到梳妆台时的轻微晃动外保持静止。必须看起来像在家里拍的真实 TikTok，与真实画面无法区分，不是广告，也不是 AI。
+
+场景：午后一间小而有生活痕迹的公寓卧室。头顶的吊扇持续转动，它移动的影子柔和地在墙上和她脸上闪动。白色纱帘在吊扇的风中飘动。一件开衫搭在椅子上，一杯水，她旁边有一张小木边几，上面放着几瓶护肤品。窗户透进柔和温暖的日光，略微过曝。真实的手机拍摄画质：轻微锐化、平淡的 HDR、阴影中的轻微噪点、轻度压缩、自然的色彩。
+
+她：一位二十出头、非常漂亮的中国女性，脸庞柔和精致，颧骨较高，白皙清透的皮肤有真实质感（毛孔可见，脸颊和鼻子有淡淡的自然泛红，下颌附近有一颗小痣，额头略有光泽）。大大的深色杏眼，自然的睫毛，柔和的平眉，饱满的粉色嘴唇。几乎看不出的淡妆：只有润唇膏和一点腮红。浓密亮泽的黑色长发，略带波浪，发尾有点毛躁。她穿着一件宽松柔软的奶油色棉质 T 恤，手腕上戴着一根细黑色发圈。
+
+0-6 秒：视频一开始她就处于动作中途，双手举起，把头发拢成一个凌乱的高马尾，嘴里叼着一个抓夹。她含着抓夹说话，随意又有点烦躁：“Okay, so humidity has declared war on my hair.”她把抓夹从嘴里拿出来，笑了。“Like, personally. It's personal now.”
+
+6-12 秒：她继续用双手拧着、整理头发，目光在镜头和画面外的镜子之间来回。“I've tried everything. My mom's rice water, the expensive serum my cousin swore by... my hair just looks at them and says no.”
+
+12-17 秒：她放下头发，转身不看就伸手去够旁边的小桌，碰倒了水杯，又接住，嘟囔着“sorry, sorry”，然后拿起一小瓶琥珀色玻璃瓶装的护发油，瓶子上贴着朴素的无品牌白色标签，举到脸旁对着镜头。“Then my friend gave me this, and I was like... ugh, another one.”
+
+17-24 秒：她拧开滴管，滴几滴在掌心，双手搓开，抹过头发的发梢部分，揉搓发尾。她歪着头，在吊扇的风中甩开头发；发丝映着光，柔软、亮泽、不毛躁。她眉毛一挑。“Wait. Wait wait. Look at that. It's just... chilling. It's behaving.”她由衷地笑了。
+
+24-28.5 秒：她凑近镜头，像说秘密一样压低声音，TikTok 风格：“Don't tell my cousin. She's gonna be so mad.”她笑着，小幅度挥手：“Okay, bye bye!”
+
+28.5-30 秒：她伸手去够手机想停止录制，伸到一半停住，像是有人叫她一样看向旁边，说“coming!”，视频在动作中途突然切断。
+
+真人细节：自然眨眼，句子之间的轻微呼吸，不均匀的对话节奏，小小的迟疑，发丝落到脸上，眼睛瞟向镜子，开口前快速抿一下嘴唇。口型与说话完全同步。不要美颜滤镜，不要磨皮，不要塑料感。
+
+音频：只有她的声音，用手机麦克风在小房间里录制，带轻微回声。吊扇的呼呼声贯穿始终，外面隐约的车流声，玻璃杯和瓶子轻轻的碰撞声。没有音乐。
+```
+
+**原文说明**：原文取自 @mukuarchives 在自己主帖下的回复中“PROMPT 2:”之后的内容，英文原文，逐字保留。同一段文字也出现在作者的 X 文章代码块中。互动快照记主帖。
+
+**可复用模板**
+
+```
+Vertical 9:16 ultra-realistic UGC video, 30 seconds, filmed on an iPhone propped up on a dresser at chest height, static except tiny wobbles when she bumps the dresser. It must look like a genuine TikTok filmed at home, indistinguishable from real footage, not an ad and not AI.
+
+Setting: {{场景}}
+
+Her: {{人物}}
+
+{{按时间戳的动作与台词，沿用第一版}}
+
+Human details: ... No beauty filter, no airbrushed skin, no plastic look.
+
+Audio: ... No music.
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Muse Video 2（作者所述）
+
+**状态**：已并入 C291（2026-12-23，LiFaFa 决定合并；合并前：已入库（每日采集自动入库：2026-12-18））。　**复查日期**：2027-03-18　本条内容已完整附在 C291 条目下方，此处原样保留以便追溯。
 
 ---

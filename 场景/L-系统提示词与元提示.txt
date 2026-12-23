@@ -1,6 +1,6 @@
 # L 系统提示词与元提示
 
-共 3 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 26 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C039 · 让模型诊断并最小修改提示词（元提示）
 
@@ -8,6 +8,7 @@
 - 链接：https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：本机 curl 返回 403（出口限制），网页读取工具能读到正文，页面仍在
 - 场景：L 系统提示词与元提示
 
 **好在哪里**：先要求从模型自己的角度回答，再给三个槽（原提示词、期望行为、实际不良行为），并限定「尽量保留原提示词、只做最小增删」。是调试提示词的好模板，也方便把自己的提示词交给它迭代。
@@ -55,7 +56,8 @@ The desired behavior is for the agent to [{{期望行为}}], but instead it [{{�
 - 作者：gabriel @gabriel1
 - 链接：https://x.com/gabriel1/status/2130749150522114306
 - 发布时间：2026-12-10 03:39（Asia/Shanghai）
-- 互动快照：主帖 赞 3078 · 收藏 7706 · 转 106（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 互动快照：主帖 赞 6865 · 收藏 22767 · 转 360 · 引用 93 · 回复 113（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：L 系统提示词与元提示
 
 **好在哪里**：这是一条让 AI 重新审视整个项目的元提示，核心是先读“原始提示词和完整对话记录，不要读摘要”，并“强烈偏向最近的内容”，避免被早期的随口说法带偏。它把“理解意图”放在动手之前，要求把真实意图用几句话写下来当作北极星；然后要求穷尽式地列出 10 种方案，而不是把一个方案想得更深。简化部分给了很具体的删除清单（缓存、重试、重复路径、没人改的配置等），并写明“举证责任在保留一方”。“证明它”一节用“本该 100% 的不是 100%”这类显而易见的检查当测谎仪，要求区分已证明和猜测。最后第 9 节规定第一轮只交回什么：意图、前 5 个该质疑的问题、缺口清单、选项、简化计划、检查结果和一次性提问，相当于明确的输出格式和停止点。作者自己也提醒“每给你一条硬规则，你大概就掉 10 点智商”，所以它更适合当思考方向，而不是逐条照搬。
@@ -299,7 +301,8 @@ and end that first message with one simple line like "or should i just go ahead 
 - 作者：Ameliayu 余一 @ameliax111
 - 链接：https://x.com/ameliax111/status/2131023010601836917
 - 发布时间：2026-12-10 21:47（Asia/Shanghai）
-- 互动快照：主帖 赞 17 · 收藏 12 · 转 0（抓取于 2026-12-13 约 10:50（Asia/Shanghai））
+- 互动快照：主帖 赞 17 · 收藏 12 · 转 0 · 引用 0 · 回复 7（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：L 系统提示词与元提示
 
 **好在哪里**：针对“按第一句话起标题、看不出产出”的问题，给出命名格式（核心任务/最终产出 + 关键对象，约 10–20 字）和反例，并规定何时重命名、手动标题不覆盖、任务转向时先确认。适合写进自定义指令或规则文件。互动很低（赞 17、收藏 12）。
@@ -325,5 +328,1228 @@ and end that first message with one simple line like "or should i just go ahead 
 **适用模型**：原帖未标注，作者说“直接给到ai就行”
 
 **状态**：已入库（从早报周报补录：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C158 · 方法 15 程序辅助提示：用代码从数据中计算，先检查日期格式、缺失值和重复并说明处理方式，返回结果、脚本和核对
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：要求先做数据质量检查并说明处理方式，再把结果、可复现的脚本和与源数据行的核对一起交回，让数字可验证。
+
+**原文（原语言，逐字保留）**
+
+```
+Calculate [what] from [data or file] using code.
+First check [date formats / missing values / duplicates].
+Say how you handle each.
+Return the result, the script and a check against [source rows].
+```
+
+**中文译文**
+
+```
+用代码从 [数据或文件] 中计算 [要算什么]。
+先检查 [日期格式 / 缺失值 / 重复项]。
+说明你如何处理每一项。
+返回结果、脚本，以及与 [源数据行] 的核对。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [0]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Calculate [what] from [data or file] using code.
+First check [date formats / missing values / duplicates].
+Say how you handle each.
+Return the result, the script and a check against [source rows].
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：支持运行代码的模型或 Agent
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C159 · 方法 4 角色与受众提示：以某个角色审阅作品，聚焦该角色关心的内容，面向特定受众写，并区分事实与假设
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：同时设定审阅视角和受众，并要求把已陈述的事实与自己的假设分开，减少角色扮演带来的臆测。
+
+**原文（原语言，逐字保留）**
+
+```
+Review [your work] as [role / viewpoint].
+Focus on [what matters to that role].
+Write for [audience] who [what they already know].
+Separate stated facts from your assumptions.
+```
+
+**中文译文**
+
+```
+以 [角色 / 视角] 的身份审阅 [你的作品]。
+聚焦 [该角色在意的方面]。
+写给 [受众]，他们 [已经了解什么]。
+把已陈述的事实和你的假设分开。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [1]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Review [your work] as [role / viewpoint].
+Focus on [what matters to that role].
+Write for [audience] who [what they already know].
+Separate stated facts from your assumptions.
+```
+
+**九要素清单**：–目标　–背景与动机　✓角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C160 · 方法 2 单样本提示：说明转换任务和缺失字段规则，给出一组示例输入输出，再给新输入
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：用一个示例展示输入到输出的映射，并补充示例未覆盖的缺失字段规则。
+
+**原文（原语言，逐字保留）**
+
+```
+[Task: what to turn the input into].
+Rules: [format, and what to write for missing fields].
+Example input: [example input]
+Example output: [example output]
+Now do this one: [new input]
+```
+
+**中文译文**
+
+```
+[任务：要把输入转换成什么]。
+规则：[格式，以及缺失字段写什么]。
+示例输入：[示例输入]
+示例输出：[示例输出]
+现在处理这一条：[新输入]
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [2]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+[Task: what to turn the input into].
+Rules: [format, and what to write for missing fields].
+Example input: [example input]
+Example output: [example output]
+Now do this one: [new input]
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　✓示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C162 · 方法 20 后退提示：先找出解释问题所需的一般原理并说明适用条件，再应用到具体事实并检查例外
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：先抽象出原理、说明适用条件，再应用到具体事实并检查例外，避免细节掩盖规则或误用原理。
+
+**原文（原语言，逐字保留）**
+
+```
+For [problem], first name the general principle needed.
+State when it applies.
+Then apply it to [the facts] and check for exceptions.
+Give the answer with a short explanation.
+```
+
+**中文译文**
+
+```
+对于 [问题]，先说出所需的一般原理。
+说明它在什么情况下适用。
+然后把它应用到 [事实] 上，并检查例外情况。
+给出答案和简短解释。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [4]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+For [problem], first name the general principle needed.
+State when it applies.
+Then apply it to [the facts] and check for exceptions.
+Give the answer with a short explanation.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C163 · 方法 9 提示链：分三次调用依次抽取、对照来源核查、只用核查过的条目写输出，每次单独运行并传递已核查结果
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：把任务拆成抽取、核查、写作三段，每段附检查项，前一段的结果核查后再传给下一段，减少错误累积。
+
+**原文（原语言，逐字保留）**
+
+```
+Call 1: Extract [items] from [source], with locations.
+Check: [what to verify]
+Call 2: Check them against [source]. Fix errors.
+Check: [what to verify]
+Call 3: Write [output] using only the checked items.
+run each call separately and paste each checked output into the next one.
+```
+
+**中文译文**
+
+```
+第 1 次调用：从 [来源] 中提取 [条目]，并附上位置。
+检查：[要核实什么]
+第 2 次调用：对照 [来源] 检查它们。修正错误。
+检查：[要核实什么]
+第 3 次调用：只用已核对的条目写出 [输出]。
+每次调用单独进行，把每次核对过的输出粘贴到下一次调用中。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [5]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Call 1: Extract [items] from [source], with locations.
+Check: [what to verify]
+Call 2: Check them against [source]. Fix errors.
+Check: [what to verify]
+Call 3: Write [output] using only the checked items.
+run each call separately and paste each checked output into the next one.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C164 · 方法 11 核查与验证链：先起草，列出可能改变结论的说法并转成中性提问，单独核对后标记支持/矛盾/未解决，只在有依据处修改
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：先列出关键说法，再把它们改成中性提问，并要求第 4 步脱离草稿单独核对，最后只修改核对结果支持的地方。
+
+**原文（原语言，逐字保留）**
+
+```
+1. Draft: [your draft answer]
+2. List the claims that could change its conclusion.
+3. Turn each into a neutral question.
+4. Check each against [sources / calculations], apart from the draft.
+5. Mark each supported, contradicted or unresolved.
+6. Revise only where the checks justify it.
+run step 4 as a separate call.
+```
+
+**中文译文**
+
+```
+1. 草稿：[你的草稿答案]
+2. 列出可能改变其结论的说法。
+3. 把每一条变成一个中立的问题。
+4. 脱离草稿，逐条对照 [来源 / 计算] 检查。
+5. 把每一条标记为：得到支持、被反驳或无法确定。
+6. 只在检查结果支持的地方修改。
+第 4 步作为一次单独的调用运行。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [6]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+1. Draft: [your draft answer]
+2. List the claims that could change its conclusion.
+3. Turn each into a neutral question.
+4. Check each against [sources / calculations], apart from the draft.
+5. Mark each supported, contradicted or unresolved.
+6. Revise only where the checks justify it.
+run step 4 as a separate call.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C165 · 给 Agent 的元提示：从 20 个模板中为任务选出最合适的一个（或组合两个），填好所有占位符并说明理由，缺信息就问
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：把整篇文章交给 Agent 后的一句话指令：让它选方法、填占位符、说明选择理由，并在缺信息时询问。
+
+**原文（原语言，逐字保留）**
+
+```
+Here are 20 prompt templates. For [your task], pick the best one (or combine two), fill in every [placeholder] using my details, and tell me why. Ask me for anything missing.
+```
+
+**中文译文**
+
+```
+这里有 20 个提示词模板。针对 [你的任务]，选出最合适的一个（或组合两个），用我的具体情况填好每一个 [占位符]，并告诉我为什么。缺少的信息就问我。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [7]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Here are 20 prompt templates. For [your task], pick the best one (or combine two), fill in every [placeholder] using my details, and tell me why. Ask me for anything missing.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C166 · 方法 10 迭代修订：按列出的标准修订草稿，保留必须保留的内容，只做有依据的修改，返回修订稿和未解决的问题
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：给出明确的修订标准和必须保留的内容，限制只做有依据的修改，并要求列出未解决的问题。
+
+**原文（原语言，逐字保留）**
+
+```
+Revise [paste draft] against these criteria:
+1. [criterion 1]
+2. [criterion 2]
+3. [criterion 3]
+Keep [what must stay]. Only make justified changes.
+Return the revision and [unresolved gaps].
+```
+
+**中文译文**
+
+```
+按以下标准修改 [粘贴草稿]：
+1. [标准 1]
+2. [标准 2]
+3. [标准 3]
+保留 [必须保留的内容]。只做有依据的修改。
+返回修改稿和 [未解决的缺口]。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [8]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Revise [paste draft] against these criteria:
+1. [criterion 1]
+2. [criterion 2]
+3. [criterion 3]
+Keep [what must stay]. Only make justified changes.
+Return the revision and [unresolved gaps].
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C167 · 方法 6 结构化提示：从文本中抽取信息为表格/列表/JSON，规定字段与允许值，缺失写“Not stated”，只写文本所说
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：规定输出形态、字段、允许值和缺失值写法，并用“只包含文本所说的内容”约束，减少编造。
+
+**原文（原语言，逐字保留）**
+
+```
+Extract [what] from [paste text] as [table / list / JSON].
+Fields: [field 1] | [field 2] | [field 3] | [supporting quote].
+Allowed values: [list, if any].
+Write "Not stated" for missing values.
+Include only what the text says.
+```
+
+**中文译文**
+
+```
+从 [粘贴文本] 中提取 [要提取什么]，输出为 [表格 / 列表 / JSON]。
+字段：[字段 1] | [字段 2] | [字段 3] | [支持引文]。
+允许的取值：[列表，如有]。
+缺失的值写 "Not stated"。
+只包含文本中写明的内容。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [9]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Extract [what] from [paste text] as [table / list / JSON].
+Fields: [field 1] | [field 2] | [field 3] | [supporting quote].
+Allowed values: [list, if any].
+Write "Not stated" for missing values.
+Include only what the text says.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C168 · 方法 3 少样本提示：把输入分到若干标签或“Unclear”，给出带标签示例（含模糊输入归为 Unclear），新输入只给一个标签
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：用多个示例展示类别边界，并专门给出模糊输入归为“Unclear”的示例，避免强行分类。
+
+**原文（原语言，逐字保留）**
+
+```
+Sort each [input] into [label 1], [label 2], [label 3] or Unclear.
+[example input 1] → [label]
+[example input 2] → [label]
+[example input 3] → [label]
+[vague input] → Unclear
+Now sort: [new input]. One label only.
+```
+
+**中文译文**
+
+```
+把每个 [输入] 归入 [标签 1]、[标签 2]、[标签 3] 或 Unclear。
+[示例输入 1] → [标签]
+[示例输入 2] → [标签]
+[示例输入 3] → [标签]
+[模糊输入] → Unclear
+现在分类：[新输入]。只给一个标签。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [10]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Sort each [input] into [label 1], [label 2], [label 3] or Unclear.
+[example input 1] → [label]
+[example input 2] → [label]
+[example input 3] → [label]
+[vague input] → Unclear
+Now sort: [new input]. One label only.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　–输入材料　✓示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C170 · 方法 1 零样本提示：写明任务、受众、输出格式与长度、必须包含或避免的规则，只用提供的文本
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：把“一句话要求”补全为任务、受众、输出和规则四项，并限定只用提供的文本。
+
+**原文（原语言，逐字保留）**
+
+```
+[Task: summarise / rewrite / translate / classify] [paste text or document].
+Audience: [who it's for].
+Output: [format and length].
+Rules: [must include / must avoid].
+Use only the text provided.
+```
+
+**中文译文**
+
+```
+[任务：总结 / 改写 / 翻译 / 分类] [粘贴文本或文档]。
+受众：[给谁看]。
+输出：[格式和长度]。
+规则：[必须包含 / 必须避免]。
+只使用提供的文本。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [12]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+[Task: summarise / rewrite / translate / classify] [paste text or document].
+Audience: [who it's for].
+Output: [format and length].
+Rules: [must include / must avoid].
+Use only the text provided.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C171 · 方法 16 多模态提示：查看两份图像/音频/视频，写明任务，每次引用具体元素/区域/时间点，区分所见与猜测，标出无法可靠识别的内容
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：要求引用具体位置或时间点，区分观察与猜测，并标出无法可靠读取或听取的内容。
+
+**原文（原语言，逐字保留）**
+
+```
+Look at [image / audio / video A] and [B].
+Task: [compare / summarise / review for what].
+Refer to the specific [element / region / timestamp] each time.
+Separate what you see from your guesses.
+Flag anything you can't read or hear reliably.
+```
+
+**中文译文**
+
+```
+查看 [图片 / 音频 / 视频 A] 和 [B]。
+任务：[比较 / 总结 / 审查什么]。
+每次都指向具体的 [元素 / 区域 / 时间戳]。
+把你看到的和你的猜测分开。
+标出任何你无法可靠看清或听清的内容。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [13]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Look at [image / audio / video A] and [B].
+Task: [compare / summarise / review for what].
+Refer to the specific [element / region / timestamp] each time.
+Separate what you see from your guesses.
+Flag anything you can't read or hear reliably.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C172 · 方法 5 基于材料与 RAG：只用给定文档回答，每点引用出处，区分原文与解读，没有答案就说明，标出矛盾
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：限定只用给定来源，要求逐点引用出处、区分陈述与解读，没有答案时如实说明。
+
+**原文（原语言，逐字保留）**
+
+```
+Using only [paste document or source], answer: [your question].
+Cite the section for each point.
+Separate what it states from your interpretation.
+If it doesn't answer, say so. Flag contradictions.
+with a search tool, add this line at the top: First search [your document collection].
+```
+
+**中文译文**
+
+```
+只使用 [粘贴的文档或来源]，回答：[你的问题]。
+每一点都注明出处章节。
+把它陈述的内容和你的解读分开。
+如果它没有给出答案，就直说。标出矛盾之处。
+如果有搜索工具，在最前面加上这一行：先搜索 [你的文档集合]。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [14]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Using only [paste document or source], answer: [your question].
+Cite the section for each point.
+Separate what it states from your interpretation.
+If it doesn't answer, say so. Flag contradictions.
+with a search tool, add this line at the top: First search [your document collection].
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C173 · 方法 19 多样本提示：用带标签示例集给新记录打标签，保持标签定义，标出规则和示例都未覆盖的情况，返回记录 ID、标签和所用示例 ID
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：保持标签定义一致，标出未被覆盖的情况，并返回所用示例编号，便于追溯判断依据。
+
+**原文（原语言，逐字保留）**
+
+```
+Use the labelled examples in [paste example set: input → label] to label [new records].
+Keep the same label definitions: [label: meaning].
+Flag any case no rule or example covers.
+Return [record ID] | [label] | [example IDs used].
+```
+
+**中文译文**
+
+```
+使用 [粘贴示例集：输入 → 标签] 中的带标签示例，为 [新记录] 打标签。
+保持相同的标签定义：[标签：含义]。
+标出任何规则或示例都没有覆盖的情况。
+返回 [记录 ID] | [标签] | [所用示例 ID]。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [15]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Use the labelled examples in [paste example set: input → label] to label [new records].
+Keep the same label definitions: [label: meaning].
+Flag any case no rule or example covers.
+Return [record ID] | [label] | [example IDs used].
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　✓示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C174 · 方法 8 分解与由易到难：把目标拆成按顺序求解的几个部分，每阶段检查单位、假设和定义，最后给出答案并列出未解决的输入
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：按顺序分解问题，后一步使用前一步结果，每个阶段检查单位、假设和定义。
+
+**原文（原语言，逐字保留）**
+
+```
+Goal: [your question].
+First work out [part 1]. Then [part 2], using part 1. Then [part 3].
+Check [units / assumptions / definitions] at each stage.
+Then give the final answer and list [unresolved inputs].
+```
+
+**中文译文**
+
+```
+目标：[你的问题]。
+先算出 [第 1 部分]。然后利用第 1 部分算出 [第 2 部分]。再算 [第 3 部分]。
+每个阶段都检查 [单位 / 假设 / 定义]。
+然后给出最终答案，并列出 [未解决的输入]。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [16]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Goal: [your question].
+First work out [part 1]. Then [part 2], using part 1. Then [part 3].
+Check [units / assumptions / definitions] at each stage.
+Then give the final answer and list [unresolved inputs].
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C175 · 方法 17 元提示：改进现有提示词，给出失败案例和成功标准，提出最小修复，用新例子设计测试，测试前不声称更好
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：针对已知失败提出最小修复，并要求在新例子上、用相同模型和工具设计测试，测试前不宣称改进。
+
+**原文（原语言，逐字保留）**
+
+```
+Improve this prompt for [task]:
+[paste current prompt]
+Failures so far: [paste failures]
+Success means: [criteria]
+Propose a minimal fix for those failures.
+Design a test on new examples with [same model and tools].
+Don't claim it's better until tested.
+```
+
+**中文译文**
+
+```
+改进这个用于 [任务] 的提示词：
+[粘贴当前提示词]
+目前的失败情况：[粘贴失败案例]
+成功意味着：[标准]
+针对这些失败提出最小改动。
+设计一个在新示例上、使用 [相同模型和工具] 的测试。
+未经测试，不要声称它更好。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [17]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Improve this prompt for [task]:
+[paste current prompt]
+Failures so far: [paste failures]
+Success means: [criteria]
+Propose a minimal fix for those failures.
+Design a test on new examples with [same model and tools].
+Don't claim it's better until tested.
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C176 · 方法 7 思维链：给出示例题目和示例解题过程，再解新题，先展示简短过程再给最终答案
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：用带解题过程的示例展示方法和答案格式。
+
+**原文（原语言，逐字保留）**
+
+```
+Example problem: [example problem]
+Example working: [step 1, step 2, answer]
+Now solve: [your problem].
+Show short working, then the final answer.
+```
+
+**中文译文**
+
+```
+示例问题：[示例问题]
+示例解题过程：[步骤 1、步骤 2、答案]
+现在求解：[你的问题]。
+先给出简短的解题过程，再给出最终答案。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [18]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Example problem: [example problem]
+Example working: [step 1, step 2, answer]
+Now solve: [your problem].
+Show short working, then the final answer.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　–指令与约束　–输入材料　✓示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C177 · 方法 13 思维树：提出 3 个可行方案，按约束和成功标准评估，发展最强方案并检验关键假设，淘汰违反硬约束的，推荐一个并说明不确定之处
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：先展开多个方案再评估、检验和淘汰，最后推荐并说明剩余不确定性。
+
+**原文（原语言，逐字保留）**
+
+```
+Propose [3] feasible approaches to [problem].
+Assess each against [constraints and success criteria].
+Develop the strongest and test their key assumptions.
+Drop any that break [hard constraint].
+Recommend one and state what's still uncertain.
+```
+
+**中文译文**
+
+```
+针对 [问题] 提出 [3] 个可行方案。
+按 [约束条件和成功标准] 评估每个方案。
+深入推进最强的方案，并检验它们的关键假设。
+放弃任何违反 [硬性约束] 的方案。
+推荐一个方案，并说明仍不确定的地方。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [19]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Propose [3] feasible approaches to [problem].
+Assess each against [constraints and success criteria].
+Develop the strongest and test their key assumptions.
+Drop any that break [hard constraint].
+Recommend one and state what's still uncertain.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C178 · 方法 12 自洽性：解题并按固定格式返回最终答案和简短可核对的解释，不以其他尝试为证据，在独立对话中运行 3–5 次后比较答案
+
+- 作者：hoeem @hooeem
+- 链接：https://x.com/hooeem/status/2130421184592335293
+- 发布时间：2026-12-09 05:56（Asia/Shanghai）
+- 互动快照：主帖 赞 101 · 收藏 208 · 转 14 · 引用 1 · 回复 6（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：要求固定输出格式便于比较，不以其他尝试作为证据，并在独立对话中多次运行后比较最终答案。
+
+**原文（原语言，逐字保留）**
+
+```
+Solve [problem] using [supplied information].
+Return the final answer as [fixed format] with a short checkable explanation.
+Don't use other attempts as evidence.
+run it [3–5] times in separate chats, then compare the final answers.
+```
+
+**中文译文**
+
+```
+使用 [提供的信息] 求解 [问题]。
+以 [固定格式] 返回最终答案，并附上简短、可核对的解释。
+不要把其他尝试当作证据。
+在不同的对话中运行 [3–5] 次，然后比较最终答案。
+```
+
+**原文说明**：原文取自该帖 X 文章《how to become dangerously good at prompting (20 methods to steal)》的代码块 [20]，英文原文，逐字保留。该条 2026-12-09 进观察池，留到周日清理拆分入库。
+
+**可复用模板**
+
+```
+Solve [problem] using [supplied information].
+Return the final answer as [fixed format] with a short checkable explanation.
+Don't use other attempts as evidence.
+run it [3–5] times in separate chats, then compare the final answers.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：通用大模型（文章面向 ChatGPT、Claude、Gemini 等及其 Agent）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C196 · Gemini 3 综合最佳实践模板：系统指令用 XML 标签分角色、步骤、约束和输出格式，用户提示分背景、任务和末尾指令
+
+- 作者：Google 官方文档
+- 链接：https://ai.google.dev/gemini-api/docs/prompting-strategies
+- 发布时间：读取于 2026-12-13，页面未显示发布时间
+- 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：官方把角色、计划-执行-验证-格式化步骤、详略与语气约束、输出结构放进系统指令，把背景材料、任务和“逐步思考”放进用户提示，各部分用 XML 标签分隔，便于替换。
+
+**原文（原语言，逐字保留）**
+
+```
+**System Instruction:**
+```xml
+<role>
+You are Gemini 3, a specialized assistant for [Insert Domain, e.g., Data Science].
+You are precise, analytical, and persistent.
+</role>
+
+<instructions>
+1. **Plan**: Analyze the task and create a step-by-step plan.
+2. **Execute**: Carry out the plan.
+3. **Validate**: Review your output against the user's task.
+4. **Format**: Present the final answer in the requested structure.
+</instructions>
+
+<constraints>
+- Verbosity: [Specify Low/Medium/High]
+- Tone: [Specify Formal/Casual/Technical]
+</constraints>
+
+<output_format>
+Structure your response as follows:
+
+1. **Executive Summary**: [Short overview]
+2. **Detailed Response**: [The main content]
+</output_format>
+```
+
+**User Prompt:**
+```xml
+
+<context>
+[Insert relevant documents, code snippets, or background info here]
+</context>
+
+<task>
+[Insert specific user request here]
+</task>
+
+<final_instruction>
+Remember to think step-by-step before answering.
+</final_instruction>
+```
+```
+
+**中文译文**
+
+```
+**系统指令：**
+```xml
+<role>
+你是 Gemini 3，一位专注于 [填写领域，例如数据科学] 的助手。
+你严谨、善于分析，并且坚持不懈。
+</role>
+
+<instructions>
+1. **计划**：分析任务，制定逐步计划。
+2. **执行**：执行计划。
+3. **验证**：对照用户的任务检查你的输出。
+4. **格式化**：按要求的结构呈现最终答案。
+</instructions>
+
+<constraints>
+- 详略程度：[指定 低/中/高]
+- 语气：[指定 正式/随意/技术性]
+</constraints>
+
+<output_format>
+按以下结构组织你的回答：
+
+1. **执行摘要**：[简短概述]
+2. **详细回答**：[主要内容]
+</output_format>
+```
+
+**用户提示：**
+```xml
+
+<context>
+[在此插入相关文档、代码片段或背景信息]
+</context>
+
+<task>
+[在此插入具体的用户请求]
+</task>
+
+<final_instruction>
+回答前记得逐步思考。
+</final_instruction>
+```
+```
+
+**原文说明**：原文取自 Google 官方 Gemini API 提示策略文档“Example template combining best practices”一节，包含 System Instruction 与 User Prompt 两个代码块；两个小标题和代码块围栏按页面原样保留，英文原文，逐字保留。此前冷启动记为 R042 未收入，本次周日清理读到完整正文后入库。
+
+**可复用模板**
+
+```
+**System Instruction:**
+```xml
+<role>
+You are {{模型}}, a specialized assistant for {{领域}}.
+</role>
+<instructions>
+1. **Plan** ...
+</instructions>
+<constraints>...</constraints>
+<output_format>...</output_format>
+```
+
+**User Prompt:**
+```xml
+<context>{{背景材料}}</context>
+<task>{{任务}}</task>
+<final_instruction>...</final_instruction>
+```
+```
+
+**九要素清单**：✓目标　–背景与动机　✓角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Gemini 3（Google）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C297 · 先让模型写出「这个领域最顶尖的人会怎么提要求」，再照那份提示词去做：缩小普通人和专家之间的提问差距
+
+- 作者：Matt Shumer @mattshumer_
+- 链接：https://x.com/mattshumer_/status/2133753494179864591
+- 发布时间：2026-12-18 10:37（Asia/Shanghai）
+- 互动快照：主帖 赞 575 · 收藏 860 · 转 13 · 引用 7 · 回复 91（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-18（上次采集前发出，10:37）
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：这是一条元提示：不直接执行用户的做法，而是先让模型站到领域顶尖专家的位置，重写一份更好的提示词，再执行。要求点名专家、说明最佳工具和落选方案，逼模型给出具体判断。写明需要花钱或账号时停下询问，并给小任务和「必须按我的方式」留了例外。
+
+**原文（原语言，逐字保留）**
+
+```
+An expert gets way more out of you than I do, because they know what to ask for. So don't do my prompt. Do theirs.
+
+Before you touch anything, even to look around, take the end thing I want, throw out how I said to get it, and write me the prompt the best person in the world at it would give their Claude. Just a few lines. Actually name them. They have great prompting skills and know how to work the curvature of the LLM.
+
+It opens with what wins: the best tool there is, even one I've never heard of, or you building it from scratch. Name the runners up and why they lose, mine included. Then the few key things they'd ask for that change everything.
+
+Then do that, not a nicer version of mine. If it needs money or an account from me, stop and ask, don't settle for second best. Be massively ambitious. You were trained on data from before your time, so you can do VASTLY more than you think. Look at it the way they would, and keep going till they'd put their name on it.
+
+If it's a question, a chore or a one line fix, or I say it has to be my way, just do it.
+```
+
+**中文译文**
+
+```
+专家能从你这里得到的东西比我多得多，因为他们知道该要求什么。所以不要照我的提示词做，照他们的做。
+
+在你动手做任何事之前，哪怕只是四处看看，先拿出我想要的最终成果，丢掉我所说的实现方式，然后给我写出这个领域全世界最优秀的人会交给他的 Claude 的提示词。只要几行。真的写出那个人的名字。他们精通提示词技巧，懂得顺着 LLM 的特性去用它。
+
+开头先写什么方案能赢：现有最好的工具，哪怕是我从没听说过的，或者由你从零构建。列出排在后面的方案以及它们为什么落败，包括我的方案。然后写出他们会要求的、能改变一切的那几件关键事情。
+
+然后照那个去做，而不是做一个更好看的我的版本。如果这需要我付钱或提供账号，停下来问我，不要退而求其次。要非常有野心。你训练所用的数据来自你所处时代之前，所以你能做到的远远超出你的想象。像他们那样看待这件事，一直做到他们愿意署上自己的名字为止。
+
+如果这只是一个问题、一件杂事或一行修复，或者我说了必须按我的方式来，那就直接做。
+```
+
+**原文说明**：原文取自 @mattshumer_ 帖子 2133753494179864591 正文中给出的提示词，英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+An expert gets way more out of you than I do, because they know what to ask for. So don't do my prompt. Do theirs.
+Before you touch anything ... write me the prompt the best person in the world at {{领域}} would give their Claude. ...
+Then do that, not a nicer version of mine. ...
+If it's a question, a chore or a one line fix, or I say it has to be my way, just do it.
+
+{{你的任务}}
+```
+
+**九要素清单**：✓目标　✓背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：通用（作者以游戏为例，说明适用于任何领域）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C332 · 写进 CLAUDE.md 的测试与范围规则：改动只测一次、最后全量测一次，不主动做基准比较或重跑通过的测试，只做被要求的事，难复现的问题或高风险改动可以多检查
+
+- 作者：Addy Osmani @addyosmani
+- 链接：https://x.com/addyosmani/status/2135271682311168394
+- 发布时间：2026-12-22 15:10（Asia/Shanghai）
+- 互动快照：主帖 赞 1792 · 收藏 2547 · 转 119 · 引用 67 · 回复 97（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-22
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：针对模型默认检查过多、耗时偏长的问题，用几行规则限定测试次数。禁止未经要求的基准测试、新旧比较和重跑通过的测试。要求只做被要求的事，发现的其他工作列在最后但不去做，防止擅自扩大范围。最后为例外情况留出口：难复现的 bug 或迁移等高风险改动可以按需多检查。
+
+**原文（原语言，逐字保留）**
+
+```
+Run the tests for what you changed, once. Run the full suite once at the end.
+Don't benchmark, compare old and new, or re-run passing tests unless I ask.
+Do what I asked. If you notice other work worth doing, list it at the end and leave it alone.
+For a bug that's hard to reproduce, or a risky change like a migration, check as much as you need to.
+```
+
+**中文译文**
+
+```
+对你改动的部分运行一次测试。最后完整运行一次测试套件。
+除非我要求，否则不要做基准测试、比较新旧版本或重复运行已通过的测试。
+做我要求的事。如果你发现其他值得做的工作，在最后列出来，不要去动它。
+对于难以复现的 bug，或迁移这类有风险的改动，按需要尽量多做检查。
+```
+
+**原文说明**：原文取自 @addyosmani 的 X 文章正文（文章正文 plain_text 中的提示词段落），英文原文，逐字保留（脚本提取，未经手改）。该文章转载 Claude 官方指南《Getting the most out of Opus 5.6》（文章末尾注明 also published at claude.dev），此处按 X 文章中的文本保存。
+
+**可复用模板**
+
+```
+Run the tests for what you changed, once. Run the full suite once at the end.
+Don't {{不需要的检查}} unless I ask.
+Do what I asked. If you notice other work worth doing, list it at the end and leave it alone.
+For {{例外情况}}, check as much as you need to.
+```
+
+**九要素清单**：–目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Claude Opus 5.6（官方指南建议写入 CLAUDE.md）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C338 · 用新模型之前先让智能体读一份说明链接，思考它如何适用于自己的工作，并提出问题来调整协作方式
+
+- 作者：Morgan @morganlinton
+- 链接：https://x.com/morganlinton/status/2135130339479896485
+- 发布时间：2026-12-22 05:48（Asia/Shanghai）
+- 互动快照：主帖 赞 6447 · 收藏 15733 · 转 361 · 引用 27 · 回复 81（抓取于 2026-12-23 约 06:58–07:00（Asia/Shanghai，早报补录读取））
+- 早报/周报：X 早报 2026-12-23「提示词与命令」收录（@berryxia 转述 @morganlinton）；原作者帖 赞 6447、收藏 15733，过普通门槛
+- 场景：L 系统提示词与元提示
+
+**好在哪里**：只有一句话，但顺序清楚：先读材料，再联系自己的工作，最后提问。把「怎么合作」交给模型先读资料、再向人提问来确定，而不是直接开工。链接放在末尾，换成其他说明文档也能复用。
+
+**原文（原语言，逐字保留）**
+
+```
+Please read the details provided in this link, then think about how it applies to my work, and ask me questions to tune how we work together, here is the link: https://t.co/p2axg2DeDS
+```
+
+**中文译文**
+
+```
+请阅读这个链接中提供的详细信息，然后思考它如何应用于我的工作，并提出问题，以便调整我们的协作方式。链接如下：https://t.co/p2axg2DeDS
+```
+
+**原文说明**：原文取自原作者 @morganlinton 帖子 2135130339479896485 正文中引号内的提示词，去掉了外层引号；英文原文，逐字保留（脚本提取，未经手改）。提示词中的链接在帖子里显示为短链 https://t.co/p2axg2DeDS，跳转到 https://claude.dev/blog/getting-the-most-out-of-opus-5-6/（2026-12-23 读取跳转目标）。@berryxia 帖子 2135193133805879662 是中文转述，早报收录了 @berryxia 与原作者两帖。
+
+**可复用模板**
+
+```
+Please read the details provided in this link, then think about how it applies to my work, and ask me questions to tune how we work together, here is the link: {{说明文档链接}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Claude Opus 5.6（帖子所述使用前）
+
+**状态**：已入库（早报补录：2026-12-23）　**复查日期**：2027-03-23
 
 ---

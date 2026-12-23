@@ -1,0 +1,2070 @@
+{
+ "date": "2026-12-14",
+ "kind": "daily",
+ "daily_runs": [
+  {
+   "run_at": "2026-12-14 每日采集（Asia/Shanghai）",
+   "kind": "daily",
+   "window_start_utc": "2026-12-11T04:00:00Z",
+   "queries": "Q1–Q8、COPY、ZH、M1、M2、种子 4 组（含新种子 @Voxyz_ai、@fofrAI、@gregisenberg），各取 relevancy 与 recency 一页（25 条），共 38 次搜索；补取：get_posts_by_ids 3 次，作者回复与来源合并查询 3 次",
+   "threshold_passed": 111,
+   "threshold_passed_unseen_not_in_library": 58,
+   "filed": [
+    {
+     "id": "C201",
+     "scenario": "A",
+     "title": "用 AI Agent 搭建个人练习系统：先定真实情境目标写入 goal.md，第一天就做小测验，卡住处找可靠来源做决策练习，反复练薄弱点并记录 mistakes.md，周末做未见过的任务对比第一天",
+     "url": "https://x.com/gregisenberg/status/2132214273338228872",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 1552,
+      "bookmarks": 3365,
+      "reposts": 150,
+      "quotes": 26,
+      "replies": 72
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C201",
+      "key": "greg_learning_setup",
+      "title": "用 AI Agent 搭建个人练习系统：先定真实情境目标写入 goal.md，第一天就做小测验，卡住处找可靠来源做决策练习，反复练薄弱点并记录 mistakes.md，周末做未见过的任务对比第一天",
+      "scenario": "A",
+      "scenario_name": "通用与写作",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/gregisenberg/status/2132214273338228872",
+       "author": "GREG ISENBERG",
+       "handle": "@gregisenberg",
+       "post_time_cst": "2026-12-14 04:41",
+       "engagement_main": {
+        "likes": 1552,
+        "bookmarks": 3365,
+        "reposts": 150,
+        "quotes": 26,
+        "replies": 72
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "把“用 AI 学习”拆成一条可执行的陪练流程，而不是让模型直接讲课：先把目标缩小到一个“必须独立完成的真实情境”并写进 goal.md；在教学之前先做一次小测验并存下第一次答案和自信程度，作为基线；卡住时要求找可靠来源和结果可核实的真实例子，并明确“不要编造来源或结果”；提示只给最小的一个；用 mistakes.md 记录错题并在几天后换情境重练；最后留一份未见过的任务独立完成、与第一天对比。全程一步一停、等我回答，交付物都是具体文件。",
+      "prompt_original": "I want to learn [subject]. Help me set up a way to practice it. Work through this with me one step at a time. Wait for my answer before moving on.\n\nAsk me about the real situation I want to be good in. Narrow it down until we can describe something I'll have to do on my own. Write that in goal.md with the time I'll have, the tools I can use and how we'll know I did a good job.\n\nGive me a small version of the assignment before you teach me anything. Let me ask questions. Save my first answer and how confident I was in first-try.md.\n\nIf I got it right, make it a little harder. Pick the first thing I got stuck on. Find one reliable explanation and a real example with a verifiable outcome. Save the original sources in sources.md. If you can't browse, ask me for material. Don't invent a source or a result.\nTurn the example into a decision I have to make. Stop before the answer. If I need help give me the smallest hint first and let me try again. Once I've committed to an answer, show me what happened, where you found it and what we still don't know.\n\nGive me a way to practice the part I missed several times. This could be a role play, a file of practice data or a small app you build me. Pick the simplest thing that lets me do the work myself. Check the answers before you grade me.\n\nKeep a short mistakes.md with my actual answers, the hints I needed and what to try again. Give me an old problem in a different setting a few days later.\n\nSave an unseen assignment for the end of the week that I can do without you. Help me compare my work with day one. Ask me what I'd like to do next.If you can't save files, give me the sections to keep in a doc. At the end of each session leave me one thing to open tomorrow.Start now by asking me the first question.",
+      "prompt_zh": "我想学习 [主题]。帮我建立一种练习它的方式。和我一起一步一步地推进。每一步都等我回答后再继续。\n\n问我真正想擅长的那个真实情境。不断缩小范围，直到我们能描述出一件我必须独立完成的事。把它写进 goal.md，同时写上我能用的时间、我能使用的工具，以及我们如何判断我做得好。\n\n在教我任何东西之前，先给我一个小型版本的任务。让我提问。把我的第一次回答和我当时的自信程度保存在 first-try.md 中。\n\n如果我做对了，就稍微加大难度。挑出我第一个卡住的地方。找一份可靠的讲解，以及一个结果可核实的真实例子。把原始来源保存在 sources.md 中。如果你不能浏览网页，就向我要材料。不要编造来源或结果。\n把这个例子变成一个需要我做的决定。在揭晓答案前停下。如果我需要帮助，先给我最小的提示，让我再试一次。等我给出确定的答案后，再告诉我发生了什么、你在哪里找到的，以及我们仍然不知道什么。\n\n给我一种方法，把我错过的那部分反复练习几次。可以是角色扮演、一份练习数据文件，或者你为我做的一个小应用。选最简单、能让我自己动手做的方式。给我评分前先核对答案。\n\n维护一份简短的 mistakes.md，记录我的实际回答、我需要的提示，以及需要再练的内容。几天后，在不同的情境里再给我一道旧题。\n\n为这一周结束时留一份我没见过的任务，让我在没有你的情况下完成。帮我把我的成果和第一天比较。问我接下来想做什么。如果你不能保存文件，就把要保存的各部分内容给我，让我记在文档里。每次学习结束时，留给我一件明天要打开的东西。现在就开始，问我第一个问题。",
+      "original_note": "原文取自 @gregisenberg 的 X 文章《How to get dangerously good at learning anything with AI agents》正文 “The shortcut if you want your agent to set this up” 一节、“paste the prompt below it” 之后的整段提示词，英文原文逐字保留（含原文中 “next.If” 这类缺空格处）。",
+      "template": "我想学习 {{主题}}。帮我建立一种练习它的方式。和我一起一步一步地推进。每一步都等我回答后再继续。\n\n问我真正想擅长的那个真实情境。不断缩小范围，直到我们能描述出一件我必须独立完成的事。把它写进 goal.md，同时写上我能用的时间、我能使用的工具，以及我们如何判断我做得好。\n\n在教我任何东西之前，先给我一个小型版本的任务。让我提问。把我的第一次回答和我当时的自信程度保存在 first-try.md 中。\n\n如果我做对了，就稍微加大难度。挑出我第一个卡住的地方。找一份可靠的讲解，以及一个结果可核实的真实例子。保存原始来源。不要编造来源或结果。把这个例子变成一个需要我做的决定，在揭晓答案前停下；需要帮助时先给最小的提示。\n\n给我一种方法反复练习我错过的部分。维护 mistakes.md，几天后在不同情境里再给我一道旧题。\n\n为这一周结束时留一份我没见过的任务，让我独立完成，并和第一天比较。现在就开始，问我第一个问题。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "原作者写明可用于 Gemini、Grok、ChatGPT 或 Claude 的 Agent",
+      "tags": [
+       "学习",
+       "陪练",
+       "刻意练习",
+       "错题记录",
+       "分步确认",
+       "goal.md"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C202",
+     "scenario": "A",
+     "title": "真实决策练习：找一个结果可核实的真实决定，只给当时掌握的信息让我先判断，再对照原始来源看实际结果，并区分来源陈述与模型解释",
+     "url": "https://x.com/gregisenberg/status/2132214273338228872",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 1552,
+      "bookmarks": 3365,
+      "reposts": 150,
+      "quotes": 26,
+      "replies": 72
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C202",
+      "key": "greg_decision_exercise",
+      "title": "真实决策练习：找一个结果可核实的真实决定，只给当时掌握的信息让我先判断，再对照原始来源看实际结果，并区分来源陈述与模型解释",
+      "scenario": "A",
+      "scenario_name": "通用与写作",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/gregisenberg/status/2132214273338228872",
+       "author": "GREG ISENBERG",
+       "handle": "@gregisenberg",
+       "post_time_cst": "2026-12-14 04:41",
+       "engagement_main": {
+        "likes": 1552,
+        "bookmarks": 3365,
+        "reposts": 150,
+        "quotes": 26,
+        "replies": 72
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "把网上的案例变成“先自己做决定”的练习：要求找结果可核实、由当事人复盘的真实决定；只给当事人事前掌握的信息，去掉标题、链接和暗示结果的措辞，防止提前泄露答案；需要编造事实时宁可换例子；先问我会怎么做、预期什么、什么会更糟、什么会改变我的想法，并允许我索要更多信息；揭晓后把来源陈述与模型解释分开，再互相指出对方漏掉的考虑。",
+      "prompt_original": "Find a real decision someone made in [field] where you can verify what happened afterward. Look for a write-up by the people involved that explains what they knew at the time, what they tried and how it went.Give me only the information they had before they made the decision. Leave out the title of the article, the link and any language that hints at how it turned out. If you have to make up facts to make the exercise work, pick a different example. Ask me what I'd do, what I expect to happen, what could get worse and what would change my mind. Let me ask for more information. Wait for my answer.Then show me the original source, what they did and what actually happened. Separate what the source says from your explanation of why it happened. Point out one thing I considered that they didn't mention and one thing they considered that I missed, if you can find them.",
+      "prompt_zh": "在 [领域] 中找一个某人做过的真实决定，并且你能核实之后发生了什么。寻找当事人写的复盘，说明他们当时知道什么、尝试了什么、结果如何。只给我他们做决定之前掌握的信息。去掉文章标题、链接，以及任何暗示结果如何的措辞。如果必须编造事实才能让练习成立，就换一个例子。问我会怎么做、我预期会发生什么、什么可能变得更糟，以及什么会改变我的想法。让我可以索要更多信息。等我回答。然后给我看原始来源、他们做了什么，以及实际发生了什么。把来源所说的内容与你对原因的解释区分开。如果能找到，指出一件我考虑到而他们没提到的事，以及一件他们考虑到而我漏掉的事。",
+      "original_note": "原文取自 @gregisenberg 的 X 文章正文第 4 节 “Here's the prompt I'd use to make more of the exercise we did at the beginning.” 之后的一段，英文原文逐字保留（含 “went.Give” 等缺空格处）。",
+      "template": "在 {{领域}} 中找一个某人做过的真实决定，并且你能核实之后发生了什么。寻找当事人写的复盘，说明他们当时知道什么、尝试了什么、结果如何。只给我他们做决定之前掌握的信息。去掉文章标题、链接，以及任何暗示结果如何的措辞。如果必须编造事实才能让练习成立，就换一个例子。问我会怎么做、我预期会发生什么、什么可能变得更糟，以及什么会改变我的想法。让我可以索要更多信息。等我回答。然后给我看原始来源、他们做了什么，以及实际发生了什么。把来源所说的内容与你对原因的解释区分开。如果能找到，指出一件我考虑到而他们没提到的事，以及一件他们考虑到而我漏掉的事。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "原文未限定模型（文章面向 Claude、ChatGPT、Gemini、Grok 等 AI Agent）",
+      "tags": [
+       "决策练习",
+       "案例学习",
+       "先判断后揭晓",
+       "来源核实",
+       "复盘"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C203",
+     "scenario": "C",
+     "title": "审计仓库里面向 Agent 的文字：四类盘点，能执行的先变成 lint/类型/测试再删文字，根指令缩成路由，再用盲测消融决定剩余文字去留（Vox 扩展版）",
+     "url": "https://x.com/Voxyz_ai/status/2131373441362067825",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 262,
+      "bookmarks": 424,
+      "reposts": 13,
+      "quotes": 0,
+      "replies": 57
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C203",
+      "key": "voxyz_audit_agent_text",
+      "title": "审计仓库里面向 Agent 的文字：四类盘点，能执行的先变成 lint/类型/测试再删文字，根指令缩成路由，再用盲测消融决定剩余文字去留（Vox 扩展版）",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Voxyz_ai/status/2131373441362067825",
+       "author": "Vox",
+       "handle": "@Voxyz_ai",
+       "post_time_cst": "2026-12-11 21:00",
+       "engagement_main": {
+        "likes": 262,
+        "bookmarks": 424,
+        "reposts": 13,
+        "quotes": 0,
+        "replies": 57
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "在库内 C009（@poteto 原版）的基础上扩展：盘点时增加“失效计划、归档、PR 截图”一类并要求先确认没有遗漏的未交付工作；保留项写明三类边界（无法 lint 的品味规则、ADR 式决策、仓库外的运维边界）；要求根指令缩成“具体、高触发率指针”的路由，并加 CI 检查阻止新的计划/归档目录；消融实验要求导出零历史快照、用不同模型家族的盲评裁判。作者还附了使用前提醒（先提交并开新分支、逐条触发新 lint 确认会失败、只想清理可加“skip step 3”）。缺点：步骤多、消融至少要 9 次新会话，成本高。",
+      "prompt_original": "Audit all agent-facing text and docs in this repo (AGENTS.md, CLAUDE.md, skills, cursor/editor rules, plans, archives, and markdown docs). Replace as much prose as possible with executable code, types, lints, and tests, then prove empirically what text actually earns its context window.\n\n1. Inventory and classify every markdown/rule/skill file (file count, LOC, bytes, last-modified date, and incoming references) into four buckets:\n   - Dead plans, archives, and committed PR screenshots: verify no unshipped work is missing from the issue tracker, then delete (git history is the archive).\n   - Restates code, types, schemas, or how a feature works: delete. Code and tests own feature behavior.\n   - Mechanically enforceable: convert into a type, linter, AST rule (ESLint / ast-grep / Biome), or CI test first, then delete the prose.\n   - Irreducible keep candidates: only (a) unlintable taste/design/copy rules, (b) non-obvious traps or \"why\" decisions (ADRs), and (c) external ops/infra boundaries outside the repo.\n\n2. Enforce first, then prune and stop future bloat:\n   - Ship the new lints/AST rules/tests first so rules stay enforced deterministically.\n   - Delete dead plans, archives, and superseded prose.\n   - Shrink the root instruction file into a thin router using concrete high-trigger pointers (name exact rules, helper names, and pitfalls; avoid vague generic labels, which waste tokens and lower accuracy). Ensure every surviving vocabulary/rule doc is actually linked.\n   - Remove any agent instructions that tell models to write living plan files in git or append per-PR feature summaries to docs. Add a CI check blocking new tracked plan/archive folders.\n\n3. Run a blinded context ablation on the remaining instructions:\n   - Pick 1 to 2 representative real tasks from this repo with automated checks and an objective rubric.\n   - Pre-register a prune rule before running (e.g., drop the larger text set unless its median beats the smaller set by at least 2 points).\n   - Export clean, zero-history snapshots (strip .git, branch names, and SHAs) that differ ONLY in the text under test:\n     - A: full current instructions/docs\n     - B: pruned/domain-only instructions\n     - C: minimal root instructions only\n   - Run 3 fresh isolated replicates per condition.\n   - Grade using automated repo probes (lints, types, policy checks) + a separate-family blinded judge that sees only neutrally labeled diffs/artifacts.\n   - Audit transcripts to verify which files were actually opened vs sitting unused in context.\n\n4. Deliver a before/after report (LOC, files, bytes, scorecard, unopened docs, token impact). Delete anything that fails the prune rule, and turn recurring failure modes into tests or lints, never new prose.",
+      "prompt_zh": "审计这个仓库里所有面向 Agent 的文字和文档（AGENTS.md、CLAUDE.md、skills、cursor/编辑器规则、计划、归档和 markdown 文档）。尽可能把文字替换成可执行的代码、类型、lint 和测试，然后用实证证明哪些文字真正值得占用它的上下文窗口。\n\n1. 盘点并分类每个 markdown/规则/skill 文件（文件数、代码行数、字节数、最后修改日期和被引用情况），分成四类：\n   - 失效的计划、归档和已提交的 PR 截图：确认没有未交付的工作遗漏在 issue 跟踪器之外，然后删除（git 历史就是归档）。\n   - 复述代码、类型、schema 或功能如何运作的：删除。功能行为由代码和测试负责。\n   - 可以机械执行的：先转换成类型、linter、AST 规则（ESLint / ast-grep / Biome）或 CI 测试，然后删除文字。\n   - 不可简化、可保留的候选：只包括 (a) 无法用 lint 约束的品味/设计/文案规则，(b) 不明显的陷阱或“为什么”的决策（ADR），以及 (c) 仓库之外的外部运维/基础设施边界。\n\n2. 先落实执行，再删减，并阻止以后继续膨胀：\n   - 先交付新的 lint/AST 规则/测试，让规则被确定性地执行。\n   - 删除失效的计划、归档和已被取代的文字。\n   - 把根指令文件缩成一个轻量路由，使用具体、高触发率的指针（写出确切的规则名、辅助函数名和陷阱；避免含糊的通用标签，那会浪费 token 并降低准确率）。确保每份保留下来的词汇/规则文档确实被链接到。\n   - 移除任何让模型在 git 中编写持续更新的计划文件、或在文档中追加每个 PR 功能摘要的 Agent 指令。加一条 CI 检查，阻止新增被跟踪的计划/归档文件夹。\n\n3. 对剩余指令做盲测上下文消融：\n   - 从这个仓库挑 1 到 2 个有自动检查和客观评分标准的代表性真实任务。\n   - 运行前预先登记删减规则（例如：除非较大的文字集合的中位数比小集合高至少 2 分，否则删掉较大的集合）。\n   - 导出干净、零历史的快照（去掉 .git、分支名和 SHA），它们只在被测文字上不同：\n     - A：当前完整的指令/文档\n     - B：删减后/只保留领域相关的指令\n     - C：只有最少的根指令\n   - 每个条件运行 3 次全新的隔离重复实验。\n   - 用仓库自动探针（lint、类型、策略检查）+ 一个来自不同模型家族的盲评裁判打分，裁判只能看到中性标注的 diff/产物。\n   - 审查对话记录，核实哪些文件真的被打开过，哪些只是闲置在上下文里。\n\n4. 交付一份前后对比报告（代码行数、文件数、字节数、记分卡、未被打开的文档、token 影响）。删除所有未通过删减规则的内容，把反复出现的失败模式变成测试或 lint，绝不要变成新的文字。",
+      "original_note": "原文取自 @Voxyz_ai 帖子正文 “Paste this into Claude Code or Codex:” 之后、作者提醒 “Before you paste:” 之前的提示词全文，英文原文。",
+      "template": "审计这个仓库里所有面向 Agent 的文字和文档（{{指令文件清单}}）。尽可能把文字替换成可执行的代码、类型、lint 和测试，然后用实证证明哪些文字真正值得占用上下文窗口。\n\n1. 盘点并分类每个文件，分成四类：失效的计划与归档；复述代码的；可以机械执行的（先转成 lint/类型/测试再删文字）；不可简化的保留候选（{{保留边界}}）。\n2. 先落实执行，再删减：先交付新的 lint/测试，删除失效内容，把根指令缩成轻量路由，阻止以后继续膨胀。\n3. 盲测上下文消融：挑 {{任务数}} 个有客观评分标准的真实任务，预先登记删减规则，比较 A 完整 / B 删减 / C 最少 三种条件，各跑 {{重复次数}} 次，用自动探针和不同模型家族的盲评裁判打分。\n4. 交付前后对比报告，删除未通过删减规则的内容，把反复出现的失败模式变成测试或 lint。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "Claude Code 或 Codex（作者所述）",
+      "tags": [
+       "AGENTS.md",
+       "CLAUDE.md",
+       "上下文精简",
+       "lint",
+       "消融实验",
+       "盲评"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C204",
+     "scenario": "C",
+     "title": "对照 OpenAI GPT-6.3 Astra 官方指南审查 AGENTS.md、skills、提示词和 API 调用：四类问题、逐项引用双方原句、给最小 diff、先看不改",
+     "url": "https://x.com/Voxyz_ai/status/2131467351472365956",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 1024,
+      "bookmarks": 1797,
+      "reposts": 62,
+      "quotes": 6,
+      "replies": 32
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C204",
+      "key": "voxyz_astra_guide_review",
+      "title": "对照 OpenAI GPT-6.3 Astra 官方指南审查 AGENTS.md、skills、提示词和 API 调用：四类问题、逐项引用双方原句、给最小 diff、先看不改",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Voxyz_ai/status/2131467351472365956",
+       "author": "Vox",
+       "handle": "@Voxyz_ai",
+       "post_time_cst": "2026-12-12 03:13",
+       "engagement_main": {
+        "likes": 1024,
+        "bookmarks": 1797,
+        "reposts": 62,
+        "quotes": 6,
+        "replies": 32
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "换新模型后检查旧配置的清单式审查：让模型读官方指南，再按四类具体问题逐项排查（指南建议移除的宽泛规则、过期的 Pro/Ultrafast 配置、中途停下等确认或无法验证结果的规则、原生音视频可替代的转录/抽帧脚本）；要求每一项都引用“我的原句”和“指南原句”，以 diff 给出最小修改；安全和权限改动单独列出；最后“先给我看，暂时不要改”，保留人工批准。",
+      "prompt_original": "Read https://t.co/hj7NCE3xGK and review my AGENTS.md, skills, prompts and OpenAI API calls against it. Flag:\n1. Broad formatting, coding style or frontend design rules the guide says to try removing.\n2. Configs still using Pro or Ultrafast mode.\n3. Rules that stop you midway for confirmation, or tasks with no way to verify the result.\n4. Audio transcription or frame extraction scripts your native audio and video could replace.\n\nFor each, quote my line and the guide's line, and give the smallest fix as a diff. List safety and permission changes separately. Show me first. Don't change anything yet.",
+      "prompt_zh": "阅读 https://t.co/hj7NCE3xGK，并对照它检查我的 AGENTS.md、skills、提示词和 OpenAI API 调用。标出：\n1. 指南建议尝试移除的宽泛格式、编码风格或前端设计规则。\n2. 仍在使用 Pro 或 Ultrafast 模式的配置。\n3. 让你中途停下来等确认的规则，或没有办法验证结果的任务。\n4. 你的原生音频和视频能力可以替代的音频转录或抽帧脚本。\n\n对每一项，引用我的原句和指南的原句，并以 diff 形式给出最小修改。把安全和权限方面的改动单独列出。先给我看。暂时不要改动任何东西。",
+      "original_note": "原文取自 @Voxyz_ai 帖子正文 “send this 👇” 之后引号内的提示词，去掉了外层引号；提示词中的链接在帖子里显示为短链 https://t.co/hj7NCE3xGK，X 返回的展开地址为 https://developers.openai.com/api/docs/guides/latest-model，原文按帖子显示的短链逐字保留。",
+      "template": "阅读 {{官方指南链接}}，并对照它检查我的 {{指令文件}}、skills、提示词和 {{API}} 调用。标出：\n1. 指南建议尝试移除的宽泛规则。\n2. 仍在使用过期模式的配置。\n3. 让你中途停下来等确认的规则，或没有办法验证结果的任务。\n4. 新模型原生能力可以替代的绕路脚本。\n\n对每一项，引用我的原句和指南的原句，并以 diff 形式给出最小修改。把安全和权限方面的改动单独列出。先给我看。暂时不要改动任何东西。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra（Codex；作者建议先运行 codex update）",
+      "tags": [
+       "GPT-6.3 Astra",
+       "官方指南",
+       "AGENTS.md",
+       "配置迁移",
+       "diff",
+       "只读审查"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C205",
+     "scenario": "C",
+     "title": "从最近的 bug 修复出发，审计编程 Agent 容易重复犯错的地方：架构、lint 与类型、测试、反馈四方面，报告前 3 个修复及证明命令，批准前不改",
+     "url": "https://x.com/Voxyz_ai/status/2131901916615729412",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 65,
+      "bookmarks": 106,
+      "reposts": 3,
+      "quotes": 1,
+      "replies": 32
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C205",
+      "key": "voxyz_repeat_mistake_audit",
+      "title": "从最近的 bug 修复出发，审计编程 Agent 容易重复犯错的地方：架构、lint 与类型、测试、反馈四方面，报告前 3 个修复及证明命令，批准前不改",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Voxyz_ai/status/2131901916615729412",
+       "author": "Vox",
+       "handle": "@Voxyz_ai",
+       "post_time_cst": "2026-12-13 08:00",
+       "engagement_main": {
+        "likes": 65,
+        "bookmarks": 106,
+        "reposts": 3,
+        "quotes": 1,
+        "replies": 32
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "把“Agent 老犯同样的错”转成在代码库里加检查的审计任务：从 git log 的近期 bug 修复入手，找证据而不是凭感觉；按架构、lint 与类型、测试、反馈四个维度列清单，包括“通过但什么也证明不了的测试”这类隐蔽问题；要求只读；报告只取前 3 个最能阻止重复错误的修复，每项给出 file:line、最小检查和证明命令，便于直接落地；批准前不改动。",
+      "prompt_original": "Start with recent bug fixes in git log. Audit this repo for places where a coding agent tends to repeat a mistake. Read only.\n\n1. Architecture: find duplicate code paths and legacy patterns an agent could copy as the right way.\n\n2. Lint and types: find team conventions that should become lint rules, stricter types or import boundary checks.\n\n3. Tests: find key behavior with no coverage, tests that go green while proving nothing, and where one real integration test would help most.\n\n4. Feedback: find slow builds, vague errors and missing single commands to verify one change.\n\n5. Report: rank the top 3 fixes that stop the most repeat mistakes. For each, give file:line, the smallest check and the command that proves it works. Change nothing until I approve.",
+      "prompt_zh": "从 git log 里最近的 bug 修复开始。审计这个仓库，找出编程 Agent 容易重复犯错的地方。只读。\n\n1. 架构：找出重复的代码路径，以及 Agent 可能当成正确做法去模仿的遗留模式。\n\n2. Lint 和类型：找出应该变成 lint 规则、更严格的类型或导入边界检查的团队约定。\n\n3. 测试：找出没有覆盖的关键行为、虽然通过但什么也证明不了的测试，以及在哪里加一个真实的集成测试最有帮助。\n\n4. 反馈：找出缓慢的构建、含糊的报错，以及缺少用于验证单个改动的单一命令的地方。\n\n5. 报告：按能阻止最多重复错误排序，列出前 3 个修复。每个都给出 file:line、最小的检查，以及证明它有效的命令。在我批准之前不要改动任何东西。",
+      "original_note": "原文取自 @Voxyz_ai 帖子正文 “with this prompt:” 之后引号内的提示词，去掉了外层引号。",
+      "template": "从 git log 里最近的 bug 修复开始。审计这个仓库，找出{{编程 Agent}}容易重复犯错的地方。只读。\n\n1. 架构：找出重复的代码路径，以及可能被当成正确做法模仿的遗留模式。\n2. Lint 和类型：找出应该变成 lint 规则、更严格的类型或导入边界检查的团队约定。\n3. 测试：找出没有覆盖的关键行为、虽然通过但什么也证明不了的测试。\n4. 反馈：找出缓慢的构建、含糊的报错，以及缺少单一验证命令的地方。\n5. 报告：列出前 3 个修复。每个都给出 file:line、最小的检查和证明它有效的命令。在我批准之前不要改动任何东西。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra 或 Claude Code（作者所述）",
+      "tags": [
+       "重复错误",
+       "lint",
+       "测试",
+       "反馈回路",
+       "只读审计",
+       "批准"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C206",
+     "scenario": "D",
+     "title": "给 vibe coding 仓库瘦身：先读原始记录、排 5 个架构假设，找 5 类臃肿来源和过期配置，只读报告标 PROVEN/GUESSED，批准后先补测试再删减",
+     "url": "https://x.com/Voxyz_ai/status/2131796228723589265",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 251,
+      "bookmarks": 519,
+      "reposts": 11,
+      "quotes": 3,
+      "replies": 27
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C206",
+      "key": "voxyz_bloat_cut",
+      "title": "给 vibe coding 仓库瘦身：先读原始记录、排 5 个架构假设，找 5 类臃肿来源和过期配置，只读报告标 PROVEN/GUESSED，批准后先补测试再删减",
+      "scenario": "D",
+      "scenario_name": "编程",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Voxyz_ai/status/2131796228723589265",
+       "author": "Vox",
+       "handle": "@Voxyz_ai",
+       "post_time_cst": "2026-12-13 01:00",
+       "engagement_main": {
+        "likes": 251,
+        "bookmarks": 519,
+        "reposts": 11,
+        "quotes": 3,
+        "replies": 27
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "针对 AI 写出来的仓库越改越重的问题，给出“先批准再动手”的瘦身流程：要求读原始记录而不是摘要；列出 5 类具体的臃肿来源（重复代码路径、没人改的开关、为未来预留的层、多处保存的状态、多余的缓存重试队列）；顺带检查过期的模型与档位配置；报告中每条结论标 PROVEN 或 GUESSED 并列出未检查项；批准后先补端到端测试锁住现有行为，再删减，最后像第一次使用的用户那样冷启动测试并报告失败。",
+      "prompt_original": "1. Read the repo, git log, docs and any transcripts I attach, never summaries. Flag gaps. State my goal in 3 sentences. Rank 5 architecture assumptions to question.\n2. Find 5 bloat sources: two code paths for one job; flags nobody changes; layers for a future that never came; state saved in 2+ places; caches, retries, queues for problems we never had.\n3. Check ~/.codex/config.toml, .codex/config.toml and agent instructions for possible leftovers: service_tier = \"fast\" (2x burn on Plus and Pro), ultrafast, pinned gpt-6.2, rules forcing full doc rereads per edit.\n4. Send a read only report first: goal, assumptions, stale configs, and a cut plan with current file and line counts and estimated cuts. Mark every claim PROVEN or GUESSED, list what went unchecked, then wait for approval.\n5. Once approved, branch off. Add minimal end to end tests for current behavior first, then cut duplicate code and extra conditionals hard without scattering complexity across 10 new files.\n6. Test cold like a first time user, compare before and after, report every failure.",
+      "prompt_zh": "1. 阅读仓库、git log、文档以及我附上的任何对话记录，绝不读摘要。标出缺口。用 3 句话说明我的目标。排出 5 个值得质疑的架构假设。\n2. 找出 5 个臃肿来源：同一件事有两条代码路径；没人会改的开关；为从未到来的未来预留的层；保存在 2 处以上的状态；为从未出现过的问题准备的缓存、重试、队列。\n3. 检查 ~/.codex/config.toml、.codex/config.toml 和 Agent 指令中可能遗留的内容：service_tier = \"fast\"（在 Plus 和 Pro 上消耗翻倍）、ultrafast、固定的 gpt-6.2、强制每次编辑都重读完整文档的规则。\n4. 先发一份只读报告：目标、假设、过期配置，以及一份删减计划，写明当前文件和行数、预计删减量。把每条结论标为 PROVEN（已证实）或 GUESSED（猜测），列出未检查的内容，然后等待批准。\n5. 批准后，另开分支。先为当前行为添加最少的端到端测试，然后大幅删减重复代码和多余的条件判断，不要把复杂度分散到 10 个新文件里。\n6. 像第一次使用的用户那样冷启动测试，对比前后结果，报告每一个失败。",
+      "original_note": "原文取自 @Voxyz_ai 帖子正文 “paste this approval first prompt:” 之后的编号清单全文，英文原文。",
+      "template": "1. 阅读仓库、git log、文档以及我附上的任何对话记录，绝不读摘要。标出缺口。用 3 句话说明我的目标。排出 5 个值得质疑的架构假设。\n2. 找出 5 个臃肿来源：{{臃肿来源清单}}。\n3. 检查 {{配置文件}} 和 Agent 指令中可能遗留的过期配置。\n4. 先发一份只读报告：目标、假设、过期配置，以及删减计划（当前文件和行数、预计删减量）。把每条结论标为 PROVEN 或 GUESSED，列出未检查的内容，然后等待批准。\n5. 批准后另开分支。先为当前行为添加最少的端到端测试，然后大幅删减重复代码和多余条件判断。\n6. 像第一次使用的用户那样冷启动测试，对比前后结果，报告每一个失败。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Codex 或 Claude Code（作者所述）",
+      "tags": [
+       "代码瘦身",
+       "重构",
+       "只读报告",
+       "PROVEN/GUESSED",
+       "先补测试",
+       "批准"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C207",
+     "scenario": "B",
+     "title": "读 SPEC.md 并用提问工具深入采访我：覆盖技术实现、UI/UX、顾虑和取舍，问题不要显而易见，持续问到完整再把规格写进文件",
+     "url": "https://x.com/Voxyz_ai/status/2132219013807641064",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 80,
+      "bookmarks": 143,
+      "reposts": 6,
+      "quotes": 0,
+      "replies": 11
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C207",
+      "key": "spec_interview",
+      "title": "读 SPEC.md 并用提问工具深入采访我：覆盖技术实现、UI/UX、顾虑和取舍，问题不要显而易见，持续问到完整再把规格写进文件",
+      "scenario": "B",
+      "scenario_name": "Agent 委派",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Voxyz_ai/status/2132219013807641064",
+       "author": "Vox",
+       "handle": "@Voxyz_ai",
+       "post_time_cst": "2026-12-14 05:00",
+       "engagement_main": {
+        "likes": 80,
+        "bookmarks": 143,
+        "reposts": 6,
+        "quotes": 0,
+        "replies": 11
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一句话启动“先采访再写规格”的流程：指定输入文件 SPEC.md，指定用 AskUserQuestionTool 交互提问，列出要覆盖的方面（技术实现、UI 与 UX、顾虑、取舍），并加一句“问题不要显而易见”避免走过场；要求深入、持续采访直到完整，最后把规格写回文件。短，但目标和停止点清楚。与库内 C004（官方文档的同类一句话）相比，多了提问工具和“问题不要显而易见”的要求。",
+      "prompt_original": "read this SPEC.md and interview me in detail using the AskUserQuestionTool about literally anything: technical implementation, UI & UX, concerns, tradeoffs, etc. but make sure the questions are not obvious\n\nbe very in-depth and continue interviewing me continually until it's complete, then write the spec to the file",
+      "prompt_zh": "阅读这个 SPEC.md，用 AskUserQuestionTool 详细采访我，内容可以是任何方面：技术实现、UI 和 UX、顾虑、取舍等等。但要确保问题不是显而易见的。\n\n要非常深入，持续不断地采访我，直到完成，然后把规格写进文件。",
+      "original_note": "原文取自 @Voxyz_ai 帖子正文 “send his interview prompt to Claude Code 👇” 之后引号内的提示词，去掉了外层引号。Vox 在帖中称这是一位前 Claude Code 工程师分享的做法；该帖引用的 @trq212 主帖本身只列了流程，没有这段提示词原文。",
+      "template": "阅读这个 {{规格文件}}，用 {{提问工具}} 详细采访我，内容可以是任何方面：{{要覆盖的方面}}。但要确保问题不是显而易见的。\n\n要非常深入，持续不断地采访我，直到完成，然后把规格写进文件。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（帖中写明；AskUserQuestionTool 为 Claude Code 的提问工具）",
+      "tags": [
+       "反向采访",
+       "SPEC.md",
+       "AskUserQuestion",
+       "规格",
+       "需求澄清"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C208",
+     "scenario": "B",
+     "title": "启动协调者 skill：写明目标、定义完成标准和验证检查，允许合并通过评审的 PR，部署、迁移、付款、删除数据前先问我",
+     "url": "https://x.com/Voxyz_ai/status/2125696031849426986",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 1292,
+      "bookmarks": 2817,
+      "reposts": 115,
+      "quotes": 14,
+      "replies": 55
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C208",
+      "key": "voxyz_coordinator_start",
+      "title": "启动协调者 skill：写明目标、定义完成标准和验证检查，允许合并通过评审的 PR，部署、迁移、付款、删除数据前先问我",
+      "scenario": "B",
+      "scenario_name": "Agent 委派",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Voxyz_ai/status/2125696031849426986",
+       "author": "Vox",
+       "handle": "@Voxyz_ai",
+       "post_time_cst": "2026-11-26 05:00",
+       "engagement_main": {
+        "likes": 1292,
+        "bookmarks": 2817,
+        "reposts": 115,
+        "quotes": 14,
+        "replies": 55
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "给多模型协调者 skill 的一句启动指令：用占位符写目标，要求先定义“什么叫完成”和“证明完成的检查”，把验收标准前置；授权范围写清（可合并通过评审和检查的 PR），同时列出必须先请示的高风险操作（部署、迁移、付款、删除数据）。短，适合作为多 Agent 协作的入口指令。注意：这是 2026-11-25 的旧帖，被 @Voxyz_ai 近期帖子引用后进入候选。",
+      "prompt_original": "Use the coordinator skill for this run. Goal: <your goal>. Define what done means and the check that proves it. You can merge PRs that pass review and checks. Ask me before deploys, migrations, payments or deleting data.",
+      "prompt_zh": "本次运行使用 coordinator skill。目标：<你的目标>。定义什么叫完成，以及证明完成的检查。你可以合并通过评审和检查的 PR。部署、迁移、付款或删除数据之前先问我。",
+      "original_note": "原文取自 @Voxyz_ai 帖子正文 “just send this to Claude Code, Codex or the Claude desktop app:” 之后引号内的提示词，去掉了外层引号。",
+      "template": "本次运行使用 {{协调者 skill 名称}}。目标：{{你的目标}}。定义什么叫完成，以及证明完成的检查。你可以{{允许的操作}}。{{高风险操作}}之前先问我。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code、Codex 或 Claude 桌面应用（作者所述）",
+      "tags": [
+       "协调者",
+       "多 Agent",
+       "完成标准",
+       "授权边界",
+       "skill"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C209",
+     "scenario": "I",
+     "title": "GPT Image 霓虹超近景人像：9:16 竖幅、脸占约 99% 画面、100mm 微距、背景完全虚化、暖色霓虹高光、真实皮肤抓拍质感",
+     "url": "https://x.com/Aimi_kute/status/2131934922814456137",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 242,
+      "bookmarks": 199,
+      "reposts": 10,
+      "quotes": 2,
+      "replies": 7
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C209",
+      "key": "aimi_neon_portrait",
+      "title": "GPT Image 霓虹超近景人像：9:16 竖幅、脸占约 99% 画面、100mm 微距、背景完全虚化、暖色霓虹高光、真实皮肤抓拍质感",
+      "scenario": "I",
+      "scenario_name": "图像与图表",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Aimi_kute/status/2131934922814456137",
+       "author": "AIMI",
+       "handle": "@Aimi_kute",
+       "post_time_cst": "2026-12-13 10:11",
+       "engagement_main": {
+        "likes": 242,
+        "bookmarks": 199,
+        "reposts": 10,
+        "quotes": 2,
+        "replies": 7
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一段参数化的人像摄影提示词：画幅、景别（超近景、裁掉半边脸）、焦段与距离（100mm 微距、约 15cm）、机位角度、背景虚化程度、光线色调和质感（photorealistic candid snapshot）都写得很具体，并写明“不做姿势”。人物设定（年龄、发型、妆容）集中在第一句，方便替换。",
+      "prompt_original": "9:16, chân dung cực cận mặt, gương mặt lấp đầy khung. Cô gái Nhật Bản 22 tuổi, khuôn mặt đẹp hoàn hảo không tì vết, một mắt nâu đen sâu long lanh, hàng mi cong dày, má đầy ửng hồng.\nMôi đỏ bóng ẩm hơi hé lộ răng cửa nhẹ, da mịn màng, một sợi tóc vàng hoe vương trên má. Không tạo dáng.\nMáy áp sát góc nghiêng, 100mm macro, cách mặt khoảng 15cm, gương mặt chiếm khoảng 99% khung, crop một nửa mặt. Hậu cảnh đèn neon mờ hoàn toàn, không chi tiết.\nÁnh đèn neon ấm, màu trầm sang trọng, điểm sáng chạy trên môi ẩm và khóe mắt. Kết cấu da tự nhiên, photorealistic candid snapshot.",
+      "prompt_zh": "9:16，脸部超近景特写，脸部充满画面。22 岁日本女孩，面容完美无瑕，一只深棕黑色的眼睛晶莹闪亮，睫毛卷翘浓密，脸颊饱满泛红。\n嘴唇红润水亮，微微张开，轻露门牙，皮肤细腻，一缕浅金色发丝落在脸颊上。不做姿势。\n相机贴近，斜角，100mm 微距，距脸约 15cm，脸部约占画面 99%，裁掉半边脸。背景霓虹灯光完全虚化，没有细节。\n暖色霓虹光，色调沉稳奢华，高光在湿润的嘴唇和眼角上流动。自然的皮肤纹理，照片级真实的抓拍快照。",
+      "original_note": "原文取自 @Aimi_kute 帖子正文 “GPTImage prompt ↓” 之后的全部内容，越南语原文逐字保留。",
+      "template": "{{画幅}}，脸部超近景特写，脸部充满画面。{{人物设定：年龄、国籍、五官、发型、妆容}}。不做姿势。\n相机贴近，斜角，{{焦段}} 微距，距脸约 {{距离}}，脸部约占画面 {{比例}}，裁掉半边脸。背景 {{灯光}} 完全虚化，没有细节。\n{{光线色调}}，高光在湿润的嘴唇和眼角上流动。自然的皮肤纹理，照片级真实的抓拍快照。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "GPT Image（帖中标注 “GPTImage prompt”）",
+      "tags": [
+       "人像",
+       "超近景",
+       "霓虹",
+       "微距",
+       "抓拍"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C210",
+     "scenario": "I",
+     "title": "数字人定妆照：用参考照片生成同一人的首帧图，JSON 写死身份、真实皮肤、无文字、无设备、闭嘴微笑、不遮脸，附负面提示词、场景和机位",
+     "url": "https://x.com/leaf_sanren/status/2132104281272861177",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 815,
+      "bookmarks": 1533,
+      "reposts": 115,
+      "quotes": 34,
+      "replies": 83
+     },
+     "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）",
+     "entry": {
+      "id": "C210",
+      "key": "leaf_digital_human_image",
+      "title": "数字人定妆照：用参考照片生成同一人的首帧图，JSON 写死身份、真实皮肤、无文字、无设备、闭嘴微笑、不遮脸，附负面提示词、场景和机位",
+      "scenario": "I",
+      "scenario_name": "图像与图表",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/leaf_sanren/status/2132104281272861177",
+       "author": "Leaf Yeah!",
+       "handle": "@leaf_sanren",
+       "post_time_cst": "2026-12-13 21:24",
+       "engagement_main": {
+        "likes": 815,
+        "bookmarks": 1533,
+        "reposts": 115,
+        "quotes": 34,
+        "replies": 83
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "为数字人口播准备干净首帧的结构化提示词：开头一句话锁定“同一位真实男性”，再用 JSON 把硬要求逐条写死（身份、真实皮肤不过度磨皮、无文字无界面、不出现手机麦克风、闭嘴微笑、双手不遮脸），并配负面提示词；场景和机位（竖屏 9:16、前置摄像头、约 60cm、中近景）单独列出。作者说明闭嘴、手放下是为了避免首帧口型影响第一句话，也提醒不要美颜过头。",
+      "prompt_original": "Generate one image of the SAME real man as in the reference photo, strictly following this JSON spec. Keep his identity unmistakable (same face shape, eyes, nose, mouth, ears, hairline, black thin-frame glasses).\n{\"critical_constraints\": [\n \"IDENTITY: exactly the man in the reference photo, not a lookalike\",\n \"SKIN: real skin texture with visible pores, natural, mild under-eye shadow only, no heavy wrinkles emphasis\",\n \"TEXT: no text, captions, logos or app interface anywhere; plain black T-shirt without print\",\n \"PHONE: no phone, microphone, tripod or second device visible\",\n \"EXPRESSION: mouth closed, relaxed slight smile, calm eyes, intensity 4 of 10\",\n \"MEDIUM: must read as an unretouched phone video frame grab\",\n \"HANDS: both hands below frame, nothing covering the face or chin\"],\n\"negative_prompt\": [\"8K, oversharpened, HDR, airbrushed, plastic skin, waxy, doll face\", \"motion blur, mouth open, hand in front of face, microphone\", \"text, captions, watermark\"],\n\"scene\": \"living room in the evening, light grey sofa, warm soft key light from front-left, no harsh top light\",\n\"camera\": \"vertical 9:16 phone front camera at eye level, about 60 cm away, medium close-up from mid-chest up\"}",
+      "prompt_zh": "生成一张与参考照片中同一位真实男性的图片，严格遵循这份 JSON 规格。让他的身份一眼可辨（相同的脸型、眼睛、鼻子、嘴、耳朵、发际线、黑色细框眼镜）。\n{\"critical_constraints\": [\n \"IDENTITY: 必须是参考照片中的那位男性本人，不是长相相似的人\",\n \"SKIN: 真实皮肤纹理，可见毛孔，自然，只有轻微的眼下阴影，不要强调厚重的皱纹\",\n \"TEXT: 画面任何地方都不要有文字、字幕、logo 或应用界面；纯黑色 T 恤，没有印花\",\n \"PHONE: 不要出现手机、麦克风、三脚架或第二台设备\",\n \"EXPRESSION: 闭嘴，放松的浅笑，眼神平静，强度 10 分中的 4 分\",\n \"MEDIUM: 必须看起来像未经修图的手机视频截帧\",\n \"HANDS: 双手在画面下方，没有任何东西遮住脸或下巴\"],\n\"negative_prompt\": [\"8K、过度锐化、HDR、磨皮、塑料皮肤、蜡质、娃娃脸\", \"运动模糊、张嘴、手挡在脸前、麦克风\", \"文字、字幕、水印\"],\n\"scene\": \"傍晚的客厅，浅灰色沙发，来自左前方的温暖柔和主光，没有刺眼的顶光\",\n\"camera\": \"竖屏 9:16 手机前置摄像头，与眼睛齐平，距离约 60 cm，从胸口中部往上的中近景\"}",
+      "original_note": "原文取自 @leaf_sanren 的 X 文章《超详细｜GPT-6.3 + Google Pro零成本做数字人》中的代码块，逐字保留。该文章同时被 X 早报 2026-12-14 收录。 取第 03 节“定妆照”的代码块。",
+      "template": "生成一张与参考照片中同一位{{人物}}的图片，严格遵循这份 JSON 规格。让其身份一眼可辨（{{需保持的面部特征}}）。\n{\"critical_constraints\": [\n \"IDENTITY: 必须是参考照片中的本人，不是长相相似的人\",\n \"SKIN: 真实皮肤纹理，可见毛孔，自然\",\n \"TEXT: 画面任何地方都不要有文字、字幕、logo 或应用界面\",\n \"EXPRESSION: 闭嘴，放松的浅笑\",\n \"HANDS: 双手在画面下方，没有任何东西遮住脸\"],\n\"negative_prompt\": [\"{{负面词}}\"],\n\"scene\": \"{{场景与光线}}\",\n\"camera\": \"{{画幅、机位、距离、景别}}\"}",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Nano Banana 3（Google Flow 内置生图模型，作者所述）",
+      "tags": [
+       "数字人",
+       "定妆照",
+       "身份一致",
+       "JSON 结构化",
+       "负面提示词"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）",
+      "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）"
+     }
+    },
+    {
+     "id": "C211",
+     "scenario": "F",
+     "title": "数字人口播视频：竖屏 9:16 手机自拍一镜到底，写清语气、语速、手势、中文台词只说一遍且一字不差，禁止字幕水印和背景音乐",
+     "url": "https://x.com/leaf_sanren/status/2132104281272861177",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 815,
+      "bookmarks": 1533,
+      "reposts": 115,
+      "quotes": 34,
+      "replies": 83
+     },
+     "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）",
+     "entry": {
+      "id": "C211",
+      "key": "leaf_digital_human_video",
+      "title": "数字人口播视频：竖屏 9:16 手机自拍一镜到底，写清语气、语速、手势、中文台词只说一遍且一字不差，禁止字幕水印和背景音乐",
+      "scenario": "F",
+      "scenario_name": "AI 视频模型",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/leaf_sanren/status/2132104281272861177",
+       "author": "Leaf Yeah!",
+       "handle": "@leaf_sanren",
+       "post_time_cst": "2026-12-13 21:24",
+       "engagement_main": {
+        "likes": 815,
+        "bookmarks": 1533,
+        "reposts": 115,
+        "quotes": 34,
+        "replies": 83
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "让定妆照开口说话的表演提示词：场景和表演用英文写、台词用中文写且不加引号（作者踩过“中文写场景会被烧成字幕”的坑）；规定情绪、语速、手势，台词“只说一遍，一字不差，不添加任何内容”，说完微笑保持不动；固定取景、真实皮肤、无美颜、只有室内声；结尾集中列出禁止项（文字、字幕、水印、背景音乐）。",
+      "prompt_original": "Vertical 9:16 phone selfie talking-head video, one continuous shot. The man from the first frame sits on his sofa and talks directly to his phone's front camera like a casual Chinese creator vlog, relaxed and genuine, medium pace, with a small natural smile and one easy hand gesture rising into frame. Natural casual Mandarin Chinese male voice, warm, conversational, with tiny natural pauses between phrases. The person says exactly, in Mandarin Chinese: 会员每个月送的积分，其实能直接做数字人。今天我就用谷歌全家桶，给大家跑一遍。 The speaker says the line exactly once, word for word, nothing added, then smiles and holds still. Static phone framing with tiny natural micro-movements, real skin, no beauty filter, natural room sound only. Absolutely no text, no captions, no subtitles, no watermark, no background music.",
+      "prompt_zh": "竖屏 9:16 手机自拍口播视频，一个连续镜头。第一帧中的男子坐在自己的沙发上，对着手机前置摄像头说话，像一个随意的中文创作者 vlog，放松而真诚，语速中等，带着自然的浅笑，一只手自然地抬入画面做手势。自然随意的中文男声，温暖、像聊天，短语之间有细小的自然停顿。人物用普通话准确地说：会员每个月送的积分，其实能直接做数字人。今天我就用谷歌全家桶，给大家跑一遍。说话人把这句台词只说一遍，一字不差，不添加任何内容，然后微笑并保持不动。手机固定取景，带细微的自然微动，真实皮肤，无美颜滤镜，只有自然的室内声音。绝对不要文字、不要字幕、不要说明文字、不要水印、不要背景音乐。",
+      "original_note": "原文取自 @leaf_sanren 的 X 文章《超详细｜GPT-6.3 + Google Pro零成本做数字人》中的代码块，逐字保留。该文章同时被 X 早报 2026-12-14 收录。 取第 04 节“Flow 出片”的代码块。",
+      "template": "竖屏 9:16 手机自拍口播视频，一个连续镜头。第一帧中的{{人物}}坐在{{场景}}，对着手机前置摄像头说话，像一个随意的{{语言}}创作者 vlog，{{情绪}}，语速{{速度}}，带着自然的浅笑，{{手势}}。{{声音描述}}。人物用{{语言}}准确地说：{{台词}}。说话人把这句台词只说一遍，一字不差，不添加任何内容，然后微笑并保持不动。固定取景，带细微的自然微动，真实皮肤，无美颜滤镜。绝对不要文字、不要字幕、不要水印、不要背景音乐。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Omni 1.2 Flash（Google Flow 首帧生视频，作者所述）",
+      "tags": [
+       "数字人",
+       "口播",
+       "首帧生视频",
+       "台词控制",
+       "禁止字幕"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）",
+      "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）"
+     }
+    },
+    {
+     "id": "C212",
+     "scenario": "B",
+     "title": "交给 Agent 在 Colab 上完成数字人换声和对口型：抢 A100、只下必要模型、IndexTTS 克隆声音、LatentSync 重画嘴型、自验收最多 3 轮、关机记账，预算 10 个单元",
+     "url": "https://x.com/leaf_sanren/status/2132104281272861177",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 815,
+      "bookmarks": 1533,
+      "reposts": 115,
+      "quotes": 34,
+      "replies": 83
+     },
+     "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）",
+     "entry": {
+      "id": "C212",
+      "key": "leaf_colab_voice_lipsync",
+      "title": "交给 Agent 在 Colab 上完成数字人换声和对口型：抢 A100、只下必要模型、IndexTTS 克隆声音、LatentSync 重画嘴型、自验收最多 3 轮、关机记账，预算 10 个单元",
+      "scenario": "B",
+      "scenario_name": "Agent 委派",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/leaf_sanren/status/2132104281272861177",
+       "author": "Leaf Yeah!",
+       "handle": "@leaf_sanren",
+       "post_time_cst": "2026-12-13 21:24",
+       "engagement_main": {
+        "likes": 815,
+        "bookmarks": 1533,
+        "reposts": 115,
+        "quotes": 34,
+        "replies": 83
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一段“一键交给 Agent”的完整执行指令：写明前提（会员、Colab 已登录）和输入（视频路径、台词原文、10 秒原声）；步骤覆盖抢 GPU 与保活、磁盘上限、声音克隆、对口型及帧率转换；要求 Agent 自己验收（人脸相似度、对口型偏移、嘴部截图拼图），不满意最多重跑 3 轮；收尾要求用原始音轨封装、产物定时拉回本地、跑完关机并确认会话为空、报告消耗；最后给预算上限并禁止付费接口。",
+      "prompt_original": "我有一个 Google AI Pro 会员，Colab 命令行已经登录。请在 Colab 上帮我完成数字人的\"换声 + 对口型\"：\n\n输入：\n- Flow 生成的数字人视频：<路径>（台词：<原文>）\n- 我的原声 10 秒：<路径>\n\n步骤：\n1. 申请 A100（没有就 G4），被拒就每 30 秒重试，别用 T4。开机后每隔几分钟跑一行简单代码保活。\n2. 只下载必要的模型文件，硬盘用到 85% 立刻停。\n3. 用 IndexTTS 克隆我的声音，念出与视频完全相同的台词；停顿对齐视频里的说话节奏。\n4. 用 LatentSync 1.6 按克隆声重画嘴型，视频先转 25 帧。\n5. 自己验收：人脸相似度、对口型偏移、关键几秒嘴部截图拼图，不满意就调参数重跑，最多 3 轮。\n6. 最终成片用原始克隆音轨封装，不要二次压缩。\n7. 产物每分钟拉回本地；跑完立刻关机，确认 colab sessions 为空，把消耗的单元数记下来告诉我。\n\n预算上限 10 个单元，禁止调用任何付费接口。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @leaf_sanren 的 X 文章《超详细｜GPT-6.3 + Google Pro零成本做数字人》中的代码块，逐字保留。该文章同时被 X 早报 2026-12-14 收录。 取第 06 节“一键复制给 Agent”的代码块，中文原文。",
+      "template": "我有一个 {{会员}}，{{云端环境}}已经登录。请在 {{云端环境}} 上帮我完成{{任务}}：\n\n输入：\n- {{输入 1}}：<路径>\n- {{输入 2}}：<路径>\n\n步骤：\n1. {{资源申请与保活}}\n2. {{下载与磁盘限制}}\n3. {{核心处理步骤}}\n4. {{自验收方式}}，不满意就调参数重跑，最多 {{轮数}} 轮。\n5. {{收尾：保存产物、关机、记账}}\n\n预算上限 {{预算}}，禁止调用任何付费接口。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "GPT-6.3 Astra 或 Antigravity（作者所述），Colab + IndexTTS + LatentSync 1.6",
+      "tags": [
+       "数字人",
+       "Colab",
+       "声音克隆",
+       "对口型",
+       "自验收",
+       "预算"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）",
+      "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）"
+     }
+    },
+    {
+     "id": "C213",
+     "scenario": "G",
+     "title": "根据参考图用纯代码做可交互 3D 场景网页：Three.js、GLSL，还原构图光影色彩氛围，可旋转缩放，加入符合意境的交互，少用 UI 和文字",
+     "url": "https://x.com/op7418/status/2132042011633144070",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 367,
+      "bookmarks": 583,
+      "reposts": 60,
+      "quotes": 10,
+      "replies": 14
+     },
+     "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）",
+     "entry": {
+      "id": "C213",
+      "key": "guizang_3d_scene_first",
+      "title": "根据参考图用纯代码做可交互 3D 场景网页：Three.js、GLSL，还原构图光影色彩氛围，可旋转缩放，加入符合意境的交互，少用 UI 和文字",
+      "scenario": "G",
+      "scenario_name": "HTML 与网页",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/op7418/status/2132042011633144070",
+       "author": "歸藏(guizang.ai)",
+       "handle": "@op7418",
+       "post_time_cst": "2026-12-13 17:16",
+       "engagement_main": {
+        "likes": 367,
+        "bookmarks": 583,
+        "reposts": 60,
+        "quotes": 10,
+        "replies": 14
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "从一张参考图出发做 3D 网页的起步提示词：点明用纯代码（Three.js、GLSL 等），要求还原原图的构图、光影、色彩和氛围，场景必须是可旋转缩放的真三维；允许模型自由发挥、加入符合场景意境的交互；要求少用 UI 和文字引导，把成品定位成“有审美、有情绪表达的数字艺术作品”。作者提醒：给它氛围好的参考效果好，从零开始则每个地方都差一点。",
+      "prompt_original": "用纯代码，就是 Three.js、GLSL 等你能想到的所有 3D 网页技术，根据这张图帮我创建一个有着生长动画、可以自由交互的 3D 场景网页。尽可能还原原图的构图、光影、色彩和氛围，整个场景应该是真正的三维空间，可以旋转和缩放。用你能想到的所有方法去增强它的表现力、真实感和趣味性。你可以自由发挥，增加一些符合场景意境的交互，让用户在探索的过程中发现变化。尽量少用 UI 和文字引导，整个东西应该是一个有审美、有情绪表达的数字艺术作品。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @op7418 的 X 文章《藏师傅的 6.3 Astra 玩法和提示词大全》正文，中文原文。该文章同时被 X 早报 2026-12-14 收录。 取“网页 3D 动画”一节“其实该怎么做 3D……所以我的提示词就相当简单：”之后的一段。",
+      "template": "用纯代码，就是 Three.js、GLSL 等你能想到的所有 3D 网页技术，根据这张图帮我创建一个有着{{动画效果}}、可以自由交互的 3D 场景网页。尽可能还原原图的构图、光影、色彩和氛围，整个场景应该是真正的三维空间，可以旋转和缩放。用你能想到的所有方法去增强它的表现力、真实感和趣味性。你可以自由发挥，增加一些符合场景意境的交互。尽量少用 UI 和文字引导，整个东西应该是一个有审美、有情绪表达的数字艺术作品。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra（作者所述）",
+      "tags": [
+       "3D 网页",
+       "Three.js",
+       "参考图",
+       "交互",
+       "数字艺术"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）",
+      "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）"
+     }
+    },
+    {
+     "id": "C214",
+     "scenario": "G",
+     "title": "3D 场景网页第二轮细化：打开网页截图对照参考图，打磨模型、材质、光影、景深、反射，交互加入惯性和回弹，反复截图检查闪烁与清晰度",
+     "url": "https://x.com/op7418/status/2132042011633144070",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 367,
+      "bookmarks": 583,
+      "reposts": 60,
+      "quotes": 10,
+      "replies": 14
+     },
+     "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）",
+     "entry": {
+      "id": "C214",
+      "key": "guizang_3d_scene_detail",
+      "title": "3D 场景网页第二轮细化：打开网页截图对照参考图，打磨模型、材质、光影、景深、反射，交互加入惯性和回弹，反复截图检查闪烁与清晰度",
+      "scenario": "G",
+      "scenario_name": "HTML 与网页",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/op7418/status/2132042011633144070",
+       "author": "歸藏(guizang.ai)",
+       "handle": "@op7418",
+       "post_time_cst": "2026-12-13 17:16",
+       "engagement_main": {
+        "likes": 367,
+        "bookmarks": 583,
+        "reposts": 60,
+        "quotes": 10,
+        "replies": 14
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "第一版不满意时的细化指令：要求“实际打开网页截图，对照参考图”，把改进建立在可见结果上；列出具体打磨对象（模型细节、程序化材质、光影层次、环境遮蔽、景深、反射、自然运动），并给出可选技术（多通道渲染、自定义 Shader、4× MSAA、2048 阴影贴图）；交互要求按真实接触位置、方向和力度变化，带惯性、延迟和回弹；反复截图检查旋转闪烁、清晰度和动画自然度，并要求保留已做好的部分。",
+      "prompt_original": "帮我进一步提升整个场景的精细度和真实感。实际打开网页截图，对照我提供的参考图，看看还有哪些地方可以做得更好。重点打磨模型细节、程序化材质、光影层次、环境遮蔽、景深、反射以及自然运动的细节。可以尝试多通道渲染、自定义 Shader、4× MSAA、2048 × 2048 阴影贴图等技术。交互也可以再发散一下，让物体根据真实的接触位置、方向和力度产生变化，具有自然的惯性、延迟和回弹。请反复截图检查和调整，尤其注意旋转时的闪烁、画面清晰度和动画的自然程度，保留已经做得好的部分。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @op7418 的 X 文章《藏师傅的 6.3 Astra 玩法和提示词大全》正文，中文原文。该文章同时被 X 早报 2026-12-14 收录。 取“如果内容第一次你觉得不太满意，可以给它第二段提示词……：”之后的一段。",
+      "template": "帮我进一步提升整个场景的精细度和真实感。实际打开网页截图，对照我提供的参考图，看看还有哪些地方可以做得更好。重点打磨{{打磨对象清单}}。可以尝试{{可选技术}}。交互也可以再发散一下，让物体根据真实的接触位置、方向和力度产生变化，具有自然的惯性、延迟和回弹。请反复截图检查和调整，尤其注意{{重点检查项}}，保留已经做得好的部分。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "GPT-6.3 Astra（作者所述）",
+      "tags": [
+       "3D 网页",
+       "细化迭代",
+       "截图对照",
+       "材质光影",
+       "交互物理"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）",
+      "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）"
+     }
+    },
+    {
+     "id": "C215",
+     "scenario": "E",
+     "title": "几十秒矢量科普动画：参考三种风格，好奇情境开场再回到这一刻，前中远景层次与视差，贝塞尔曲线与纹理要求，关字幕自检跳步，先做小样再做整片",
+     "url": "https://x.com/op7418/status/2132042011633144070",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 367,
+      "bookmarks": 583,
+      "reposts": 60,
+      "quotes": 10,
+      "replies": 14
+     },
+     "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）",
+     "entry": {
+      "id": "C215",
+      "key": "guizang_svg_explainer",
+      "title": "几十秒矢量科普动画：参考三种风格，好奇情境开场再回到这一刻，前中远景层次与视差，贝塞尔曲线与纹理要求，关字幕自检跳步，先做小样再做整片",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/op7418/status/2132042011633144070",
+       "author": "歸藏(guizang.ai)",
+       "handle": "@op7418",
+       "post_time_cst": "2026-12-13 17:16",
+       "engagement_main": {
+        "likes": 367,
+        "bookmarks": 583,
+        "reposts": 60,
+        "quotes": 10,
+        "replies": 14
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "作者让模型总结出的可直接复用的矢量科普动画提示词，题目用「【换成你想问的问题】」占位：指定三种参考风格分别对应叙事、插画质感和动效；规定叙事结构（好奇情境开场、讲完原理回到这一刻、最精彩一幕能当封面）；写构图层次（前景探入、中景留空间、远景两三层明暗）和视差（近快远慢）；对矢量绘制提出具体技术要求（三次贝塞尔曲线、接点相切、沿弧长排布、纹理贴形）；用“关掉字幕看一遍”检查讲解是否跳步；最后先做小样、放大两倍慢放检查接缝和衔接，再一起调整做整片。作者说明它只保证画面，节奏和内容可自行定义。",
+      "prompt_original": "帮我做一条几十秒的矢量科普动画，讲清楚「【换成你想问的问题】」。可以参考 Kurzgesagt 讲故事的方式，结合 Yukai Du 的插画质感和 Ordinary Folk 的动效。具体怎么画、怎么讲，你根据题材来发挥。从一个让人好奇的情境开场，讲完原理再回到这一刻，让观众亲眼看到它改变了什么。最精彩的一幕要能当封面。前景从画边错落探入，中景留足空间让主角和环境互动，远景用两三层明暗拉开距离。镜头横移时近快远慢。自然轮廓用三次贝塞尔曲线勾勒，平滑接点保持相切。重复细节沿曲线按弧长排布，大小和间距随透视变化。纹理贴着形体走，颗粒随明暗有疏密。最难讲的那段，关掉字幕看一遍，从原理到结果，能不能一路看清它是怎么变的？中间有跳步，就把它接起来。先挑几个精彩镜头连成小样。放大两倍慢放，检查曲线接缝、细节错位和动作衔接。咱们看完一起调，再做整片。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @op7418 的 X 文章《藏师傅的 6.3 Astra 玩法和提示词大全》正文，中文原文。该文章同时被 X 早报 2026-12-14 收录。 取“SVG 动画科普视频”一节“顺便让它总结了一个提示词……：”之后的一段。早报「提示词与命令」一节收录的 SVG 提示词与此一致。",
+      "template": "帮我做一条几十秒的矢量科普动画，讲清楚「{{问题}}」。可以参考 {{叙事风格}} 讲故事的方式，结合 {{插画风格}} 的插画质感和 {{动效风格}} 的动效。具体怎么画、怎么讲，你根据题材来发挥。从一个让人好奇的情境开场，讲完原理再回到这一刻。前景从画边错落探入，中景留足空间让主角和环境互动，远景用两三层明暗拉开距离。镜头横移时近快远慢。自然轮廓用三次贝塞尔曲线勾勒，平滑接点保持相切。最难讲的那段，关掉字幕看一遍，能不能一路看清它是怎么变的？先挑几个精彩镜头连成小样。放大两倍慢放，检查曲线接缝、细节错位和动作衔接。咱们看完一起调，再做整片。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "GPT-6.3 Astra（作者所述；配音用 Seedaudio 1.5）",
+      "tags": [
+       "SVG",
+       "矢量动画",
+       "科普视频",
+       "构图层次",
+       "自检",
+       "小样"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）",
+      "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）"
+     }
+    },
+    {
+     "id": "C216",
+     "scenario": "E",
+     "title": "浏览器里的照片级真实第一人称体验：自定义 HDR 全局光照引擎，废弃泳池的场景与光线描写，body camera 视角，研究真实照片，区分烘焙与实时，先做一个房间并尽早给链接",
+     "url": "https://x.com/Dimillian/status/2132153148768985162",
+     "prompt_post_url": "https://x.com/Dimillian/status/2132153155500626256",
+     "engagement": {
+      "likes": 660,
+      "bookmarks": 1054,
+      "reposts": 34,
+      "quotes": 6,
+      "replies": 20
+     },
+     "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）",
+     "entry": {
+      "id": "C216",
+      "key": "dimillian_photoreal_pool",
+      "title": "浏览器里的照片级真实第一人称体验：自定义 HDR 全局光照引擎，废弃泳池的场景与光线描写，body camera 视角，研究真实照片，区分烘焙与实时，先做一个房间并尽早给链接",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/Dimillian/status/2132153148768985162",
+       "prompt_post_url": "https://x.com/Dimillian/status/2132153155500626256",
+       "author": "Thomas Ricouard",
+       "handle": "@Dimillian",
+       "post_time_cst": "2026-12-14 00:38",
+       "prompt_post_time_cst": "2026-12-14 00:38",
+       "engagement_main": {
+        "likes": 660,
+        "bookmarks": 1054,
+        "reposts": 34,
+        "quotes": 6,
+        "replies": 20
+       },
+       "engagement_prompt_post": {
+        "likes": 65,
+        "bookmarks": 89,
+        "reposts": 2,
+        "quotes": 0,
+        "replies": 4
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": true
+      },
+      "why_good": "长任务的起手提示词：先说清技术目标（浏览器里的自定义 HDR 全局光照）；用具体细节描写场景状态（碎瓷砖、涂鸦、残留的水、有人住过的痕迹）和光线目标（低角度阳光照亮一面太阳照不到的墙），比笼统的“写实”更容易执行；规定体验方式（body camera 视角、走近、低头、转身，回望画面同样可信）；要求研究真实照片确定比例、材质和光线，并区分可烘焙与需实时反应的部分；交付节奏写明“先做一个房间，能走动时尽快给本地链接”，方便尽早纠偏。提示词在作者线程的回复里。",
+      "prompt_original": "Build me the most photorealistic first-person experience you can get running in a browser. I want to see how far we can push a custom global illumination system with HDR in a custom made engine that run in the browser. \n\nI’m imagining an abandoned municipal swimming pool. It’s been empty for years. Broken tiles, graffiti, a little water left in the deep end, traces of people who’ve been living there. It’s filthy. But outside it’s a beautiful sunny day, late in the afternoon. Low sunlight comes through the broken windows and holes in the roof. I want to see it hit the wet tiles and light up a wall the sun never touches.\n\nI want to feel like I’m walking through this place with a body camera. Let me walk right up to things, look down at my feet and turn around. The view back into the room should be just as convincing as the opening shot.\n\nStudy real photos for scale, materials and light. Build the scene in code. Work out what you can bake ahead of time and what needs to react as I move.\n\nStart with one room. Give me a local link as soon as I can walk around.",
+      "prompt_zh": "给我做一个能在浏览器里运行的、尽可能照片级真实的第一人称体验。我想看看在一个自制的、能在浏览器里运行的引擎中，带 HDR 的自定义全局光照系统能推到什么程度。\n\n我设想的是一个废弃的公共游泳池。它已经空置多年。碎裂的瓷砖、涂鸦、深水区还剩一点水、有人在那里住过的痕迹。它很脏。但外面是一个美丽的晴天，接近傍晚。低角度的阳光穿过破碎的窗户和屋顶上的洞照进来。我想看到它照在湿漉漉的瓷砖上，并照亮一面太阳从未照到的墙。\n\n我想感觉自己像戴着随身摄像机走进这个地方。让我能径直走到东西跟前，低头看自己的脚，还能转身。回头看向房间的画面应该和开场镜头一样令人信服。\n\n研究真实照片，了解比例、材质和光线。用代码搭建场景。弄清楚哪些可以提前烘焙，哪些需要随着我的移动实时反应。\n\n先做一个房间。一旦我能在里面走动，就尽快给我一个本地链接。",
+      "original_note": "原文取自 @Dimillian 线程回复正文 “The initial prompt looks like something like that (in persistent mode)” 之后的全部内容，英文原文。该线程被 X 早报 2026-12-14 收录。线程后续回复中的三条纠偏短句（HDR 对比、固定相机改地面颜色、bodycam 镜头效果）是过程中的调整指令，未单独入库。",
+      "template": "给我做一个能在浏览器里运行的、尽可能照片级真实的第一人称体验。我想看看{{技术目标}}能推到什么程度。\n\n我设想的是{{场景}}。{{场景状态细节}}。但外面是{{天气与时间}}。{{光线描述}}。\n\n我想感觉自己像{{视角方式}}走进这个地方。让我能径直走到东西跟前，低头看自己的脚，还能转身。\n\n研究真实照片，了解比例、材质和光线。用代码搭建场景。弄清楚哪些可以提前烘焙，哪些需要随着我的移动实时反应。\n\n先做{{范围}}。一旦我能在里面走动，就尽快给我一个本地链接。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra（Persistent 模式，作者线程所述）",
+      "tags": [
+       "写实",
+       "全局光照",
+       "HDR",
+       "第一人称",
+       "自定义引擎",
+       "持续模式"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）",
+      "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）"
+     }
+    },
+    {
+     "id": "C217",
+     "scenario": "E",
+     "title": "完全放权的代码短片：只给主题和时长，风格全由模型决定，先构思 3 个方向再选，初版后找出最弱 3 处改好，再自问还能改什么，写明完成标准",
+     "url": "https://x.com/EianLu/status/2131977421910168034",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 65,
+      "bookmarks": 81,
+      "reposts": 6,
+      "quotes": 1,
+      "replies": 8
+     },
+     "report_source": "X 早报 2026-12-14 补录（互动未达门槛，早报收录作为入选理由）",
+     "entry": {
+      "id": "C217",
+      "key": "eian_delegate_short",
+      "title": "完全放权的代码短片：只给主题和时长，风格全由模型决定，先构思 3 个方向再选，初版后找出最弱 3 处改好，再自问还能改什么，写明完成标准",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/EianLu/status/2131977421910168034",
+       "author": "Eian",
+       "handle": "@EianLu",
+       "post_time_cst": "2026-12-13 13:00",
+       "engagement_main": {
+        "likes": 65,
+        "bookmarks": 81,
+        "reposts": 6,
+        "quotes": 1,
+        "replies": 8
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "给“不会写提示词”的人用的放权模板：只留【主题】和【时长】两个空，其余交给模型的审美；用“当成你的代表作”“拿出全部水平”抬高标准；把创作过程写成三步自我打磨（先想 3 个不同方向并说明选择理由、初版后完整播放找出最弱的 3 处并改好、再问“如果再给我一天时间我还会改什么”）；技术要求限定单个 HTML 文件、要有段落和起承转合；完成标准包括无卡顿、穿帮、文字溢出和节奏拖沓，并要求最后说明创作思路和改掉了什么。",
+      "prompt_original": "以【主题】为题，创作一支约 【时长】秒,16:9画幅的代码短片。完全按你自己的审美来：风格、配色、镜头语言、节奏、叙事结构都由你来决定。\n\n注意！我不想要四平八稳的作品，我想看你真心觉得好看的东西。请把它当成你的代表作来做，并且拿出你的全部水平，用心打磨。\n\n创作过程：\n1. 先构思 3 个风格完全不同的方向，各用一两句话描述，选出你最想做的那个，说明为什么\n2. 做出初版后不要急着交付。完整播放一遍，找出最弱的 3 个地方（比如平淡的段落、廉价的效果、生硬的转场），然后改好。\n3. 再问自己一句：\"如果再给我一天时间，我还会改什么？\"得出结论后立马就改掉。\n\n技术要求：\n- 输出单个 HTML 文件，浏览器直接打开就能播放，Canvas / WebGL / Three.js 都可以。\n- 要有段落和起承转合，不要从头到尾只循环一个效果。\n完成标准：最终版本你自己完整播放过，没有卡顿、穿帮、文字溢出和节奏拖沓，而且是你愿意署名的作品。\n最后用几句话讲讲你的创作思路，再说说你在打磨过程中改掉了什么。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @EianLu 帖子正文 “记得用下面的提示词：” 之后的全部内容，中文原文。互动未达普通门槛，因被 X 早报 2026-12-14 收录而入库。",
+      "template": "以【{{主题}}】为题，创作一支约 【{{时长}}】秒，{{画幅}}画幅的代码短片。完全按你自己的审美来：风格、配色、镜头语言、节奏、叙事结构都由你来决定。\n\n请把它当成你的代表作来做，并且拿出你的全部水平，用心打磨。\n\n创作过程：\n1. 先构思 3 个风格完全不同的方向，选出你最想做的那个，说明为什么\n2. 做出初版后完整播放一遍，找出最弱的 3 个地方，然后改好。\n3. 再问自己一句：\"如果再给我一天时间，我还会改什么？\"得出结论后立马就改掉。\n\n技术要求：\n- 输出单个 HTML 文件。\n- 要有段落和起承转合。\n完成标准：{{完成标准}}。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "GPT-6.3 Astra（作者所述）",
+      "tags": [
+       "放权",
+       "代码短片",
+       "自我打磨",
+       "完成标准",
+       "HTML"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-14 补录（互动未达门槛，早报收录作为入选理由）"
+     }
+    },
+    {
+     "id": "C218",
+     "scenario": "F",
+     "title": "HappyWan / Seedance 2.5 角色展示 45 秒一镜到底：角色参考图锁定外观，连续姿态编排，高速环绕与反向运动制造视差，结尾英雄构图，禁止剪切变形等",
+     "url": "https://x.com/aimikoda/status/2132052401653711352",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 210,
+      "bookmarks": 118,
+      "reposts": 16,
+      "quotes": 3,
+      "replies": 16
+     },
+     "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）",
+     "entry": {
+      "id": "C218",
+      "key": "aimikoda_happywan_showcase",
+      "title": "HappyWan / Seedance 2.5 角色展示 45 秒一镜到底：角色参考图锁定外观，连续姿态编排，高速环绕与反向运动制造视差，结尾英雄构图，禁止剪切变形等",
+      "scenario": "F",
+      "scenario_name": "AI 视频模型",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/aimikoda/status/2132052401653711352",
+       "author": "Kōda",
+       "handle": "@aimikoda",
+       "post_time_cst": "2026-12-13 17:57",
+       "engagement_main": {
+        "likes": 210,
+        "bookmarks": 118,
+        "reposts": 16,
+        "quotes": 3,
+        "replies": 16
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "角色展示长镜头的完整提示词：开头用 @[character ref] 锁定唯一外观参考并列出会漂移的各项特征；把角色动作写成连续编排，并要求头发衣物随动量反应；镜头部分按时间顺序写开场、中段和结尾，列举多种高速运镜，要求镜头与角色动作同步、反向运动制造视差；控制节奏（短暂停留后突然加速），结尾给出英雄构图和直视镜头；最后集中列出禁止项。与库内 C085（同作者的盔甲组装变身长镜头）是同一写法的不同主题。",
+      "prompt_original": "Use @[character ref] as the exact and only appearance reference for the character. Preserve the face, hairstyle, body proportions, outfit, accessories, materials, colors and overall visual style exactly.\n\nCreate an extremely kinetic and cinematic character showcase in a seamless, minimal three-dimensional space. The character is fully formed from the beginning.\n\nThe character performs a continuous, evolving choreography of distinctive and visually striking poses. Sharp body turns, fluid weight shifts, expressive arm movements, deliberate hand gestures, dynamic footwork, shoulder rotations, head tilts and changes in gaze. Every pose flows naturally into the next. Adapt the choreography to the character's personality, appearance and existing accessories. Hair and clothing react dynamically to physical momentum.\n\nBegin immediately with a high-speed ground-level camera sweep past the character's feet, spiraling upward around the body into a dramatic full-body composition. As the character shifts weight and changes pose, the camera abruptly redirects into an extreme Dutch-angle counter-orbit, rapidly closing the distance toward the face before sweeping past the shoulder.\n\nContinuously alternate between explosive acceleration, precise reframing, momentary compositional emphasis and immediate redirection. Combine high-speed orbital sweeps, worm's-eye rises, overhead dives, tight corkscrew trajectories, aggressive push-ins, rapid pullbacks, lateral fly-bys and dramatic perspective shifts.\n\nSynchronize camera trajectories with the character's movements. Counter-orbit against body rotations, accelerate along extended limbs, sweep beneath expressive gestures and reverse direction as the character changes orientation. Use opposing movements to generate intense parallax and exaggerated spatial depth.\n\nExplore the character from constantly evolving perspectives. Rapidly transition between full-body silhouettes, extreme low-angle portraits, overhead compositions, profile views, intimate facial close-ups and macro details of the eyes, hands, hair, clothing and accessories. Approach surfaces at high speed, skim past intricate details and immediately pull away into expansive compositions.\n\nThe character actively interacts with the moving camera, following it with their eyes, turning toward it, looking away and reconnecting through unexpected angles. Alternate between elegant, powerful, playful, mysterious and confident poses as appropriate to the character's personality. Maintain expressive facial animation and natural physical transitions.\n\nUse brief moments of compositional clarity to emphasize particularly striking poses, followed by sudden bursts of camera acceleration. Never linger unnecessarily. Camera speed remains exceptionally high, with controlled deceleration only when needed to establish a strong composition.\n\nContinuously reinvent the spatial relationship between the character and the camera. Vary orbital radius, rotational direction, elevation, proximity, camera roll and movement intensity. Avoid predictable circular paths and repeated compositions. Every movement reveals a new aspect of the character's design or personality.\n\nGradually escalate the complexity and intensity of the choreography. Combine rapid character turns with opposing camera spirals, sweeping gestures with extreme perspective changes and expressive poses with dramatic close-range fly-bys. Maintain relentless visual variety throughout the entire 45 seconds.\n\nFinish with an explosive low-to-high counter-orbit, a rapid close-up sweep across the character's face and a dramatic pullback into a powerful full-body hero composition. The character strikes a distinctive signature pose and establishes direct eye contact with the camera at peak momentum.\n\nOne continuous, uninterrupted shot. Extremely fast camera choreography, expressive character animation, seamless spatial transitions, powerful parallax and precise composition. Preserve exact character identity and anatomical consistency from every angle.\n\nNo cuts, no slow motion, no repetitive turntable rotation, no prolonged static poses, no passive mannequin behavior, no random camera shake, no teleportation, no morphing, no duplicated limbs, no extra props, no character redesign, no text, no logos and no background music.",
+      "prompt_zh": "使用 @[character ref] 作为该角色精确且唯一的外观参考。严格保留面部、发型、身体比例、服装、配饰、材质、颜色和整体视觉风格。\n\n在一个无缝、极简的三维空间中，创作一段极具动感和电影感的角色展示。角色从一开始就是完整成形的。\n\n角色表演一段连续、不断变化的编排，由独特而引人注目的姿势组成。利落的转身、流畅的重心转移、富有表现力的手臂动作、有意图的手势、动态的步法、肩部转动、头部倾斜和目光变化。每个姿势都自然地过渡到下一个。根据角色的性格、外观和已有配饰调整编排。头发和衣物随身体动量动态反应。\n\n开场立即以高速贴地镜头掠过角色脚边，沿身体螺旋上升，形成一个戏剧性的全身构图。当角色转移重心、变换姿势时，镜头突然转向一次极端荷兰角的反向环绕，迅速拉近到面部，然后掠过肩头。\n\n持续在爆发式加速、精确重构图、短暂的构图强调和立即转向之间交替。结合高速环绕掠过、虫视角度上升、俯冲、紧凑的螺旋轨迹、猛烈推近、快速拉远、横向飞掠和戏剧性的透视变化。\n\n让镜头轨迹与角色动作同步。逆着身体旋转做反向环绕，沿伸展的肢体加速，从富有表现力的手势下方掠过，并在角色改变朝向时反向。利用相反方向的运动制造强烈的视差和夸张的空间纵深。\n\n从不断变化的视角探索角色。在全身剪影、极低角度肖像、俯视构图、侧脸、亲密的面部特写，以及眼睛、手、头发、服装和配饰的微距细节之间快速切换。高速接近表面，掠过精巧的细节，随即拉远进入开阔的构图。\n\n角色主动与移动的镜头互动，用目光跟随它、转向它、移开视线，再从意想不到的角度重新建立联系。根据角色性格，在优雅、有力、俏皮、神秘和自信的姿势之间交替。保持富有表现力的面部动画和自然的身体过渡。\n\n用短暂的构图清晰时刻强调特别出彩的姿势，随后镜头突然爆发加速。绝不无谓停留。镜头速度始终极高，只在需要建立有力构图时才有控制地减速。\n\n不断重新定义角色与镜头之间的空间关系。变化环绕半径、旋转方向、高度、距离、镜头滚转和运动强度。避免可预测的圆形路径和重复的构图。每一次运动都展现角色设计或性格的新一面。\n\n逐步提升编排的复杂度和强度。把角色的快速转身与反向的镜头螺旋结合，把大幅手势与极端透视变化结合，把富有表现力的姿势与戏剧性的近距离飞掠结合。在整个 45 秒内保持不停歇的视觉变化。\n\n以一次爆发性的由低到高反向环绕、一次快速掠过角色面部的特写，以及一次戏剧性的拉远收尾，停在有力的全身英雄构图上。角色摆出独特的标志性姿势，并在动量最高点与镜头直接对视。\n\n一个连续、不间断的镜头。极快的镜头编排、富有表现力的角色动画、无缝的空间过渡、强烈的视差和精确的构图。从每个角度都保持角色身份和身体结构完全一致。\n\n不要剪切，不要慢动作，不要重复的转盘式旋转，不要长时间静止的姿势，不要被动的人体模型式行为，不要随机镜头抖动，不要瞬移，不要变形，不要重复的肢体，不要多余的道具，不要重新设计角色，不要文字，不要 logo，不要背景音乐。",
+      "original_note": "原文取自 @aimikoda 帖子正文 “Prompt:” 之后的全部内容，英文原文。该帖同时被 X 早报 2026-12-14 收录。",
+      "template": "使用 @[character ref] 作为该角色精确且唯一的外观参考。严格保留面部、发型、身体比例、服装、配饰、材质、颜色和整体视觉风格。\n\n在一个无缝、极简的三维空间中，创作一段极具动感和电影感的{{展示类型}}。\n\n角色表演一段连续、不断变化的编排，由{{动作类型}}组成。\n\n开场立即以{{开场运镜}}。中段持续在{{运镜方式}}之间交替，让镜头轨迹与角色动作同步。\n\n逐步提升编排的复杂度和强度，在整个 {{时长}} 秒内保持视觉变化。\n\n以{{结尾运镜}}收尾，停在{{结尾构图}}。\n\n一个连续、不间断的镜头。从每个角度都保持角色身份和身体结构完全一致。\n\n不要剪切，不要慢动作，不要变形，不要重复的肢体，不要文字，不要 logo，不要背景音乐。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "HappyWan / Seedance 2.5（帖中标注）",
+      "tags": [
+       "角色展示",
+       "一镜到底",
+       "运镜",
+       "角色一致性",
+       "Seedance"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）",
+      "report_source": "X 早报 2026-12-14（同时被每日采集检索到，互动过门槛）"
+     }
+    },
+    {
+     "id": "C219",
+     "scenario": "E",
+     "title": "把访谈做成代码生成的“AI 测谎”分析视频：逐帧分析表情、眼神、音高与停顿，右侧实时面板和底部波形，行为变化时插入 4 秒慢放回放，结尾裁定画面，禁止编造数据",
+     "url": "https://x.com/aimikoda/status/2132230451372679647",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 46,
+      "bookmarks": 33,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 11
+     },
+     "report_source": "X 早报 2026-12-14 补录（互动未达门槛，早报收录作为入选理由）",
+     "entry": {
+      "id": "C219",
+      "key": "aimikoda_lie_video",
+      "title": "把访谈做成代码生成的“AI 测谎”分析视频：逐帧分析表情、眼神、音高与停顿，右侧实时面板和底部波形，行为变化时插入 4 秒慢放回放，结尾裁定画面，禁止编造数据",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/aimikoda/status/2132230451372679647",
+       "author": "Kōda",
+       "handle": "@aimikoda",
+       "post_time_cst": "2026-12-14 05:45",
+       "engagement_main": {
+        "likes": 46,
+        "bookmarks": 33,
+        "reposts": 1,
+        "quotes": 0,
+        "replies": 11
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "把一个“测谎仪”效果落成可执行的视频规格：输入是附带的访谈视频；分析维度列全（表情、眼神、头部、嘴部、音高、强度、节奏、犹豫、重复）并要求建立基线、计算偏差百分比；界面布局按比例和位置写清（原片约 70%、右侧面板、底部波形与事件标记）；规定触发条件（明显行为变化）和回放形式（4 秒、慢放、定格、标注）；结尾有专门的裁定画面；明确“绝不编造测量值或欺骗概率，证据不足显示 Inconclusive”；最后规定分辨率、编码和交付格式。适合做数据叠加类分析视频的结构参考。",
+      "prompt_original": "Turn the attached interview into a cinematic AI-powered lie detector video. Analyze the actual footage frame by frame using computer vision, facial tracking, optical flow and acoustic signal processing.\n\nTrack facial expressions, eye movements, head position, mouth movements, vocal pitch, intensity, speech rhythm, hesitations and repetitions. Establish the speaker’s baseline and calculate measurable percentage deviations.\n\nCreate a sophisticated forensic analysis interface with the original interview occupying roughly 70% of the screen, a live analysis panel on the right and a synchronized audio waveform with numbered event markers along the bottom. Include facial tracking markers, magnified eye and mouth regions, animated gauges, live measurements and English subtitles.\n\nWhenever you detect a significant behavioral change, interrupt the interview with a 4-second analytical replay. Zoom into the relevant area, replay it in slow motion and freeze the frame. Highlight the exact movement, display the corresponding quote, measured values, a synchronized graph and possible psychological explanations. Automatically resume the interview with a visible countdown.\n\nEnd with a dedicated FINAL VERDICT screen featuring the speaker’s portrait, key statements, strongest observations and an evidence-based deception assessment. Never fabricate measurements or deception probabilities. Display “Inconclusive” when the evidence is insufficient.\n\nTrim unnecessary opening footage, keep the speaker prominent and preserve the original dialogue. Add subtle cinematic interface sounds.\n\nBuild everything programmatically and render the finished video directly as a 1920×1080 H.264 MP4 with an English interface.",
+      "prompt_zh": "把附带的访谈做成一段电影感的 AI 测谎视频。使用计算机视觉、面部追踪、光流和声学信号处理，逐帧分析真实画面。\n\n追踪面部表情、眼球运动、头部位置、嘴部动作、声音音高、强度、说话节奏、犹豫和重复。建立说话人的基线，并计算可测量的偏差百分比。\n\n创建一个精致的取证分析界面：原始访谈约占屏幕 70%，右侧是实时分析面板，底部是带编号事件标记的同步音频波形。包括面部追踪标记、放大的眼睛和嘴部区域、动态仪表、实时测量值和英文字幕。\n\n每当检测到明显的行为变化时，用一段 4 秒的分析回放打断访谈。放大到相关区域，以慢动作回放并定格画面。高亮具体的动作，显示对应的原话、测量值、同步图表和可能的心理学解释。然后自动恢复访谈，并显示可见的倒计时。\n\n最后以一个专门的 FINAL VERDICT（最终裁定）画面结束，包含说话人的肖像、关键陈述、最有力的观察，以及基于证据的欺骗评估。绝不编造测量值或欺骗概率。证据不足时显示“Inconclusive”（无法判定）。\n\n剪掉不必要的开头画面，保持说话人突出，保留原始对话。加入细微的电影感界面音效。\n\n全部以程序化方式构建，并将成品视频直接渲染为 1920×1080 的 H.264 MP4，界面为英文。",
+      "original_note": "原文取自 @aimikoda 帖子正文 “you can try this prompt:” 之后的全部内容，英文原文。互动未达普通门槛，因被 X 早报 2026-12-14 收录而入库。",
+      "template": "把附带的{{素材视频}}做成一段电影感的{{分析主题}}视频。使用{{分析方法}}逐帧分析真实画面。\n\n追踪{{分析维度清单}}。建立基线，并计算可测量的偏差百分比。\n\n创建一个{{界面风格}}界面：原始画面约占屏幕 {{比例}}，{{面板位置}}是实时分析面板，底部是{{波形与标记}}。\n\n每当检测到{{触发条件}}时，用一段 {{秒数}} 秒的分析回放打断。放大、慢放并定格，高亮具体动作，显示对应原话和测量值。\n\n最后以一个专门的{{结尾画面}}结束。绝不编造测量值。证据不足时显示“{{无法判定文字}}”。\n\n全部以程序化方式构建，并将成品视频直接渲染为 {{分辨率}} 的 {{编码}}。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra（在 ChatGPT 中生成，作者所述）",
+      "tags": [
+       "叠加界面",
+       "逐帧分析",
+       "慢放回放",
+       "代码生成视频",
+       "不编造数据"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-14 补录（互动未达门槛，早报收录作为入选理由）"
+     }
+    },
+    {
+     "id": "C220",
+     "scenario": "C",
+     "title": "动效工作室统一风格：一页纸规定 HTML 渲染格式、尺寸帧率、配色字体、动效曲线、禁用元素、带种子随机、主时钟、查看与日志方式、最小修改和完成标准",
+     "url": "https://x.com/woodxbt/status/2130694007047032835",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 68,
+      "bookmarks": 133,
+      "reposts": 9,
+      "quotes": 5,
+      "replies": 1
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C220",
+      "key": "wood_house_style",
+      "title": "动效工作室统一风格：一页纸规定 HTML 渲染格式、尺寸帧率、配色字体、动效曲线、禁用元素、带种子随机、主时钟、查看与日志方式、最小修改和完成标准",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/woodxbt/status/2130694007047032835",
+       "author": "wood",
+       "handle": "@woodxbt",
+       "post_time_cst": "2026-12-10 00:00",
+       "engagement_main": {
+        "likes": 68,
+        "bookmarks": 133,
+        "reposts": 9,
+        "quotes": 5,
+        "replies": 1
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一份可以放在项目根目录、让 Agent 每次开工前先读的“工作室规范”：把格式（每部片子一个 HTML，renderAt(t) 按时间绘制）、尺寸帧率、配色、字体下限、动效曲线都写成确定值；用“禁用”一行列出常见的廉价效果；用带种子随机和 timing.json 主时钟保证可复现、帧精确；规定查看方式（读 hook 生成的 qa/sheet.png）和日志长度（tail -20），节省上下文；要求只改必要的行、不重写文件；最后以可量化检查作为完成标准。",
+      "prompt_original": "# House style (read this before any work)\nFormat   one HTML file per film; renderAt(t) draws exactly time t; window.__ready after fonts and models\nSize     1920x1080 unless the brief says otherwise; 60 fps; render frames 0 to N-1, frame N = frame 0\nPalette  background FBFAF6, ink 0E0E10, accent D97757; nothing else without asking\nType     Archivo 800 for titles, IBM Plex Mono 500 for labels; nothing under 28 px at 1080p\nMotion   enter cubic-bezier(0.16,1,0.3,1); exits 40% shorter; springs by damping ratio, never \"bouncy\"\nBanned   glow orbs, particles, lens flares, purple or blue gradients, fade-in on everything\nRandom   seeded only (lib/rand.js); no Math.random, no Date.now, no CSS transitions\nClock    timing.json is the master clock; no hand-typed times in film.html\nLooking  after an edit, read qa/sheet.png (a hook makes it); ask for single frames only to zoom in\nLogs     tail -20, never whole; ffmpeg with -loglevel error\nEdits    change the lines that need it; never rewrite film.html\nDone     every check in the brief passes; report each one with its number",
+      "prompt_zh": "# 统一风格（开始任何工作前先读）\n格式     每部片子一个 HTML 文件；renderAt(t) 精确绘制时间 t 的画面；字体和模型加载完成后设置 window.__ready\n尺寸     除非简报另有说明，否则 1920x1080；60 fps；渲染第 0 帧到第 N-1 帧，第 N 帧 = 第 0 帧\n配色     背景 FBFAF6，墨色 0E0E10，强调色 D97757；未经询问不得使用其他颜色\n字体     标题用 Archivo 800，标签用 IBM Plex Mono 500；1080p 下不得小于 28 px\n动效     进入用 cubic-bezier(0.16,1,0.3,1)；退出时长缩短 40%；弹簧用阻尼比描述，不要写 \"bouncy\"\n禁用     发光光球、粒子、镜头光晕、紫色或蓝色渐变、所有元素一律淡入\n随机     只用带种子的随机（lib/rand.js）；不用 Math.random、Date.now 或 CSS transitions\n时钟     timing.json 是主时钟；film.html 里不得手写时间\n查看     每次修改后读取 qa/sheet.png（由 hook 生成）；只在需要放大查看时才索取单帧\n日志     只用 tail -20，绝不读整份日志；ffmpeg 加 -loglevel error\n修改     只改需要改的行；绝不重写 film.html\n完成     简报中的每一项检查都通过；逐项报告检查结果及其数值",
+      "original_note": "原文取自 @woodxbt 的 X 文章《Fable 5.2 Motion Studio: More Films, Less Usage》正文中的代码块，英文原文逐字保留。该文章发布于 2026-12-10（Asia/Shanghai），由近 72 小时内的帖子引用而出现在采集结果中；赞 68、收藏 133，按“收藏/赞≥0.5 且收藏≥100”过门槛。",
+      "template": "# {{规范名称}}（开始任何工作前先读）\nFormat   {{文件与渲染约定}}\nSize     {{尺寸}}；{{帧率}}；{{渲染帧范围}}\nPalette  {{配色}}\nType     {{字体与最小字号}}\nMotion   {{动效曲线与时长约定}}\nBanned   {{禁用效果列表}}\nRandom   {{随机数约束}}\nClock    {{主时钟文件}}\nLooking  {{检查产物的方式}}\nLogs     {{日志长度限制}}\nEdits    {{修改范围约束}}\nDone     {{完成标准}}",
+      "anatomy": {
+       "目标": false,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Fable 5.2（文章标题所述，配合 Claude Code 等工作流）",
+      "tags": [
+       "统一风格",
+       "项目规范",
+       "动效",
+       "可复现",
+       "节省上下文",
+       "完成标准"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C221",
+     "scenario": "E",
+     "title": "动效简报模板：六行写清规格、一句话故事、带时间的节拍、外观、三个关键动效数值和可量化的完成检查",
+     "url": "https://x.com/woodxbt/status/2130694007047032835",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 68,
+      "bookmarks": 133,
+      "reposts": 9,
+      "quotes": 5,
+      "replies": 1
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C221",
+      "key": "wood_brief",
+      "title": "动效简报模板：六行写清规格、一句话故事、带时间的节拍、外观、三个关键动效数值和可量化的完成检查",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/woodxbt/status/2130694007047032835",
+       "author": "wood",
+       "handle": "@woodxbt",
+       "post_time_cst": "2026-12-10 00:00",
+       "engagement_main": {
+        "likes": 68,
+        "bookmarks": 133,
+        "reposts": 9,
+        "quotes": 5,
+        "replies": 1
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一个固定栏目的动效简报模板，栏目短、每一项都能检查：BRIEF 写时长、画幅、帧率和是否循环；STORY 限一句话；BEATS 每个节拍一行并标秒；LOOK 引用统一风格或写明改动；MOTION 只挑最关键的 3 个数值；DONE 要求每一项完成检查都可量化。适合作为开工前先写 brief.md 的填空骨架。",
+      "prompt_original": "BRIEF   <name>, <length> s, <W>x<H>, 60 fps, loop: yes or no\nSTORY   one sentence: who does what, and what changes\nBEATS   one line per beat, with times in seconds\nLOOK    \"house style\" or the changes to it\nMOTION  the 3 numbers that matter most (a spring, an ease, a stagger)\nDONE    the checks that mean finished, each one measurable",
+      "prompt_zh": "简报     <名称>，<时长> 秒，<宽>x<高>，60 fps，循环：是或否\n故事     一句话：谁做什么，发生了什么变化\n节拍     每个节拍一行，标注以秒为单位的时间\n外观     \"统一风格\"或对它的改动\n动效     最关键的 3 个数值（一个弹簧、一个缓动、一个错开间隔）\n完成     代表做完的检查项，每一项都可量化",
+      "original_note": "原文取自 @woodxbt 的 X 文章《Fable 5.2 Motion Studio: More Films, Less Usage》正文中的代码块，英文原文逐字保留。该文章发布于 2026-12-10（Asia/Shanghai），由近 72 小时内的帖子引用而出现在采集结果中；赞 68、收藏 133，按“收藏/赞≥0.5 且收藏≥100”过门槛。",
+      "template": "BRIEF   <{{名称}}>, <{{时长}}> s, <{{宽}}>x<{{高}}>, {{帧率}} fps, loop: {{是或否}}\nSTORY   {{一句话故事}}\nBEATS   {{每个节拍一行，带秒数}}\nLOOK    {{统一风格或改动}}\nMOTION  {{最关键的 3 个动效数值}}\nDONE    {{可量化的完成检查}}",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Fable 5.2（文章标题所述）",
+      "tags": [
+       "简报模板",
+       "动效",
+       "节拍",
+       "完成标准",
+       "填空"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C222",
+     "scenario": "E",
+     "title": "字幕短片配方：按逐词时间戳显示 1–3 个词，弹出动效与当前词高亮，只在停顿处换行，避开平台遮挡区，背景视频逐帧跳转，完成检查要求对齐误差在 1 帧内",
+     "url": "https://x.com/woodxbt/status/2130694007047032835",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 68,
+      "bookmarks": 133,
+      "reposts": 9,
+      "quotes": 5,
+      "replies": 1
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C222",
+      "key": "wood_caption",
+      "title": "字幕短片配方：按逐词时间戳显示 1–3 个词，弹出动效与当前词高亮，只在停顿处换行，避开平台遮挡区，背景视频逐帧跳转，完成检查要求对齐误差在 1 帧内",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/woodxbt/status/2130694007047032835",
+       "author": "wood",
+       "handle": "@woodxbt",
+       "post_time_cst": "2026-12-10 00:00",
+       "engagement_main": {
+        "likes": 68,
+        "bookmarks": 133,
+        "reposts": 9,
+        "quotes": 5,
+        "replies": 1
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "把字幕短片写成可验收的制作规格：首行给出时长、画幅、帧率、技术栈和输入文件（voice.wav、words.json、video.mp4）；字体、字号、描边、位置都是具体数值；逐词弹出和“正在朗读的词”高亮有明确时长与颜色；换行规则按停顿时长，安全区按百分比避开平台 UI；指出背景视频要逐帧 seek 并等待 seeked 事件这一实现要点；DONE 给出可测量的同步误差标准并要求打印偏差最大的 10 个，便于 Agent 自查。",
+      "prompt_original": "Caption reel: 30 s, 1080x1920, 30 fps, HTML. voice.wav + words.json (section 6) + video.mp4 behind.\nShow 1 to 3 words at a time: Archivo 800 84 px, white with a 6 px ink stroke, centered at 62% height.\nEach word pops at its start time: scale 0.85 to 1.0 in 90 ms. The word being spoken turns D97757.\nBreak lines only at pauses over 0.25 s. Nothing in the top 10% or the bottom 18%.\nThe background video is seeked per frame: video.currentTime = t, then wait for \"seeked\".\nDONE: every word appears within 1 frame of its start time (print the 10 worst offsets).",
+      "prompt_zh": "字幕短片：30 秒，1080x1920，30 fps，HTML。voice.wav + words.json（第 6 节）+ 背景视频 video.mp4。\n每次显示 1 到 3 个词：Archivo 800 84 px，白色带 6 px 墨色描边，居中于 62% 高度处。\n每个词在其开始时间弹出：90 ms 内从 scale 0.85 变为 1.0。正在朗读的词变为 D97757。\n只在停顿超过 0.25 秒处换行。顶部 10% 和底部 18% 区域不放任何内容。\n背景视频逐帧跳转：先设 video.currentTime = t，再等待 \"seeked\"。\n完成：每个词都在其开始时间的 1 帧以内出现（打印偏差最大的 10 个）。",
+      "original_note": "原文取自 @woodxbt 的 X 文章《Fable 5.2 Motion Studio: More Films, Less Usage》正文中的代码块，英文原文逐字保留。该文章发布于 2026-12-10（Asia/Shanghai），由近 72 小时内的帖子引用而出现在采集结果中；赞 68、收藏 133，按“收藏/赞≥0.5 且收藏≥100”过门槛。",
+      "template": "{{字幕短片}}：{{时长}} s, {{画幅}}, {{帧率}} fps, {{技术栈}}. {{配音文件}} + {{逐词时间戳文件}} + {{背景视频}} behind.\nShow {{每次词数}} words at a time: {{字体、字号、颜色、描边}}, centered at {{高度百分比}} height.\nEach word pops at its start time: {{弹出动效}}. The word being spoken turns {{高亮颜色}}.\nBreak lines only at pauses over {{停顿秒数}} s. Nothing in the top {{顶部百分比}}% or the bottom {{底部百分比}}%.\nThe background video is seeked per frame: video.currentTime = t, then wait for \"seeked\".\nDONE: {{同步误差标准}}.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Fable 5.2（文章标题所述）",
+      "tags": [
+       "字幕",
+       "逐词时间戳",
+       "短视频",
+       "安全区",
+       "同步检查",
+       "代码生成视频"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C223",
+     "scenario": "E",
+     "title": "应用宣传片分镜：四个带时间段的镜头（手机倾斜升起、光标点击、三屏排列、logo 结尾），切换踩节拍，限定界面动效时长，完成检查含缩小可读性与检查帧",
+     "url": "https://x.com/woodxbt/status/2130694007047032835",
+     "prompt_post_url": null,
+     "engagement": {
+      "likes": 68,
+      "bookmarks": 133,
+      "reposts": 9,
+      "quotes": 5,
+      "replies": 1
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C223",
+      "key": "wood_app_promo",
+      "title": "应用宣传片分镜：四个带时间段的镜头（手机倾斜升起、光标点击、三屏排列、logo 结尾），切换踩节拍，限定界面动效时长，完成检查含缩小可读性与检查帧",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/woodxbt/status/2130694007047032835",
+       "author": "wood",
+       "handle": "@woodxbt",
+       "post_time_cst": "2026-12-10 00:00",
+       "engagement_main": {
+        "likes": 68,
+        "bookmarks": 133,
+        "reposts": 9,
+        "quotes": 5,
+        "replies": 1
+       },
+       "engagement_fetched": "2026-12-14 约 12:00（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "把应用宣传片写成逐镜头的分镜规格：首行交代时长、画幅、帧率、工具链和截图素材；每个镜头都有时间段和具体参数（倾斜角度、位移、缩放、点击次数、间隔毫秒）；要求切换点落在 timing.json 的节拍上；给界面动效限定 200–500 ms 且不短于 100 ms，避免生硬或拖沓；DONE 用“画面缩到 600 px 宽时文字仍可读”这种可检验标准，并指定检查帧时间点。",
+      "prompt_original": "App promo: 15 s, 1920x1080, 60 fps, HyperFrames (HTML + GSAP to MP4). Screens: screens/*.png, 1290x2796.\nShot 1 (0-3 s)    the phone at 30 degrees rises 40 px into frame, screen 1, title \"<promise in 5 words>\"\nShot 2 (3-8 s)    cut on the beat to a flat screen; a cursor dot taps 3 times:\n                  press 0.92 scale for 120 ms, ripple 300 ms\nShot 3 (8-12 s)   3 screens slide in a row, 80 ms apart; the middle one scales to 1.08\nShot 4 (12-15 s)  logo sting, store badge, hold 1.2 s\nCuts land on beats from timing.json. UI moves 200 to 500 ms; nothing faster than 100 ms.\nDONE: every UI text readable when the frame is 600 px wide; sheet at 1, 4, 6, 9, 13, 14.8 s.",
+      "prompt_zh": "应用宣传片：15 秒，1920x1080，60 fps，HyperFrames（HTML + GSAP 导出 MP4）。截图：screens/*.png，1290x2796。\n镜头 1（0-3 秒）    手机以 30 度倾斜向上升起 40 px 进入画面，显示第 1 张截图，标题 \"<用 5 个词说出卖点>\"\n镜头 2（3-8 秒）    踩着节拍切到平放的屏幕；一个光标圆点点击 3 次：\n                  按下时 0.92 缩放持续 120 ms，波纹 300 ms\n镜头 3（8-12 秒）   3 张截图排成一排滑入，间隔 80 ms；中间一张缩放到 1.08\n镜头 4（12-15 秒）  logo 标识动画、应用商店徽章，停留 1.2 秒\n切换点落在 timing.json 的节拍上。界面动效时长 200 到 500 ms；没有任何动效快于 100 ms。\n完成：画面缩到 600 px 宽时所有界面文字仍可读；在 1、4、6、9、13、14.8 秒处截图拼成检查表。",
+      "original_note": "原文取自 @woodxbt 的 X 文章《Fable 5.2 Motion Studio: More Films, Less Usage》正文中的代码块，英文原文逐字保留。该文章发布于 2026-12-10（Asia/Shanghai），由近 72 小时内的帖子引用而出现在采集结果中；赞 68、收藏 133，按“收藏/赞≥0.5 且收藏≥100”过门槛。",
+      "template": "{{应用宣传片}}: {{时长}} s, {{画幅}}, {{帧率}} fps, {{工具链}}. Screens: {{截图文件}}, {{截图尺寸}}.\nShot 1 ({{时间段}})    {{镜头 1 描述}}\nShot 2 ({{时间段}})    {{镜头 2 描述}}\nShot 3 ({{时间段}})    {{镜头 3 描述}}\nShot 4 ({{时间段}})    {{镜头 4 描述}}\nCuts land on beats from {{节拍文件}}. UI moves {{动效时长范围}}; nothing faster than {{最短时长}}.\nDONE: {{可读性标准}}; sheet at {{检查帧时间点}}.",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Fable 5.2（文章标题所述）",
+      "tags": [
+       "应用宣传片",
+       "分镜",
+       "节拍",
+       "HyperFrames",
+       "可读性检查",
+       "代码生成视频"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-14",
+      "review_date": "2027-03-14",
+      "filed_at": "2026-12-14",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    }
+   ],
+   "watch_pool": [
+    {
+     "id": "2132225775994871967",
+     "url": "https://x.com/edinsoncode/status/2132225775994871967",
+     "handle": "@edinsoncode",
+     "likes": 21,
+     "bookmarks": 27,
+     "note": "@edinsoncode 的完整提示词：把文章交给 AI，结合对我的了解预测 5 年后我会在哪里、哪一件事能改变轨迹，要求直说；原文完整，但互动未达门槛，进观察池"
+    },
+    {
+     "id": "2131990497967341595",
+     "url": "https://x.com/Tristan5d/status/2131990497967341595",
+     "handle": "@Tristan5d",
+     "likes": 60,
+     "bookmarks": 7,
+     "note": "@Tristan5d 的完整提示词：分析聊天记录，找出隐藏的坏习惯和行为循环，用真实例子说明触发因素，并制定 30 天改变计划；原文完整，互动未达门槛，进观察池"
+    },
+    {
+     "id": "2132225573694890062",
+     "url": "https://x.com/ML_Philosophy/status/2132225573694890062",
+     "handle": "@ML_Philosophy",
+     "likes": 7,
+     "bookmarks": 12,
+     "note": "@ML_Philosophy 的完整提示词：结合文章中的 “idea museum”“idea density” 概念，找出兴趣中最强的 3 个聚类及其联系，并给出本周可写的一个想法；原文完整，互动未达门槛，进观察池"
+    },
+    {
+     "id": "2132233294557348115",
+     "url": "https://x.com/rohitgrowth/status/2132233294557348115",
+     "handle": "@rohitgrowth",
+     "likes": 1,
+     "bookmarks": 1,
+     "note": "@rohitgrowth 的完整提示词：结合文章找出一项应掌握的技能，建立先测试、找盲点、给练习、记录错误并持续测试的个性化学习系统；原文完整，互动未达门槛，进观察池"
+    },
+    {
+     "id": "2132249211152252980",
+     "url": "https://x.com/Codez_byVidu/status/2132249211152252980",
+     "handle": "@Codez_byVidu",
+     "likes": 0,
+     "bookmarks": 2,
+     "note": "@Codez_byVidu 的完整提示词：结合文章诚实指出我做错了什么、浪费了什么、该专注什么，再给出本月该做的一件事和 7 天最小版本；原文完整，互动未达门槛，进观察池"
+    }
+   ],
+   "resource_index": [
+    {
+     "id": "2010751592346030461",
+     "url": "https://x.com/thedankoe/status/2010751592346030461",
+     "handle": "@thedankoe",
+     "likes": 556013,
+     "bookmarks": 1481731,
+     "note": "@thedankoe 的 X 文章《How to fix your entire life in 1 day》，人生规划长文，正文无提示词原文（有若干小号帖附“Based on everything you know about me…”类短提示词，见观察池）"
+    },
+    {
+     "id": "2130369758831034744",
+     "url": "https://x.com/antibearthesis/status/2130369758831034744",
+     "handle": "@antibearthesis",
+     "likes": 31739,
+     "bookmarks": 108586,
+     "note": "@antibearthesis 的 X 文章《How to master the game of money》，理财长文，无提示词原文"
+    },
+    {
+     "id": "2012956603297964167",
+     "url": "https://x.com/thedankoe/status/2012956603297964167",
+     "handle": "@thedankoe",
+     "likes": 47089,
+     "bookmarks": 78816,
+     "note": "@thedankoe 的 X 文章《Full guide: how to unlock extreme focus on command》，专注方法长文，无提示词原文"
+    },
+    {
+     "id": "2086051211271196886",
+     "url": "https://x.com/alexeixbt/status/2086051211271196886",
+     "handle": "@alexeixbt",
+     "likes": 25813,
+     "bookmarks": 74927,
+     "note": "@alexeixbt 的 X 文章《Neuroplasticity…》，神经可塑性长文，无提示词原文"
+    },
+    {
+     "id": "2132159151375876178",
+     "url": "https://x.com/thedankoe/status/2132159151375876178",
+     "handle": "@thedankoe",
+     "likes": 13497,
+     "bookmarks": 23613,
+     "note": "@thedankoe 的 X 文章《I'm 30. If you feel lost in your 20s, read this》，人生建议长文，无提示词原文"
+    },
+    {
+     "id": "2132202069406994826",
+     "url": "https://x.com/trq212/status/2132202069406994826",
+     "handle": "@trq212",
+     "likes": 12037,
+     "bookmarks": 12511,
+     "note": "@trq212 讲用 Agent 做复杂新项目的流程（先写规格、让模型采访、做交互 HTML 原型、分块实现），只是流程要点，没有提示词原文；其中“采访”提示词由 @Voxyz_ai 转述帖给出，已入库 C207"
+    },
+    {
+     "id": "2131722923748589713",
+     "url": "https://x.com/deanwperkins/status/2131722923748589713",
+     "handle": "@deanwperkins",
+     "likes": 3404,
+     "bookmarks": 10422,
+     "note": "@deanwperkins 介绍 Anthropic 官方 Agent 指南的 8 种模式，称卡片里有测试用提示词，但提示词在图片中，文字里无原文"
+    },
+    {
+     "id": "2114338456750997922",
+     "url": "https://x.com/m4lkxx/status/2114338456750997922",
+     "handle": "@m4lkxx",
+     "likes": 2779,
+     "bookmarks": 10252,
+     "note": "@m4lkxx 的 X 文章《Harness, Loops, Graphs…》，Agent 分层方法论，代码块多为示意图、清单和检查表，无独立可复用提示词"
+    },
+    {
+     "id": "2115775972536434946",
+     "url": "https://x.com/m4lkxx/status/2115775972536434946",
+     "handle": "@m4lkxx",
+     "likes": 2481,
+     "bookmarks": 9722,
+     "note": "@m4lkxx 的 X 文章《Grok Bot: 6 Bots, 200+ Agents…》，Bot 团队配置文章，代码块是岗位说明、排程和检查表，属配置说明"
+    },
+    {
+     "id": "2132142721993204221",
+     "url": "https://x.com/KobeissiLetter/status/2132142721993204221",
+     "handle": "@KobeissiLetter",
+     "likes": 3234,
+     "bookmarks": 8897,
+     "note": "@KobeissiLetter 的 X 文章《How to Think Like the Top 1% of Investors》，投资长文，无提示词原文"
+    },
+    {
+     "id": "2131470192236515461",
+     "url": "https://x.com/sama/status/2131470192236515461",
+     "handle": "@sama",
+     "likes": 58683,
+     "bookmarks": 6904,
+     "note": "@sama 发布 GPT-6.3 Astra，产品发布帖，无提示词原文"
+    },
+    {
+     "id": "2131731044215013816",
+     "url": "https://x.com/RohOnChain/status/2131731044215013816",
+     "handle": "@RohOnChain",
+     "likes": 1829,
+     "bookmarks": 4212,
+     "note": "@RohOnChain 的 X 文章《How to Turn GPT-6.3 Astra Into a 24/7 Autonomous Trader》，交易 Agent 文章，未作为提示词入库"
+    },
+    {
+     "id": "2129927765109416007",
+     "url": "https://x.com/akarixbt/status/2129927765109416007",
+     "handle": "@akarixbt",
+     "likes": 634,
+     "bookmarks": 2204,
+     "note": "@akarixbt 的 X 文章《Harness, Loop and Graph…》，方法论，无独立提示词原文"
+    },
+    {
+     "id": "2130346676603019713",
+     "url": "https://x.com/tkkong/status/2130346676603019713",
+     "handle": "@tkkong",
+     "likes": 2885,
+     "bookmarks": 2045,
+     "note": "@tkkong 宣布 Operator 融资，融资公告，与提示词无关"
+    },
+    {
+     "id": "2119806541821776215",
+     "url": "https://x.com/beamnxw/status/2119806541821776215",
+     "handle": "@beamnxw",
+     "likes": 626,
+     "bookmarks": 1878,
+     "note": "@beamnxw 的 X 文章《Context vs Prompt vs Loop vs Harness Engineering》，方法论，无独立提示词原文"
+    },
+    {
+     "id": "2132134451295482068",
+     "url": "https://x.com/liambraus/status/2132134451295482068",
+     "handle": "@liambraus",
+     "likes": 1127,
+     "bookmarks": 1808,
+     "note": "@liambraus 介绍 GitHub 上 137 个 Seedance 2.5 电影运镜（西语），资源清单，帖内无提示词原文"
+    },
+    {
+     "id": "2132220571727618099",
+     "url": "https://x.com/emollick/status/2132220571727618099",
+     "handle": "@emollick",
+     "likes": 1013,
+     "bookmarks": 1482,
+     "note": "@emollick 让 GPT-6.3 Astra 遍历 1,012 个 NAICS 行业做成 Industrial Atlas，演示帖，无提示词原文（X 早报 2026-12-14 收录）"
+    },
+    {
+     "id": "2132117315500249128",
+     "url": "https://x.com/rileybrown/status/2132117315500249128",
+     "handle": "@rileybrown",
+     "likes": 2043,
+     "bookmarks": 1436,
+     "note": "@rileybrown 测试 GPT-6.3 Astra 视觉理解并让它解释过程，演示视频，无提示词原文"
+    },
+    {
+     "id": "2131845061910372816",
+     "url": "https://x.com/echtzeittokyo/status/2131845061910372816",
+     "handle": "@echtzeittokyo",
+     "likes": 2022,
+     "bookmarks": 1087,
+     "note": "@echtzeittokyo 用 Astra 在 Unreal Engine 重建《银翼杀手》Deckard 公寓，成品演示，无提示词原文"
+    },
+    {
+     "id": "2132098269362741530",
+     "url": "https://x.com/seeconvm/status/2132098269362741530",
+     "handle": "@seeconvm",
+     "likes": 492,
+     "bookmarks": 982,
+     "note": "@seeconvm 的 20 个 GitHub 仓库清单（Codex + Astra 动效工作室），工具清单，无提示词原文"
+    },
+    {
+     "id": "2129862667384897708",
+     "url": "https://x.com/AveryRunsAI/status/2129862667384897708",
+     "handle": "@AveryRunsAI",
+     "likes": 355,
+     "bookmarks": 837,
+     "note": "@AveryRunsAI 的 X 文章介绍 explainer-video 开源工具，代码块多为安装命令；其中一条调用该 skill 的生成提示词（约 600 字）依赖这个特定 skill，本次记资源，未拆条入库"
+    },
+    {
+     "id": "2125531244314153247",
+     "url": "https://x.com/falconhere1/status/2125531244314153247",
+     "handle": "@falconhere1",
+     "likes": 324,
+     "bookmarks": 710,
+     "note": "@falconhere1 的 X 文章《100 Skills Big Companies Built for Their Own Engineers》，skill 清单"
+    },
+    {
+     "id": "2130839316956098802",
+     "url": "https://x.com/fanju_ai/status/2130839316956098802",
+     "handle": "@fanju_ai",
+     "likes": 590,
+     "bookmarks": 705,
+     "note": "@fanju_ai 展示 ComfyUI 换人与动作迁移成片，节点配置在引用长文里，帖内无提示词原文"
+    },
+    {
+     "id": "2131861614479769869",
+     "url": "https://x.com/saad_im5/status/2131861614479769869",
+     "handle": "@saad_im5",
+     "likes": 1601,
+     "bookmarks": 616,
+     "note": "@saad_im5 展示从书写视频还原笔迹，演示帖，无提示词原文（X 早报 2026-12-14 收录）"
+    },
+    {
+     "id": "2131702709648515179",
+     "url": "https://x.com/YangOnchain/status/2131702709648515179",
+     "handle": "@YangOnchain",
+     "likes": 348,
+     "bookmarks": 554,
+     "note": "@YangOnchain 开源 AI 短剧 skill 的 X 文章，讲想法到提示词的流程和一致性做法，正文未取到可单独复用的完整提示词原文"
+    },
+    {
+     "id": "2132106144231657707",
+     "url": "https://x.com/Lonely__MH/status/2132106144231657707",
+     "handle": "@Lonely__MH",
+     "likes": 477,
+     "bookmarks": 491,
+     "note": "@Lonely__MH 引用 leaf_sanren 数字人文章的感叹帖，无提示词原文（X 早报 2026-12-14 收录）"
+    },
+    {
+     "id": "2127976725036581336",
+     "url": "https://x.com/claudecode84/status/2127976725036581336",
+     "handle": "@claudecode84",
+     "likes": 156,
+     "bookmarks": 443,
+     "note": "@claudecode84 的日文 X 文章：用 Claude Code 做不露脸 YouTube 视频，教程与流程，未取到完整提示词原文"
+    },
+    {
+     "id": "2131910849816342916",
+     "url": "https://x.com/WatcherGuru/status/2131910849816342916",
+     "handle": "@WatcherGuru",
+     "likes": 8417,
+     "bookmarks": 421,
+     "note": "@WatcherGuru 新闻帖，与提示词无关"
+    },
+    {
+     "id": "2125988078242414772",
+     "url": "https://x.com/maestrooth/status/2125988078242414772",
+     "handle": "@maestrooth",
+     "likes": 100,
+     "bookmarks": 346,
+     "note": "@maestrooth 的 X 文章《Top 20 Grok Bot Tricks Nobody Tells You About》，技巧清单，无可单独复用的完整提示词原文"
+    },
+    {
+     "id": "2132117798201475167",
+     "url": "https://x.com/twostraws/status/2132117798201475167",
+     "handle": "@twostraws",
+     "likes": 834,
+     "bookmarks": 265,
+     "note": "@twostraws 让 GPT 6.3 Astra 从零复刻 SpriteKit，演示帖，无提示词原文（X 早报 2026-12-14 收录）"
+    },
+    {
+     "id": "2131494233462960390",
+     "url": "https://x.com/Voxyz_ai/status/2131494233462960390",
+     "handle": "@Voxyz_ai",
+     "likes": 184,
+     "bookmarks": 253,
+     "note": "@Voxyz_ai 引用 OpenAI Codex 提示词中的一句动画提示，与库内 C199 原文相同，重复不入库"
+    },
+    {
+     "id": "2132287073084141743",
+     "url": "https://x.com/sophiamyang/status/2132287073084141743",
+     "handle": "@sophiamyang",
+     "likes": 219,
+     "bookmarks": 223,
+     "note": "@sophiamyang 转述 @trq212 和 @poteto 给 xQc 的 AI 做游戏建议，建议清单，无提示词原文"
+    },
+    {
+     "id": "2127382946260586752",
+     "url": "https://x.com/kaijucode/status/2127382946260586752",
+     "handle": "@kaijucode",
+     "likes": 101,
+     "bookmarks": 206,
+     "note": "@kaijucode 的 X 文章《Top 15 Gemini 4 Neon Animation Tricks》，代码块多为 Remotion 代码和脚本；其中一条“按 keys.json 逐节拍审查渲染”的审查提示词（约 400 字）本次记资源，未拆条入库"
+    },
+    {
+     "id": "2132158611249836163",
+     "url": "https://x.com/Voxyz_ai/status/2132158611249836163",
+     "handle": "@Voxyz_ai",
+     "likes": 143,
+     "bookmarks": 205,
+     "note": "@Voxyz_ai 讲 GPT-6.3 Astra 做协调者的缺点与对比，经验帖，无提示词原文"
+    },
+    {
+     "id": "2132157393853120536",
+     "url": "https://x.com/liam_fallen/status/2132157393853120536",
+     "handle": "@liam_fallen",
+     "likes": 80,
+     "bookmarks": 140,
+     "note": "@liam_fallen 的 X 文章《How to 5x Your Grok Bot Usage》，介绍 5x Mode skill，无提示词原文"
+    },
+    {
+     "id": "2131728137415282913",
+     "url": "https://x.com/seeconvm/status/2131728137415282913",
+     "handle": "@seeconvm",
+     "likes": 76,
+     "bookmarks": 129,
+     "note": "@seeconvm 的 X 文章《GPT-6.3 Astra: The Full Breakdown》，含若干短提示词块（审查配置、转向、审计、通宵反馈等），部分与库内已有条目相近，本次记资源，未拆条入库"
+    },
+    {
+     "id": "2132209562656850140",
+     "url": "https://x.com/shikamarutsai/status/2132209562656850140",
+     "handle": "@shikamarutsai",
+     "likes": 94,
+     "bookmarks": 117,
+     "note": "@shikamarutsai 介绍 Karpathy 编码规则整理成的 CLAUDE.md 仓库，资源介绍，无提示词原文"
+    },
+    {
+     "id": "2132016130688790756",
+     "url": "https://x.com/tychozzz/status/2132016130688790756",
+     "handle": "@tychozzz",
+     "likes": 119,
+     "bookmarks": 110,
+     "note": "@tychozzz 的 Gemini + Antigravity 教程视频，提示词在视频简介区链接里，帖内无原文"
+    },
+    {
+     "id": "2131999685846155647",
+     "url": "https://x.com/ZJPG123/status/2131999685846155647",
+     "handle": "@ZJPG123",
+     "likes": 119,
+     "bookmarks": 104,
+     "note": "@ZJPG123 讲用 Grok Bot 做加密交易代理，宣传帖，无提示词原文"
+    },
+    {
+     "id": "2132214689270845777",
+     "url": "https://x.com/rfleury/status/2132214689270845777",
+     "handle": "@rfleury",
+     "likes": 936,
+     "bookmarks": 93,
+     "note": "@rfleury 吐槽 AI 做游戏的 token 成本，观点帖"
+    },
+    {
+     "id": "2132159015962448088",
+     "url": "https://x.com/rileybrown/status/2132159015962448088",
+     "handle": "@rileybrown",
+     "likes": 58,
+     "bookmarks": 78,
+     "note": "@rileybrown 说视频只靠提示词生成，称列出 9 个版本的全部提示词，但提示词未以文字出现在帖子正文中"
+    },
+    {
+     "id": "2132290975850737673",
+     "url": "https://x.com/vishalvinjapuri/status/2132290975850737673",
+     "handle": "@vishalvinjapuri",
+     "likes": 664,
+     "bookmarks": 76,
+     "note": "@vishalvinjapuri 转述 xQc 让 AI 自己生成提示词，只有一句，无完整提示词"
+    },
+    {
+     "id": "2132045288743567767",
+     "url": "https://x.com/op7418/status/2132045288743567767",
+     "handle": "@op7418",
+     "likes": 103,
+     "bookmarks": 51,
+     "note": "@op7418「凭打字声还原文字」实验的复盘回复，无提示词原文"
+    },
+    {
+     "id": "2132270091249320358",
+     "url": "https://x.com/elonmusk/status/2132270091249320358",
+     "handle": "@elonmusk",
+     "likes": 568,
+     "bookmarks": 40,
+     "note": "@elonmusk 回复物理话题，与提示词无关"
+    },
+    {
+     "id": "2132176753082900830",
+     "url": "https://x.com/pratocol/status/2132176753082900830",
+     "handle": "@pratocol",
+     "likes": 479,
+     "bookmarks": 16,
+     "note": "@pratocol 闲聊帖，与提示词无关"
+    },
+    {
+     "id": "2131872357224681683",
+     "url": "https://x.com/charlierguo/status/2131872357224681683",
+     "handle": "@charlierguo",
+     "note": "X 早报 2026-12-14：@charlierguo 的「6.3 Astra NUANCE」线程，讲视频由代码制作、Persistent 与 /goal 的区别，无提示词原文"
+    },
+    {
+     "id": "2132052702209425580",
+     "url": "https://x.com/Khazix0918/status/2132052702209425580",
+     "handle": "@Khazix0918",
+     "note": "X 早报 2026-12-14：@Khazix0918 用 6.3 重建圆明园的过程截图，演示，无提示词原文"
+    },
+    {
+     "id": "2132000510773432730",
+     "url": "https://x.com/op7418/status/2132000510773432730",
+     "handle": "@op7418",
+     "note": "X 早报 2026-12-14：@op7418「凭打字声还原文字」实验原帖，演示，无提示词原文"
+    },
+    {
+     "id": "2131960812033995249",
+     "url": "https://x.com/dotey/status/2131960812033995249",
+     "handle": "@dotey",
+     "likes": 67,
+     "bookmarks": 43,
+     "note": "X 早报 2026-12-14：@dotey 引用 @saad_im5 的书写视频还原笔迹，演示，无提示词原文"
+    },
+    {
+     "id": "2132025236170408013",
+     "url": "https://x.com/momoai_daily/status/2132025236170408013",
+     "handle": "@momoai_daily",
+     "likes": 149,
+     "bookmarks": 66,
+     "note": "X 早报 2026-12-14：@momoai_daily 复现书写视频还原笔迹，演示，无提示词原文"
+    },
+    {
+     "id": "2132068262695571967",
+     "url": "https://x.com/EianLu/status/2132068262695571967",
+     "handle": "@EianLu",
+     "likes": 30,
+     "bookmarks": 16,
+     "note": "X 早报 2026-12-14：@EianLu 用 Fable 5.2 做书写视频还原实验，演示，无提示词原文"
+    },
+    {
+     "id": "2131954777752027375",
+     "url": "https://x.com/dotey/status/2131954777752027375",
+     "handle": "@dotey",
+     "note": "X 早报 2026-12-14：@dotey 谈 6.3 强在哪，观点帖"
+    },
+    {
+     "id": "2132112274055627240",
+     "url": "https://x.com/emilkowalski/status/2132112274055627240",
+     "handle": "@emilkowalski",
+     "note": "X 早报 2026-12-14：@emilkowalski 谈 6.3，观点帖"
+    },
+    {
+     "id": "2132145163577197029",
+     "url": "https://x.com/a1pha1nthefog/status/2132145163577197029",
+     "handle": "@a1pha1nthefog",
+     "note": "X 早报 2026-12-14：@a1pha1nthefog 谈 6.3，观点帖"
+    },
+    {
+     "id": "2132190247186489765",
+     "url": "https://x.com/OfficialLoganK/status/2132190247186489765",
+     "handle": "@OfficialLoganK",
+     "note": "X 早报 2026-12-14：@OfficialLoganK 谈 6.3，观点帖"
+    }
+   ],
+   "excluded": [
+    {
+     "id": "2132049095938502717",
+     "reason": "隐私风险类，正文已清除，只留 ID"
+    }
+   ],
+   "reports_check": "已核对 X 早报 2026-12-14：补录 C217、C219（互动未达门槛，早报收录为入选理由）；C210–C216、C218 同时出现在该期早报。无新的 X 周报。reports_checked.json 更新为早报核对到 2026-12-14，周报仍为 2026-12-07 至 12-11。",
+   "notes": "23 条来自 12 个原帖。C208 协调者启动提示词原帖发布于 2026-11-26（Asia/Shanghai），由近期 Voxyz 帖引用而出现。C220–C223 来自 @woodxbt 2026-12-10 的文章，按收藏/赞比例过门槛。未遇到 429。"
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "date": "2026-12-23",
+ "kind": "catchup",
+ "window": "2026-12-19 至 2026-12-22（含 12-18 上次采集之后）",
+ "filed": [
+  {
+   "id": "C297",
+   "key": "matt_expert",
+   "scenario": "L",
+   "catchup_day": "12-18（上次采集前发出，10:37）",
+   "title": "先让模型写出「这个领域最顶尖的人会怎么提要求」，再照那份提示词去做：缩小普通人和专家之间的提问差距",
+   "url": "https://x.com/mattshumer_/status/2133753494179864591",
+   "engagement": {
+    "likes": 575,
+    "bookmarks": 860,
+    "reposts": 13,
+    "quotes": 7,
+    "replies": 91
+   },
+   "report_source": null
+  },
+  {
+   "id": "C298",
+   "key": "whrrari_music",
+   "scenario": "B",
+   "catchup_day": "12-18 补采",
+   "title": "交代成果而非步骤的音乐库委派：写清背景和问题、要 30 首可商用的真人创作曲目及每首要附的授权原文、四项交付、截止时间和约束",
+   "url": "https://x.com/0xwhrrari/status/2133911147975721188",
+   "engagement": {
+    "likes": 106,
+    "bookmarks": 195,
+    "reposts": 1,
+    "quotes": 9,
+    "replies": 8
+   },
+   "report_source": null
+  },
+  {
+   "id": "C299",
+   "key": "dimillian_afterlight",
+   "scenario": "D",
+   "catchup_day": "12-18 补采；早报 12-19 补录",
+   "title": "把 Unreal 5.9 重制版的经验带回 WebGPU 引擎：区分工作项目与只读参考，给出目标硬件和 5K 性能基线表，分渲染架构与全局光照两部分，并写明验证方式",
+   "url": "https://x.com/Dimillian/status/2133924355809976440",
+   "engagement": {
+    "likes": 219,
+    "bookmarks": 216,
+    "reposts": 7,
+    "quotes": 0,
+    "replies": 14
+   },
+   "report_source": "X 早报 2026-12-19「提示词与命令」收录（补录；线程开篇赞 219、收藏 216，过普通门槛）"
+  },
+  {
+   "id": "C300",
+   "key": "movez_blender",
+   "scenario": "E",
+   "catchup_day": "12-18 补采",
+   "title": "用 Blender MCP 按层建场景：每层一个可从空文件重跑的 Python 脚本，每层之后渲染三个视角，先交无材质白模再上贴图，真实米制比例，最后导出 GLB 并用 Cycles 渲染",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C301",
+   "key": "movez_cathedral",
+   "scenario": "E",
+   "catchup_day": "12-18 补采",
+   "title": "森林中废弃哥特大教堂的 60 秒 4K 漫游影片：先研究建筑、工艺和植物演替，逐项写出结构、时间痕迹和光照效果，要求真实 3D，并用子 Agent 分领域研究、构建、渲染和批评",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C302",
+   "key": "movez_cpp",
+   "scenario": "E",
+   "catchup_day": "12-18 补采",
+   "title": "用纯 C++17 自制路径追踪渲染器制作短片：不借助引擎和导入素材，分线框、白模、成片三次渲染并逐次查看，集中管理时间线和外观参数、固定随机种子，最后由独立评审逐帧检查并汇报",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C303",
+   "key": "movez_critic",
+   "scenario": "E",
+   "catchup_day": "12-18 补采",
+   "title": "让另一个模型担任苛刻的试玩者和摄影师评审录屏：列出最破坏真实感的 10 个问题并按影响排序，每条写时间点、看到什么、真实摄像机或真实场景会怎样，不要代码和着色器名称",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C304",
+   "key": "movez_ferry",
+   "scenario": "E",
+   "catchup_day": "12-18 补采",
+   "title": "借助仓库里的 Code to Video (C++) skill 制作 12 秒短片：先给出仓库和要读的文件，用几句话写出故事节拍，让模型推荐风格、等用户选定后再改编代码、测试、渲染评审",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C305",
+   "key": "movez_lane",
+   "scenario": "H",
+   "catchup_day": "12-18 补采",
+   "title": "用 Three.js 构建雨后日本住宅小巷的实时写实场景：按场景、光照、摄像机分段写细节，要求 HDR 全局光照，启动场景巡看截图修正，并用子 Agent 分工",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C306",
+   "key": "movez_lead",
+   "scenario": "C",
+   "catchup_day": "12-18 补采",
+   "title": "让 Agent 担任负责人并拆分子 Agent：前 10 分钟不亲自构建，按层分工、文件归属各自负责，另设只写问题不修问题的 QA Agent，每 30 分钟合并并从同一组角度渲染",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C307",
+   "key": "movez_proof",
+   "scenario": "E",
+   "catchup_day": "12-18 补采",
+   "title": "暂停新功能，渲染 6 张 4K 证明静帧并列出所有 CG 破绽：按破坏真实感程度排序，修前五个，重渲同一帧并并排展示修改前后",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C308",
+   "key": "movez_railway",
+   "scenario": "H",
+   "catchup_day": "12-18 补采",
+   "title": "从空仓库完全独立构建废弃铁路终点站的写实第一人称浏览器体验：分美术方向、技术架构、制作三部分，写明渲染管线、离线路径追踪烘焙、性能目标和交付物，并列出禁止项",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C309",
+   "key": "movez_template",
+   "scenario": "E",
+   "catchup_day": "12-18 补采",
+   "title": "Three.js + WebGPU 连续镜头 3D 场景的填空模板：方括号里填地点、时间、机位和事件，规定真实米制尺度、由确定性时间驱动、立体声由场景运动合成，并给出研究、建模、打光、多时刻静帧、批评修正的迭代流程和时限",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C310",
+   "key": "movez_unreal",
+   "scenario": "H",
+   "catchup_day": "12-18 补采",
+   "title": "通过 MCP 连接 Unreal 5.9、Blender 和 fal 搭建可玩关卡：先白模并截图等用户意见，再按工具链制作主角道具和角色，每轮交截图和性能数据，限时 6 小时",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C311",
+   "key": "movez_zombie",
+   "scenario": "H",
+   "catchup_day": "12-18 补采",
+   "title": "可玩的 Three.js 僵尸场景：固定 120 Hz 模拟，保存初始状态和随机种子，逐 tick 记录输入与摄像机，用同一状态在白天和雨夜重放，找出首次接触的 tick 并排对比",
+   "url": "https://x.com/0xMovez/status/2133949526553567667",
+   "engagement": {
+    "likes": 2011,
+    "bookmarks": 4689,
+    "reposts": 201,
+    "quotes": 43,
+    "replies": 46
+   },
+   "report_source": null
+  },
+  {
+   "id": "C312",
+   "key": "jackkk_director",
+   "scenario": "M",
+   "catchup_day": "12-19",
+   "title": "防穿帮导演开机指令：先定故事大纲和角色三视图并锁死视觉资产，再写分镜（景别、运镜、光影、动作、衔接），转成英文视频提示词，列成表格等确认",
+   "url": "https://x.com/0xjackkk/status/2134141986055864339",
+   "engagement": {
+    "likes": 130,
+    "bookmarks": 200,
+    "reposts": 16,
+    "quotes": 0,
+    "replies": 17
+   },
+   "report_source": null
+  },
+  {
+   "id": "C313",
+   "key": "peter_mods",
+   "scenario": "C",
+   "catchup_day": "12-20",
+   "title": "让 Claude 审查自己的工作流和会话记录，提出 Claude Code mods：先解释机制，逐项给依据和屏幕效果，只展示不发送，只做用户选中的",
+   "url": "https://x.com/peterwildeford/status/2134379642349846855",
+   "engagement": {
+    "likes": 149,
+    "bookmarks": 263,
+    "reposts": 8,
+    "quotes": 3,
+    "replies": 18
+   },
+   "report_source": null
+  },
+  {
+   "id": "C314",
+   "key": "lwss_skills",
+   "scenario": "C",
+   "catchup_day": "12-20",
+   "title": "从 40 个项目中筛选安装 10 个技能：结合用户情况挑选，排除重复失效项，检查脚本权限和费用，逐个实测，最后做技能管理中心",
+   "url": "https://x.com/lwssfxhj/status/2134499436789371179",
+   "engagement": {
+    "likes": 281,
+    "bookmarks": 360,
+    "reposts": 40,
+    "quotes": 7,
+    "replies": 38
+   },
+   "report_source": null
+  },
+  {
+   "id": "C315",
+   "key": "loi_anim",
+   "scenario": "E",
+   "catchup_day": "12-20",
+   "title": "搭建 AI 动画制作工作流的 8 步提示词：逐一读文档并检查安全与兼容，先出方案和预览样片，参数可调，渲染后抽帧检查，最后沉淀为 Skill",
+   "url": "https://x.com/loi_jinli/status/2134560937780842579",
+   "engagement": {
+    "likes": 346,
+    "bookmarks": 535,
+    "reposts": 56,
+    "quotes": 3,
+    "replies": 26
+   },
+   "report_source": null
+  },
+  {
+   "id": "C316",
+   "key": "xn_writing",
+   "scenario": "A",
+   "catchup_day": "12-20",
+   "title": "把口述当作思考起点的共创写作提示词：理解没说清的意思、挑战盲区、保留个人立场，写出「更有能力但仍是我自己」的文章",
+   "url": "https://x.com/XN947289/status/2134641451200094567",
+   "engagement": {
+    "likes": 2065,
+    "bookmarks": 2607,
+    "reposts": 270,
+    "quotes": 15,
+    "replies": 29
+   },
+   "report_source": null
+  },
+  {
+   "id": "C317",
+   "key": "hey_anim",
+   "scenario": "M",
+   "catchup_day": "12-21",
+   "title": "以分镜图为参考生成 15 秒定格动画短片：声明参考图只用于角色、材质和叙事，按秒写 6 段镜头，规定摄影、音效并禁止任何文字和版式",
+   "url": "https://x.com/HeyAbhishek/status/2134986516783051264",
+   "engagement": {
+    "likes": 89,
+    "bookmarks": 104,
+    "reposts": 10,
+    "quotes": 1,
+    "replies": 8
+   },
+   "report_source": null
+  },
+  {
+   "id": "C318",
+   "key": "hey_board",
+   "scenario": "I",
+   "catchup_day": "12-21",
+   "title": "定格动画开发板：一张 9:16 图里同时放角色设定表和 8 格分镜，写清角色外观、环境、每格画面，并禁止文字和标注",
+   "url": "https://x.com/HeyAbhishek/status/2134986516783051264",
+   "engagement": {
+    "likes": 89,
+    "bookmarks": 104,
+    "reposts": 10,
+    "quotes": 1,
+    "replies": 8
+   },
+   "report_source": null
+  },
+  {
+   "id": "C319",
+   "key": "voxyz_perf",
+   "scenario": "D",
+   "catchup_day": "12-21",
+   "title": "性能优化的两句提示词：假装「朋友说有 10 倍提升」引出隐藏的优化空间，再补一句先分析找出最慢的 5 处、不要再加缓存",
+   "url": "https://x.com/Voxyz_ai/status/2134997317501456703",
+   "engagement": {
+    "likes": 177,
+    "bookmarks": 239,
+    "reposts": 5,
+    "quotes": 0,
+    "replies": 9
+   },
+   "report_source": null
+  },
+  {
+   "id": "C320",
+   "key": "alexalbert_quality",
+   "scenario": "B",
+   "catchup_day": "12-22",
+   "title": "附加在提示词末尾的质量要求片段：以从业者会认可为标准，先跑通粗版，大部分时间用于对照参考反复改进，初稿后让新子 Agent 挑毛病再过一遍",
+   "url": "https://x.com/alexalbert__/status/2135109365401309225",
+   "engagement": {
+    "likes": 1753,
+    "bookmarks": 3515,
+    "reposts": 86,
+    "quotes": 39,
+    "replies": 63
+   },
+   "report_source": null
+  },
+  {
+   "id": "C321",
+   "key": "wood_brief",
+   "scenario": "E",
+   "catchup_day": "12-22",
+   "title": "动画简报填空模板：影片一句话、主角及占比、时长帧率速度、按秒分的节拍、外观三要素和禁止出现的默认效果",
+   "url": "https://x.com/woodxbt/status/2135151437453631831",
+   "engagement": {
+    "likes": 355,
+    "bookmarks": 1181,
+    "reposts": 31,
+    "quotes": 6,
+    "replies": 7
+   },
+   "report_source": null
+  },
+  {
+   "id": "C322",
+   "key": "wood_loop",
+   "scenario": "E",
+   "catchup_day": "12-22",
+   "title": "制作 4 秒无缝循环动画：规定只用 t 驱动、不用随机和时间函数，写清主角动作的物理细节、配色和循环帧范围，先交计划和 4 张静帧",
+   "url": "https://x.com/woodxbt/status/2135151437453631831",
+   "engagement": {
+    "likes": 355,
+    "bookmarks": 1181,
+    "reposts": 31,
+    "quotes": 6,
+    "replies": 7
+   },
+   "report_source": null
+  },
+  {
+   "id": "C323",
+   "key": "wood_nesting",
+   "scenario": "E",
+   "catchup_day": "12-22",
+   "title": "套娃吉祥物 10 秒循环 3D 动画：按秒写出 2 秒周期内的动作，指定五种材质顺序、装配间隙、布景镜头、材质音效和循环条件",
+   "url": "https://x.com/woodxbt/status/2135151437453631831",
+   "engagement": {
+    "likes": 355,
+    "bookmarks": 1181,
+    "reposts": 31,
+    "quotes": 6,
+    "replies": 7
+   },
+   "report_source": null
+  },
+  {
+   "id": "C324",
+   "key": "wood_planet",
+   "scenario": "E",
+   "catchup_day": "12-22",
+   "title": "「口袋星球」12 秒循环 3D 影片：按主角、世界、建造、细节、表演、光照、摄像机、声音分栏，四个区域逐一描述，先完成一个区域并交 6 张静帧",
+   "url": "https://x.com/woodxbt/status/2135151437453631831",
+   "engagement": {
+    "likes": 355,
+    "bookmarks": 1181,
+    "reposts": 31,
+    "quotes": 6,
+    "replies": 7
+   },
+   "report_source": null
+  },
+  {
+   "id": "C325",
+   "key": "wood_review",
+   "scenario": "E",
+   "catchup_day": "12-22",
+   "title": "让没参与制作的评审者只看画面挑错：画格表、残影、接触帧、首尾接缝、缩小灰度五项检查，输出按严重程度排序的问题表",
+   "url": "https://x.com/woodxbt/status/2135151437453631831",
+   "engagement": {
+    "likes": 355,
+    "bookmarks": 1181,
+    "reposts": 31,
+    "quotes": 6,
+    "replies": 7
+   },
+   "report_source": null
+  },
+  {
+   "id": "C326",
+   "key": "wood_score",
+   "scenario": "E",
+   "catchup_day": "12-22",
+   "title": "给代码动画配乐：按情绪、速度、和弦、旋律、打击和静默逐项写要求，旋律跟随主角动作，高潮前留静默，再用频谱图自查",
+   "url": "https://x.com/woodxbt/status/2135151437453631831",
+   "engagement": {
+    "likes": 355,
+    "bookmarks": 1181,
+    "reposts": 31,
+    "quotes": 6,
+    "replies": 7
+   },
+   "report_source": null
+  },
+  {
+   "id": "C327",
+   "key": "wood_studio",
+   "scenario": "C",
+   "catchup_day": "12-22",
+   "title": "在文件夹里搭一套动态设计工作室：写死文件约定、确定性渲染和渲染顺序，七个角色子 Agent 各有模型、投入程度、负责文件和限制",
+   "url": "https://x.com/woodxbt/status/2135151437453631831",
+   "engagement": {
+    "likes": 355,
+    "bookmarks": 1181,
+    "reposts": 31,
+    "quotes": 6,
+    "replies": 7
+   },
+   "report_source": null
+  },
+  {
+   "id": "C328",
+   "key": "aisima_grid",
+   "scenario": "I",
+   "catchup_day": "12-22",
+   "title": "参考图生成九宫格人物写真：严格保持人物一致，近距离强主体构图，九格各写一个「正经姿态突然破功」的动作和机位",
+   "url": "https://x.com/aisima2046/status/2135228334804009400",
+   "engagement": {
+    "likes": 220,
+    "bookmarks": 229,
+    "reposts": 22,
+    "quotes": 0,
+    "replies": 3
+   },
+   "report_source": null
+  },
+  {
+   "id": "C329",
+   "key": "opus_bid",
+   "scenario": "G",
+   "catchup_day": "12-22",
+   "title": "根据旧建筑修缮图纸做一个可交互的投标页面：可旋转的 3D 模型加投标工作表，点击条目高亮对应部位，指出图纸不一致处，单文件离线运行，并把数量以指定 JSON 结构写进页面",
+   "url": "https://x.com/addyosmani/status/2135271682311168394",
+   "engagement": {
+    "likes": 1792,
+    "bookmarks": 2547,
+    "reposts": 119,
+    "quotes": 67,
+    "replies": 97
+   },
+   "report_source": null
+  },
+  {
+   "id": "C330",
+   "key": "opus_chess",
+   "scenario": "D",
+   "catchup_day": "12-22",
+   "title": "交给完整问题的一句话任务：实现一个强的国际象棋引擎，规则在工作区的 RULES.md，限时一小时，到时按当时状态评分",
+   "url": "https://x.com/addyosmani/status/2135271682311168394",
+   "engagement": {
+    "likes": 1792,
+    "bookmarks": 2547,
+    "reposts": 119,
+    "quotes": 67,
+    "replies": 97
+   },
+   "report_source": null
+  },
+  {
+   "id": "C331",
+   "key": "opus_classify",
+   "scenario": "D",
+   "catchup_day": "12-22",
+   "title": "限时两小时写图像分类程序：说明运行方式、输出、类别文件、示例图片和评分规则文件，限定用训练神经网络实现，允许用自生成图像扩充训练",
+   "url": "https://x.com/addyosmani/status/2135271682311168394",
+   "engagement": {
+    "likes": 1792,
+    "bookmarks": 2547,
+    "reposts": 119,
+    "quotes": 67,
+    "replies": 97
+   },
+   "report_source": null
+  },
+  {
+   "id": "C332",
+   "key": "opus_claude_md",
+   "scenario": "L",
+   "catchup_day": "12-22",
+   "title": "写进 CLAUDE.md 的测试与范围规则：改动只测一次、最后全量测一次，不主动做基准比较或重跑通过的测试，只做被要求的事，难复现的问题或高风险改动可以多检查",
+   "url": "https://x.com/addyosmani/status/2135271682311168394",
+   "engagement": {
+    "likes": 1792,
+    "bookmarks": 2547,
+    "reposts": 119,
+    "quotes": 67,
+    "replies": 97
+   },
+   "report_source": null
+  },
+  {
+   "id": "C333",
+   "key": "opus_garden",
+   "scenario": "G",
+   "catchup_day": "12-22",
+   "title": "社区花园种植计划表：输入周数后整幅花园插画随之重绘，要求绘本跨页风格、三张清单和实时公式，并附一段逐条写明改进方向的追问，最后逐周检查",
+   "url": "https://x.com/addyosmani/status/2135271682311168394",
+   "engagement": {
+    "likes": 1792,
+    "bookmarks": 2547,
+    "reposts": 119,
+    "quotes": 67,
+    "replies": 97
+   },
+   "report_source": null
+  },
+  {
+   "id": "C334",
+   "key": "opus_jigsaw",
+   "scenario": "H",
+   "catchup_day": "12-22",
+   "title": "让模型用鼠标拼 144 块无参考图的拼图：逐条写明拖动、滚轮旋转、拼接判定的距离和角度条件，建议像人一样先拼边框，并给出操作次数上限",
+   "url": "https://x.com/addyosmani/status/2135271682311168394",
+   "engagement": {
+    "likes": 1792,
+    "bookmarks": 2547,
+    "reposts": 119,
+    "quotes": 67,
+    "replies": 97
+   },
+   "report_source": null
+  },
+  {
+   "id": "C335",
+   "key": "opus_perf",
+   "scenario": "D",
+   "catchup_day": "12-22",
+   "title": "性能优化的简短任务：先测量找出慢的原因，修最大的原因，只有明显更快且全部测试通过才保留改动，并展示修改前后的耗时",
+   "url": "https://x.com/addyosmani/status/2135271682311168394",
+   "engagement": {
+    "likes": 1792,
+    "bookmarks": 2547,
+    "reposts": 119,
+    "quotes": 67,
+    "replies": 97
+   },
+   "report_source": null
+  }
+ ],
+ "resource_index": [
+  {
+   "handle": "@berryxia",
+   "note": "X 早报 2026-12-19「提示词与命令」：开源「万物入画」传统工艺微距动画 Skill，早报所附只有一句触发语「做一只虾，片尾题字一跃生花。」，无完整提示词原文",
+   "url": "https://x.com/berryxia/status/2133922674095304709"
+  },
+  {
+   "handle": "@gregisenberg",
+   "note": "X 早报 2026-12-19「提示词与命令」：免费开源 AEO Skill（面向 Claude Code / Codex），帖内无提示词原文",
+   "url": "https://x.com/gregisenberg/status/2133750027042406746"
+  },
+  {
+   "handle": "@0xjackkk",
+   "note": "同一帖「提示词一：让 Muse 自己研究、自己装」：只要求研究三个 GitHub 项目并按需安装配置、整理工作流，属安装说明，不入库",
+   "url": "https://x.com/0xjackkk/status/2134141986055864339"
+  },
+  {
+   "handle": "@wuyi_ai",
+   "note": "让模型阅读 18 个 GitHub 项目文档、筛选并安装工具、搭建自动化视频制作工作流，属安装说明，不入库",
+   "url": "https://x.com/wuyi_ai/status/2134535268153852140"
+  },
+  {
+   "handle": "@Voxyz_ai",
+   "note": "让模型研究 11 个 Google 设计资源并安装 skills、整理进 DESIGN.md 和 CLAUDE.md，属安装与配置说明，不入库",
+   "url": "https://x.com/Voxyz_ai/status/2134302737529463090"
+  }
+ ],
+ "notes": "周日清库未做，留到下一轮。"
+}

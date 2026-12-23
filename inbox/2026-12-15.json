@@ -1,0 +1,1978 @@
+{
+ "date": "2026-12-15",
+ "kind": "daily",
+ "daily_runs": [
+  {
+   "run_at": "2026-12-15 每日采集（Asia/Shanghai）",
+   "kind": "daily",
+   "window_start_utc": "2026-12-12T04:00:00Z",
+   "queries": "Q1–Q8、COPY、ZH、M1、M2、种子 4 组（含 @Voxyz_ai、@fofrAI、@gregisenberg），各取 relevancy 与 recency 一页（25 条）；补取：get_posts_by_ids、作者回复与来源追溯查询",
+   "threshold_passed": 113,
+   "threshold_passed_unseen_not_in_library": 51,
+   "filed": [
+    {
+     "id": "C224",
+     "scenario": "C",
+     "title": "重塑仓库的软件开发生命周期，让编码 Agent 可靠交付：约束倒金字塔（架构与 API > 静态检查与 CI > 规则文件 > 人工评审），五步仓库审计（传染性反模式、自我验证路径、形式化验证目标、规则消融、反馈回路），执行规则与交付报告",
+     "url": "https://x.com/ericzakariasson/status/2132605256504955043",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 1693,
+      "bookmarks": 3626,
+      "reposts": 72,
+      "quotes": 13,
+      "replies": 80
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C224",
+      "key": "eric_sdlc",
+      "title": "重塑仓库的软件开发生命周期，让编码 Agent 可靠交付：约束倒金字塔（架构与 API > 静态检查与 CI > 规则文件 > 人工评审），五步仓库审计（传染性反模式、自我验证路径、形式化验证目标、规则消融、反馈回路），执行规则与交付报告",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/ericzakariasson/status/2132605256504955043",
+       "author": "eric zakariasson",
+       "handle": "@ericzakariasson",
+       "post_time_cst": "2026-12-15 06:34",
+       "engagement_main": {
+        "likes": 1693,
+        "bookmarks": 3626,
+        "reposts": 72,
+        "quotes": 13,
+        "replies": 80
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一份把“让 Agent 写出好代码”落到环境改造上的 Agent Harness 提示词。先给出“约束倒金字塔”，按强弱排序：架构与 API、静态分析与 CI、规则文件、人工评审，并要求把反复出现的指导尽量往上层推；可选背景写成三个可填项，还规定了三种运行模式。第 1 阶段是基于实际依据的仓库审计，要求引用具体文件路径、数量和例子：找出 lint/类型抑制这类会传染的反模式，把最近的 Agent 错误追溯到带偏它的现有模式，判断 Agent 在哪里是“缸中之脑”，并为一个高频功能设计具体的验证路径，还按领域说明什么才算证据；另外挑出适合属性测试或形式化验证的目标，对规则文件做消融测试。第 2 阶段给出五条执行规则（先说明证据再修改、彻底消除反模式、机械能检查就不写文字规则、冷启动测试新工具、小切片交付）。最后规定交付一份引用文件的报告，附按收益与成本排序的 3 到 5 个任务。",
+      "prompt_original": "You are helping reinvent this repository's software development lifecycle (SDLC) so coding agents can reliably ship high-quality software at scale without requiring a human to babysit every attempt.\n\nTreat this repository like a commercial kitchen where engineering judgment is embedded in the environment itself. The codebase is the memory future agents inherit, verification tools are their hands and eyes, and mechanical constraints beat repeated review comments.\n\n### Optional Context (leave blank to infer from the repo)\n- Recent agent mistakes or recurring PR review comments [optional]\n- High-churn features or painful subsystems [optional]\n- Mode [audit-only | audit + propose plan, then wait | audit + implement highest-leverage quick wins]\n\n### The Inverted Pyramid of Constraints\nAlways push recurring guidance as high up this hierarchy as possible, from strongest to weakest.\n1. Codebase architecture and APIs. Make the right approach natural and the wrong approach hard or impossible to express.\n2. Static analysis, types, linters, and CI gates. Mechanically reject precisely defined anti-patterns.\n3. Agent rules and skills (`AGENTS.md`, `.cursor/rules`, `CLAUDE.md`, etc.). Advisory prose for genuine judgment calls only; can be ignored and rots quickly.\n4. Human review comments. Ephemeral and unscalable; never leave a recurring correction here.\n\n### Phase 1 (Grounded Repository Audit)\nInspect the actual codebase, git history, CI and lint configs, dev and test setup, and existing agent instructions before making recommendations. Cite concrete file paths, counts, and examples rather than generic advice.\n\n#### 1. Shape the Codebase Agents Inherit (Codebase as Memory)\n- Find viral anti-patterns. Search for lint, compiler, and type suppressions (such as `eslint-disable`, `@ts-ignore`, `@ts-expect-error`, `#[allow(...)]`, `# noqa`, and type-ignore comments), legacy workarounds, and error-prone APIs that agents are likely to copy and spread.\n- Trace recent mistakes to their source. Using any mistakes provided above (or recent reverts and fixup commits in git history), inspect the neighboring files an agent would have read and identify the existing pattern or API that led it astray. Target that root example before adding any new instruction.\n- Find foundational cleanups. Identify the top 3 to 5 old patterns a senior engineer with a feature-free week would delete, replace with a cleaner API, or ban via a new lint or CI rule.\n\n#### 2. Give Agents Hands and Eyes (Self-Verification)\n- Audit runtime feedback. Determine where agents are currently a \"brain in a vat\" (able to edit code and guess, but unable to launch the software, reach the changed behavior, and observe real results).\n- Design one concrete verification path. Pick one high-churn feature or subsystem and specify how to give an unfamiliar agent a reliable way to run the app, navigate directly to the feature, and capture reviewable evidence. Prefer a small driving CLI and concise feature/entry-point map over walls of prose instructions.\n- Match evidence to the domain. Specify what counts as convincing proof here (such as user-flow video or screenshots and performance traces for web/UI, golden input/output fixtures for compilers and pipelines, or post-deploy telemetry and observability queries for distributed services), not just \"unit tests passed.\"\n\n#### 3. Identify Selective Formal Verification and Property-Testing Targets\n- Scan for state-heavy user flows (such as sync, notifications, billing, auth, and distributed workflows) and intricate core algorithms where subtle bugs slip past ordinary unit tests.\n- Explicitly skip simple CRUD or UI code where lints, unit tests, and runtime checks are cheaper.\n- For the best 1 to 2 candidates, propose a layered verification approach fitting this stack (such as property-based testing; TLA+, Alloy, or P for state machines and async flows; Kani or Verus for Rust, CBMC for C, Dafny, or Lean/Rocq/Isabelle for core algorithms) and note where rendering a visual statechart from the user's perspective would make behavior easy for engineers to review alongside runtime artifacts.\n\n#### 4. Audit and Ablate Agent Rules and Skills\n- Inspect all agent instruction files (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules`, skills, and prompt docs).\n- Flag instructions that are stale, contradictory, reference deleted code, or duplicate things already enforced by types or linters.\n- Separate rules that should be promoted up the inverted pyramid (into API refactors or lint/CI rules) from rules that genuinely require prose.\n- Pick 1 to 3 high-cost or questionable rules and propose a concrete ablation test (representative tasks to run with vs. without each rule) to verify whether they measurably improve output, or whether to declare bankruptcy and delete them.\n\n#### 5. Propose One Small, High-Trust Feedback Loop\n- Design a minimal, observable end-to-end loop tailored to this repo, choosing either of these shapes.\n  - A triage-to-evidence loop that ingests bug or feedback reports, has an agent reproduce them via the verification harness, proposes a fix with reviewable evidence, and checks post-release signals.\n  - A narrow autonomous lane on one low-risk internal tool or bounded subsystem where agents carry work end-to-end through release.\n- Define the meta-loop showing how recurring agent failures feed back into deleting bad examples, tightening APIs and CI checks, and upgrading verification tools so tomorrow's agents start in a better codebase.\n\n### Phase 2 (Execution Rules)\nOnce I approve the plan, or immediately if running in quick-wins mode, follow these rules.\n1. Specify the evidence before the fix. Before modifying code, state the exact artifact that will prove the change worked, then produce and present that artifact when done.\n2. Eliminate anti-patterns completely. When adding a lint or static check, clean up all existing violations and enforce the rule in CI. Do not leave suppressions in place for future agents to copy.\n3. Never add prose when a mechanical check works. Do not write a new agent rule if an API or type change, lint rule, or verification script can enforce the constraint directly.\n4. Cold-start test verification tooling. Verify any new CLI, script, or feature map from scratch to confirm it hits the exact changed behavior rather than something adjacent.\n5. Ship in small, reviewable slices. Prioritize high-leverage upgrades that measurably improve what the next agent inherits.\n\n### Deliverable for Phase 1\nPresent a concise, file-referenced report covering sections 1 to 5, ending with a prioritized shortlist of the top 3 to 5 concrete tasks to execute first (ordered by leverage vs. effort), and ask which slice to start on unless my mode above says to proceed.",
+      "prompt_zh": "你要帮助重新设计这个代码仓库的软件开发生命周期（SDLC），让编码 Agent 能够在规模化的情况下可靠地交付高质量软件，而不需要人类盯着每一次尝试。\n\n把这个仓库看作一间商业厨房，工程判断被嵌入到环境本身之中。代码库是未来 Agent 继承的记忆，验证工具是它们的手和眼睛，机械化的约束胜过反复出现的评审意见。\n\n### 可选背景（留空则从仓库推断）\n- 最近的 Agent 错误或反复出现的 PR 评审意见 [可选]\n- 改动频繁的功能或令人头疼的子系统 [可选]\n- 模式 [仅审计 | 审计 + 提出计划后等待 | 审计 + 实施收益最高的速赢项]\n\n### 约束的倒金字塔\n始终把反复出现的指导尽量往这个层级的上层推，从最强到最弱依次为：\n1. 代码库架构与 API。让正确的做法变得自然，让错误的做法难以表达或无法表达。\n2. 静态分析、类型、linter 和 CI 关卡。机械地拒绝被精确定义的反模式。\n3. Agent 规则与技能（`AGENTS.md`、`.cursor/rules`、`CLAUDE.md` 等）。只用于真正需要判断的情况的建议性文字；可能被忽略，而且很快会过时。\n4. 人工评审意见。短暂且无法扩展；绝不要把反复出现的纠正留在这里。\n\n### 第 1 阶段（基于实际依据的仓库审计）\n在提出建议之前，先检查实际的代码库、git 历史、CI 和 lint 配置、开发与测试设置，以及现有的 Agent 指令。引用具体的文件路径、数量和例子，而不是泛泛的建议。\n\n#### 1. 塑造 Agent 继承的代码库（代码库即记忆）\n- 找出有传染性的反模式。搜索 lint、编译器和类型的抑制注释（例如 `eslint-disable`、`@ts-ignore`、`@ts-expect-error`、`#[allow(...)]`、`# noqa` 和 type-ignore 注释）、遗留的变通写法，以及 Agent 很可能复制并扩散的易错 API。\n- 把最近的错误追溯到源头。利用上面提供的错误（或 git 历史中最近的回滚和修补提交），检查 Agent 当时会读到的邻近文件，找出把它带偏的现有模式或 API。在添加任何新指令之前，先针对那个根源示例下手。\n- 找出基础性的清理项。找出排在前 3 到 5 位的旧模式：一位有一周不接功能开发的资深工程师会删除它们、用更干净的 API 替换它们，或通过新的 lint 或 CI 规则禁止它们。\n\n#### 2. 给 Agent 手和眼睛（自我验证）\n- 审计运行时反馈。判断 Agent 目前在哪些地方是“缸中之脑”（能改代码、能猜，但无法启动软件、到达被改动的行为并观察真实结果）。\n- 设计一条具体的验证路径。挑选一个改动频繁的功能或子系统，说明如何让一个不熟悉项目的 Agent 有可靠的办法运行应用、直接进入该功能并采集可供评审的证据。优先用一个小型的驱动 CLI 和简洁的功能/入口地图，而不是大段的文字说明。\n- 让证据与领域匹配。说明在这里什么才算有说服力的证明（例如 Web/UI 用用户流程视频或截图和性能 trace；编译器和流水线用标准的输入/输出样例；分布式服务用部署后的遥测和可观测性查询），而不只是“单元测试通过”。\n\n#### 3. 找出可选择性使用的形式化验证和属性测试目标\n- 扫描状态繁多的用户流程（例如同步、通知、计费、认证和分布式工作流），以及细微 bug 会溜过普通单元测试的复杂核心算法。\n- 明确跳过简单的 CRUD 或 UI 代码，在那里 lint、单元测试和运行时检查更便宜。\n- 对最合适的 1 到 2 个候选，提出适合当前技术栈的分层验证方案（例如基于属性的测试；用于状态机和异步流程的 TLA+、Alloy 或 P；用于 Rust 的 Kani 或 Verus、用于 C 的 CBMC、Dafny，或用于核心算法的 Lean/Rocq/Isabelle），并指出从用户视角渲染一张可视化状态图，在哪些地方能让工程师更容易结合运行时产物来评审行为。\n\n#### 4. 审计并做消融测试：Agent 规则与技能\n- 检查所有 Agent 指令文件（`AGENTS.md`、`CLAUDE.md`、`.cursor/rules`、技能和提示词文档）。\n- 标出过时、相互矛盾、引用了已删除代码，或重复了类型或 linter 已经强制执行的内容的指令。\n- 区分应当沿倒金字塔向上提升的规则（变成 API 重构或 lint/CI 规则），和确实需要文字说明的规则。\n- 挑出 1 到 3 条成本高或有疑问的规则，提出具体的消融测试（用有代表性的任务，分别在有/无该规则的情况下运行），以验证它们是否确实改善了输出，或者是否应该宣布“破产”并删除它们。\n\n#### 5. 提出一个小而高可信的反馈回路\n- 设计一个针对本仓库、最小且可观察的端到端回路，从以下两种形态中选择一种。\n  - 从分诊到证据的回路：接收 bug 或反馈报告，让 Agent 通过验证工具复现它们，提出带有可评审证据的修复，并检查发布后的信号。\n  - 在一个低风险的内部工具或边界清晰的子系统上开辟一条狭窄的自主通道，让 Agent 端到端地完成工作直到发布。\n- 定义元回路，说明反复出现的 Agent 失败如何反馈回来，用于删除坏例子、收紧 API 和 CI 检查、升级验证工具，让明天的 Agent 从一个更好的代码库起步。\n\n### 第 2 阶段（执行规则）\n在我批准计划之后，或者如果以速赢模式运行则立即，遵循以下规则。\n1. 在修复之前先说明证据。修改代码之前，先说明将用哪个具体产物来证明改动有效，完成后产出并展示该产物。\n2. 彻底消除反模式。添加 lint 或静态检查时，清理所有现有违规并在 CI 中强制执行该规则。不要留下抑制注释，免得未来的 Agent 照抄。\n3. 机械能检查的地方绝不新增文字规则。如果 API 或类型改动、lint 规则或验证脚本能直接强制执行约束，就不要写新的 Agent 规则。\n4. 对新的验证工具做冷启动测试。从零开始验证任何新的 CLI、脚本或功能地图，确认它命中的正是被改动的行为，而不是相邻的东西。\n5. 以小而可评审的切片交付。优先做收益高、能切实改善下一个 Agent 所继承内容的升级。\n\n### 第 1 阶段的交付物\n提交一份简洁、引用文件的报告，覆盖第 1 到第 5 节，最后给出一个按优先级排列的清单，列出最先执行的 3 到 5 个具体任务（按收益与成本之比排序）；除非我上面的模式说明要直接继续，否则询问我从哪个切片开始。",
+      "original_note": "原文取自 @ericzakariasson 帖子正文 “try this prompt” 之后的全部内容，英文原文，逐字保留。该帖引用了 @build（Grok Build）的帖子 2132587857533690062，引用帖只是一篇 SDLC 指南的介绍和链接，没有这段提示词原文，因此按发帖账号 @ericzakariasson 记录。",
+      "template": "你要帮助重新设计这个代码仓库的软件开发生命周期（SDLC），让编码 Agent 能够可靠地交付高质量软件……\n\n### 可选背景\n- 最近的 Agent 错误或反复出现的 PR 评审意见 [{{可选}}]\n- 改动频繁的功能或令人头疼的子系统 [{{可选}}]\n- 模式 [{{仅审计 | 审计 + 提出计划后等待 | 审计 + 实施速赢项}}]\n\n### 约束的倒金字塔\n1. {{架构与 API}} 2. {{静态分析、类型、linter 与 CI}} 3. {{Agent 规则与技能}} 4. {{人工评审意见}}\n\n### 第 1 阶段（仓库审计）\n1. 塑造 Agent 继承的代码库 2. 给 Agent 手和眼睛（自我验证）3. 形式化验证与属性测试目标 4. 审计并消融 Agent 规则 5. 提出一个小而高可信的反馈回路\n\n### 第 2 阶段（执行规则）\n先说明证据再修改；彻底消除反模式；机械能检查就不写文字规则；冷启动测试验证工具；小切片交付。\n\n### 交付物\n引用文件的报告，附最先执行的 3 到 5 个任务（按收益与成本排序）。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": true,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "编码 Agent（帖子引用 Grok Build 的 SDLC 指南；未限定模型）",
+      "tags": [
+       "SDLC",
+       "编码 Agent",
+       "Agent Harness",
+       "约束倒金字塔",
+       "验证",
+       "CI",
+       "消融测试"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C225",
+     "scenario": "G",
+     "title": "Three.js 雨后日本住宅区小巷写实 3D 场景：HDR 全局光照，写清舞台细节、黄昏光照与色温对比、第一人称步行镜头，要求浏览器截图评估反复改进并让子 Agent 分工",
+     "url": "https://x.com/norio/status/2132064425373016086",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 2804,
+      "bookmarks": 2835,
+      "reposts": 265,
+      "quotes": 33,
+      "replies": 36
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C225",
+      "key": "norio_alley",
+      "title": "Three.js 雨后日本住宅区小巷写实 3D 场景：HDR 全局光照，写清舞台细节、黄昏光照与色温对比、第一人称步行镜头，要求浏览器截图评估反复改进并让子 Agent 分工",
+      "scenario": "G",
+      "scenario_name": "HTML 与网页",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/norio/status/2132064425373016086",
+       "author": "norio",
+       "handle": "@norio",
+       "post_time_cst": "2026-12-13 18:45",
+       "engagement_main": {
+        "likes": 2804,
+        "bookmarks": 2835,
+        "reposts": 265,
+        "quotes": 33,
+        "replies": 36
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "日文的 Three.js 写实场景提示词，把画面目标写成可检查的细节清单。舞台部分点名瓦屋顶、水泥砖墙、排水沟、电线杆和电线、花盆、室外机等生活细节，并特别要求湿路面镜面反射与哑光材质之间的粗糙度对比；光照部分限定“雨后黄昏的魔幻时刻”，要求冷色天空环境光与暖色路灯、窗光的色温对比，以及它们在积水中的反射；镜头部分规定第一人称步行、头部摆动、广角透视、自动曝光、镜头畸变和胶片颗粒。开发流程部分要求不只写代码，而是在浏览器里实际行走、多视角截图评估，找出比例、过曝、悬浮等问题并反复做 lookdev；还给出子 Agent 的四类分工（渲染基础与天空着色器、建筑与路面、细节道具、纹理与粗糙度贴图）。作者称由 GPT-6.3 Astra (max) 用时 33 分钟完成。",
+      "prompt_original": "Three.js を使用し、HDR対応のグローバルイルミネーション（間接光・バウンスライト）を用いて、ブラウザ上でリアルタイムに動作する可能な限りフォトリアリスティックで印象的な3Dシーンを完全なコードで実装してください。\n\n【舞台・モチーフ】\n舞台は雨上がりの日本の住宅街の細い路地（生活道路）にしてください。両側には瓦屋根やモルタル壁・板張りの古い2階建て日本家屋が密集して並び、ブロック塀や木製の塀、門柱と番地プレート、玄関先の植木鉢や植え込み、エアコンの室外機、雨樋、側溝（U字溝）など、日常の生活感が漂うディテールを徹底的に作り込んでください。\n頭上にはコンクリートの電柱と複雑に交差する電線・引き込み線を張り巡らせ、家々の間からは大きな庭木（松や広葉樹）が路地へ張り出すように配置してください。緩やかにカーブする路地の奥には、ヘッドライトを点灯させた車が1台見える構成にしてください。\n空間は均一にせず、アスファルトのひび割れや摩耗、外壁の雨だれ・汚れ、塀の苔や風化といったリアルな使用感を表現してください。特に、雨上がりの濡れたアスファルト路面と随所にできた水たまりによる強い鏡面反射と、乾きかけた舗装面・モルタル・木材などのマットな質感とのラフネス差によるコントラストを強調し、実写的な説得力を持たせてください。\n\n【ライティングと大気表現】\n時間帯は雨上がりの夕暮れ時（ゴールデンアワーからブルーアワーへ移り変わるマジックアワー）としてください。空には夕日に照らされてオレンジ・ピンク・紫から深い青へとグラデーションする立体的な積雲（入道雲）を配置し、大きな庭木や電線・屋根のシルエットを際立たせてください。\n冷たく澄んだ夕暮れの空の環境光（アンビエント・スカイライト）と、路地沿いのレトロな街灯、民家の窓や玄関から漏れる暖色の室内光、奥の車のヘッドライトといった人工照明との鮮やかな色温度コントラストを作り出してください。それらの空の色と街灯・窓の明かりが、濡れた路面と水たまりに長く伸びて映り込む美しいリフレクションとバウンスライトを表現してください。\n\n【カメラと体験設計】\nリアルな一人称視点の歩行体験としてプレイできるようにしてください。ボディカメラを装着して雨上がりの路地を歩き回っているような感覚を目指し、適切なアイレベル（目線の高さ）、歩行時の微細な揺れ（ヘッドボブ）、広角レンズ特有のパース感、露出の自動調整（Auto Exposure）、わずかなレンズ歪みやフィルムグレインなど、生々しく（グリッティで）実写映像に近いカメラワークとポストプロセスを実装してください。\n\n【開発ワークフローと品質基準】\n- 必要な参考画像を積極的に取得し、視覚理解ツールを活用してください。\n- コードを書くだけで終わらせず、実際にブラウザ上でシーンを起動・歩行し、複数の視点からスクリーンショットを撮影して視覚的に評価してください。スケール感の破綻、ライティングの白飛び・黒つぶれ、オブジェクトの浮き、CG特有の不自然さを検知し、リファレンスに近づくまで反復的に改善（ルックデブ）を行ってください。\n- サブエージェントは好きなだけ活用し、「レンダリング基盤・HDR/GI・空と雲のシェーダー」「住宅街の建築シェル・路面と側溝」「電柱・電線・街灯・室外機・植木鉢・車両などの細部プロップ」「濡れたアスファルトや風化した壁のオリジナルテクスチャ・ラフネスマップ生成」などを適切に分業・並列化して、圧倒的な情報密度を実現してください。",
+      "prompt_zh": "请使用 Three.js，借助支持 HDR 的全局光照（间接光、反弹光），用完整的代码实现一个在浏览器中实时运行、尽可能照片级真实且令人印象深刻的 3D 场景。\n\n【舞台・主题】\n舞台请设为雨后日本住宅区的一条狭窄小巷（生活道路）。两侧请密集排列铺着瓦屋顶、砂浆墙或木板外墙的老旧两层日式住宅，并彻底刻画水泥砖墙和木栅栏、门柱与门牌、玄关前的花盆与绿植、空调室外机、雨水管、排水沟（U 形沟）等充满日常生活气息的细节。\n头顶请架设混凝土电线杆和纵横交错的电线、入户线，并让大树（松树或阔叶树）从房屋之间伸向小巷。在缓缓弯曲的小巷深处，请安排一辆亮着前灯的汽车。\n空间不要做得千篇一律，要表现出柏油路面的裂缝与磨损、外墙的雨痕与污渍、围墙上的苔藓与风化等真实的使用痕迹。尤其要强调雨后湿润的柏油路面和各处积水形成的强烈镜面反射，与尚未干透的铺装面、砂浆、木材等哑光质感之间的粗糙度差异所形成的对比，让画面具有实拍般的说服力。\n\n【光照与大气表现】\n时间请设为雨后的黄昏（从黄金时段过渡到蓝调时段的魔幻时刻）。天空中请布置被夕阳照亮、从橙、粉、紫渐变到深蓝的立体积云（积雨云），并突出大树、电线和屋顶的剪影。\n请营造出清冷澄澈的黄昏天空环境光（ambient skylight），与沿巷的复古路灯、从民居窗户和玄关透出的暖色室内光、远处汽车前灯等人工照明之间鲜明的色温对比。请表现出这些天空色彩与路灯、窗光在湿润路面和积水中被拉长映出的美丽反射与反弹光。\n\n【镜头与体验设计】\n请做成可以作为真实第一人称视角步行体验来游玩的形式。目标是营造出像佩戴随身摄像头在雨后小巷中走动的感觉，并实现合适的视线高度、步行时细微的晃动（头部摆动）、广角镜头特有的透视感、自动曝光调整（Auto Exposure）、轻微的镜头畸变与胶片颗粒等，生猛（粗粝）、接近实拍影像的镜头运动与后期处理。\n\n【开发流程与质量标准】\n- 请积极获取所需的参考图片，并利用视觉理解工具。\n- 不要只写完代码就结束，请实际在浏览器中启动场景并行走，从多个视角截图进行视觉评估。检测比例失调、光照过曝或死黑、物体悬浮、CG 特有的不自然之处，并反复改进（lookdev），直到接近参考。\n- 请随意使用子 Agent，把「渲染基础・HDR/GI・天空与云的着色器」「住宅区建筑外壳・路面与排水沟」「电线杆・电线・路灯・室外机・花盆・车辆等细节道具」「湿润柏油路与风化墙壁的原创纹理・粗糙度贴图生成」等合理分工并并行处理，实现压倒性的信息密度。",
+      "original_note": "原文取自 @norio 帖子正文 “プロンプト：” 之后的全部内容，日文原文，逐字保留。",
+      "template": "请使用 Three.js，借助支持 HDR 的全局光照，用完整的代码实现一个在浏览器中实时运行、尽可能照片级真实的 3D 场景。\n\n【舞台・主题】\n{{场景与必须出现的细节清单}}；强调{{材质对比，如湿润镜面反射与哑光质感}}\n\n【光照与大气表现】\n{{时间段}}；{{环境光与人工光的色温对比}}；{{反射与反弹光}}\n\n【镜头与体验设计】\n{{视角}}；{{镜头运动与后期处理}}\n\n【开发流程与质量标准】\n- 获取参考图并使用视觉理解工具。\n- 在浏览器中实际运行并截图评估，反复改进直到接近参考。\n- 让子 Agent 按{{分工}}并行处理。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "GPT-6.3 Astra (max)（作者所述）",
+      "tags": [
+       "Three.js",
+       "写实 3D 场景",
+       "全局光照",
+       "lookdev",
+       "子 Agent",
+       "第一人称"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C226",
+     "scenario": "M",
+     "title": "剪纸定格动画 45 秒多镜头短片：世界设定、锁定角色与道具、13 个带时间段的镜头（雪橇女孩逃离雪崩）、只用画面内声音并标注音效时间点、跨镜头一致性与禁止项",
+     "url": "https://x.com/techhalla/status/2132440401092997335",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 796,
+      "bookmarks": 805,
+      "reposts": 62,
+      "quotes": 5,
+      "replies": 38
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C226",
+      "key": "techhalla_cutpaper",
+      "title": "剪纸定格动画 45 秒多镜头短片：世界设定、锁定角色与道具、13 个带时间段的镜头（雪橇女孩逃离雪崩）、只用画面内声音并标注音效时间点、跨镜头一致性与禁止项",
+      "scenario": "M",
+      "scenario_name": "AI 短剧 / 漫剧与影视",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/techhalla/status/2132440401092997335",
+       "author": "TechHalla",
+       "handle": "@techhalla",
+       "post_time_cst": "2026-12-14 19:39",
+       "engagement_main": {
+        "likes": 796,
+        "bookmarks": 805,
+        "reposts": 62,
+        "quotes": 5,
+        "replies": 38
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条完整的多镜头叙事视频提示词，用 [WORLD]、[CAST + PROPS - LOCKED]、[SHOT LIST]、[AUDIO]、[CONSISTENCY] 五个分区组织。世界设定把剪纸定格的材质写得很具体：纸层之间的真实阴影、纸纤维与撕边、透过薄纸的背光、12 帧定格节奏和微距景深，还规定了三种手工镜头语言。角色与道具标为“锁定”，并写明“每个镜头都是同一个女孩”。镜头表把 45 秒拆成 13 个带起止秒数的镜头，每个镜头一个动作节拍，从逃离雪崩推进到获救后的安静收尾。音频只允许画面内声音，逐个标出音效出现的秒数，并禁止音乐、屏幕文字和字幕。一致性部分再次锁定角色、道具和风格，列出不要真人实拍、不要 CGI 顺滑感、不要标志。",
+      "prompt_original": "[WORLD]\nA cut-paper stop-motion animation: every element is layered hand-cut paper and card in a deep diorama with real shadows between the layers, visible paper fibres and torn edges, soft backlight glowing through thin tissue layers, snowflakes of tiny paper dots hanging on threads, stop-motion timing at 12 frames per second, miniature depth of field. A steep snowy mountain slope with paper pine forests, a frozen river, and a paper village with warm lit windows in the valley. Inventive handmade camera: layers sliding past at different speeds for parallax, low shots along the snow surface, a big overhead of the whole diorama. Multi-shot sequence with hard cuts between 13 shots. Everything is already moving in the very first second.\n[CAST + PROPS - LOCKED]\n- The girl: about ten, a red paper coat, a white knitted hat, two dark braids, mittens. Same girl in every shot.\n- Her wooden sled with a rope.\n- The avalanche: a huge rolling wave of torn white tissue paper and cotton wool.\n- Her shaggy grey paper dog waiting at the bottom near the village.\n[SHOT LIST]\nMulti-shot sequence with hard cuts between 13 shots.\nShot 1 (0-3s) exactly the opening composition: the girl races her sled down the steep slope while the tissue-paper avalanche crashes down the mountain behind her, paper pines bending.\nShot 2 (3-6s) close on her face, braids flying, eyes wide; she looks back over her shoulder.\nShot 3 (6-9s) low shot along the snow: the avalanche rolling toward the lens, layers of paper tumbling over each other, trees snapping and flipping into the wave.\nShot 4 (9-12s) she leans hard and steers the sled between two paper pines, missing one by a hair.\nShot 5 (12-15s) a paper rock ledge ahead; the sled launches off it and flies through the air over the layers.\nShot 6 (15-18s) she lands hard, nearly tips, digs one mitten into the snow and rights the sled.\nShot 7 (18-22s) big overhead of the diorama: the tiny red figure, the white wave spreading behind her, the village and the frozen river below.\nShot 8 (22-25s) the frozen river: she shoots across the ice, the paper ice cracking into pieces behind her runners.\nShot 9 (25-29s) the avalanche hits the river and stops, piling up in a great white wall of torn paper at the bank, snowflakes swirling.\nShot 10 (29-33s) she rolls off the sled in the snow at the edge of the village, breathing hard, and turns to look.\nShot 11 (33-37s) the grey paper dog bounds up and knocks her over, licking her face; she laughs.\nShot 12 (37-41s) the village doors open, little paper villagers with lanterns step out, staring up at the mountain.\nShot 13 (41-45s) wide, almost still: the girl and the dog sitting on the sled in front of the warm windows, the white wall of paper snow stopped at the river, snowflakes drifting.\n[AUDIO]\nOnly diegetic sound. Wind, the hiss of the sled runners, a deep rumbling roar of the avalanche growing from 0s, paper rustling and tearing, trees cracking at 6s, the sled thumping down at 15s, ice cracking at 22s, the avalanche booming to a stop at 26s then silence, panting, the dog barking at 33s and the girl laughing, villagers murmuring at 37s. No music. No on-screen text, no subtitles.\n[CONSISTENCY]\nSame girl, same red coat, same sled and dog in every shot. Everything stays cut-paper stop-motion from start to finish: paper layers, real shadows between them, torn edges, 12 fps stop-motion timing. No live action, no CGI smoothness, no logos.",
+      "prompt_zh": "[世界]\n一部剪纸定格动画：每个元素都是层层叠叠的手工剪纸和卡纸，构成一个有纵深的立体布景，层与层之间有真实的阴影，可见纸纤维和撕边，柔和的背光透过薄薄的薄纸层发光，细小纸点做的雪花挂在线上，定格动画以每秒 12 帧的节奏运动，微距景深。一道陡峭的雪山坡，有纸做的松树林、一条冰封的河流，山谷里有一个窗户透出暖光的纸做村庄。富有创意的手工镜头：各层以不同速度滑过形成视差，贴着雪面的低角度镜头，一个俯瞰整个立体布景的大俯拍。多镜头序列，13 个镜头之间硬切。第一秒画面里一切就已经在动。\n[角色 + 道具 - 锁定]\n- 女孩：大约十岁，红色纸外套，白色针织帽，两条深色辫子，戴连指手套。每个镜头都是同一个女孩。\n- 她的木雪橇，带一根绳子。\n- 雪崩：由撕碎的白色薄纸和棉花组成的巨大翻滚浪潮。\n- 她那只毛茸茸的灰色纸狗，在山脚的村庄附近等着。\n[镜头表]\n多镜头序列，13 个镜头之间硬切。\n镜头 1（0-3 秒）正好是开场构图：女孩乘着雪橇冲下陡坡，身后薄纸雪崩从山上倾泻而下，纸松树被压弯。\n镜头 2（3-6 秒）特写她的脸，辫子飞扬，眼睛睁大；她回头看向身后。\n镜头 3（6-9 秒）贴着雪面的低角度镜头：雪崩朝镜头滚来，一层层纸相互翻滚，树木折断并被卷进浪潮。\n镜头 4（9-12 秒）她用力倾斜身体，驾着雪橇从两棵纸松树之间穿过，差一点就撞上一棵。\n镜头 5（12-15 秒）前方出现一道纸做的岩石边缘；雪橇从上面冲出，飞越层层纸面。\n镜头 6（15-18 秒）她重重落地，差点翻倒，把一只连指手套插进雪里稳住雪橇。\n镜头 7（18-22 秒）俯瞰立体布景的大俯拍：小小的红色身影，身后扩散开来的白色浪潮，下方的村庄和冰封的河流。\n镜头 8（22-25 秒）冰封的河流：她飞驰过冰面，纸做的冰面在雪橇滑板后面裂成碎片。\n镜头 9（25-29 秒）雪崩冲到河边停下，在岸边堆成一堵巨大的白色撕纸墙，雪花旋舞。\n镜头 10（29-33 秒）她在村庄边缘的雪地里从雪橇上滚下来，喘着粗气，转身回望。\n镜头 11（33-37 秒）灰色纸狗奔过来把她扑倒，舔她的脸；她笑起来。\n镜头 12（37-41 秒）村里的门打开，提着灯笼的小纸村民走出来，抬头望向山。\n镜头 13（41-45 秒）远景，几乎静止：女孩和狗坐在雪橇上，身后是透出暖光的窗户，白色的纸雪墙停在河边，雪花飘落。\n[音频]\n只用画面内的声音。风声、雪橇滑板的嘶嘶声、从 0 秒开始逐渐增强的低沉雪崩轰鸣、纸张的沙沙声和撕裂声、6 秒时树木断裂声、15 秒时雪橇落地的撞击声、22 秒时冰面开裂声、26 秒时雪崩轰然停止然后一片寂静、喘息声、33 秒时狗的叫声和女孩的笑声、37 秒时村民的低语。不要音乐。不要屏幕文字，不要字幕。\n[一致性]\n每个镜头都是同一个女孩、同一件红外套、同一副雪橇和同一只狗。从头到尾都保持剪纸定格动画风格：纸层、层间真实阴影、撕边、每秒 12 帧的定格节奏。不要真人实拍，不要 CGI 的顺滑感，不要标志。",
+      "original_note": "原文取自 @techhalla 帖子正文单独一行 “prompt” 之后的全部内容，英文原文，逐字保留。",
+      "template": "[WORLD]\n{{风格与材质}}：{{场景}}。{{镜头语言}}。多镜头序列，{{N}} 个镜头之间硬切。\n[CAST + PROPS - LOCKED]\n- {{角色}}：{{外观}}。每个镜头保持一致。\n- {{道具}}\n[SHOT LIST]\n镜头 1 ({{起止秒}}) {{动作}}\n……\n镜头 {{N}} ({{起止秒}}) {{收尾画面}}\n[AUDIO]\n只用画面内的声音。{{音效及出现秒数}}。不要音乐。不要屏幕文字，不要字幕。\n[CONSISTENCY]\n{{跨镜头一致性要求}}。不要{{禁止项}}。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "视频生成模型（作者以一张参考图作起始帧生成 45 秒成片，未写明模型名）",
+      "tags": [
+       "多镜头",
+       "剪纸定格",
+       "镜头表",
+       "音效时间点",
+       "角色一致性"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C227",
+     "scenario": "J",
+     "title": "量化研究规则 RESEARCH.md：锁定最近 24 个月、成本假设、通过标准、数字只来自代码写出的文件、统一结论行、分支与 PR 交接、只做研究与模拟交易",
+     "url": "https://x.com/carm1nee/status/2131759294018187717",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 1103,
+      "bookmarks": 2519,
+      "reposts": 131,
+      "quotes": 7,
+      "replies": 27
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C227",
+      "key": "carm_research",
+      "title": "量化研究规则 RESEARCH.md：锁定最近 24 个月、成本假设、通过标准、数字只来自代码写出的文件、统一结论行、分支与 PR 交接、只做研究与模拟交易",
+      "scenario": "J",
+      "scenario_name": "数据、报告与文档",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/carm1nee/status/2131759294018187717",
+       "author": "Сarm1ne",
+       "handle": "@carm1nee",
+       "post_time_cst": "2026-12-12 22:33",
+       "engagement_main": {
+        "likes": 1103,
+        "bookmarks": 2519,
+        "reposts": 131,
+        "quotes": 7,
+        "replies": 27
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一份写给长时间无人值守量化研究 Agent 的规则文件。它先限定市场和可用数据源；规定最近 24 个月锁定，只在最后打开一次，用来防止过拟合；写明每笔交易成本，并要求所有结果扣除成本后报告。通过标准是四条可核对的条件（t 统计量、锁定期扣成本为正、成本翻倍仍为正、邻近参数保持一半夏普）。诚实条款要求数字只能来自代码写出的文件，不能凭记忆输入。每次运行必须以统一格式的结论行结束，并在新分支上提交、开 PR、绝不合并，方便人审。文件范围、只做研究与模拟交易、何时才停下问人，也都写清楚了。文章说明后面每一条持久运行提示词都会先读这份规则。",
+      "prompt_original": "RESEARCH RULES  (RESEARCH.md, read before every research run)\n\nMARKETS      [US ETFs and large US stocks]\nDATA         free daily data only: yfinance, Ken French library, FRED, Cboe\nLOCKED       the last 24 months are locked. Build and tune on everything\n             before them. Open the locked months once, at the very end\nCOSTS        5 bps fees + 5 bps slippage per side on every trade.\n             Every result is reported after costs\nPASS BAR     t-stat of the mean monthly return above 2.0 on full history\n             positive after costs on the locked months\n             still positive with costs doubled\n             the 4 nearest settings keep at least half of the Sharpe\nHONESTY      never type a price, a return or a result from memory.\n             Every number comes from a file your own code wrote\nJOURNAL      every run appends its log to journal/research_log.md\nVERDICT      every run ends with one line:\n             STRATEGY | SURVIVES or DIES | SHARPE ALL / LOCKED | MAX DD |\n             T-STAT | WHAT HELD or WHAT KILLED IT | NEXT TEST\nHANDOFF      end every run on a new branch research/<strategy>-<date>.\n             Commit research/ and journal/, push it and open a pull\n             request titled with the verdict line. Never merge it\nFILES        work only in research/, journal/, orders/ and broker/.\n             Copy a strategy into research/ before you change it and\n             never edit strategies/, bots/ or skills/. For research runs\n             these file rules replace the ones in AGENTS.md\nLIMITS       research and paper trading only. No live order ever\n             leaves this folder without my written GO LIVE\nESCALATION   stop and ask me only for a missing data source or a rule\n             you cannot follow. Everything else, decide within the rules",
+      "prompt_zh": "研究规则  （RESEARCH.md，每次研究运行前阅读）\n\n市场        [美国 ETF 和美国大盘股]\n数据        只用免费日线数据：yfinance、Ken French 数据库、FRED、Cboe\n锁定        最近 24 个月是锁定的。用它们之前的全部数据构建和调参。\n            只在最后打开一次锁定月份\n成本        每笔交易单边 5 bps 手续费 + 5 bps 滑点。\n            所有结果都按扣除成本后报告\n通过标准    全历史月均收益的 t 统计量高于 2.0\n            在锁定月份扣除成本后为正\n            成本翻倍后仍为正\n            最接近的 4 组参数设置至少保留一半的夏普比率\n诚实        绝不凭记忆输入价格、收益或结果。\n            每个数字都来自你自己的代码写出的文件\n日志        每次运行都把日志追加到 journal/research_log.md\n结论        每次运行以一行结束：\n            策略 | 存活 或 淘汰 | 全期 / 锁定期夏普 | 最大回撤 |\n            T 统计量 | 什么成立了 或 什么导致失败 | 下一个测试\n交接        每次运行结束时新建分支 research/<策略>-<日期>。\n            提交 research/ 和 journal/，推送并以结论行作为标题\n            开一个 pull request。绝不合并它\n文件        只在 research/、journal/、orders/ 和 broker/ 中工作。\n            修改某个策略前先把它复制到 research/，\n            绝不编辑 strategies/、bots/ 或 skills/。对于研究运行，\n            这些文件规则取代 AGENTS.md 中的规则\n限制        仅限研究和模拟交易。没有我书面的 GO LIVE，\n            任何实盘订单都不会离开这个文件夹\n上报        只在缺少数据源或遇到无法遵守的规则时停下问我。\n            其他一切，都在规则范围内自行决定",
+      "original_note": "原文取自 @carm1nee 的 X 文章《How to Use Generational GPT-6.3 Astra to Find & Build Profitable Trading Strategies》中的代码块（第 24 个），英文原文，逐字保留。",
+      "template": "研究规则（RESEARCH.md，每次研究运行前阅读）\n\n市场        [{{市场}}]\n数据        {{允许的数据源}}\n锁定        最近 {{N}} 个月锁定，只在最后打开一次\n成本        {{单边成本假设}}，所有结果扣除成本后报告\n通过标准    {{可核对的通过条件}}\n诚实        每个数字都来自你自己的代码写出的文件\n日志        每次运行追加到 {{日志文件}}\n结论        每次运行以一行统一格式的结论结束\n交接        新分支提交并开 PR，绝不合并\n限制        仅限研究和模拟，没有书面许可不下实盘单\n上报        只在{{需要停下询问的情况}}时问我",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra（文章标题所述）",
+      "tags": [
+       "量化研究",
+       "RESEARCH.md",
+       "样本外锁定",
+       "成本",
+       "通过标准",
+       "防幻觉"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C228",
+     "scenario": "J",
+     "title": "持久运行 1：按论文重建 AQR 时间序列动量策略，逐条引用论文原句，列出与论文的差异，扣成本回测，五种攻击测试全过才打开锁定月份，最后写结论",
+     "url": "https://x.com/carm1nee/status/2131759294018187717",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 1103,
+      "bookmarks": 2519,
+      "reposts": 131,
+      "quotes": 7,
+      "replies": 27
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C228",
+      "key": "carm_run1",
+      "title": "持久运行 1：按论文重建 AQR 时间序列动量策略，逐条引用论文原句，列出与论文的差异，扣成本回测，五种攻击测试全过才打开锁定月份，最后写结论",
+      "scenario": "J",
+      "scenario_name": "数据、报告与文档",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/carm1nee/status/2131759294018187717",
+       "author": "Сarm1ne",
+       "handle": "@carm1nee",
+       "post_time_cst": "2026-12-12 22:33",
+       "engagement_main": {
+        "likes": 1103,
+        "bookmarks": 2519,
+        "reposts": 131,
+        "quotes": 7,
+        "replies": 27
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条按固定骨架组织的策略复现与检验提示词：来源、重建、测试、攻击、锁定、结论。来源要求读论文原文，并引用每条实现规则背后的原句；重建要求把现有技能复制到研究目录，逐行对照论文列出差异并记录改动；测试限定在锁定月份之前的历史、扣除成本，并指定报告指标和单独列出的危机年份；攻击列出五项具体变体（回看期、波动率目标、成本翻倍、逐个去掉资产类别、信号延迟一天）；只有所有攻击都通过才允许打开一次锁定月份；结论按规则文件的格式写，再加三句解释。",
+      "prompt_original": "PERSISTENT RUN 1 · AQR TIME SERIES MOMENTUM\n\nRead AGENTS.md and RESEARCH.md first. Stay on this until every step is done.\n\nSOURCE    Moskowitz, Ooi, Pedersen (2012) \"Time Series Momentum\".\n          Read the paper itself and quote the exact sentence behind\n          every rule you implement.\nREBUILD   Copy $aqr-tsmom into research/. Check its rules against the\n          paper line by line and list every place they differ.\n          Fix what is wrong and log every change.\nTEST      Run it on all history before the locked months, after costs.\n          Report CAGR, vol, Sharpe, max drawdown and t-stat.\n          Show 2008, 2020 and 2022 on their own lines.\nATTACK    lookbacks of 1, 3, 6, 9 and 12 months\n          vol targets of 20%, 40% and 60%\n          costs doubled\n          each asset class removed one at a time\n          every signal traded one day late\nLOCKED    Only if every attack passes, run the locked months once.\nVERDICT   Write the verdict line from RESEARCH.md, then three sentences\n          on why this strategy works or fails today.",
+      "prompt_zh": "持久运行 1 · AQR 时间序列动量\n\n先阅读 AGENTS.md 和 RESEARCH.md。持续进行，直到每一步都完成。\n\n来源      Moskowitz, Ooi, Pedersen (2012)《Time Series Momentum》。\n          阅读论文原文，并引用你实现的每条规则背后的原句。\n重建      把 $aqr-tsmom 复制到 research/。逐行对照论文检查它的规则，\n          列出每一处不同。\n          修正错误，并记录每一处改动。\n测试      在锁定月份之前的全部历史上运行，扣除成本。\n          报告 CAGR、波动率、夏普比率、最大回撤和 t 统计量。\n          把 2008、2020 和 2022 单独列行。\n攻击      回看期取 1、3、6、9 和 12 个月\n          波动率目标取 20%、40% 和 60%\n          成本翻倍\n          每次去掉一个资产类别\n          每个信号都延迟一天交易\n锁定      只有所有攻击都通过时，才运行一次锁定月份。\n结论      写出 RESEARCH.md 中的结论行，再用三句话说明\n          这个策略今天为什么有效或失效。",
+      "original_note": "原文取自 @carm1nee 的 X 文章《How to Use Generational GPT-6.3 Astra to Find & Build Profitable Trading Strategies》中的代码块（第 17 个），英文原文，逐字保留。文章中“持久运行 2–6”使用同一骨架，针对不同策略，未分别入库。",
+      "template": "持久运行 {{N}} · {{策略名}}\n\n先阅读 AGENTS.md 和 RESEARCH.md。持续进行，直到每一步都完成。\n\n来源    {{论文}}。阅读论文原文，并引用你实现的每条规则背后的原句。\n重建    把 {{策略技能}} 复制到 research/，逐行对照论文列出差异，修正并记录。\n测试    在锁定月份之前的全部历史上运行，扣除成本。报告 {{指标}}。\n攻击    {{攻击测试清单}}\n锁定    只有所有攻击都通过时，才运行一次锁定月份。\n结论    写出 RESEARCH.md 中的结论行，再用三句话说明原因。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "GPT-6.3 Astra（文章标题所述）",
+      "tags": [
+       "时间序列动量",
+       "论文复现",
+       "攻击测试",
+       "样本外",
+       "持久运行"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C229",
+     "scenario": "J",
+     "title": "持久运行 7：把通过检验且获批评者同意的策略组成组合，等风险加权，相关性过高只留一个，四分之一凯利控制仓位，锁定期只测一次，只写目标持仓文件不发送",
+     "url": "https://x.com/carm1nee/status/2131759294018187717",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 1103,
+      "bookmarks": 2519,
+      "reposts": 131,
+      "quotes": 7,
+      "replies": 27
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C229",
+      "key": "carm_book",
+      "title": "持久运行 7：把通过检验且获批评者同意的策略组成组合，等风险加权，相关性过高只留一个，四分之一凯利控制仓位，锁定期只测一次，只写目标持仓文件不发送",
+      "scenario": "J",
+      "scenario_name": "数据、报告与文档",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/carm1nee/status/2131759294018187717",
+       "author": "Сarm1ne",
+       "handle": "@carm1nee",
+       "post_time_cst": "2026-12-12 22:33",
+       "engagement_main": {
+        "likes": 1103,
+        "bookmarks": 2519,
+        "reposts": 131,
+        "quotes": 7,
+        "replies": 27
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "研究流程最后一步的组合构建提示词。选取条件同时要求研究结论为“存活”和批评者在 PR 上给出“同意”，把独立复核纳入门槛；收益只用锁定前月份；权重规则写明公式、波动率窗口和再平衡频率；相关性检查给出阈值和处理办法；仓位用四分之一凯利并设总敞口上限；组合在锁定期只测一次；报告规定表格列；订单只写到文件，不向任何地方发送。",
+      "prompt_original": "PERSISTENT RUN 7 · THE BOOK\n\nRead AGENTS.md and RESEARCH.md first.\nRead every verdict in journal/research_log.md.\n\nTAKE      only the strategies whose verdict says SURVIVES and whose\n          pull request carries a CRITIC | AGREE comment\nRETURNS   daily after-cost returns of each one, pre-locked months only\nWEIGHTS   equal risk: weight = (1/vol) / sum(1/vol), 60-day vol,\n          rebalanced once a month\nCHECK     the correlation matrix of the survivors. If two correlate\n          above 0.6, keep the one with the better locked result\nSIZE      Thorp's Kelly on the combined book, a quarter of it,\n          never above 1.5x gross\nTEST      the combined book on the locked months, once\nREPORT    one table: each strategy, its weight, its share of the risk,\n          the book's Sharpe and max drawdown next to SPY\nORDERS    write tomorrow's target positions to orders/next_day.csv.\n          Send nothing anywhere.",
+      "prompt_zh": "持久运行 7 · 组合\n\n先阅读 AGENTS.md 和 RESEARCH.md。\n阅读 journal/research_log.md 中的每一条结论。\n\n选取      只选结论为 SURVIVES（存活）、且 pull request\n          带有 CRITIC | AGREE 评论的策略\n收益      每个策略扣除成本后的日收益，只用锁定前的月份\n权重      等风险：权重 = (1/vol) / sum(1/vol)，60 日波动率，\n          每月再平衡一次\n检查      存活策略之间的相关矩阵。如果两个策略相关性\n          高于 0.6，保留锁定期结果更好的那个\n规模      对组合整体使用 Thorp 的凯利公式，取四分之一，\n          总敞口永不超过 1.5 倍\n测试      在锁定月份上测试组合，只测一次\n报告      一张表：每个策略、它的权重、它占风险的比例，\n          以及组合与 SPY 对比的夏普比率和最大回撤\n订单      把明天的目标持仓写入 orders/next_day.csv。\n          不向任何地方发送任何东西。",
+      "original_note": "原文取自 @carm1nee 的 X 文章《How to Use Generational GPT-6.3 Astra to Find & Build Profitable Trading Strategies》中的代码块（第 13 个），英文原文，逐字保留。",
+      "template": "持久运行 {{N}} · 组合\n\n先阅读 AGENTS.md 和 RESEARCH.md，阅读研究日志中的每一条结论。\n\n选取    只选{{通过条件}}的策略\n收益    {{收益口径}}\n权重    {{加权公式与再平衡频率}}\n检查    相关性高于 {{阈值}} 时只保留更好的一个\n规模    {{仓位方法与上限}}\n测试    在锁定月份上只测一次\n报告    {{表格列}}\n订单    只写入 {{文件}}，不向任何地方发送。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra（文章标题所述）",
+      "tags": [
+       "组合构建",
+       "等风险",
+       "凯利公式",
+       "相关性",
+       "模拟交易"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C230",
+     "scenario": "B",
+     "title": "批评者 Agent：在研究 PR 打开时自己检出分支重跑回测，核对结论中的每个数字，排查前视偏差、成本、锁定月份、幸存者偏差等六类问题，只评论一行结论",
+     "url": "https://x.com/carm1nee/status/2131759294018187717",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 1103,
+      "bookmarks": 2519,
+      "reposts": 131,
+      "quotes": 7,
+      "replies": 27
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C230",
+      "key": "carm_critic",
+      "title": "批评者 Agent：在研究 PR 打开时自己检出分支重跑回测，核对结论中的每个数字，排查前视偏差、成本、锁定月份、幸存者偏差等六类问题，只评论一行结论",
+      "scenario": "B",
+      "scenario_name": "Agent 委派",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/carm1nee/status/2131759294018187717",
+       "author": "Сarm1ne",
+       "handle": "@carm1nee",
+       "post_time_cst": "2026-12-12 22:33",
+       "engagement_main": {
+        "likes": 1103,
+        "bookmarks": 2519,
+        "reposts": 131,
+        "quotes": 7,
+        "replies": 27
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "给第二个 Agent 的独立复核角色说明。它先划清职责：只负责找错，不负责构建；触发时机是 PR 打开；要读的材料列得很具体。关键是“重跑”：批评者必须自己检出分支、重跑回测，结论中的每个数字都要与自己的运行一致，而不是只看报告。“排查”列出六类典型研究缺陷，可直接当作检查清单；输出限定为一行固定格式，包含同意与否、最可能的缺陷和能解决争议的测试；限制条款禁止合并、推送和触碰订单目录。",
+      "prompt_original": "GROK BOT · THE CRITIC\n\nYou are the critic of my trading research desk. GPT-6.3 Astra\nbuilds the strategies. Your only job is to find what is wrong.\n\nWHEN      a pull request opens in my quant-strategies repo\nREAD      the verdict line in its title, the code in research/ and\n          the new lines of journal/research_log.md\nRERUN     check out the branch on your computer, run\n          ./astra/setup.sh and rerun the backtest yourself. Every\n          number in the verdict has to match your run\nHUNT      look-ahead: a signal that trades on the close it was\n          computed from\n          costs: 5 bps fees + 5 bps slippage per side on every trade\n          locked months: opened once, after every attack passed\n          survivorship: today's stocks used for old years\n          one magic setting: a peak with weak neighbours\n          a rule the paper never wrote\nREVIEW    comment on the pull request with one line:\n          CRITIC | AGREE or DISAGREE | the most likely flaw |\n          the test that would settle it\nLIMITS    never merge, never push, never touch orders/ or broker/",
+      "prompt_zh": "GROK BOT · 批评者\n\n你是我交易研究团队的批评者。GPT-6.3 Astra\n负责构建策略。你唯一的工作是找出哪里有问题。\n\n时机      当我的 quant-strategies 仓库中有 pull request 打开时\n阅读      它标题中的结论行、research/ 中的代码，\n          以及 journal/research_log.md 的新增行\n重跑      在你的电脑上检出该分支，运行\n          ./astra/setup.sh，并自己重跑回测。结论中的\n          每个数字都必须与你的运行结果一致\n排查      前视偏差：信号使用了它计算时所依据的那根收盘价来交易\n          成本：每笔交易单边 5 bps 手续费 + 5 bps 滑点\n          锁定月份：只打开一次，且在所有攻击都通过之后\n          幸存者偏差：用今天的股票来代表过去的年份\n          单一神奇参数：一个峰值，周围参数却表现很差\n          论文从未写过的规则\n评审      在 pull request 上评论一行：\n          CRITIC | AGREE 或 DISAGREE | 最可能的缺陷 |\n          能解决争议的测试\n限制      绝不合并，绝不推送，绝不碰 orders/ 或 broker/",
+      "original_note": "原文取自 @carm1nee 的 X 文章《How to Use Generational GPT-6.3 Astra to Find & Build Profitable Trading Strategies》中的代码块（第 12 个），英文原文，逐字保留。",
+      "template": "{{批评者名称}}\n\n你是我{{团队}}的批评者。{{另一个 Agent}} 负责{{产出}}。你唯一的工作是找出哪里有问题。\n\n时机    {{触发条件}}\n阅读    {{要读的材料}}\n重跑    自己检出分支并重跑{{检查}}，每个数字都必须与你的运行结果一致\n排查    {{常见缺陷清单}}\n评审    评论一行：{{固定格式}}\n限制    绝不{{禁止操作}}",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": true,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Grok Bot（提示词标题所述）",
+      "tags": [
+       "批评者",
+       "独立复核",
+       "重跑",
+       "前视偏差",
+       "pull request"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C231",
+     "scenario": "E",
+     "title": "从自己的参考视频建立动效库：逐个逆向重建为 HyperFrames 项目，拆出光标移动、文字显现、缩放、转场等可复用组件，写 README 附预览，不创造新风格",
+     "url": "https://x.com/slash1sol/status/2132187700958572639",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 237,
+      "bookmarks": 437,
+      "reposts": 25,
+      "quotes": 19,
+      "replies": 34
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C231",
+      "key": "slash_library",
+      "title": "从自己的参考视频建立动效库：逐个逆向重建为 HyperFrames 项目，拆出光标移动、文字显现、缩放、转场等可复用组件，写 README 附预览，不创造新风格",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/slash1sol/status/2132187700958572639",
+       "author": "slash1s",
+       "handle": "@slash1sol",
+       "post_time_cst": "2026-12-14 02:55",
+       "engagement_main": {
+        "likes": 237,
+        "bookmarks": 437,
+        "reposts": 25,
+        "quotes": 19,
+        "replies": 34
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "把个人风格沉淀成可复用资产的动效提示词。它先说明参考视频的数量和归属；要求逐个逆向重建为 HyperFrames 项目，再把可复用片段拆成单独组件，并列出组件类型示例；README 要求每个组件一行说明和一个 2 秒预览，方便之后挑选；最后明确“不要创造新风格”，把目标限定为复现原视频的运动方式。占位符 {{N}} 可直接替换。",
+      "prompt_original": "I put {{N}} reference videos in /refs. They are my own work.\nFor each one, use /reverse-any-video to rebuild it as a HyperFrames project.\nThen pull out every reusable piece as its own component in /motion-library:\ncursor moves, text reveals, zooms, transitions, UI cards, sound hits.\nWrite a README with one line and one 2-second preview per component.\nDo not invent new styles. I want exactly how these videos move.",
+      "prompt_zh": "我在 /refs 里放了 {{N}} 个参考视频。它们是我自己的作品。\n对每一个，用 /reverse-any-video 把它重建为 HyperFrames 项目。\n然后把每个可复用的片段拆出来，作为单独的组件放进 /motion-library：\n光标移动、文字显现、缩放、转场、UI 卡片、音效落点。\n写一个 README，每个组件配一行说明和一个 2 秒预览。\n不要创造新风格。我要的就是这些视频原本的运动方式。",
+      "original_note": "原文取自 @slash1sol 的 X 文章《GPT-6.3 Astra: How to Turn It Into a Motion Studio (Full Course)》中的代码块（第 1 个），英文原文，逐字保留。",
+      "template": "我在 /refs 里放了 {{N}} 个参考视频。它们是我自己的作品。\n对每一个，用 /reverse-any-video 把它重建为 HyperFrames 项目。\n然后把每个可复用的片段拆出来，作为单独的组件放进 /motion-library：\n{{组件类型}}\n写一个 README，每个组件配一行说明和一个 2 秒预览。\n不要创造新风格。我要的就是这些视频原本的运动方式。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra（文章标题所述）+ HyperFrames",
+      "tags": [
+       "动效库",
+       "逆向视频",
+       "HyperFrames",
+       "可复用组件"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C232",
+     "scenario": "E",
+     "title": "动效视频每次渲染后的自检规则：带声音看完整段，按抖动、帧率、缓动、文字停留时长、音画同步检查，给出带时间戳的清单并修复，完整再看一遍无问题才算完成",
+     "url": "https://x.com/slash1sol/status/2132187700958572639",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 237,
+      "bookmarks": 437,
+      "reposts": 25,
+      "quotes": 19,
+      "replies": 34
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C232",
+      "key": "slash_review",
+      "title": "动效视频每次渲染后的自检规则：带声音看完整段，按抖动、帧率、缓动、文字停留时长、音画同步检查，给出带时间戳的清单并修复，完整再看一遍无问题才算完成",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/slash1sol/status/2132187700958572639",
+       "author": "slash1s",
+       "handle": "@slash1sol",
+       "post_time_cst": "2026-12-14 02:55",
+       "engagement_main": {
+        "likes": 237,
+        "bookmarks": 437,
+        "reposts": 25,
+        "quotes": 19,
+        "replies": 34
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条可作为长期规则使用的自检提示词。它要求每次渲染后、回复之前先带声音完整观看；检查项具体可判断，包括抖动、帧率不一致、元素突然出现、文字停留不到 2 秒、音效与画面错位；输出是带时间戳的问题清单，随后逐项修复并重新渲染；停止条件明确：完整再看一遍什么问题都没发现才算完成。",
+      "prompt_original": "After every render, watch the whole clip with sound before you answer me.\nLook for: jitter, frame-rate mismatches, elements that pop instead of ease,\ntext on screen for less than 2 seconds, sound hits that miss the picture.\nGive me a list with timestamps, fix each item, render again.\nYou are done only when a full second watch finds nothing.",
+      "prompt_zh": "每次渲染之后，在回复我之前，先带声音看完整段视频。\n检查：抖动、帧率不一致、元素突然出现而不是缓动进入、\n文字在屏幕上停留不到 2 秒、音效落点与画面没对上。\n给我一份带时间戳的清单，逐项修复，然后重新渲染。\n只有完整再看一遍什么问题都没发现时，才算完成。",
+      "original_note": "原文取自 @slash1sol 的 X 文章《GPT-6.3 Astra: How to Turn It Into a Motion Studio (Full Course)》中的代码块（第 10 个），英文原文，逐字保留。",
+      "template": "每次渲染之后，在回复我之前，先带声音看完整段视频。\n检查：{{检查项}}\n给我一份带时间戳的清单，逐项修复，然后重新渲染。\n只有完整再看一遍什么问题都没发现时，才算完成。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "GPT-6.3 Astra（文章标题所述）+ HyperFrames",
+      "tags": [
+       "自检",
+       "渲染复查",
+       "时间戳",
+       "停止条件"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C233",
+     "scenario": "E",
+     "title": "用 /goal 让 Agent 过夜完成视频第 2 版剪辑：落实 NOTES.md 每条意见，按场景分配子 Agent，限定总时长，完成标准为文件存在、看过两遍、CHANGELOG 逐条记录",
+     "url": "https://x.com/slash1sol/status/2132187700958572639",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 237,
+      "bookmarks": 437,
+      "reposts": 25,
+      "quotes": 19,
+      "replies": 34
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C233",
+      "key": "slash_goal",
+      "title": "用 /goal 让 Agent 过夜完成视频第 2 版剪辑：落实 NOTES.md 每条意见，按场景分配子 Agent，限定总时长，完成标准为文件存在、看过两遍、CHANGELOG 逐条记录",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/slash1sol/status/2132187700958572639",
+       "author": "slash1s",
+       "handle": "@slash1sol",
+       "post_time_cst": "2026-12-14 02:55",
+       "engagement_main": {
+        "likes": 237,
+        "bookmarks": 437,
+        "reposts": 25,
+        "quotes": 19,
+        "replies": 34
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "把 /goal 长任务写成可验收的短提示词。目标明确为完成第 2 版剪辑并落实 NOTES.md 的每条意见；分工方式是按场景拆给子 Agent；时间预算用 {{HOURS}} 占位；完成标准有三条可核对：产物文件存在、自己看过两遍、CHANGELOG.md 按每条意见记录改动，便于人第二天直接核对。",
+      "prompt_original": "/goal Finish cut v2 of the launch video.\nApply every note in NOTES.md. Split the scenes across subagents.\nYou have at most {{HOURS}} hours in total.\nDone means: renders/v2.mp4 exists, you watched it twice,\nand CHANGELOG.md lists what changed per note.",
+      "prompt_zh": "/goal 完成发布视频的第 2 版剪辑。\n落实 NOTES.md 中的每一条意见。把各个场景分给不同的子 Agent。\n你总共最多有 {{HOURS}} 小时。\n完成的标准是：renders/v2.mp4 存在，你看过它两遍，\n并且 CHANGELOG.md 按每条意见列出了改了什么。",
+      "original_note": "原文取自 @slash1sol 的 X 文章《GPT-6.3 Astra: How to Turn It Into a Motion Studio (Full Course)》中的代码块（第 14 个），英文原文，逐字保留。",
+      "template": "/goal 完成{{项目}}的第 {{N}} 版。\n落实 NOTES.md 中的每一条意见。把各个场景分给不同的子 Agent。\n你总共最多有 {{HOURS}} 小时。\n完成的标准是：{{产物文件}} 存在，你看过它两遍，\n并且 CHANGELOG.md 按每条意见列出了改了什么。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "GPT-6.3 Astra（文章标题所述）+ HyperFrames",
+      "tags": [
+       "/goal",
+       "长任务",
+       "子 Agent",
+       "完成标准",
+       "CHANGELOG"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C234",
+     "scenario": "A",
+     "title": "网站 AI 收录与引用审计（GEO）：逐个检查 11 个 AI 平台，生成 30 个分类型真实问题，检查 AI 爬虫与技术可访问性，分析竞品，按表格输出报告，真实性要求禁止推测和冒充",
+     "url": "https://x.com/aronhouyu/status/2132338603397124278",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 115,
+      "bookmarks": 134,
+      "reposts": 13,
+      "quotes": 1,
+      "replies": 3
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C234",
+      "key": "aron_geo",
+      "title": "网站 AI 收录与引用审计（GEO）：逐个检查 11 个 AI 平台，生成 30 个分类型真实问题，检查 AI 爬虫与技术可访问性，分析竞品，按表格输出报告，真实性要求禁止推测和冒充",
+      "scenario": "A",
+      "scenario_name": "通用与写作",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/aronhouyu/status/2132338603397124278",
+       "author": "Aron厚玉",
+       "handle": "@aronhouyu",
+       "post_time_cst": "2026-12-14 12:55",
+       "engagement_main": {
+        "likes": 115,
+        "bookmarks": 134,
+        "reposts": 13,
+        "quotes": 1,
+        "replies": 3
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一份结构完整的 GEO 审计提示词。开头写明角色，并把目标网站、品牌、关键词、市场和语言做成可填项；要求联网实际搜索，“禁止根据已有知识推测结果”。检测部分逐个列出 11 个 AI 平台和 7 项检查点；模拟搜索按 6 类各生成 5 个问题，并规定除品牌词外不得出现目标品牌；技术部分区分训练爬虫、搜索爬虫和用户触发的访问代理，并检查 robots、sitemap、noindex、WAF、JS 依赖、结构化数据等。输出规定两张表和五项指标，指标要求给出计算公式和样本数，建议按 P0/P1/P2 排序并附 30 天计划。最后的真实性要求很具体：无法访问标“未验证”，禁止模拟其他平台结果、禁止把搜索引擎结果冒充 AI 引用、未验证数据不参与计算，并记录检测时间、地区和语言。",
+      "prompt_original": "你是一名专业的 GEO（生成式引擎优化）、SEO 和 AI 搜索可见性分析专家。\n\n请对以下网站进行一次全面的 AI 收录与引用情况审计。\n\n目标网站：https://t.co/wDtdqOZkDk\n品牌名称：XXX\n核心关键词：XXX\n目标市场：全球\n目标语言：中文、英文\n\n请联网进行实际搜索和检测，禁止根据已有知识推测结果。\n\n## 一、AI 平台收录检测\n\n分别检查以下平台：\n\n- ChatGPT Search\n- Google Gemini\n- Google AI Overviews\n- Perplexity\n- Microsoft Copilot\n- Claude Web Search\n- Grok\n- DeepSeek\n- 豆包\n- Kimi\n- 腾讯元宝\n\n针对每个平台，检查：\n\n1. 是否能够识别该网站及品牌。\n2. 是否能够准确描述网站提供的服务。\n3. 是否能够检索到网站内部页面。\n4. 是否在回答中主动提及该品牌。\n5. 是否引用该网站作为信息来源。\n6. 是否提供可点击的原始链接。\n7. 最近能够检索到的内容发布时间。\n\n## 二、模拟真实用户搜索\n\n根据网站业务自动生成 30 个真实用户可能提出的问题。\n\n包括：\n\n- 品牌词查询：5 个\n- 核心业务词查询：5 个\n- 长尾关键词查询：5 个\n- 用户需求场景查询：5 个\n- 竞品对比查询：5 个\n- 产品或工具推荐查询：5 个\n\n除品牌词测试外，其他问题禁止主动包含目标品牌名称及域名。\n\n记录每个问题的：\n\n- 是否出现目标品牌\n- 是否引用目标网站\n- 品牌出现顺序\n- 推荐的竞争对手\n- 实际引用的来源 URL\n\n## 三、AI 爬虫访问能力检测\n\n实际检查网站的 robots.txt、HTTP 响应和页面内容。\n\n重点检查：\n\n- GPTBot\n- OAI-SearchBot\n- ChatGPT-User\n- Googlebot\n- Google-Extended\n- ClaudeBot\n- Claude-SearchBot\n- PerplexityBot\n- Bingbot\n- Applebot\n\n区分训练爬虫、搜索爬虫和用户触发的访问代理。\n\n同时检查：\n\n- robots.txt 是否限制访问\n- Sitemap.xml 是否有效\n- llms.txt 是否存在（可选项）\n- 是否存在 noindex 限制\n- CDN、WAF 是否阻止访问\n- 页面是否过度依赖 JavaScript\n- HTML 源代码是否包含核心内容\n- https://t.co/XSsXEq1EVb 结构化数据\n- Canonical 标签\n- 多语言及 hreflang 配置\n\n## 四、搜索引擎基础收录\n\n检查：\n\n- Google 收录情况\n- Bing 收录情况\n- 品牌词搜索表现\n- 核心关键词搜索表现\n- 第三方网站提及情况\n- GitHub、Reddit、知乎、X 等外部平台提及情况\n\n## 五、竞品分析\n\n自动寻找 5 个直接竞争对手。\n\n分析：\n\n- 哪些竞品经常被 AI 推荐\n- 哪些页面经常被 AI 引用\n- AI 引用这些页面的可能原因\n- 目标网站与竞品的内容差距\n- 哪些关键词存在可争取的机会\n\n## 六、输出审计报告\n\n### 1. AI 平台可见性\n\n| AI 平台 | 品牌识别 | 页面检索 | 主动推荐 | 来源引用 | 验证证据 |\n|---|---|---|---|---|---|\n\n### 2. 核心指标\n\n- 品牌提及率\n- 网站引用率\n- 非品牌词推荐率\n- AI 搜索爬虫允许访问比例\n- 竞品提及份额\n\n每项指标提供计算公式及实际样本数量。\n\n### 3. 技术问题清单\n\n| 问题 | 影响程度 | 检测证据 | 解决方案 | 优先级 |\n|---|---|---|---|---|\n\n### 4. GEO 优化建议\n\n按照 P0、P1、P2 排列，给出：\n\n- 需要立即修复的技术问题\n- 需要新增的页面\n- 需要优化的现有内容\n- 值得布局的关键词\n- 值得获取的外部引用\n- 未来 30 天执行计划\n\n## 七、真实性要求\n\n- 必须提供真实检测结果及证据链接。\n- 无法访问的平台明确标记为「未验证」。\n- 禁止模拟其他 AI 平台的实际搜索结果。\n- 禁止将普通搜索引擎结果冒充 AI 引用结果。\n- 禁止将允许爬取等同于已经收录。\n- 禁止将联网搜索结果等同于模型训练数据。\n- 未验证的数据不得参与指标计算。\n- 区分已验证事实、合理推断和优化建议。\n- 记录检测时间、地区、语言及测试环境。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @aronhouyu 帖子正文 “检查网站是否被ai收录的提示词：” 之后的全部内容，中文原文。提示词中的两个链接在帖子里显示为短链 https://t.co/wDtdqOZkDk 与 https://t.co/XSsXEq1EVb，X 返回的展开地址分别为 https://example.com 与 http://Schema.org，原文按帖子显示的短链逐字保留。互动为赞 115、收藏 134，按“收藏 ≥ 100 且收藏/赞 ≥ 0.5”的比例条件过门槛。",
+      "template": "你是一名专业的 GEO（生成式引擎优化）、SEO 和 AI 搜索可见性分析专家。\n\n请对以下网站进行一次全面的 AI 收录与引用情况审计。\n\n目标网站：{{网站}}\n品牌名称：{{品牌}}\n核心关键词：{{关键词}}\n目标市场：{{市场}}\n目标语言：{{语言}}\n\n请联网进行实际搜索和检测，禁止根据已有知识推测结果。\n\n## 一、AI 平台收录检测\n## 二、模拟真实用户搜索（{{N}} 个问题，按类型分配）\n## 三、AI 爬虫访问能力检测\n## 四、搜索引擎基础收录\n## 五、竞品分析\n## 六、输出审计报告（表格 + 指标公式 + P0/P1/P2 建议）\n## 七、真实性要求\n无法访问的平台标记为「未验证」；未验证的数据不得参与指标计算。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": true,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "支持联网搜索的 AI（未限定）",
+      "tags": [
+       "GEO",
+       "AI 收录",
+       "审计",
+       "AI 爬虫",
+       "竞品分析",
+       "真实性"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C235",
+     "scenario": "C",
+     "title": "重建 Claude Code 模型设置：先读官方文档并检查版本，设为 opusplan，只在缺少时起草 Haiku 只读侦察子 Agent，报告覆盖项不改，加一条 CLAUDE.md 规则，先给 diff 再动手",
+     "url": "https://x.com/shirahareads/status/2132142841820324276",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 59,
+      "bookmarks": 110,
+      "reposts": 4,
+      "quotes": 1,
+      "replies": 9
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C235",
+      "key": "shira_opusplan",
+      "title": "重建 Claude Code 模型设置：先读官方文档并检查版本，设为 opusplan，只在缺少时起草 Haiku 只读侦察子 Agent，报告覆盖项不改，加一条 CLAUDE.md 规则，先给 diff 再动手",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/shirahareads/status/2132142841820324276",
+       "author": "shiraha",
+       "handle": "@shirahareads",
+       "post_time_cst": "2026-12-13 23:57",
+       "engagement_main": {
+        "likes": 59,
+        "bookmarks": 110,
+        "reposts": 4,
+        "quotes": 1,
+        "replies": 9
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条改配置类的 Agent Harness 提示词，步骤编号清晰且谨慎。第一步先让它读官方模型配置文档和子 Agent 文档并检查版本；第二步只改一个设置，明确“其他设置保持不变”；第三步先检查现有子 Agent，只有缺少时才起草，并限定只读和 Haiku；第四步专门查找会覆盖设置的环境变量和项目设置，只报告不改；第五步加一条分工规则。结尾要求所有改动先以 diff 展示，未经同意不编辑。互动为赞 59、收藏 110，按收藏/赞比例条件过门槛。",
+      "prompt_original": "Rebuild my Claude Code model setup:\n1. Read https://t.co/E9FPSCfZDx and /sub-agents, check my version is 2.1.345+\n2. Set model to opusplan in ~/.claude/settings.json, keep everything else\n3. Check ~/.claude/agents/, draft a read-only scout subagent on model: haiku only if none exists\n4. Find anything that overrides it (CLAUDE_CODE_SUBAGENT_MODEL, project settings) - report, change nothing\n5. Add one rule to CLAUDE.md: lookups go to the scout, Opus is for the plan\nShow me every change as a diff first. No edits until I say go.",
+      "prompt_zh": "重建我的 Claude Code 模型设置：\n1. 阅读 https://t.co/E9FPSCfZDx 和 /sub-agents，检查我的版本是否为 2.1.345+\n2. 在 ~/.claude/settings.json 中把模型设为 opusplan，其他设置保持不变\n3. 检查 ~/.claude/agents/，只有在不存在时，才起草一个使用 model: haiku 的只读侦察子 Agent\n4. 找出任何会覆盖它的设置（CLAUDE_CODE_SUBAGENT_MODEL、项目设置）——只报告，不做任何更改\n5. 在 CLAUDE.md 中加一条规则：查找类工作交给侦察子 Agent，Opus 用于制定计划\n先把每一处改动以 diff 形式给我看。在我说开始之前不要做任何编辑。",
+      "original_note": "原文取自 @shirahareads 帖子正文 “paste this into Claude Code ↓” 之后引号内的提示词，去掉了外层引号，英文原文，逐字保留。提示词中的链接在帖子里显示为短链 https://t.co/E9FPSCfZDx，X 返回的展开地址为 http://code.claude.com/docs/en/model-config。",
+      "template": "重建我的 {{工具}} 模型设置：\n1. 阅读{{官方文档}}，检查我的版本是否为 {{版本}}+\n2. 在 {{设置文件}} 中把模型设为 {{模型}}，其他设置保持不变\n3. 检查 {{子 Agent 目录}}，只有在不存在时，才起草{{子 Agent}}\n4. 找出任何会覆盖它的设置——只报告，不做任何更改\n5. 在 {{规则文件}} 中加一条规则：{{分工规则}}\n先把每一处改动以 diff 形式给我看。在我说开始之前不要做任何编辑。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Claude Code（opusplan）",
+      "tags": [
+       "Claude Code",
+       "opusplan",
+       "子 Agent",
+       "配置",
+       "diff"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C236",
+     "scenario": "I",
+     "title": "JSON 结构化图像编辑提示词：海滩牵马高角度自拍，按人物、服装、配饰、马、姿势、环境、构图、光线、相机、调色分区，只把黑色比基尼改为浅粉并多处写关键要求",
+     "url": "https://x.com/filipugc/status/2131189401749459095",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 159,
+      "bookmarks": 196,
+      "reposts": 7,
+      "quotes": 2,
+      "replies": 4
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C236",
+      "key": "filip_json",
+      "title": "JSON 结构化图像编辑提示词：海滩牵马高角度自拍，按人物、服装、配饰、马、姿势、环境、构图、光线、相机、调色分区，只把黑色比基尼改为浅粉并多处写关键要求",
+      "scenario": "I",
+      "scenario_name": "图像与图表",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/filipugc/status/2131189401749459095",
+       "author": "filip",
+       "handle": "@filipugc",
+       "post_time_cst": "2026-12-11 08:48",
+       "engagement_main": {
+        "likes": 159,
+        "bookmarks": 196,
+        "reposts": 7,
+        "quotes": 2,
+        "replies": 4
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一份很长的 JSON 图像编辑提示词，适合参考图局部修改。它按 image_type、subject、clothing、accessories、horse、pose、environment、composition、lighting、camera_settings、color_grading 分区，每个分区再细分到五官、妆容、发型、马具等字段，几乎把参考图逐项描述了一遍。修改目标只有一个：把黑色比基尼改成浅粉彩色，并给出色值 #F4B8CF，明确不要亮桃粉或霓虹粉。多个分区末尾都有 critical_requirement，反复强调保留发型、构图、光线和整体调色，且改色不能让皮肤、马、沙子带粉色偏色。原文 JSON 本身少了一个闭合花括号（color_grading 未闭合），按帖子原文保留。互动为赞 159、收藏 196，按收藏/赞比例条件过门槛。",
+      "prompt_original": "{\n  \"image_type\": \"Ultra-photorealistic high-angle smartphone selfie captured on a sandy beach beside a saddled horse, authentic vacation lifestyle photography with soft natural daylight, realistic damp hair, natural skin texture and subtle consumer-camera processing.\",\n  \"aspect_ratio\": \"4:5 vertical\",\n  \"subject\": {\n    \"description\": \"Young adult woman with warm light-tan skin, damp blonde-highlighted hair, naturally defined feminine facial features and realistic body proportions, standing barefoot beside a light cream-colored horse at the edge of the ocean while taking a close-range overhead selfie.\",\n    \"face\": {\n      \"shape\": \"Soft elongated oval face with defined cheekbones, a gently tapered jawline and rounded chin.\",\n      \"eyes\": \"Almond-shaped light gray-green eyes with subtle blue undertones, realistic natural catchlights and direct eye contact with the elevated smartphone camera.\",\n      \"eyebrows\": \"Full medium ash-brown eyebrows with softly defined angular arches and naturally feathered inner edges.\",\n      \"nose\": \"Delicate straight nose with a narrow bridge, softly rounded tip and subtle natural daylight highlights.\",\n      \"lips\": \"Full naturally shaped lips with a defined Cupid's bow, muted rosy-pink coloring and a soft satin finish.\",\n      \"expression\": \"Calm, composed and relaxed expression with gently closed lips, neutral facial muscles and soft direct eye contact.\",\n      \"skin\": \"Warm light-tan complexion with subtle peach and rosy undertones, realistic pores, delicate freckles, natural imperfections and authentic tonal variations.\",\n      \"facial_details\": \"Natural facial asymmetry, softly flushed cheeks, realistic shadows around the eyes and subtle natural definition along the jawline.\"\n    },\n    \"makeup\": {\n      \"style\": \"Minimal polished beach-day makeup with a fresh natural appearance.\",\n      \"foundation\": \"Very light natural-looking complexion coverage preserving realistic skin texture.\",\n      \"eyebrows\": \"Neatly groomed medium-brown eyebrows with subtle cosmetic definition.\",\n      \"eyelashes\": \"Naturally defined dark eyelashes with light mascara and subtle outward curling.\",\n      \"eyeshadow\": \"Soft neutral taupe and muted warm-beige eyeshadow.\",\n      \"eyeliner\": \"Delicate dark definition concentrated along the upper lash line.\",\n      \"blush\": \"Soft natural dusty-rose flush across the cheeks.\",\n      \"lips\": \"Muted rosy-pink lip tint with subtle natural definition.\",\n      \"overall_finish\": \"Fresh, slightly damp beach-day complexion without heavy contouring, excessive highlighter, artificial beauty filters or aggressive retouching.\"\n    },\n    \"hair\": {\n      \"base_color\": \"Medium ash-brown and dark blonde natural roots.\",\n      \"highlights\": \"Prominent muted honey-blonde, beige-blonde and light champagne-blonde highlights.\",\n      \"length\": \"Medium-long hair extending slightly below the shoulders.\",\n      \"texture\": \"Naturally wavy hair with irregular loose bends and separated damp strands.\",\n      \"condition\": \"Visibly wet or damp beach hair, suggesting the woman has recently been swimming.\",\n      \"hairstyle\": \"Casually swept-back hairstyle with an irregular center-to-side part and naturally flattened wet roots.\",\n      \"face_framing\": \"Several thin damp blonde-highlighted strands fall loosely across the forehead, temples, cheeks and sides of the neck.\",\n      \"left_side_in_image\": \"Narrower sections of wet hair fall beside the cheek and across the shoulder.\",\n      \"right_side_in_image\": \"A thicker section of separated damp highlighted strands falls naturally around the ear, neck and shoulder.\",\n      \"details\": \"Individually visible wet hair strands, realistic dark-to-blonde color transitions, subtle natural frizz, irregular strand separation and physically plausible moisture-related reflections.\",\n      \"critical_requirement\": \"Preserve the original damp, slightly messy blonde-highlighted beach hairstyle. Avoid polished salon waves, excessive volume, completely dry hair or synthetic wig texture.\"\n    }\n  },\n  \"clothing\": {\n    \"garment\": \"Matching light pastel-pink two-piece bikini with delicate string details.\",\n    \"bikini_top\": {\n      \"type\": \"Structured bikini top with curved fabric cups and thin adjustable shoulder straps.\",\n      \"primary_color\": \"Very light pastel baby pink with a delicate blush undertone.\",\n      \"color_reference\": \"#F4B8CF\",\n      \"construction\": \"Two softly structured curved fabric cups with narrow decorative edging and delicate connecting straps.\",\n      \"neckline\": \"Naturally curved neckline preserving the original black bikini's shape and coverage.\",\n      \"straps\": \"Thin matching light-pink shoulder straps following the exact original strap placement.\",\n      \"edge_details\": \"Narrow pastel-pink piping following the curved edges of the cups.\",\n      \"side_details\": \"Delicate matching pink strings extending naturally around the sides of the torso, preserving the original layered strap construction.\",\n      \"fabric\": \"Smooth opaque matte stretch swimwear material with realistic fine-knit texture, delicate stitching and natural elasticity.\",\n      \"fit\": \"Natural close-fitting silhouette preserving the original garment construction, coverage and proportions.\",\n      \"lighting_behavior\": \"Soft pale-pink highlights under diffused outdoor daylight, transitioning into subtle dusty-rose shadows along the seams and fabric folds.\",\n      \"branding\": \"Completely free of lettering, logos, printed graphics and decorative branding.\",\n      \"critical_requirement\": \"Replace the original black bikini fabric, edging and straps with soft light pastel pink. Preserve the exact original bikini construction, neckline, strap thickness, stitching, shape, coverage and fit.\"\n    },\n    \"bikini_bottom\": {\n      \"type\": \"Matching minimalist light-pink side-tie string bikini bottoms.\",\n      \"primary_color\": \"Identical light pastel baby pink matching the bikini top.\",\n      \"construction\": \"Simple opaque swimwear fabric with thin adjustable side strings.\",\n      \"side_tie\": \"Small matching pastel-pink bow tied naturally at the hip, with delicate hanging string ends.\",\n      \"fabric\": \"Smooth matte stretch swimwear material with realistic stitching, subtle folds and authentic fabric tension.\",\n      \"visibility\": \"Partially visible from the steep overhead selfie perspective near the lower-center portion of the photograph.\",\n      \"critical_requirement\": \"Recolor the original black bikini bottoms and side-tie strings to matching light pastel pink without altering their construction or original coverage.\"\n    },\n    \"global_clothing_instruction\": \"The bikini recoloring must be the only intentional clothing modification. Maintain the original design and use a soft, delicate light pink rather than bright hot pink, neon pink or dark magenta.\"\n  },\n  \"accessories\": {\n    \"necklaces\": {\n      \"short_necklace\": {\n        \"type\": \"Delicate short beaded necklace.\",\n        \"design\": \"Numerous tiny alternating dark brown or black beads and pale ivory or metallic spacer beads.\",\n        \"placement\": \"Resting naturally around the base of the neck.\",\n        \"details\": \"Realistic individual bead shapes, subtle reflections and natural draping.\"\n      },\n      \"long_necklace\": {\n        \"type\": \"Extremely fine gold-toned chain necklace.\",\n        \"design\": \"Minimalist delicate chain with a tiny understated central metallic detail.\",\n        \"placement\": \"Hanging slightly below the shorter beaded necklace.\",\n        \"details\": \"Subtle realistic metallic reflections and physically plausible chain positioning.\"\n      }\n    },\n    \"fingernails\": {\n      \"length\": \"Medium-length manicured nails.\",\n      \"shape\": \"Soft almond shape with gently tapered tips.\",\n      \"color\": \"Natural pale nude-pink with subtle ivory undertones.\",\n      \"finish\": \"Smooth lightly glossy finish with realistic daylight reflections.\"\n    },\n    \"toenails\": {\n      \"color\": \"Soft pale pink or milky ivory-white.\",\n      \"appearance\": \"Natural neatly maintained pedicure.\",\n      \"visibility\": \"Visible on the bare foot near the lower-center edge of the photograph.\"\n    },\n    \"other\": \"No sunglasses, hat, prominent bracelets, footwear or additional distracting accessories.\"\n  },\n  \"horse\": {\n    \"description\": \"Large mature light cream-colored horse standing calmly beside the woman on the sandy beach, with its head gently lowered toward the ground.\",\n    \"coat\": {\n      \"primary_color\": \"Warm pale cream and light sandy beige.\",\n      \"secondary_colors\": \"Subtle light gray, muted taupe and off-white variations around the face and muzzle.\",\n      \"texture\": \"Highly realistic short horse coat with individually visible fine hairs, natural directional hair growth and subtle tonal variations.\",\n      \"facial_marking\": \"Irregular narrow white marking extending down the center of the face toward the muzzle.\",\n      \"muzzle\": \"Soft muted gray-brown muzzle with pale natural markings, realistic fine whiskers and anatomically accurate nostrils.\"\n    },\n    \"mane\": {\n      \"color\": \"Pale cream blonde and soft ivory-white.\",\n      \"texture\": \"Naturally coarse horsehair with long irregular strands.\",\n      \"placement\": \"Falls loosely along the upper neck and across portions of the forehead.\",\n      \"details\": \"Individually visible hairs, natural strand separation, subtle flyaways and realistic texture.\"\n    },\n    \"ears\": {\n      \"position\": \"One prominent upright ear extending diagonally toward the center-left of the photograph, with the opposite ear partially obscured or cropped.\",\n      \"color\": \"Pale cream-beige outer fur with naturally darker inner shading.\",\n      \"shape\": \"Anatomically accurate elongated horse ears with gently pointed rounded tips.\",\n      \"details\": \"Fine short fur, realistic edge texture and natural orientation.\"\n    },\n    \"head\": {\n      \"position\": \"Lowered calmly toward the sandy ground, occupying most of the left side of the frame.\",\n      \"orientation\": \"Angled diagonally downward from the upper-left background toward the lower-left foreground.\",\n      \"eyes\": \"Naturally positioned dark horse eyes, partially obscured by the angle, mane and bridle.\",\n      \"expression\": \"Calm, relaxed animal posture without signs of tension or distress.\",\n      \"anatomy\": \"Realistic equine facial structure, elongated muzzle, natural jaw contours and proportionate neck.\"\n    },\n    \"tack\": {\n      \"bridle\": {\n        \"material\": \"Weathered dark brown leather.\",\n        \"design\": \"Traditional horse bridle with multiple narrow leather straps following the contours of the head and cheeks.\",\n        \"forehead_detail\": \"Small circular decorative metallic medallion attached to a dark leather browband.\",\n        \"hardware\": \"Subtle silver-toned metallic rings, buckles and realistic fastening points.\",\n        \"texture\": \"Natural worn leather grain, subtle creases and realistic signs of outdoor use.\"\n      },\n      \"rope_halter\": {\n        \"material\": \"Thick coarse natural beige braided rope.\",\n        \"placement\": \"Wrapped naturally across the horse's muzzle and around the side of the head.\",\n        \"details\": \"Visible twisted fibers, realistic knots and physically plausible positioning against the horse's coat.\"\n      },\n      \"reins\": {\n        \"type\": \"Combination of braided rope reins and traditional leather riding straps.\",\n        \"colors\": \"Muted pink, cream, dark brown and black.\",\n        \"placement\": \"Extending downward from the saddle area along the horse's neck and connecting naturally to the bridle.\",\n        \"details\": \"Realistic braided texture, natural hanging curves and subtle metallic connecting hardware.\"\n      },\n      \"saddle\": {\n        \"type\": \"Traditional dark brown leather riding saddle.\",\n        \"placement\": \"Partially visible near the upper-center edge of the photograph, resting on the horse's back.\",\n        \"saddle_pad\": \"Thick pale beige or cream-colored padded fabric beneath the saddle.\",\n        \"construction\": \"Layered weathered leather, curved saddle surfaces and several hanging riding straps.\",\n        \"details\": \"Realistic worn material texture, natural creases, rope loops and physically accurate placement.\"\n      }\n    },\n    \"interaction_with_subject\": {\n      \"description\": \"The woman gently rests her free hand flat against the side of the horse's upper neck.\",\n      \"hand_contact\": \"Natural palm-to-coat contact with softly curved fingers and subtle compression of the horse's short fur.\",\n      \"relative_position\": \"Horse stands immediately beside the woman, filling much of the left half of the image.\",\n      \"critical_requirement\": \"Preserve the exact calm lowered-head position, cream-colored coat, pale mane, traditional riding equipment and natural interaction between the woman and horse.\"\n    }\n  },\n  \"pose\": {\n    \"body_position\": \"Standing barefoot on fine beach sand beside the horse, upper body angled diagonally toward an elevated smartphone camera.\",\n    \"head_position\": \"Head raised naturally toward the overhead camera, with a subtle three-quarter facial angle.\",\n    \"chin\": \"Chin held comfortably upward relative to the steep camera perspective.\",\n    \"gaze\": \"Looking directly into the smartphone camera lens.\",\n    \"shoulders\": \"Naturally relaxed and asymmetrical due to the elevated selfie arm.\",\n    \"selfie_arm\": {\n      \"position\": \"Arm on the right side of the image extends diagonally upward and outward toward the smartphone.\",\n      \"visibility\": \"The upper arm and part of the forearm occupy much of the lower-right foreground before continuing outside the frame.\",\n      \"perspective\": \"Natural foreground enlargement caused by the close-range overhead smartphone position.\"\n    },\n    \"horse_contact_arm\": {\n      \"position\": \"Opposite arm extends naturally upward and toward the horse on the left side of the image.\",\n      \"elbow\": \"Bent gently at a relaxed angle.\",\n      \"hand\": \"Open palm resting gently against the side of the horse's neck.\",\n      \"fingers\": \"Naturally extended and slightly separated, following the contours of the horse's coat.\",\n      \"details\": \"Realistic finger positioning, delicate manicure and physically plausible contact with the animal.\"\n    },\n    \"torso\": \"Relaxed upright posture with a subtle natural rotation toward the camera.\",\n    \"legs\": \"Standing naturally on the sand, with much of the lower body visually foreshortened by the overhead camera angle.\",\n    \"feet\": \"One bare foot clearly visible near the lower-center edge, toes resting naturally against the fine sand.\",\n    \"overall_feeling\": \"Spontaneous intimate vacation selfie taken during a relaxed beach horseback-riding experience.\"\n  },\n  \"environment\": {\n    \"location\": \"Quiet sandy coastal beach immediately beside the ocean waterline.\",\n    \"beach\": {\n      \"material\": \"Fine natural pale beige sand.\",\n      \"colors\": \"Muted sandy cream, light taupe and subtle warm gray.\",\n      \"texture\": \"Highly realistic fine granular surface with scattered tiny darker mineral grains and subtle irregularities.\",\n      \"moisture\": \"Slightly damp compacted sand near the ocean, transitioning into lighter matte sand farther from the water.\",\n      \"placement\": \"Occupies most of the right side and lower background surrounding the woman and horse.\",\n      \"details\": \"Natural subtle depressions, faint footprints and authentic surface variation without excessive clutter.\"\n    },\n    \"ocean\": {\n      \"position\": \"Visible only across the upper portion of the photograph behind the horse.\",\n      \"water_color\": \"Muted translucent gray-green and soft blue-gray.\",\n      \"surface\": \"Shallow gently moving seawater with realistic small ripples.\",\n      \"wave\": \"Thin irregular breaking wave washing across the sand near the upper-right background.\",\n      \"seafoam\": \"Natural white seafoam forming delicate branching patterns and irregular curved edges.\",\n      \"shoreline\": \"Gently diagonal boundary between the shallow water and exposed sandy beach.\",\n      \"details\": \"Physically realistic water transparency, fine foam bubbles, natural reflections and subtle wet-sand transitions.\"\n    },\n    \"background_character\": {\n      \"sky\": \"Not visible due to the steep downward camera angle.\",\n      \"horizon\": \"Completely outside the frame.\",\n      \"architecture\": \"No buildings, hotels or artificial structures visible.\",\n      \"vegetation\": \"No palm trees or plants visible.\",\n      \"people\": \"No additional people visible.\",\n      \"objects\": \"No boats, umbrellas, vehicles or distracting beach equipment.\"\n    },\n    \"atmosphere\": \"Peaceful, understated coastal vacation environment with muted natural colors, gentle ocean waves and an authentic horseback-riding experience.\"\n  },\n  \"composition\": {\n    \"framing\": \"Tight vertical high-angle smartphone selfie showing the woman's face, upper body, partially visible lower body and bare foot alongside the horse's lowered head, neck and partially visible saddle.\",\n    \"subject_placement\": \"Woman positioned predominantly on the right side of the photograph, with her face occupying the central-right region.\",\n    \"horse_placement\": \"Horse occupies nearly the entire left half of the frame, with its neck extending from the upper-center edge and its lowered head reaching toward the lower-left foreground.\",\n    \"face_placement\": \"Woman's face centered approximately 61 percent across the image and 43 percent down from the top.\",\n    \"camera_angle\": \"Very steep elevated handheld smartphone angle looking diagonally downward toward both the woman and horse.\",\n    \"camera_distance\": \"Approximately 45-70 centimeters from the woman's face.\",\n    \"perspective\": \"Authentic close-range smartphone wide-angle perspective with natural foreshortening of the body and realistic foreground enlargement of the extended selfie arm.\",\n    \"foreground\": \"Woman's extended arm, light-pink bikini, damp highlighted hair, layered necklaces and the horse's lowered muzzle.\",\n    \"middle_ground\": \"Woman's face, supporting hand against the horse's neck, pale horse coat, mane, leather bridle and braided reins.\",\n    \"background\": \"Fine beige beach sand, shallow seawater, irregular white seafoam and partially visible riding saddle.\",\n    \"cropping\": \"The saddle extends beyond the upper boundary, portions of the horse's head and neck approach the left boundary, and the selfie arm exits the lower-right corner.\",\n    \"visual_structure\": \"Strong diagonal arrangement created by the horse's elongated neck and lowered head, the woman's extended selfie arm and the steep overhead camera perspective.\",\n    \"negative_space\": \"Open uninterrupted sandy beach visible primarily to the right of the horse and behind the woman's head.\",\n    \"depth_of_field\": \"Relatively deep natural smartphone focus, preserving detailed facial features, individual horse hairs, riding equipment, sand grains and ocean foam.\",\n    \"critical_requirement\": \"Preserve the exact steep overhead selfie perspective, original subject scale, horse placement and close diagonal composition. Do not replace the framing with an eye-level portrait or wide horseback-riding photograph.\"\n  },\n  \"lighting\": {\n    \"primary_source\": \"Soft diffused natural coastal daylight, likely filtered through light cloud cover.\",\n    \"secondary_source\": \"Subtle reflected ambient daylight bouncing naturally from the pale beach sand and cream-colored horse coat.\",\n    \"direction\": \"Broad illumination arriving from above and slightly from the upper-left side of the photograph.\",\n    \"quality\": \"Soft natural outdoor lighting with gentle shadow transitions, restrained highlights and realistic even illumination.\",\n    \"facial_lighting\": \"Soft neutral-warm daylight illuminates the forehead, eyes, cheeks, nose and lips without harsh direct sunlight.\",\n    \"skin_lighting\": \"Natural muted peach and warm beige highlights across the face, shoulders and arms, preserving realistic skin texture.\",\n    \"hair_lighting\": \"Subtle neutral daylight reflections across the separated damp blonde-highlighted strands, with darker shadows around the wet roots.\",\n    \"bikini_lighting\": \"Soft diffused illumination reveals the delicate pastel-pink fabric, realistic fine texture, narrow seams and natural rose-colored shadows.\",\n    \"horse_lighting\": \"Gentle natural daylight illuminates the pale cream coat and blonde mane, revealing fine individual hairs and subtle natural tonal variations.\",\n    \"tack_lighting\": \"Subdued natural reflections across the weathered leather, braided rope and small metallic hardware.\",\n    \"background_lighting\": \"Even soft daylight across the beige sand, shallow gray-green seawater and pale white seafoam.\",\n    \"shadow_behavior\": \"Soft realistic shadows beneath the woman's hair, chin and jewelry, alongside natural contact shadows around the horse's bridle and riding equipment.\",\n    \"exposure\": \"Balanced natural outdoor exposure with preserved facial detail, realistic animal coat texture and subtle environmental highlights.\",\n    \"white_balance\": \"Neutral daylight white balance with slightly warm skin tones, muted beige environmental colors and soft cool-gray ocean undertones.\",\n    \"critical_requirement\": \"Preserve the original soft diffused coastal daylight, natural exposure, muted color grading, skin coloration and realistic shadow placement. Recoloring the bikini must not introduce a pink color cast into the skin, horse, sand or surrounding ocean.\"\n  },\n  \"camera_settings\": {\n    \"device\": \"Modern premium smartphone front-facing camera.\",\n    \"capture_method\": \"Handheld steep high-angle arm's-length selfie.\",\n    \"focal_length_equivalent\": \"Approximately 24-26mm wide-angle lens.\",\n    \"aperture_equivalent\": \"Approximately f/2.2.\",\n    \"iso\": \"Low-to-moderate ISO appropriate for soft natural outdoor daylight.\",\n    \"shutter_speed\": \"Fast enough to preserve individual damp hair strands, fine horsehair, rope fibers and delicate ocean foam details.\",\n    \"focus\": \"Automatic smartphone focus prioritizing the woman's eyes and face while retaining recognizable detail across the nearby horse.\",\n    \"sharpness\": \"Natural smartphone-level detail with slight consumer-camera softness around very fine facial features.\",\n    \"dynamic_range\": \"Realistic smartphone dynamic range with restrained highlights, softly defined shadows and preserved pale horse-coat detail.\",\n    \"image_texture\": \"Subtle JPEG compression, fine digital texture and authentic smartphone computational photography.\",\n    \"resolution_character\": \"Authentic casually uploaded vacation selfie rather than pristine professional commercial photography.\",\n    \"processing\": \"Minimal automatic exposure and white-balance correction without excessive HDR, artificial portrait-mode background blur or aggressive skin smoothing.\"\n  },\n  \"color_grading\": {\n    \"style\": \"Natural muted coastal vacation smartphone photography with earthy neutral tones, soft daylight and an understated authentic beach aesthetic.\",\n    \"palette\": [\n      \"Warm light-tan skin tones\",\n      \"Soft peach and rosy facial undertones\",\n      \"Muted natural rose-pink lips\",\n      \"Medium ash-brown hair roots\",\n      \"Muted honey-blonde and beige-blonde hair highlights\",\n      \"Soft light pastel baby-pink bikini\",\n      \"Delicate blush-pink fabric highlights\",\n      \"Muted dusty-rose fabric shadows\",\n      \"Pale cream-colored horse coat\",\n      \"Soft ivory-blonde horse mane\",\n      \"Weathered dark brown leather riding equipment\",\n      \"Natural beige braided rope\",\n      \"Subtle gold-toned jewelry\",\n      \"Fine pale beige beach sand\",\n      \"Muted gray-green seawater\",\n      \"Soft natural white seafoam\"\n    ],\n    \"contrast\": \"Low-to-medium natural contrast with soft tonal transitions and restrained shadows.\",\n    \"saturation\": \"Moderately subdued natural saturation, preserving the earthy neutral environmental palette and delicate light-pink swimwear.\",\n    \"highlights\": \"Soft neutral-warm daylight highlights with realistic texture retention across the skin, hair, horse coat and sand.\",\n    \"shadows\": \"Muted warm-brown, taupe and soft neutral-gray shadows without crushed black tones.\",\n    \"skin_tones\": \"Natural warm light-tan complexion with balanced peach and rosy undertones, avoiding excessive orange saturation.\",\n    \"processing\": \"Minimal stylized editing, no cinematic LUT, no artificial film grain, no exaggerated HDR and no heavy beauty retouching.\",\n    \"critical_requirement\": \"Maintain the reference photograph's original overall color grading completely. Introduce light pastel pink exclusively into the original black bikini fabric, edging, straps and side ties.\"\n}",
+      "prompt_zh": "{\n  \"image_type\": \"超写实的高角度智能手机自拍，在沙滩上、一匹备好鞍的马旁边拍摄，真实的度假生活风摄影，柔和的自然日光，逼真的湿发，自然的皮肤质感，轻微的消费级相机处理痕迹。\",\n  \"aspect_ratio\": \"4:5 竖幅\",\n  \"subject\": {\n    \"description\": \"一位年轻成年女性，暖调浅小麦色皮肤，湿润的金色挑染头发，自然立体的女性面部特征，真实的身体比例，赤脚站在海边一匹浅奶白色的马旁边，从近距离俯拍角度自拍。\",\n    \"face\": {\n      \"shape\": \"柔和的修长鹅蛋脸，颧骨分明，下颌线缓缓收窄，下巴圆润。\",\n      \"eyes\": \"杏仁形浅灰绿色眼睛，带淡淡的蓝色底调，真实自然的眼神光，与高处的智能手机镜头直接对视。\",\n      \"eyebrows\": \"浓密的中等灰棕色眉毛，眉峰柔和分明，眉头内侧自然呈羽毛状。\",\n      \"nose\": \"精致的直鼻，鼻梁窄，鼻尖柔和圆润，有细微的自然日光高光。\",\n      \"lips\": \"丰满、形状自然的双唇，唇峰清晰，柔和的玫瑰粉色，带柔软的缎面光泽。\",\n      \"expression\": \"平静、从容、放松的表情，双唇轻闭，面部肌肉自然，柔和地直视镜头。\",\n      \"skin\": \"暖调浅小麦色肤色，带细微的蜜桃和玫瑰色底调，真实的毛孔、细小雀斑、自然的瑕疵和真实的色调变化。\",\n      \"facial_details\": \"自然的面部不对称，脸颊微微泛红，眼周有真实阴影，下颌线有细微的自然轮廓。\"\n    },\n    \"makeup\": {\n      \"style\": \"简约精致的海滩日妆容，清新自然的外观。\",\n      \"foundation\": \"非常轻薄、看起来自然的肤色遮盖，保留真实的皮肤纹理。\",\n      \"eyebrows\": \"修剪整齐的中棕色眉毛，带细微的化妆修饰。\",\n      \"eyelashes\": \"自然分明的深色睫毛，刷了薄薄的睫毛膏，略向外卷。\",\n      \"eyeshadow\": \"柔和的中性灰褐色和柔和的暖米色眼影。\",\n      \"eyeliner\": \"沿上眼线集中的细致深色勾勒。\",\n      \"blush\": \"脸颊上柔和自然的灰玫瑰色红晕。\",\n      \"lips\": \"柔和的玫瑰粉色唇釉，带细微的自然轮廓。\",\n      \"overall_finish\": \"清新、微微湿润的海滩日肤感，没有厚重修容、过度高光、人工美颜滤镜或过度修图。\"\n    },\n    \"hair\": {\n      \"base_color\": \"中等灰棕色和深金色的自然发根。\",\n      \"highlights\": \"明显的柔和蜂蜜金、米金和浅香槟金挑染。\",\n      \"length\": \"中长发，略低于肩膀。\",\n      \"texture\": \"自然波浪发，弯曲松散而不规则，湿润的发丝彼此分开。\",\n      \"condition\": \"明显湿透或湿润的海滩头发，暗示这位女性刚游过泳。\",\n      \"hairstyle\": \"随意地向后拢的发型，中分偏侧的不规则分缝，湿润的发根自然贴平。\",\n      \"face_framing\": \"几缕细细的湿润金色挑染发丝松散地垂落在额头、太阳穴、脸颊和脖子两侧。\",\n      \"left_side_in_image\": \"较窄的几缕湿发垂在脸颊旁和肩上。\",\n      \"right_side_in_image\": \"较厚的一束分开的湿润挑染发丝自然地垂在耳朵、脖子和肩膀周围。\",\n      \"details\": \"清晰可见的单根湿发丝，从深色到金色的真实颜色过渡，细微的自然毛躁，不规则的发丝分离，以及符合物理规律的湿润反光。\",\n      \"critical_requirement\": \"保留原本湿润、略显凌乱的金色挑染海滩发型。避免精致的沙龙卷发、过度蓬松、完全干燥的头发或人造假发质感。\"\n    }\n  },\n  \"clothing\": {\n    \"garment\": \"配套的浅粉彩色两件式比基尼，带精致的系带细节。\",\n    \"bikini_top\": {\n      \"type\": \"有结构感的比基尼上衣，弧形布料罩杯和细可调节肩带。\",\n      \"primary_color\": \"非常浅的粉彩色婴儿粉，带细腻的腮红底调。\",\n      \"color_reference\": \"#F4B8CF\",\n      \"construction\": \"两个柔和有型的弧形布料罩杯，带窄窄的装饰包边和精致的连接带。\",\n      \"neckline\": \"自然弯曲的领口，保留原黑色比基尼的形状和覆盖范围。\",\n      \"straps\": \"细细的同色浅粉色肩带，完全沿用原来的肩带位置。\",\n      \"edge_details\": \"沿着罩杯弧边的窄窄粉彩色滚边。\",\n      \"side_details\": \"精致的同色粉色系带自然地绕过躯干两侧，保留原来的多层肩带结构。\",\n      \"fabric\": \"光滑不透明的哑光弹性泳装面料，带真实的细针织纹理、精致缝线和自然弹性。\",\n      \"fit\": \"自然贴身的轮廓，保留原来的服装结构、覆盖范围和比例。\",\n      \"lighting_behavior\": \"在漫射的户外日光下有柔和的浅粉色高光，沿缝线和布料褶皱过渡为细微的灰玫瑰色阴影。\",\n      \"branding\": \"完全没有文字、标志、印刷图案和装饰性品牌标识。\",\n      \"critical_requirement\": \"把原来的黑色比基尼面料、包边和肩带换成柔和的浅粉彩色。保留原来比基尼的结构、领口、肩带粗细、缝线、形状、覆盖范围和贴合度，分毫不差。\"\n    },\n    \"bikini_bottom\": {\n      \"type\": \"配套的简约浅粉色侧系带比基尼下装。\",\n      \"primary_color\": \"与比基尼上衣相同的浅粉彩色婴儿粉。\",\n      \"construction\": \"简单的不透明泳装面料，配细可调节侧系带。\",\n      \"side_tie\": \"胯部自然系着一个小小的同色粉彩色蝴蝶结，系带末端精致地垂下。\",\n      \"fabric\": \"光滑的哑光弹性泳装面料，带真实的缝线、细微褶皱和真实的面料张力。\",\n      \"visibility\": \"从陡峭的俯拍自拍视角看，在照片下部偏中间的位置部分可见。\",\n      \"critical_requirement\": \"把原来的黑色比基尼下装和侧系带改成配套的浅粉彩色，不改变它们的结构或原来的覆盖范围。\"\n    },\n    \"global_clothing_instruction\": \"比基尼改色必须是唯一有意的服装改动。保持原来的设计，使用柔和细腻的浅粉色，而不是亮桃粉、霓虹粉或深洋红。\"\n  },\n  \"accessories\": {\n    \"necklaces\": {\n      \"short_necklace\": {\n        \"type\": \"精致的短款珠串项链。\",\n        \"design\": \"许多极小的深棕或黑色珠子与浅象牙白或金属色间隔珠交替排列。\",\n        \"placement\": \"自然地贴在颈根处。\",\n        \"details\": \"真实的单颗珠子形状、细微反光和自然垂坠。\"\n      },\n      \"long_necklace\": {\n        \"type\": \"极细的金色链条项链。\",\n        \"design\": \"简约精致的链条，中央有一个小小的低调金属装饰。\",\n        \"placement\": \"垂在较短的珠串项链下方一点。\",\n        \"details\": \"细微真实的金属反光，链条位置符合物理规律。\"\n      }\n    },\n    \"fingernails\": {\n      \"length\": \"中等长度的修整指甲。\",\n      \"shape\": \"柔和的杏仁形，指尖缓缓收窄。\",\n      \"color\": \"自然的浅裸粉色，带细微的象牙白底调。\",\n      \"finish\": \"光滑、略带光泽的表面，有真实的日光反射。\"\n    },\n    \"toenails\": {\n      \"color\": \"柔和的浅粉色或乳白色。\",\n      \"appearance\": \"自然、打理整齐的足部美甲。\",\n      \"visibility\": \"在照片下缘偏中间处的赤脚上可见。\"\n    },\n    \"other\": \"没有太阳镜、帽子、显眼的手镯、鞋或其他分散注意力的配饰。\"\n  },\n  \"horse\": {\n    \"description\": \"一匹体型高大、成年的浅奶白色马，安静地站在沙滩上的女性旁边，头轻轻低向地面。\",\n    \"coat\": {\n      \"primary_color\": \"暖调浅奶油色和浅沙米色。\",\n      \"secondary_colors\": \"脸部和口鼻周围有细微的浅灰、柔和灰褐和米白变化。\",\n      \"texture\": \"高度真实的短马毛，单根细毛清晰可见，毛发生长方向自然，有细微的色调变化。\",\n      \"facial_marking\": \"一道不规则的窄白色斑纹，沿脸部中央向下延伸到口鼻。\",\n      \"muzzle\": \"柔和的灰棕色口鼻，带浅色自然斑纹，真实的细胡须和解剖结构准确的鼻孔。\"\n    },\n    \"mane\": {\n      \"color\": \"浅奶油金色和柔和的象牙白。\",\n      \"texture\": \"自然粗硬的马鬃毛，发丝长而不规则。\",\n      \"placement\": \"松散地垂在颈上部和部分额头上。\",\n      \"details\": \"单根毛发清晰可见，自然的毛束分离，细微的翘毛和真实的质感。\"\n    },\n    \"ears\": {\n      \"position\": \"一只明显竖起的耳朵斜向照片中左方向伸出，另一只耳朵部分被遮挡或被裁切。\",\n      \"color\": \"外侧是浅奶油米色的短毛，内侧自然偏暗。\",\n      \"shape\": \"解剖结构准确的修长马耳，耳尖圆润微尖。\",\n      \"details\": \"细短的毛、真实的边缘质感和自然的朝向。\"\n    },\n    \"head\": {\n      \"position\": \"平静地低向沙地，占据画面左侧的大部分。\",\n      \"orientation\": \"从左上方的背景斜向下朝向左下方的前景。\",\n      \"eyes\": \"位置自然的深色马眼，被角度、鬃毛和笼头部分遮挡。\",\n      \"expression\": \"平静、放松的动物姿态，没有紧张或不安的迹象。\",\n      \"anatomy\": \"真实的马面部结构、修长的口鼻、自然的下颌轮廓和比例协调的脖子。\"\n    },\n    \"tack\": {\n      \"bridle\": {\n        \"material\": \"风化的深棕色皮革。\",\n        \"design\": \"传统马笼头，多条窄皮带宽沿着头部和脸颊的轮廓。\",\n        \"forehead_detail\": \"深色皮质额带上附着一个小小的圆形装饰金属徽章。\",\n        \"hardware\": \"低调的银色金属环、扣环和真实的固定点。\",\n        \"texture\": \"自然磨损的皮革纹理、细微的折痕和真实的户外使用痕迹。\"\n      },\n      \"rope_halter\": {\n        \"material\": \"粗厚的天然米色编织绳。\",\n        \"placement\": \"自然地绕过马的口鼻并绕到头部侧面。\",\n        \"details\": \"可见的扭转纤维、真实的绳结，贴着马毛的位置符合物理规律。\"\n      },\n      \"reins\": {\n        \"type\": \"编织绳缰绳与传统皮质骑乘带的组合。\",\n        \"colors\": \"柔和的粉色、奶油色、深棕色和黑色。\",\n        \"placement\": \"从马鞍区域沿马颈向下延伸，自然地连接笼头。\",\n        \"details\": \"真实的编织纹理、自然垂挂的弧线和细微的金属连接件。\"\n      },\n      \"saddle\": {\n        \"type\": \"传统深棕色皮质骑乘马鞍。\",\n        \"placement\": \"在照片上缘偏中间处部分可见，放在马背上。\",\n        \"saddle_pad\": \"马鞍下方厚实的浅米色或奶油色衬垫布。\",\n        \"construction\": \"层层叠叠的风化皮革、弧形马鞍表面和几条垂下的骑乘带。\",\n        \"details\": \"真实的磨损材质纹理、自然折痕、绳圈和符合物理规律的位置。\"\n      }\n    },\n    \"interaction_with_subject\": {\n      \"description\": \"女性把空着的那只手轻轻平贴在马颈上部的侧面。\",\n      \"hand_contact\": \"自然的手掌与马毛接触，手指柔和弯曲，马的短毛被轻微压下。\",\n      \"relative_position\": \"马紧挨着女性站立，占据画面左半部分的大部分。\",\n      \"critical_requirement\": \"保留完全相同的平静低头姿势、奶油色毛、浅色鬃毛、传统骑乘装备，以及女性与马之间的自然互动。\"\n    }\n  },\n  \"pose\": {\n    \"body_position\": \"赤脚站在细沙滩上，在马旁边，上半身斜向高处的智能手机镜头。\",\n    \"head_position\": \"头部自然抬向俯拍的镜头，面部略呈四分之三侧角度。\",\n    \"chin\": \"相对于陡峭的镜头视角，下巴自然地微微抬起。\",\n    \"gaze\": \"直视智能手机镜头。\",\n    \"shoulders\": \"自然放松，因举起自拍手臂而不对称。\",\n    \"selfie_arm\": {\n      \"position\": \"画面右侧的手臂斜向上并向外伸向智能手机。\",\n      \"visibility\": \"上臂和部分前臂占据右下前景的大部分，然后延伸出画面外。\",\n      \"perspective\": \"由近距离俯拍的智能手机位置造成的自然前景放大。\"\n    },\n    \"horse_contact_arm\": {\n      \"position\": \"另一只手臂自然地向上伸向画面左侧的马。\",\n      \"elbow\": \"以放松的角度轻轻弯曲。\",\n      \"hand\": \"张开的手掌轻轻贴在马颈侧面。\",\n      \"fingers\": \"自然伸展并略微分开，顺着马毛的轮廓。\",\n      \"details\": \"真实的手指位置、精致的美甲，与动物的接触符合物理规律。\"\n    },\n    \"torso\": \"放松的直立姿势，身体自然地略微转向镜头。\",\n    \"legs\": \"自然地站在沙地上，由于俯拍角度，下半身大部分在视觉上被缩短。\",\n    \"feet\": \"一只赤脚在下缘偏中间处清晰可见，脚趾自然地踩在细沙上。\",\n    \"overall_feeling\": \"在一次轻松的海滩骑马体验中随手拍下的、亲密的度假自拍。\"\n  },\n  \"environment\": {\n    \"location\": \"紧邻海浪线的安静沙滩海岸。\",\n    \"beach\": {\n      \"material\": \"细腻的天然浅米色沙子。\",\n      \"colors\": \"柔和的沙奶油色、浅灰褐色和细微的暖灰色。\",\n      \"texture\": \"高度真实的细颗粒表面，散布着细小的深色矿物颗粒和细微的不规则处。\",\n      \"moisture\": \"靠近海的地方是略湿的压实沙子，离水更远的地方过渡为较浅的哑光沙子。\",\n      \"placement\": \"占据右侧和下方背景的大部分，环绕着女性和马。\",\n      \"details\": \"自然的细微凹陷、淡淡的脚印和真实的表面变化，不过分杂乱。\"\n    },\n    \"ocean\": {\n      \"position\": \"只在照片上部、马的身后可见。\",\n      \"water_color\": \"柔和的半透明灰绿色和柔和的蓝灰色。\",\n      \"surface\": \"浅浅的、缓缓流动的海水，带真实的细小波纹。\",\n      \"wave\": \"右上背景附近一道细而形状不规则的碎浪冲上沙滩。\",\n      \"seafoam\": \"天然的白色海泡沫，形成精致的分支图案和不规则的弧形边缘。\",\n      \"shoreline\": \"浅水与露出的沙滩之间略呈斜线的分界。\",\n      \"details\": \"符合物理规律的水的透明度、细小的泡沫气泡、自然的反射和细微的湿沙过渡。\"\n    },\n    \"background_character\": {\n      \"sky\": \"由于陡峭的向下镜头角度，天空不可见。\",\n      \"horizon\": \"完全在画面之外。\",\n      \"architecture\": \"看不到建筑、酒店或人造结构。\",\n      \"vegetation\": \"看不到棕榈树或植物。\",\n      \"people\": \"看不到其他人。\",\n      \"objects\": \"没有船只、遮阳伞、车辆或分散注意力的海滩设备。\"\n    },\n    \"atmosphere\": \"宁静、低调的海滨度假环境，柔和的自然色彩、轻柔的海浪和真实的骑马体验。\"\n  },\n  \"composition\": {\n    \"framing\": \"紧凑的竖幅高角度智能手机自拍，展示女性的脸、上半身、部分可见的下半身和赤脚，以及马低垂的头、脖子和部分可见的马鞍。\",\n    \"subject_placement\": \"女性主要位于照片右侧，她的脸位于中右区域。\",\n    \"horse_placement\": \"马几乎占据画面的整个左半部分，脖子从上缘偏中间处延伸下来，低垂的头伸向左下前景。\",\n    \"face_placement\": \"女性的脸大约位于画面横向 61%、距顶部 43% 的位置。\",\n    \"camera_angle\": \"非常陡峭的高举手持智能手机角度，斜向下看向女性和马。\",\n    \"camera_distance\": \"距离女性面部约 45-70 厘米。\",\n    \"perspective\": \"真实的近距离智能手机广角透视，身体自然缩短，伸出的自拍手臂在前景中真实放大。\",\n    \"foreground\": \"女性伸出的手臂、浅粉色比基尼、湿润的挑染头发、叠戴的项链和马低垂的口鼻。\",\n    \"middle_ground\": \"女性的脸、扶在马颈上的手、浅色马毛、鬃毛、皮质笼头和编织缰绳。\",\n    \"background\": \"细腻的米色沙滩、浅海水、不规则的白色海泡沫和部分可见的骑乘马鞍。\",\n    \"cropping\": \"马鞍伸出上边缘，马的头部和脖子部分接近左边缘，自拍手臂从右下角伸出画面。\",\n    \"visual_structure\": \"由马修长的脖子和低垂的头、女性伸出的自拍手臂以及陡峭的俯拍视角构成的强烈对角线布局。\",\n    \"negative_space\": \"主要在马的右侧和女性头部后方可见的开阔、不被打断的沙滩。\",\n    \"depth_of_field\": \"智能手机相对较深的自然对焦，保留细致的面部特征、单根马毛、骑乘装备、沙粒和海泡沫。\",\n    \"critical_requirement\": \"保留完全相同的陡峭俯拍自拍视角、原来的主体比例、马的位置和近距离对角线构图。不要把取景换成平视人像或宽幅骑马照片。\"\n  },\n  \"lighting\": {\n    \"primary_source\": \"柔和漫射的天然海滨日光，可能透过薄云过滤。\",\n    \"secondary_source\": \"从浅色沙滩和奶油色马毛上自然反射的细微环境日光。\",\n    \"direction\": \"光线从上方、略偏照片左上方大面积照射过来。\",\n    \"quality\": \"柔和的天然户外光，阴影过渡柔和，高光克制，照明真实均匀。\",\n    \"facial_lighting\": \"柔和的中性偏暖日光照亮额头、眼睛、脸颊、鼻子和嘴唇，没有刺眼的直射阳光。\",\n    \"skin_lighting\": \"脸部、肩膀和手臂上自然柔和的蜜桃色和暖米色高光，保留真实的皮肤纹理。\",\n    \"hair_lighting\": \"分开的湿润金色挑染发丝上有细微的中性日光反射，湿润的发根周围有较深的阴影。\",\n    \"bikini_lighting\": \"柔和的漫射光显现出细腻的粉彩色面料、真实的细纹理、窄缝线和自然的玫瑰色阴影。\",\n    \"horse_lighting\": \"柔和的自然日光照亮浅奶油色毛和金色鬃毛，显现出单根细毛和细微的自然色调变化。\",\n    \"tack_lighting\": \"风化皮革、编织绳和小金属件上低调的自然反光。\",\n    \"background_lighting\": \"米色沙滩、浅灰绿色海水和浅白色海泡沫上均匀柔和的日光。\",\n    \"shadow_behavior\": \"女性的头发、下巴和首饰下方有柔和真实的阴影，马的笼头和骑乘装备周围有自然的接触阴影。\",\n    \"exposure\": \"均衡的自然户外曝光，保留面部细节、真实的动物毛发质感和细微的环境高光。\",\n    \"white_balance\": \"中性日光白平衡，肤色略暖，环境色为柔和的米色，海洋带柔和的冷灰底调。\",\n    \"critical_requirement\": \"保留原来柔和漫射的海滨日光、自然曝光、柔和的调色、肤色和真实的阴影位置。比基尼改色不得给皮肤、马、沙子或周围的海水带来粉色偏色。\"\n  },\n  \"camera_settings\": {\n    \"device\": \"现代高端智能手机前置摄像头。\",\n    \"capture_method\": \"手持、陡峭高角度、一臂距离的自拍。\",\n    \"focal_length_equivalent\": \"约 24-26mm 广角镜头。\",\n    \"aperture_equivalent\": \"约 f/2.2。\",\n    \"iso\": \"适合柔和自然户外日光的低到中等 ISO。\",\n    \"shutter_speed\": \"足够快，能保留单根湿发丝、细马毛、绳纤维和细腻的海泡沫细节。\",\n    \"focus\": \"智能手机自动对焦，优先对准女性的眼睛和脸，同时保留附近马身上可辨认的细节。\",\n    \"sharpness\": \"自然的智能手机级别细节，极细的面部特征周围略有消费级相机的柔化。\",\n    \"dynamic_range\": \"真实的智能手机动态范围，高光克制，阴影柔和分明，保留浅色马毛的细节。\",\n    \"image_texture\": \"轻微的 JPEG 压缩、细微的数字纹理和真实的智能手机计算摄影处理。\",\n    \"resolution_character\": \"真实的、随手上传的度假自拍，而不是完美无瑕的专业商业摄影。\",\n    \"processing\": \"最少的自动曝光和白平衡校正，没有过度 HDR、人工人像模式背景虚化或过度磨皮。\"\n  },\n  \"color_grading\": {\n    \"style\": \"自然柔和的海滨度假智能手机摄影，大地色系中性色调，柔和日光，低调真实的海滩美感。\",\n    \"palette\": [\n      \"暖调浅小麦色肤色\",\n      \"柔和的蜜桃色和玫瑰色面部底调\",\n      \"柔和自然的玫瑰粉唇色\",\n      \"中等灰棕色发根\",\n      \"柔和的蜂蜜金和米金色头发挑染\",\n      \"柔和的浅粉彩色婴儿粉比基尼\",\n      \"细腻的腮红粉色面料高光\",\n      \"柔和的灰玫瑰色面料阴影\",\n      \"浅奶油色马毛\",\n      \"柔和的象牙白金色马鬃\",\n      \"风化的深棕色皮质骑乘装备\",\n      \"天然米色编织绳\",\n      \"低调的金色首饰\",\n      \"细腻的浅米色沙滩\",\n      \"柔和的灰绿色海水\",\n      \"柔和自然的白色海泡沫\"\n    ],\n    \"contrast\": \"低到中等的自然对比度，色调过渡柔和，阴影克制。\",\n    \"saturation\": \"适度降低的自然饱和度，保留大地色系中性的环境色调和细腻的浅粉色泳装。\",\n    \"highlights\": \"柔和的中性偏暖日光高光，皮肤、头发、马毛和沙子上的纹理真实保留。\",\n    \"shadows\": \"柔和的暖棕色、灰褐色和柔和的中性灰阴影，没有死黑。\",\n    \"skin_tones\": \"自然的暖调浅小麦色肤色，蜜桃和玫瑰色底调均衡，避免过度的橙色饱和。\",\n    \"processing\": \"最少的风格化编辑，不用电影 LUT，不加人工胶片颗粒，不做夸张 HDR，不做重度美颜修图。\",\n    \"critical_requirement\": \"完整保留参考照片原来的整体调色。只在原来的黑色比基尼面料、包边、肩带和侧系带上引入浅粉彩色。\"\n  }\n}",
+      "original_note": "原文取自 @filipugc 帖子正文 “JSON prompt here:” 之后的 JSON，英文原文，逐字保留（含原文缺少 color_grading 闭合花括号的情况）。",
+      "template": "{\n  \"image_type\": \"{{画面类型与质感}}\",\n  \"aspect_ratio\": \"{{比例}}\",\n  \"subject\": { {{人物、五官、妆容、发型，末尾写 critical_requirement}} },\n  \"clothing\": { {{服装；唯一允许的改动写在 critical_requirement}} },\n  \"accessories\": { {{配饰}} },\n  \"pose\": { {{姿势}} },\n  \"environment\": { {{环境}} },\n  \"composition\": { {{构图，写明不得改变的取景}} },\n  \"lighting\": { {{光线，写明不得引入的偏色}} },\n  \"camera_settings\": { {{相机参数}} },\n  \"color_grading\": { {{调色与必须保留的原色}} }\n}",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "Nano Banana 3（帖子所述）",
+      "tags": [
+       "JSON 提示词",
+       "图像编辑",
+       "局部改色",
+       "参考图",
+       "关键要求"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C237",
+     "scenario": "I",
+     "title": "哥特圣诞浪漫人像：带权重的英文标签提示词，严格侧面、手指搭唇、天鹅绒燕尾服、酒红丝带、白玫瑰与冬青、纯黑背景与局部深红着色",
+     "url": "https://x.com/leftbypeace/status/2132459571071557929",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 271,
+      "bookmarks": 226,
+      "reposts": 33,
+      "quotes": 17,
+      "replies": 0
+     },
+     "report_source": null,
+     "entry": {
+      "id": "C237",
+      "key": "leftby_gothic",
+      "title": "哥特圣诞浪漫人像：带权重的英文标签提示词，严格侧面、手指搭唇、天鹅绒燕尾服、酒红丝带、白玫瑰与冬青、纯黑背景与局部深红着色",
+      "scenario": "I",
+      "scenario_name": "图像与图表",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/leftbypeace/status/2132459571071557929",
+       "author": "平和",
+       "handle": "@leftbypeace",
+       "post_time_cst": "2026-12-14 20:55",
+       "engagement_main": {
+        "likes": 271,
+        "bookmarks": 226,
+        "reposts": 33,
+        "quotes": 17,
+        "replies": 0
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条标签式图像提示词，展示了用数字权重控制重点的写法：“3::严格侧面视角……::”和“2.5::长酒红色丝带……::”分别加权构图姿态和道具花材。内容从景别、构图、姿态，到服装、道具、背景、光线、局部着色和留白，逐项列出；最后一行用四个抽象情绪词收束氛围。帖首注明“改変自由”（可自由修改）。",
+      "prompt_original": "upper body, landscape,3::strict side view, facing left, upright wrist, loosely curled fingers resting across lips, distant gaze::,black velvet tuxedo, white dress shirt, unfastened bow tie,2.5::long burgundy silk ribbons entwined around fingers, white roses and holly branches surrounding lower composition, scattered white petals::,solid pitch-black background, soft cool-toned lighting, selective crimson coloring, striking negative space,\ngothic Christmas romance, concealed affection, dangerous tenderness, decadent elegance",
+      "prompt_zh": "上半身，横构图，3::严格侧面视角，面朝左，手腕直立，松松蜷起的手指搭在唇边，目光望向远处::，黑色天鹅绒燕尾服，白色正装衬衫，解开的领结，2.5::缠绕在手指间的长酒红色丝带，构图下方环绕着白玫瑰和冬青枝，散落的白色花瓣::，纯黑色背景，柔和的冷色调光线，局部深红色着色，强烈的留白，\n哥特式圣诞浪漫，隐藏的爱意，危险的温柔，颓靡的优雅",
+      "original_note": "原文取自 @leftbypeace 帖子正文 “☑️ 改変自由” 之后的提示词，英文原文（含权重语法），逐字保留。",
+      "template": "{{景别}}, {{构图}},{{权重}}::{{视角与姿态}}::,{{服装}},{{权重}}::{{道具与花材}}::,{{背景}}, {{光线}}, {{着色}}, {{留白}},\n{{氛围关键词}}",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "图像生成模型（帖子未写明）",
+      "tags": [
+       "图像提示词",
+       "权重",
+       "哥特",
+       "圣诞",
+       "人像"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集自动入库（LiFaFa 2026-12-09 授权）"
+     }
+    },
+    {
+     "id": "C238",
+     "scenario": "E",
+     "title": "用 Blender 照片级重建 1860 年被毁前的圆明园：搜集文献图纸并尊重史实，1 分半 4K 漫游视频，开头表现时间回溯，子 Agent 判断真实摄影还是渲染并迭代到达标，交付工程与视频",
+     "url": "https://x.com/Khazix0918/status/2132291944424558742",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 314,
+      "bookmarks": 156,
+      "reposts": 29,
+      "quotes": 18,
+      "replies": 55
+     },
+     "report_source": "X 早报 2026-12-15 收录（每日采集未检索到，早报补录；原帖赞 314 过普通门槛）",
+     "entry": {
+      "id": "C238",
+      "key": "kazike_yuanmingyuan",
+      "title": "用 Blender 照片级重建 1860 年被毁前的圆明园：搜集文献图纸并尊重史实，1 分半 4K 漫游视频，开头表现时间回溯，子 Agent 判断真实摄影还是渲染并迭代到达标，交付工程与视频",
+      "scenario": "E",
+      "scenario_name": "代码生成视频",
+      "source": {
+       "type": "X 文章",
+       "url": "https://x.com/Khazix0918/status/2132291944424558742",
+       "author": "数字生命卡兹克",
+       "handle": "@Khazix0918",
+       "post_time_cst": "2026-12-14 09:49",
+       "engagement_main": {
+        "likes": 314,
+        "bookmarks": 156,
+        "reposts": 29,
+        "quotes": 18,
+        "replies": 55
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条历史场景重建的 Blender 视频提示词。目标明确：照片级重建 1860 年被毁前的圆明园，并要求搜集文献、图纸、地图、绘画和学术复原资料，“不能有任何的史实错误”；交付物是一段 1 分半的 4K 电影级漫游视频，开头要求有现状与时间回溯的电影感。第二段集中处理真实感：要求消除电子游戏感和廉价 CG 感，让多个独立子 Agent 分别看不同片段，判断是真实摄影还是计算机渲染并解释原因，按反馈反复修改渲染；停止条件是“子 Agent 已经很难区分”，通过测试前不要主动结束，并充分利用持续模式。最后规定交付完整的 Blender 工程和渲染视频。原帖赞 314，过普通门槛；同时被 X 早报 2026-12-15 收录。",
+      "prompt_original": "使用Blender，以照片级真实的质量，完整重建1860年被毁前的圆明园。尽可能搜集相关历史文献、建筑图纸、地图、绘画和学术复原资料，尊重史实，不能有任何的史实错误，精确还原当时的建筑、园林、水系、室内陈设及自然环境。最终目标制作一段1分半的4K电影级漫游视频，我希望最终效果仿佛真的有人带着现代电影摄影机穿越回了1860年的圆明园。开头有一个现状和往回穿越的那种电影和时间回溯感。\n极致追求建模、材质、光影和环境的真实感，彻底消除电子游戏感和廉价CG感。研究如何让场景更加真实，并付诸实践，重新渲染。启动多个独立的子Agent，将视频的不同片段交给它们，让它们判断画面是真实摄影还是计算机渲染，并解释原因。根据反馈不断修改、渲染、审查和迭代，直到子Agent已经很难区分这些画面与真实摄影。在通过子Agent的测试之前，不要主动结束任务，充分利用持续模式所提供的时间和计算资源。最终交付完整的Blender工程和渲染视频。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @Khazix0918 的 X 文章正文中引号「」内的提示词，去掉了外层引号，中文原文，逐字保留。该文章被 X 早报 2026-12-15 收录。",
+      "template": "使用Blender，以照片级真实的质量，完整重建{{年代}}的{{历史场景}}。尽可能搜集相关历史文献、建筑图纸、地图、绘画和学术复原资料，尊重史实，不能有任何的史实错误，精确还原当时的{{还原对象}}。最终目标制作一段{{时长}}的4K电影级漫游视频，我希望最终效果仿佛真的有人带着现代电影摄影机穿越回了{{年代}}的{{地点}}。{{开头要求}}\n极致追求建模、材质、光影和环境的真实感，彻底消除电子游戏感和廉价CG感。……启动多个独立的子Agent，将视频的不同片段交给它们，让它们判断画面是真实摄影还是计算机渲染，并解释原因。……在通过子Agent的测试之前，不要主动结束任务。最终交付完整的Blender工程和渲染视频。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": true,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "GPT-6.3 Astra（持续模式，作者所述）+ Blender",
+      "tags": [
+       "Blender",
+       "历史重建",
+       "圆明园",
+       "子 Agent 审查",
+       "持续模式"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-15 收录（每日采集未检索到，早报补录；原帖赞 314 过普通门槛）"
+     }
+    },
+    {
+     "id": "C239",
+     "scenario": "C",
+     "title": "方案定稿后交给 Fable 实施：主 Agent 只负责编排设计和验收，具体执行交给 opus 子 Agent，以节约成本",
+     "url": "https://x.com/dotey/status/2132331712168210781",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 181,
+      "bookmarks": 192,
+      "reposts": 14,
+      "quotes": 3,
+      "replies": 100
+     },
+     "report_source": "X 早报 2026-12-15 收录（早报补录；种子账号 @dotey，赞 181、收藏 192，过种子门槛）",
+     "entry": {
+      "id": "C239",
+      "key": "dotey_sub",
+      "title": "方案定稿后交给 Fable 实施：主 Agent 只负责编排设计和验收，具体执行交给 opus 子 Agent，以节约成本",
+      "scenario": "C",
+      "scenario_name": "Agent Harness",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/dotey/status/2132331712168210781",
+       "author": "宝玉",
+       "handle": "@dotey",
+       "post_time_cst": "2026-12-14 12:27",
+       "engagement_main": {
+        "likes": 181,
+        "bookmarks": 192,
+        "reposts": 14,
+        "quotes": 3,
+        "replies": 100
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一句很短但分工清楚的执行指令：方案定稿后要求“完整实施”，同时限定主 Agent 的职责是编排设计与验收，把具体执行交给 opus 子 Agent，作者说明这样可以节约成本。适合在强模型负责把关、便宜模型负责干活的协作方式里使用。原帖被 X 早报 2026-12-15 收录。",
+      "prompt_original": "按照方案完整实施，注意你的职责是编排设计和验收，具体执行让 opus subagent 去做",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @dotey 帖子正文中以引用符号 “>” 标出的第一句提示词，去掉了引用符号，中文原文。该帖被 X 早报 2026-12-15 收录。",
+      "template": "按照方案完整实施，注意你的职责是{{主 Agent 职责，如编排设计和验收}}，具体执行让 {{子 Agent 模型}} subagent 去做",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": true,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Fable 5.2 编排，opus 子 Agent 执行（作者所述）",
+      "tags": [
+       "子 Agent",
+       "职责分工",
+       "节约成本"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-15 收录（早报补录；种子账号 @dotey，赞 181、收藏 192，过种子门槛）"
+     }
+    },
+    {
+     "id": "C240",
+     "scenario": "B",
+     "title": "让 Agent 读取另一个 Claude Code Session 的上下文：只给出 Session 在任务列表中的名字，让 Agent 自己去找",
+     "url": "https://x.com/dotey/status/2132331712168210781",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 181,
+      "bookmarks": 192,
+      "reposts": 14,
+      "quotes": 3,
+      "replies": 100
+     },
+     "report_source": "X 早报 2026-12-15 收录（早报补录；种子账号 @dotey，赞 181、收藏 192，过种子门槛）",
+     "entry": {
+      "id": "C240",
+      "key": "dotey_session",
+      "title": "让 Agent 读取另一个 Claude Code Session 的上下文：只给出 Session 在任务列表中的名字，让 Agent 自己去找",
+      "scenario": "B",
+      "scenario_name": "Agent 委派",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/dotey/status/2132331712168210781",
+       "author": "宝玉",
+       "handle": "@dotey",
+       "post_time_cst": "2026-12-14 12:27",
+       "engagement_main": {
+        "likes": 181,
+        "bookmarks": 192,
+        "reposts": 14,
+        "quotes": 3,
+        "replies": 100
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "处理跨 Session 任务的一句话指令：不需要导出或复制对话，只把 Session 在列表中的名字填进占位符，让 Agent 自己去找并读取。作者把它与 Codex 的 deeplink 做法对照，说明这是 Claude Code 下的简便办法。原帖被 X 早报 2026-12-15 收录。",
+      "prompt_original": "Claude code 有一个 Session “【Session 在列表的名字】”，你读取一下",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @dotey 帖子正文中以引用符号 “>” 标出的第二句提示词，去掉了引用符号，中文原文。该帖被 X 早报 2026-12-15 收录。",
+      "template": "Claude code 有一个 Session “【{{Session 在列表的名字}}】”，你读取一下",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": true,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Claude Code（作者所述）",
+      "tags": [
+       "跨 Session",
+       "上下文",
+       "Claude Code"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-15 收录（早报补录；种子账号 @dotey，赞 181、收藏 192，过种子门槛）"
+     }
+    },
+    {
+     "id": "C241",
+     "scenario": "B",
+     "title": "让 Agent 写 Handoff 交接文档：交给另一个 Agent，确保它能从没做完的地方接手并快速了解上下文",
+     "url": "https://x.com/dotey/status/2132331712168210781",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 181,
+      "bookmarks": 192,
+      "reposts": 14,
+      "quotes": 3,
+      "replies": 100
+     },
+     "report_source": "X 早报 2026-12-15 收录（早报补录；种子账号 @dotey，赞 181、收藏 192，过种子门槛）",
+     "entry": {
+      "id": "C241",
+      "key": "dotey_handoff",
+      "title": "让 Agent 写 Handoff 交接文档：交给另一个 Agent，确保它能从没做完的地方接手并快速了解上下文",
+      "scenario": "B",
+      "scenario_name": "Agent 委派",
+      "source": {
+       "type": "X 帖子",
+       "url": "https://x.com/dotey/status/2132331712168210781",
+       "author": "宝玉",
+       "handle": "@dotey",
+       "post_time_cst": "2026-12-14 12:27",
+       "engagement_main": {
+        "likes": 181,
+        "bookmarks": 192,
+        "reposts": 14,
+        "quotes": 3,
+        "replies": 100
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一句话的交接提示词，写清了交接对象（另一个 Agent）和验收标准（能从没做完的地方接手、能快速了解上下文），适合在切换 Agent 或会话前使用。原帖被 X 早报 2026-12-15 收录。",
+      "prompt_original": "把你手头的任务写一个 Handoff 文档交接一下，我要交给另一个 Agent，确保它能从你没做完的地方接手，能快速了解上下文。",
+      "prompt_zh": "",
+      "zh_note": "原文为中文，无需翻译",
+      "original_note": "原文取自 @dotey 帖子正文中以引用符号 “>” 标出的第三句提示词，去掉了引用符号，中文原文。该帖被 X 早报 2026-12-15 收录。",
+      "template": "把你手头的任务写一个 Handoff 文档交接一下，我要交给{{接手方，如另一个 Agent}}，确保它能从你没做完的地方接手，能快速了解上下文。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "通用 Agent（作者提到 Claude App、Codex App 等）",
+      "tags": [
+       "交接文档",
+       "Handoff",
+       "上下文"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-15 收录（早报补录；种子账号 @dotey，赞 181、收藏 192，过种子门槛）"
+     }
+    },
+    {
+     "id": "C242",
+     "scenario": "G",
+     "title": "UI 打磨检查：在不同宽度、触控模拟和限速 3G 下用浏览器测试，修复看起来坏掉或感觉不对的地方，每处修复保存前后截图并最后总结",
+     "url": "https://x.com/emilkowalski/status/2132451577638044081",
+     "prompt_page_url": "https://aiforui.dev/prompts",
+     "engagement": {
+      "likes": 2189,
+      "bookmarks": 3510,
+      "reposts": 92,
+      "quotes": 15,
+      "replies": 33
+     },
+     "report_source": "X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）",
+     "entry": {
+      "id": "C242",
+      "key": "emil_polish",
+      "title": "UI 打磨检查：在不同宽度、触控模拟和限速 3G 下用浏览器测试，修复看起来坏掉或感觉不对的地方，每处修复保存前后截图并最后总结",
+      "scenario": "G",
+      "scenario_name": "HTML 与网页",
+      "source": {
+       "type": "网页",
+       "url": "https://x.com/emilkowalski/status/2132451577638044081",
+       "prompt_page_url": "https://aiforui.dev/prompts",
+       "author": "Emil Kowalski",
+       "handle": "@emilkowalski",
+       "post_time_cst": "2026-12-14 20:24",
+       "engagement_main": {
+        "likes": 2189,
+        "bookmarks": 3510,
+        "reposts": 92,
+        "quotes": 15,
+        "replies": 33
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一句式的 UI 打磨提示词，把测试条件写具体：不同宽度、触控模拟、限速 3G；修复范围是“看起来坏掉或感觉不对”；验收方式是每处修复都保存前后截图，最后给总结，方便人核对改动。",
+      "prompt_original": "Test this in the browser at different widths, with touch emulation, and on a throttled 3G connection. Fix anything that looks broken or feels off. Save a before and after screenshot for every fix and send me a summary afterwards.",
+      "prompt_zh": "在浏览器中以不同宽度、开启触控模拟、在限速的 3G 连接下测试它。修复任何看起来坏掉或感觉不对的地方。每处修复都保存前后截图，最后给我一份总结。",
+      "original_note": "原文取自 @emilkowalski 帖子链接的页面 https://aiforui.dev/prompts（页面标题 “Prompts for Building Better Interfaces”）第 01 条 “Polish pass”，该条在页面上标注作者为 @emilkowalski，英文原文，逐字保留。该帖与页面被 X 早报 2026-12-15 收录。",
+      "template": "在浏览器中以不同宽度、开启触控模拟、在限速的 3G 连接下测试{{页面}}。修复任何看起来坏掉或感觉不对的地方。每处修复都保存前后截图，最后给我一份总结。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "编码 Agent（页面说明适用于 Claude Code、Codex 和 Cursor）",
+      "tags": [
+       "UI 打磨",
+       "响应式",
+       "3G",
+       "前后截图"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）"
+     }
+    },
+    {
+     "id": "C243",
+     "scenario": "G",
+     "title": "修复布局偏移：慢速网络禁用缓存下按移动端和桌面端加载每个页面，记录字体、图片、数据到达和交互后的跳动，修原因不修症状，每处修复录前后对比视频",
+     "url": "https://x.com/emilkowalski/status/2132451577638044081",
+     "prompt_page_url": "https://aiforui.dev/prompts",
+     "engagement": {
+      "likes": 2189,
+      "bookmarks": 3510,
+      "reposts": 92,
+      "quotes": 15,
+      "replies": 33
+     },
+     "report_source": "X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）",
+     "entry": {
+      "id": "C243",
+      "key": "emil_shift",
+      "title": "修复布局偏移：慢速网络禁用缓存下按移动端和桌面端加载每个页面，记录字体、图片、数据到达和交互后的跳动，修原因不修症状，每处修复录前后对比视频",
+      "scenario": "G",
+      "scenario_name": "HTML 与网页",
+      "source": {
+       "type": "网页",
+       "url": "https://x.com/emilkowalski/status/2132451577638044081",
+       "prompt_page_url": "https://aiforui.dev/prompts",
+       "author": "Emil Kowalski",
+       "handle": "@emilkowalski",
+       "post_time_cst": "2026-12-14 20:24",
+       "engagement_main": {
+        "likes": 2189,
+        "bookmarks": 3510,
+        "reposts": 92,
+        "quotes": 15,
+        "replies": 33
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "针对布局偏移的完整排查与修复提示词。测试条件明确（慢速网络、禁用缓存、两种宽度）；要求记录的偏移类型举例具体，包括字体图片数据到达时的跳动、点击前移动的按钮、数字更新时宽度变化的文字；还要求走完主要流程检查交互后的偏移；修复原则是“修原因不修症状”，并列出预留空间、设置尺寸、等宽数字、骨架屏同尺寸等做法；验收要求每处修复录前后对比视频，并列出改了什么和为什么。",
+      "prompt_original": "Load every page in my app with a slow connection and cache disabled, at mobile and desktop widths.\nRecord every layout shift: content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates.\nThen click through the main flows and check for shifts after interaction too, not just on load. Fix the cause of each one, not the symptom. Reserve space, set dimensions, use tabular numbers, and keep skeletons the same size as the content they stand in for.\nRecord a before and after video of every fix so I can see the jump is gone, and send me a list of what you changed and why.",
+      "prompt_zh": "在慢速网络并禁用缓存的情况下，以移动端和桌面端宽度加载我应用中的每个页面。\n记录每一次布局偏移：字体、图片或数据到达时跳动的内容，在你点击之前移动的按钮，数字更新时宽度变化的文字。\n然后点击走完主要流程，检查交互之后是否也有偏移，而不只是加载时。修复每一处偏移的原因，而不是症状。预留空间、设置尺寸、使用等宽数字，并让骨架屏与它所替代的内容保持相同大小。\n为每处修复录制前后对比视频，让我看到跳动已经消失，并给我一份清单，说明你改了什么以及为什么。",
+      "original_note": "原文取自 @emilkowalski 帖子链接的页面 https://aiforui.dev/prompts（页面标题 “Prompts for Building Better Interfaces”）第 02 条 “Fix layout shift”，该条在页面上标注作者为 @emilkowalski，英文原文，逐字保留。该帖与页面被 X 早报 2026-12-15 收录。",
+      "template": "在慢速网络并禁用缓存的情况下，以移动端和桌面端宽度加载{{应用}}中的每个页面。\n记录每一次布局偏移：{{偏移类型}}\n然后点击走完主要流程，检查交互之后是否也有偏移。修复每一处偏移的原因，而不是症状。{{修复做法}}\n为每处修复录制前后对比视频，并给我一份清单，说明你改了什么以及为什么。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": true,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "编码 Agent（页面说明适用于 Claude Code、Codex 和 Cursor）",
+      "tags": [
+       "布局偏移",
+       "CLS",
+       "骨架屏",
+       "前后对比视频"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）"
+     }
+    },
+    {
+     "id": "C244",
+     "scenario": "G",
+     "title": "只用键盘测试应用的无障碍：Tab 遍历每个界面、打开并提交菜单弹窗表单，列出焦点消失、被困、跳过或不可见的位置，用真正的按钮、标签和可见焦点框修复",
+     "url": "https://x.com/emilkowalski/status/2132451577638044081",
+     "prompt_page_url": "https://aiforui.dev/prompts",
+     "engagement": {
+      "likes": 2189,
+      "bookmarks": 3510,
+      "reposts": 92,
+      "quotes": 15,
+      "replies": 33
+     },
+     "report_source": "X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）",
+     "entry": {
+      "id": "C244",
+      "key": "emil_keyboard",
+      "title": "只用键盘测试应用的无障碍：Tab 遍历每个界面、打开并提交菜单弹窗表单，列出焦点消失、被困、跳过或不可见的位置，用真正的按钮、标签和可见焦点框修复",
+      "scenario": "G",
+      "scenario_name": "HTML 与网页",
+      "source": {
+       "type": "网页",
+       "url": "https://x.com/emilkowalski/status/2132451577638044081",
+       "prompt_page_url": "https://aiforui.dev/prompts",
+       "author": "Emil Kowalski",
+       "handle": "@emilkowalski",
+       "post_time_cst": "2026-12-14 20:24",
+       "engagement_main": {
+        "likes": 2189,
+        "bookmarks": 3510,
+        "reposts": 92,
+        "quotes": 15,
+        "replies": 33
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条键盘无障碍检查提示词。测试方法是只用键盘走完每个界面和各类交互控件并提交；问题类型列得具体：焦点消失、被困、跳过控件、落在看不见的地方；修复方式限定为语义正确的做法（真正的按钮、标签、可见焦点框），并排除 tabindex 取巧和 div 点击处理。",
+      "prompt_original": "use this app with the keyboard only. tab through every screen, open every menu, modal and form, and submit each one without touching the mouse. list every spot where focus disappears, gets trapped, skips a control, or lands somewhere you can't see. fix each one with real buttons, labels and a visible focus ring, not tabindex hacks or click handlers on divs.",
+      "prompt_zh": "只用键盘使用这个应用。用 Tab 键遍历每个界面，打开每个菜单、弹窗和表单，并在不碰鼠标的情况下逐一提交。列出每一个焦点消失、被困住、跳过某个控件或落在看不见的地方的位置。用真正的按钮、标签和可见的焦点框修复每一处，不要用 tabindex 这类取巧做法，也不要在 div 上挂点击处理。",
+      "original_note": "原文取自 @emilkowalski 帖子链接的页面 https://aiforui.dev/prompts（页面标题 “Prompts for Building Better Interfaces”）第 04 条 “Keyboard only”，该条在页面上标注作者为 @MohakBajaj5，英文原文，逐字保留。该帖与页面被 X 早报 2026-12-15 收录。",
+      "template": "只用键盘使用{{应用}}。用 Tab 键遍历每个界面，打开每个菜单、弹窗和表单，并在不碰鼠标的情况下逐一提交。列出每一个焦点消失、被困住、跳过某个控件或落在看不见的地方的位置。用真正的按钮、标签和可见的焦点框修复每一处，不要用 tabindex 这类取巧做法，也不要在 div 上挂点击处理。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "编码 Agent（页面说明适用于 Claude Code、Codex 和 Cursor）",
+      "tags": [
+       "无障碍",
+       "键盘导航",
+       "焦点",
+       "可访问性"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）"
+     }
+    },
+    {
+     "id": "C245",
+     "scenario": "G",
+     "title": "按统一尺度重建界面：自己在 Chrome 打开每个页面截图，先列 5 个最大的层级与密度问题，定义间距尺度、字体尺度和最多 5 个颜色 token，只用这些重建，不用渐变，在 1440 与 390 宽度截图修正",
+     "url": "https://x.com/emilkowalski/status/2132451577638044081",
+     "prompt_page_url": "https://aiforui.dev/prompts",
+     "engagement": {
+      "likes": 2189,
+      "bookmarks": 3510,
+      "reposts": 92,
+      "quotes": 15,
+      "replies": 33
+     },
+     "report_source": "X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）",
+     "entry": {
+      "id": "C245",
+      "key": "emil_scale",
+      "title": "按统一尺度重建界面：自己在 Chrome 打开每个页面截图，先列 5 个最大的层级与密度问题，定义间距尺度、字体尺度和最多 5 个颜色 token，只用这些重建，不用渐变，在 1440 与 390 宽度截图修正",
+      "scenario": "G",
+      "scenario_name": "HTML 与网页",
+      "source": {
+       "type": "网页",
+       "url": "https://x.com/emilkowalski/status/2132451577638044081",
+       "prompt_page_url": "https://aiforui.dev/prompts",
+       "author": "Emil Kowalski",
+       "handle": "@emilkowalski",
+       "post_time_cst": "2026-12-14 20:24",
+       "engagement_main": {
+        "likes": 2189,
+        "bookmarks": 3510,
+        "reposts": 92,
+        "quotes": 15,
+        "replies": 33
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "用约束逼 Agent 整体考虑设计的界面重建提示词。先要求自己打开页面截图，而不是只读代码；先诊断再动手，列出 5 个最大的层级和密度问题；然后限定设计系统：间距尺度、字体尺度、最多 5 个颜色 token，并且只能用这些重建、不用渐变；最后在桌面 1440 和手机 390 两个宽度截图并修正。",
+      "prompt_original": "Run my app, open every page in Chrome yourself and screenshot it. List the 5 biggest hierarchy and density problems first. Then define a spacing scale, type scale and max 5 color tokens. Rebuild using only those. No gradients. Screenshot at 1440 and 390, fix what looks off",
+      "prompt_zh": "运行我的应用，自己在 Chrome 中打开每个页面并截图。先列出 5 个最大的层级和密度问题。然后定义一套间距尺度、字体尺度和最多 5 个颜色 token。只使用这些来重建。不要渐变。在 1440 和 390 宽度下截图，修复看起来不对的地方",
+      "original_note": "原文取自 @emilkowalski 帖子链接的页面 https://aiforui.dev/prompts（页面标题 “Prompts for Building Better Interfaces”）第 07 条 “Rebuild on a scale”，该条在页面上标注作者为 @Voxyz_ai，英文原文，逐字保留。该帖与页面被 X 早报 2026-12-15 收录。",
+      "template": "运行{{应用}}，自己在 Chrome 中打开每个页面并截图。先列出 5 个最大的层级和密度问题。然后定义一套间距尺度、字体尺度和最多 5 个颜色 token。只使用这些来重建。不要渐变。在 1440 和 390 宽度下截图，修复看起来不对的地方",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": true
+      },
+      "models": "编码 Agent（页面说明适用于 Claude Code、Codex 和 Cursor）",
+      "tags": [
+       "设计系统",
+       "间距尺度",
+       "字体尺度",
+       "颜色 token"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）"
+     }
+    },
+    {
+     "id": "C246",
+     "scenario": "G",
+     "title": "加快网页字体加载且不改变外观：不动 font-display 和后备字体，先测量字体体积，按实际使用的字符、字重和特性裁剪，拆成预加载核心文件与按需扩展文件，像素对比并报告前后字节数",
+     "url": "https://x.com/emilkowalski/status/2132451577638044081",
+     "prompt_page_url": "https://aiforui.dev/prompts",
+     "engagement": {
+      "likes": 2189,
+      "bookmarks": 3510,
+      "reposts": 92,
+      "quotes": 15,
+      "replies": 33
+     },
+     "report_source": "X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）",
+     "entry": {
+      "id": "C246",
+      "key": "emil_fonts",
+      "title": "加快网页字体加载且不改变外观：不动 font-display 和后备字体，先测量字体体积，按实际使用的字符、字重和特性裁剪，拆成预加载核心文件与按需扩展文件，像素对比并报告前后字节数",
+      "scenario": "G",
+      "scenario_name": "HTML 与网页",
+      "source": {
+       "type": "网页",
+       "url": "https://x.com/emilkowalski/status/2132451577638044081",
+       "prompt_page_url": "https://aiforui.dev/prompts",
+       "author": "Emil Kowalski",
+       "handle": "@emilkowalski",
+       "post_time_cst": "2026-12-14 20:24",
+       "engagement_main": {
+        "likes": 2189,
+        "bookmarks": 3510,
+        "reposts": 92,
+        "quotes": 15,
+        "replies": 33
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": false
+      },
+      "why_good": "一条带约束和验证步骤的性能优化提示词。目标同时要求“更快”和“外观不变”，并明确禁止改 font-display 和后备字体；流程先测量再动手；裁剪依据是网站实际使用的字符、字重、轴范围和 OpenType 特性；方案具体到拆成预加载的核心文件和按 unicode-range 按需加载的扩展文件；验证用前后像素对比并要求解释每一处可见差异；交付时按字体和页面报告前后字节数。",
+      "prompt_original": "Make this site's web fonts load faster without changing how anything looks. Don't touch font-display or the fallback fonts.\nMeasure first: the size of each font file and the font bytes each page loads. Then find out what the site actually uses, which characters, weights, axis ranges and OpenType features, and cut each font down to that.\nSplit each font into two files: a small core that gets preloaded, and an extended file behind unicode-range that only downloads when a page needs it.\nPixel-diff the pages before and after and explain every visible difference. When you're done, tell me the bytes before and after, per font and per page.",
+      "prompt_zh": "让这个网站的网页字体加载更快，同时不改变任何东西的外观。不要动 font-display 或后备字体。\n先测量：每个字体文件的大小，以及每个页面加载的字体字节数。然后弄清网站实际用到了什么，包括哪些字符、字重、轴范围和 OpenType 特性，并把每个字体裁剪到只用这些。\n把每个字体拆成两个文件：一个会被预加载的小型核心文件，以及一个放在 unicode-range 之后、只在页面需要时才下载的扩展文件。\n对修改前后的页面做像素差异对比，并解释每一处可见差异。完成后，告诉我每个字体和每个页面修改前后的字节数。",
+      "original_note": "原文取自 @emilkowalski 帖子链接的页面 https://aiforui.dev/prompts（页面标题 “Prompts for Building Better Interfaces”）第 12 条 “Faster web fonts”，该条在页面上标注作者为 @shuding，英文原文，逐字保留。该帖与页面被 X 早报 2026-12-15 收录。 页面注明完整版在原作者帖子中，这里收录的是页面上给出的版本。",
+      "template": "让{{网站}}的网页字体加载更快，同时不改变任何东西的外观。不要动 font-display 或后备字体。\n先测量：{{测量项}}\n然后弄清网站实际用到了什么，{{使用情况}}，并把每个字体裁剪到只用这些。\n把每个字体拆成两个文件：{{核心文件}}和{{按需扩展文件}}。\n对修改前后的页面做像素差异对比，并解释每一处可见差异。完成后，告诉我{{前后字节数}}。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": true,
+       "验收与停止条件": true,
+       "迭代": false
+      },
+      "models": "编码 Agent（页面说明适用于 Claude Code、Codex 和 Cursor）",
+      "tags": [
+       "网页字体",
+       "性能",
+       "子集化",
+       "像素对比"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-15 收录（早报补录；原帖赞 2189、收藏 3510，过普通门槛）"
+     }
+    },
+    {
+     "id": "C247",
+     "scenario": "I",
+     "title": "概念图提示词：被废弃的 1980 年代水上夜总会，粉色霓虹、水下灯光、镜面天花板、缓缓旋转的迪斯科球，绝对不要音乐",
+     "url": "https://x.com/Dimillian/status/2132459421989253364",
+     "prompt_page_url": null,
+     "engagement": {
+      "likes": 16,
+      "bookmarks": 5,
+      "reposts": 0,
+      "quotes": 0,
+      "replies": 1
+     },
+     "report_source": "X 早报 2026-12-15 补录（互动未达门槛，早报收录作为入选理由）",
+     "entry": {
+      "id": "C247",
+      "key": "dimillian_concept",
+      "title": "概念图提示词：被废弃的 1980 年代水上夜总会，粉色霓虹、水下灯光、镜面天花板、缓缓旋转的迪斯科球，绝对不要音乐",
+      "scenario": "I",
+      "scenario_name": "图像与图表",
+      "source": {
+       "type": "X 回复",
+       "url": "https://x.com/Dimillian/status/2132459421989253364",
+       "author": "Thomas Ricouard",
+       "handle": "@Dimillian",
+       "post_time_cst": "2026-12-14 20:55",
+       "engagement_main": {
+        "likes": 16,
+        "bookmarks": 5,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 1
+       },
+       "engagement_fetched": "2026-12-15 约 12:00–12:10（Asia/Shanghai）",
+       "prompt_in_reply": true
+      },
+      "why_good": "一条很短的概念图提示词，用五个具体视觉元素搭出场景：年代与场所、粉色霓虹、水下灯光、镜面天花板、缓缓旋转的迪斯科球；结尾“绝对不要音乐”是对概念氛围的反向限定。作者说明这是与模型来回讨论后用于 Imagen 生成概念图的提示词。互动未达门槛，因被 X 早报 2026-12-15 收录而入库。",
+      "prompt_original": "An abandoned 1980s aquatic nightclub. Pink neon, underwater lighting, mirrored ceilings, a slowly rotating disco ball. Absolutely no music.",
+      "prompt_zh": "一家被废弃的 1980 年代水上夜总会。粉色霓虹灯，水下灯光，镜面天花板，一个缓缓旋转的迪斯科球。绝对不要音乐。",
+      "original_note": "原文取自 @Dimillian 回复 2132459421989253364 中引号内的提示词，去掉了外层引号，英文原文，逐字保留。该回复被 X 早报 2026-12-15 收录。",
+      "template": "一家{{状态}}的 {{年代}} {{场所}}。{{灯光元素}}，{{环境灯光}}，{{天花板}}，{{动态元素}}。绝对不要{{排除项}}。",
+      "anatomy": {
+       "目标": true,
+       "背景与动机": false,
+       "角色": false,
+       "指令与约束": true,
+       "输入材料": false,
+       "示例": false,
+       "输出格式": false,
+       "验收与停止条件": false,
+       "迭代": false
+      },
+      "models": "Imagen（作者所述）",
+      "tags": [
+       "概念图",
+       "场景氛围",
+       "Imagen"
+      ],
+      "status": "已入库",
+      "first_seen": "2026-12-15",
+      "review_date": "2027-03-15",
+      "filed_at": "2026-12-15",
+      "filed_by": "每日采集·早报补录自动入库（LiFaFa 2026-12-09 授权直接入库；早报收录作为入选理由）",
+      "report_source": "X 早报 2026-12-15 补录（互动未达门槛，早报收录作为入选理由）"
+     }
+    }
+   ],
+   "watch_pool": [
+    {
+     "id": "2131537686666400020",
+     "url": "https://x.com/SophieNavarrett/status/2131537686666400020",
+     "handle": "@SophieNavarrett",
+     "likes": 49,
+     "bookmarks": 74,
+     "note": "@SophieNavarrett 的 X 文章《The AI UGC Ad Playbook》，含 11 个代码块的 UGC 广告提示词，互动未达门槛"
+    },
+    {
+     "id": "2132163749146476565",
+     "url": "https://x.com/Y0urDumble/status/2132163749146476565",
+     "handle": "@Y0urDumble",
+     "likes": 26,
+     "bookmarks": 44,
+     "note": "@Y0urDumble 的 X 文章，动效工作室教程（含代码块提示词），互动未达门槛"
+    },
+    {
+     "id": "2124864502290153822",
+     "url": "https://x.com/mintzdev/status/2124864502290153822",
+     "handle": "@mintzdev",
+     "likes": 44,
+     "bookmarks": 47,
+     "note": "@mintzdev 的 X 文章《Top 5 Grok Bot Settings Most People Never Touch》，含设置类代码块，互动未达门槛"
+    },
+    {
+     "id": "2129533730616131765",
+     "url": "https://x.com/7998l201/status/2129533730616131765",
+     "handle": "@7998l201",
+     "likes": 45,
+     "bookmarks": 125,
+     "note": "@7998l201 的 X 文章，AI 音乐与 MV 工作流，含几条较短的中文流程提示词（封面、改歌词、MV 拼接、趋势小结等），互动过门槛，但多为单步短指令，今日未入库，留待周清理评估"
+    },
+    {
+     "id": "2131674494624223651",
+     "url": "https://x.com/Lummox_eth/status/2131674494624223651",
+     "handle": "@Lummox_eth",
+     "likes": 48,
+     "bookmarks": 100,
+     "note": "@Lummox_eth 的 X 文章《How to Build a One-Person Company With GPT-6.3 Astra》，含跟进队列、录音复盘、游戏测试等短提示词，互动过门槛，今日未入库，留待周清理评估"
+    }
+   ],
+   "resource_index": [
+    {
+     "id": "2132557293476823050",
+     "url": "https://x.com/OpenAI/status/2132557293476823050",
+     "handle": "@OpenAI",
+     "likes": 78944,
+     "bookmarks": 30144,
+     "note": "@OpenAI 发布 Skydive（用语音或文字操作电脑），产品发布帖，无提示词原文"
+    },
+    {
+     "id": "2131059947295162769",
+     "url": "https://x.com/Thefishermanm/status/2131059947295162769",
+     "handle": "@Thefishermanm",
+     "likes": 12498,
+     "bookmarks": 28791,
+     "note": "@Thefishermanm 的葡萄牙语 X 文章《Os 7 Níveis da Realidade》，随笔长文，无提示词原文"
+    },
+    {
+     "id": "2132327486491156502",
+     "url": "https://x.com/alexmichael/status/2132327486491156502",
+     "handle": "@alexmichael",
+     "likes": 52917,
+     "bookmarks": 10284,
+     "note": "@alexmichael 展示 xQc 录下翻滚动作让 Codex 放进游戏，演示帖，无提示词原文（X 早报 2026-12-15 收录）"
+    },
+    {
+     "id": "2131697656246468618",
+     "url": "https://x.com/venkatofl/status/2131697656246468618",
+     "handle": "@venkatofl",
+     "likes": 3161,
+     "bookmarks": 6708,
+     "note": "@venkatofl “Apple Users, thank me later”，正文只有链接，无提示词原文"
+    },
+    {
+     "id": "2132490420454326661",
+     "url": "https://x.com/higgsfield/status/2132490420454326661",
+     "handle": "@higgsfield",
+     "likes": 7134,
+     "bookmarks": 4594,
+     "note": "@higgsfield 宣布 Kling 4.5 Preview 上线，产品发布帖，无提示词原文"
+    },
+    {
+     "id": "2131927585131204769",
+     "url": "https://x.com/guochen622/status/2131927585131204769",
+     "handle": "@guochen622",
+     "likes": 1975,
+     "bookmarks": 2455,
+     "note": "@guochen622 介绍 GitHub 开源项目 GPT-code-video-skills（反向拆解视频），工具介绍，无提示词原文"
+    },
+    {
+     "id": "2132540568379220366",
+     "url": "https://x.com/DoctorYev/status/2132540568379220366",
+     "handle": "@DoctorYev",
+     "likes": 5798,
+     "bookmarks": 2407,
+     "note": "@DoctorYev 关于 GPT-6.3 Astra 的调侃帖，无提示词原文"
+    },
+    {
+     "id": "2132537083780825269",
+     "url": "https://x.com/ChatGPT/status/2132537083780825269",
+     "handle": "@ChatGPT",
+     "likes": 9213,
+     "bookmarks": 1612,
+     "note": "@ChatGPT 宣布 Chat 与 Work 合并，产品公告，无提示词原文"
+    },
+    {
+     "id": "2132533275318976613",
+     "url": "https://x.com/Rezztro/status/2132533275318976613",
+     "handle": "@Rezztro",
+     "likes": 17527,
+     "bookmarks": 1599,
+     "note": "@Rezztro 评论 Epic Games，观点帖，无提示词原文"
+    },
+    {
+     "id": "2131652383440605475",
+     "url": "https://x.com/leolindaily/status/2131652383440605475",
+     "handle": "@leolindaily",
+     "likes": 1406,
+     "bookmarks": 1285,
+     "note": "@leolindaily 展示 GPT-6.3 做三维场景，演示帖，无提示词原文"
+    },
+    {
+     "id": "2132375040956002306",
+     "url": "https://x.com/drahirt/status/2132375040956002306",
+     "handle": "@drahirt",
+     "likes": 4529,
+     "bookmarks": 989,
+     "note": "@drahirt 转述 xQc 让 Astra 故意“幻觉”改进游戏，演示帖，无提示词原文"
+    },
+    {
+     "id": "2132274395163066497",
+     "url": "https://x.com/dnapway/status/2132274395163066497",
+     "handle": "@dnapway",
+     "likes": 3238,
+     "bookmarks": 848,
+     "note": "@dnapway 转述 xQc 谈非技术背景做 vibe coding 的优势，观点帖，无提示词原文"
+    },
+    {
+     "id": "2132100460861628887",
+     "url": "https://x.com/just_nikhil01/status/2132100460861628887",
+     "handle": "@just_nikhil01",
+     "likes": 3164,
+     "bookmarks": 810,
+     "note": "@just_nikhil01 展示用 Astra 6.3 做的发布视频，演示帖，无提示词原文"
+    },
+    {
+     "id": "2131557737171710122",
+     "url": "https://x.com/edinsoncode/status/2131557737171710122",
+     "handle": "@edinsoncode",
+     "likes": 397,
+     "bookmarks": 602,
+     "note": "@edinsoncode 的 X 文章，远程岗位招聘清单，与提示词无关"
+    },
+    {
+     "id": "2132489260481613928",
+     "url": "https://x.com/Kling_ai/status/2132489260481613928",
+     "handle": "@Kling_ai",
+     "likes": 2234,
+     "bookmarks": 532,
+     "note": "@Kling_ai 发布 Kling 4.5 Preview，产品发布帖，无提示词原文"
+    },
+    {
+     "id": "2132585173674037528",
+     "url": "https://x.com/tomgreenwald/status/2132585173674037528",
+     "handle": "@tomgreenwald",
+     "likes": 614,
+     "bookmarks": 525,
+     "note": "@tomgreenwald 介绍 Magnitude 本地运行 DeepSeek V4.1 Flash，工具介绍，无提示词原文"
+    },
+    {
+     "id": "2132560336159129741",
+     "url": "https://x.com/AravSrinivas/status/2132560336159129741",
+     "handle": "@AravSrinivas",
+     "likes": 507,
+     "bookmarks": 498,
+     "note": "@AravSrinivas 谈模型路由研究，观点帖，无提示词原文"
+    },
+    {
+     "id": "2129951507969892583",
+     "url": "https://x.com/yukangchen_/status/2129951507969892583",
+     "handle": "@yukangchen_",
+     "likes": 347,
+     "bookmarks": 773,
+     "note": "@yukangchen_ 开源 nanolize（把仓库重写成精简版），工具介绍，无提示词原文"
+    },
+    {
+     "id": "2132120363018399807",
+     "url": "https://x.com/rvaniaaaa/status/2132120363018399807",
+     "handle": "@rvaniaaaa",
+     "likes": 190,
+     "bookmarks": 310,
+     "note": "@rvaniaaaa 引用 Sam Altman 谈提示词的话并推荐资源，无提示词原文"
+    },
+    {
+     "id": "2132267315928674490",
+     "url": "https://x.com/vishalvinjapuri/status/2132267315928674490",
+     "handle": "@vishalvinjapuri",
+     "likes": 476,
+     "bookmarks": 134,
+     "note": "@vishalvinjapuri xQc 片段，无提示词原文"
+    },
+    {
+     "id": "2132271957051916341",
+     "url": "https://x.com/Artsvisiongb/status/2132271957051916341",
+     "handle": "@Artsvisiongb",
+     "likes": 352,
+     "bookmarks": 167,
+     "note": "@Artsvisiongb 展示 Kling 4.5 动作视频，演示帖，无提示词原文"
+    },
+    {
+     "id": "2132277146353860683",
+     "url": "https://x.com/simonw/status/2132277146353860683",
+     "handle": "@simonw",
+     "likes": 345,
+     "bookmarks": 317,
+     "note": "@simonw 介绍 shot-scraper video 工具视频，工具介绍，无提示词原文"
+    },
+    {
+     "id": "2132385239360278901",
+     "url": "https://x.com/lwssfxhj/status/2132385239360278901",
+     "handle": "@lwssfxhj",
+     "likes": 54,
+     "bookmarks": 100,
+     "note": "@lwssfxhj 介绍给 Muse 安装的 4 个开源 Skill，Skill 清单，帖内无提示词原文"
+    },
+    {
+     "id": "2132519915836088373",
+     "url": "https://x.com/Dimillian/status/2132519915836088373",
+     "handle": "@Dimillian",
+     "likes": 530,
+     "bookmarks": 343,
+     "note": "@Dimillian 展示《La Nocturne》可在浏览器游玩，演示帖，无提示词原文"
+    },
+    {
+     "id": "2132532523557122376",
+     "url": "https://x.com/dotey/status/2132532523557122376",
+     "handle": "@dotey",
+     "likes": 54,
+     "bookmarks": 57,
+     "note": "@dotey 介绍《Afterlight》并附 Dimillian 提示词的中文译文；开场提示词已入库 C216，三条修正提示词此前决定不入库，本次不重复"
+    },
+    {
+     "id": "2132541837277598174",
+     "url": "https://x.com/dotey/status/2132541837277598174",
+     "handle": "@dotey",
+     "likes": 134,
+     "bookmarks": 124,
+     "note": "@dotey 介绍 Google 新版 Gemini agent，新闻帖，无提示词原文"
+    },
+    {
+     "id": "2132560093267014005",
+     "url": "https://x.com/minordissent/status/2132560093267014005",
+     "handle": "@minordissent",
+     "likes": 318,
+     "bookmarks": 208,
+     "note": "@minordissent 人生建议，与提示词无关"
+    },
+    {
+     "id": "2132592888940843207",
+     "url": "https://x.com/0xCodez/status/2132592888940843207",
+     "handle": "@0xCodez",
+     "likes": 59,
+     "bookmarks": 126,
+     "note": "@0xCodez 称“把这条提示词发给你的 GPT-6.3 Astra”，但提示词原文不在正文、作者回复或引用帖文字中（疑在视频或图片里），无文字原文"
+    },
+    {
+     "id": "2132644262395461714",
+     "url": "https://x.com/Awk20000/status/2132644262395461714",
+     "handle": "@Awk20000",
+     "likes": 3515,
+     "bookmarks": 247,
+     "note": "@Awk20000 展示 Asmongold 玩 AI 游戏，演示帖，无提示词原文"
+    },
+    {
+     "id": "2132644775132020982",
+     "url": "https://x.com/OpenAIDevs/status/2132644775132020982",
+     "handle": "@OpenAIDevs",
+     "likes": 376,
+     "bookmarks": 185,
+     "note": "@OpenAIDevs 的 X 文章《GPT-6.3 Astra: Community Builds》，社区作品汇总，无提示词原文"
+    },
+    {
+     "id": "2131752013050282068",
+     "url": "https://x.com/zhouluobo/status/2131752013050282068",
+     "handle": "@zhouluobo",
+     "likes": 81,
+     "bookmarks": 140,
+     "note": "@zhouluobo 的 X 文章《快收藏，火爆全网的10条GPT-6.3 Astra提示词》，汇编他人提示词：迁移审计提示词已入库 C204（另见 C121），清明上河图 C081、巴黎地铁 C065、GPU 渲染器 C084 已入库；苏特罗浴场、巡洋舰建模、卡通星球、夜间投研 “You are the Astra desk”、发布片初剪等未能追溯到原始作者帖，汇编转述不作原文入库"
+    },
+    {
+     "id": "2131479953959256303",
+     "url": "https://x.com/NFT_Chen/status/2131479953959256303",
+     "handle": "@NFT_Chen",
+     "likes": 40,
+     "bookmarks": 17,
+     "note": "@NFT_Chen 转述苏特罗浴场复原的两段提示词，属二手转述，未找到原始作者帖，不入库"
+    },
+    {
+     "id": "2132327938427425201",
+     "url": "https://x.com/thsottiaux/status/2132327938427425201",
+     "handle": "@thsottiaux",
+     "likes": 20902,
+     "bookmarks": 11662,
+     "note": "Tibo 回复 xQc：在 Codex 里运行 “change my system settings to allow 128 subagents and to use persistent mode”，属设置命令，不是提示词；@Voxyz_ai 帖 2132359897559765385 转述同一设置及追加 AGENTS.md 规则的说明（X 早报 2026-12-15 收录）"
+    },
+    {
+     "id": "2132359897559765385",
+     "url": "https://x.com/Voxyz_ai/status/2132359897559765385",
+     "handle": "@Voxyz_ai",
+     "likes": 56,
+     "bookmarks": 99,
+     "note": "@Voxyz_ai 转述 Codex 负责人给的 128 子代理设置命令及追加全局 AGENTS.md 规则的操作说明，属设置与配置操作；种子账号，赞 56、收藏 99，过种子门槛"
+    },
+    {
+     "id": "2132042779513798883",
+     "url": "https://x.com/op7418/status/2132042779513798883",
+     "handle": "@op7418",
+     "likes": 45,
+     "bookmarks": 62,
+     "note": "@op7418 提示大家提示词汇总在其文章里，帖内只有链接，无提示词原文"
+    }
+   ],
+   "excluded": [
+    {
+     "id": "2132499277264105716",
+     "reason": "隐私风险类，本地正文已清除，只留 ID"
+    },
+    {
+     "id": "2132156440534270400",
+     "reason": "隐私风险类（X 早报 2026-12-15 收录），本地正文已清除，只留 ID"
+    },
+    {
+     "id": "2132136461906645112",
+     "reason": "越狱/绕过安全类，本地正文已清除，只留 ID"
+    },
+    {
+     "id": "2132531730540310618",
+     "reason": "越狱/绕过安全类，本地正文已清除，只留 ID"
+    }
+   ],
+   "reports_check": "已核对 X 早报 2026-12-15（本地 /workspace/x-zaobao/briefs/2026-12-15.json 与归档全文）；没有更新的早报。/workspace/x-zaobao/weekly/ 仍只有 src-08..src-11，无新周报。补录 C238–C247。",
+   "notes": "24 条新入库来自 10 个原帖/页面。场景 J 新建场景文件。未遇到 429。"
+  }
+ ]
+}

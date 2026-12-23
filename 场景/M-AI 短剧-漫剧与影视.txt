@@ -1,6 +1,6 @@
 # M AI 短剧 / 漫剧与影视
 
-共 7 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
+共 17 条 · 状态：已入库（2026-12-09，LiFaFa 批准）
 
 ## C040 · AI 萌宠短剧四段流水线：爆款拆解＋编导分镜 → 角色三视图 → 批量分镜图 → 图生视频模板
 
@@ -8,7 +8,8 @@
 - 链接：https://x.com/RachidSettas/status/2126884041160872136
 - 提示词所在回复：https://x.com/RachidSettas/status/2126884045661389121 https://x.com/RachidSettas/status/2126884048119210473 https://x.com/RachidSettas/status/2126884050782539956 https://x.com/RachidSettas/status/2126884053391462537
 - 发布时间：2026-11-29 11:40（Asia/Shanghai）
-- 互动快照：主帖 赞 724 · 收藏 557 · 转 90；提示词所在回复 赞 15 · 收藏 16
+- 互动快照：主帖 赞 737 · 收藏 568 · 转 95 · 引用 6 · 回复 39；提示词所在回复 赞 15 · 收藏 16 · 转 0 · 引用 0 · 回复 1（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：M AI 短剧 / 漫剧与影视
 
 **好在哪里**：把一条短剧拆成四个可接力的提示词：先拆参考视频的钩子和镜头语言并产出 12～20 个分镜，再用三视图锁定角色，然后按分镜逐张出图、最后图生视频。每段都写明角色一致性的不变量（毛发花纹、五官、服装、配饰）和禁止项（变脸、肢体畸形），并把输入素材用【】占位，适合直接复用。
@@ -202,7 +203,8 @@
 - 链接：https://x.com/daodao166888/status/2125822804449001583
 - 提示词所在回复：https://x.com/daodao166888/status/2125822965204046285
 - 发布时间：2026-11-26 13:23（Asia/Shanghai）
-- 互动快照：主帖 赞 156 · 收藏 202 · 转 22；提示词所在回复 赞 3 · 收藏 8
+- 互动快照：主帖 赞 156 · 收藏 200 · 转 22 · 引用 3 · 回复 12；提示词所在回复 赞 3 · 收藏 8 · 转 0 · 引用 0 · 回复 0（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：M AI 短剧 / 漫剧与影视
 
 **好在哪里**：四段提示词按制作顺序排好：角色设定先固定外观，选题要求能撑起 8—15 分钟剧情，脚本给出八步剧情结构和第二人称视角，分镜段要求逐镜输出生图/图生视频提示词。每段都有角色（“你是一位…”）、编号要求和输出格式，是一套完整的剧情动画生产模板。
@@ -328,7 +330,8 @@
 - 链接：https://x.com/minchoi/status/2127074843183194613
 - 提示词所在回复：https://x.com/minchoi/status/2127074851449921832
 - 发布时间：2026-11-30 00:18（Asia/Shanghai）
-- 互动快照：主帖 赞 278 · 收藏 145 · 转 19；提示词所在回复 赞 3 · 收藏 2
+- 互动快照：主帖 赞 277 · 收藏 145 · 转 20 · 引用 9 · 回复 49；提示词所在回复 赞 3 · 收藏 2 · 转 0 · 引用 0 · 回复 1（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：M AI 短剧 / 漫剧与影视
 
 **好在哪里**：一个场景拆成 5 个镜头，每个镜头都按 [CAM] 机位、[ACTION] 动作、[AUDIO] 对白与音效三栏写，时间码精确到秒；还要求先做角色和场景素材并给人看，再生成视频。后面两段是把同一场戏按 0-12 秒、12-20 秒拆给视频模型的成片提示词，并给角色写了声音属性。有“排除/不要”清单，约束清楚。
@@ -442,6 +445,7 @@ DO NOT: {{禁止项}}
 - 链接：https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：M AI 短剧 / 漫剧与影视
 
 **好在哪里**：用时间戳把 8 秒切成 4 个 2 秒镜头，每段写景别/机位（背后中景、反打、跟拍、高角度升降）和动作，部分段加音效和情绪。角色外观在第一段交代后，后面各段沿用同一称呼，保证跨镜头一致。是“单次生成里做多镜头叙事”的官方示范。
@@ -498,6 +502,7 @@ DO NOT: {{禁止项}}
 - 链接：https://kling.ai/quickstart/klingai-video-3-model-user-guide
 - 发布时间：读取于 2026-12-09，页面未显示发布时间
 - 互动快照：官方文档，无互动量
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：HTTP 200，页面原文仍能找到
 - 场景：M AI 短剧 / 漫剧与影视
 
 **好在哪里**：每条都用“Shot 编号”开头，逐镜给出景别、机位角度和运镜（低角度后方宽景、侧面特写、第一人称、倒退跟拍等），镜头之间靠同一主体串起来。示例一是 4 个镜头的卡车片段，示例二是 6 个镜头的雪地摩托片段，后者最后一镜交代了环境和收尾画面。适合学习“逐镜列清单”的写法。
@@ -548,7 +553,8 @@ Shot N, {{景别+机位角度}}, {{收尾画面与环境}}.
 - 作者：Karlos @de_mon010
 - 链接：https://x.com/de_mon010/status/2130153454526136369
 - 发布时间：2026-12-08 12:12（Asia/Shanghai）
-- 互动快照：主帖 赞 2445 · 收藏 681 · 转 97（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 互动快照：主帖 赞 2437 · 收藏 674 · 转 97 · 引用 1 · 回复 23（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：M AI 短剧 / 漫剧与影视
 
 **好在哪里**：一条提示词把一个完整小故事拆成 7 个场景，每个场景只写这一拍发生的动作和角色反应，顺序就是叙事顺序：设局、上钩、藏匿、假装无辜、被发现、反噬、结局。角色外貌在第一次出场时写清（大耳朵、表情丰富、狡黠笑容），结尾再用一句“全程保持角色设计一致”收口，这是多镜头一致性的常见写法。风格、画幅、字幕和水印集中放在最后两行，负面要求明确（无字幕、无水印）。缺点是第 6 场景只写了“反噬”，没有具体动作，模型会自己发挥；想可控时可以把这一拍写具体。
@@ -632,7 +638,8 @@ Format: {{画幅}}, {{清晰度}}, no subtitles, no watermark.
 - 作者：momoai @momoai_daily
 - 链接：https://x.com/momoai_daily/status/2130163702636945528
 - 发布时间：2026-12-08 12:52（Asia/Shanghai）
-- 互动快照：主帖 赞 87 · 收藏 102 · 转 9（抓取于 2026-12-11 约 11:57–12:10（Asia/Shanghai））
+- 互动快照：主帖 赞 90 · 收藏 106 · 转 10 · 引用 2 · 回复 24（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
 - 场景：M AI 短剧 / 漫剧与影视
 
 **好在哪里**：前两套是“让模型写视频提示词”的元提示：先给结构和产品，再要求输出可直接粘贴的分秒脚本，并规定脚本必须包含的部分（故事弧线、按秒拆镜头、台词原句、音乐节点、落版大字）。第二套要求锁定参考图产品外观和模特锚点，对应角色与产品一致性。第三套是返工提示词，针对“单镜头停留太久”这个具体问题，给出可量化的修改：切到 12–16 个镜头、相邻镜头景别不重复、至少 2 次情绪转换、删掉多余小字。一次只改节奏这一件事，是“迭代”这一项的好例子。括号里的【】是作者留的填空位。
@@ -685,5 +692,798 @@ Format: {{画幅}}, {{清晰度}}, no subtitles, no watermark.
 **适用模型**：Gemini 4 Neon 写脚本 + Renoise 上的 HappyWan 生成视频（原文所用）
 
 **状态**：已入库（每日采集自动入库：2026-12-11）　**复查日期**：2027-03-11
+
+---
+
+## C096 · 锁定参考图扩写 19 张分镜：每幕内切换微距、特写、中景、远景，写死连戏固定元素，预留字幕留白
+
+- 作者：图图 Elle @Elleelledu
+- 链接：https://x.com/Elleelledu/status/2131765441995719160
+- 发布时间：2026-12-12 22:57（Asia/Shanghai）
+- 互动快照：主帖 赞 248 · 收藏 408 · 转 27 · 引用 4 · 回复 19（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：针对 AI 分镜“像 PPT”和前后穿帮两个常见问题：要求每一幕内部在微距、特写、中景、远景之间切换景别，不要角度单一；要求保证连戏一致性，并举例把固定元素写死（第 1/2/3/5 幕不出现船，只有第 4 幕固定同一艘旧木小舟）；要求严格保持参考图的光影和写实质感，并结合 5 段文案和配音时长扩写；画面预留留白方便后期加字幕或诗句。
+
+**原文（原语言，逐字保留）**
+
+```
+客户选了这张「自然电影感」风格。
+请你严格保持这张图的光影和写实质感，
+结合下面 5 段文案和配音时长，扩写成 19 张 16:9 写实分镜：
+1. 每一幕内部要有微距、特写、中景、远景的景别切换，
+不要角度单一；
+2. 保证连戏一致性（例如第 1/2/3/5 幕不要出现船，
+只有第 4 幕固定同一艘旧木小舟，按你的题材写死固定元素）；
+3. 画面预留干净留白，方便后期放字幕或诗句。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（“客户选了这张「自然电影感」风格。”开头，“锁死参考图扩写多景别分镜”一段），中文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+客户选了这张「{{选定风格}}」风格。
+请你严格保持这张图的光影和写实质感，
+结合下面 {{段数}} 段文案和配音时长，扩写成 {{张数}} 张 {{画幅}} 写实分镜：
+1. 每一幕内部要有{{景别清单}}的景别切换，
+不要角度单一；
+2. 保证连戏一致性（例如{{固定元素写死的例子}}）；
+3. 画面预留干净留白，方便后期放字幕或诗句。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Gemini（Nano Banana 3）生图，经 Antigravity 调用（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C137 · 用即梦 CLI 配音并生成纯音乐：按风格挑音色、有感情有停顿，生成约 70 秒无人声纯音乐，太快时微调到 0.92 倍并在段落间留白，总时长控制到指定值
+
+- 作者：图图 Elle @Elleelledu
+- 链接：https://x.com/Elleelledu/status/2131765441995719160
+- 发布时间：2026-12-12 22:57（Asia/Shanghai）
+- 互动快照：主帖 赞 248 · 收藏 408 · 转 27 · 引用 4 · 回复 19（刷新于 2026-12-13 20:01（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：X 帖子可正常读取，未缺失、未删除、作者账号未受保护
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：把配音和配乐一步交代清楚：按题材风格从音色库挑声音，要求有感情、有自然停顿；纯音乐限定时长且不要人声歌词；针对 AI 念得太快的问题，不大幅拉慢，而是微调到 0.92 倍保住音色，再在段落切换处留出 1～2 秒安静，把总时长控制到目标值，并下载到本地。
+
+**原文（原语言，逐字保留）**
+
+```
+请用即梦 CLI 处理下面这段逐字稿：【粘贴你的逐字稿】。
+1. 从音色库里挑最贴合【你的风格，如古诗词意境 / 温暖治愈 /
+故事旁白】的声音配音，要求有感情、有自然停顿；
+2. 生成一首 70 秒左右的【纯乐器风格，如古琴洞箫 / 轻钢琴】
+纯音乐（不要带人声歌词）；
+3. 如果直接念完语速太快，把语速微调到 0.92 倍保住原声质感，
+并在每段切换处垫出 1～2 秒安静留白，
+把总时长刚好控制在【1 分钟 05 秒】，全部下载到本地文件夹。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自该帖 X 文章正文中的代码块（[3]，附录第 1 条“一键配音 + 生成纯乐器 BGM 并控好时长”），中文原文，逐字保留（含原有换行）。
+
+**可复用模板**
+
+```
+请用即梦 CLI 处理下面这段逐字稿：【{{逐字稿}}】。
+1. 从音色库里挑最贴合【{{风格}}】的声音配音，要求有感情、有自然停顿；
+2. 生成一首 {{时长}} 左右的【{{纯音乐风格}}】纯音乐（不要带人声歌词）；
+3. 如果直接念完语速太快，把语速微调到 {{倍速}} 保住原声质感，并在每段切换处垫出 {{留白时长}} 安静留白，把总时长刚好控制在【{{目标时长}}】，全部下载到本地文件夹。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　–输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：即梦 CLI（配音与音乐生成），经 Antigravity 调用（作者所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C145 · TVC 开工定调：烧视频积分前先核实官网配料与海报色盘、出字体样张与静帧验白边、列 8 幕文案和 5 段 Veo 提示词草案确认；附看图纠偏话术
+
+- 作者：Serena 木瓜 @369Serena
+- 链接：https://x.com/369Serena/status/2129845197198827522
+- 另见于：@noahduck283 https://x.com/noahduck283/status/2129909889636114584（观察池中引用该原文章的帖子）
+- 发布时间：2026-12-07 15:47（Asia/Shanghai）
+- 互动快照：主帖 赞 2187 · 收藏 4519 · 转 271 · 引用 77 · 回复 132（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：在花积分生成视频之前设置确认关：先查官网核实产品真实信息、不照搬参考片颜色，先出静态预览检查抠图白边，再列文案和提示词草案等确认；附上第一版不对味时的纠偏话术，先出静态预览再改。
+
+**原文（原语言，逐字保留）**
+
+```
+【开工定调】
+按刚才拆解的 8 幕结构，给「[品牌名] + [SKU 1 × SKU 2]」做一支 9:16 商业大片（不用 AE，用 4K 静帧 + Google Flow Veo 3.1 + 代码合片）。
+进 Google Flow 烧视频积分前，请先做完这 3 件事给我确认：
+1. 查官网核实两款产品的真实配料、形态（饮品/固体甜品/烘焙）和官方海报色盘，严禁照搬原片颜色。
+2. 用本次产品标题生成一张 6–8 款字体的对比样张图；生成双杯静帧与俯拍桌面，并把抠图铺在深暗底上给我验白边。
+3. 列出 8 幕文案和 5 段 Veo 提示词草案，确认没跑偏再开拍。
+
+【看图纠偏话术（第一版不对味时直接发）】
+第 [X] 幕的色调不对，受原片影响太重了。请重新核实「[产品名]」的真实成分和官网海报风格，换回真实色盘；字体参考品牌官网再修长高级一点，先出新版静态预览给我看。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @369Serena 原帖 X 文章《真干货 | Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片》的“精细提示词 #2”代码块，中文原文，逐字保留。观察池里由 @noahduck283 的帖 https://x.com/noahduck283/status/2129909889636114584 引用该原文章（2026-12-09 进观察池），本次从原作者处入库。
+
+**可复用模板**
+
+```
+【开工定调】
+按刚才拆解的 {{幕数}} 幕结构，给「{{品牌}} + {{产品}}」做一支 {{画幅}} 商业大片（{{制作方式}}）。
+进 {{视频工具}} 烧视频积分前，请先做完这 {{数量}} 件事给我确认：
+1. {{核实产品信息}}
+2. {{先出静态预览}}
+3. {{列出文案和提示词草案}}
+
+【看图纠偏话术（第一版不对味时直接发）】
+第 {{X}} 幕的{{问题}}。请重新核实「{{产品}}」，先出新版静态预览给我看。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　✓迭代
+
+**适用模型**：Gemini 4 Neon + Google Flow（Veo 3.1，作者所述）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C146 · 逐帧拆解参考商业视频：先只分析不生成，抽帧拼分镜总览和转场放大图，拆幕数、转场与制作方式，分工镜头，为目标品牌给分镜替换表
+
+- 作者：Serena 木瓜 @369Serena
+- 链接：https://x.com/369Serena/status/2129845197198827522
+- 另见于：@noahduck283 https://x.com/noahduck283/status/2129909889636114584（观察池中引用该原文章的帖子）
+- 发布时间：2026-12-07 15:47（Asia/Shanghai）
+- 互动快照：主帖 赞 2187 · 收藏 4519 · 转 271 · 引用 77 · 回复 132（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：先分析后生成：要求抽帧拼图并标出每幕起止时间，拆解幕数、转场和制作方式，明确哪些镜头用视频模型、哪些用静帧加代码合成以保住 Logo 排版，最后给出目标品牌的分镜替换表。
+
+**原文（原语言，逐字保留）**
+
+```
+这是我保存的一条商业参考视频：[拖入视频或粘贴本地路径]。
+先只分析、暂不生成视频，请帮我做一次完整的逐帧拆解：
+
+1. 抽帧拼出「全片分镜总览图」和「关键转场逐帧放大图」，标出每一幕的起止时间。
+2. 拆解全片一共分几幕、每幕在干什么、用了什么转场（硬切/擦除/换杯/模糊）以及原片制作方式。
+3. 明确分工：哪些镜头用 Google Flow（Veo 3.1）拍高速流体/微距，哪些镜头用 4K 静帧抠图 + 代码合成来保住 Logo 和排版零变形。
+4. 如果我想套用这套结构，给「[你的目标品牌 + 产品名]」做一支质感更高的商业片，请给我对应的分镜替换表。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @369Serena 原帖 X 文章《真干货 | Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片》的“精细提示词 #1”代码块，中文原文，逐字保留。观察池里由 @noahduck283 的帖 https://x.com/noahduck283/status/2129909889636114584 引用该原文章（2026-12-09 进观察池），本次从原作者处入库。
+
+**可复用模板**
+
+```
+这是我保存的一条商业参考视频：{{视频或路径}}。
+先只分析、暂不生成视频，请帮我做一次完整的逐帧拆解：
+
+1. {{抽帧拼图}}
+2. {{拆幕数、转场与制作方式}}
+3. {{镜头分工}}
+4. 如果我想套用这套结构，给「{{目标品牌 + 产品名}}」做一支质感更高的商业片，请给我对应的分镜替换表。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Gemini 4 Neon（逐帧分析，作者所述）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+## C147 · 验片与代码合片：每段抽 12 帧挑最稳的 2 秒窗口，筛掉混入杂音的音轨再与 BGM 混音，先出 9 宫格预览确认后导出终版
+
+- 作者：Serena 木瓜 @369Serena
+- 链接：https://x.com/369Serena/status/2129845197198827522
+- 另见于：@noahduck283 https://x.com/noahduck283/status/2129909889636114584（观察池中引用该原文章的帖子）
+- 发布时间：2026-12-07 15:47（Asia/Shanghai）
+- 互动快照：主帖 赞 2187 · 收藏 4519 · 转 271 · 引用 77 · 回复 132（刷新于 2026-12-13 20:03（Asia/Shanghai））
+- 原链接复查：正常（2026-12-13 20:01（Asia/Shanghai））：入库时原链接可正常读取
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：把后期验收写成可执行步骤：抽帧拼图检查穿帮并截掉变形部分，筛选原生音效，先输出预览图确认，再按指定规格导出终版；全程用代码合成。
+
+**原文（原语言，逐字保留）**
+
+```
+5 段 Google Flow 视频已经下载在本地文件夹了，请帮我完成验片和最终合片（全程用代码合成，不用 AE）：
+1. 先对每段视频均匀抽 12 帧拼图给我看，自动挑出最稳、零穿帮的 2 秒窗口，后半段变形的部分直接截掉。
+2. 提取 5 段原声并筛掉混入杂音/钢琴声的轨，只保留纯净水花/奶浪/咔嚓音效，与 BGM（[拖入你的 .mp3，或写“按参考片节奏配一首轻快免版权商业音乐”]）按鼓点混音。
+3. 把 4K 静帧、选中字体、截好的 5 段视频和混音装进代码剪辑工程，先输出 1 张 9 宫格全片预览图给我确认，无误后再导出 1080×1920、50fps 终版 mp4。
+```
+
+**中文译文**：原文为中文，无需翻译
+
+**原文说明**：原文取自 @369Serena 原帖 X 文章《真干货 | Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片》的“精细提示词 #4”代码块，中文原文，逐字保留。观察池里由 @noahduck283 的帖 https://x.com/noahduck283/status/2129909889636114584 引用该原文章（2026-12-09 进观察池），本次从原作者处入库。
+
+**可复用模板**
+
+```
+{{数量}} 段 {{视频工具}} 视频已经下载在本地文件夹了，请帮我完成验片和最终合片（全程用代码合成，不用 {{剪辑软件}}）：
+1. {{抽帧验片与截取}}
+2. {{音轨筛选与混音}}
+3. {{装进代码剪辑工程，先出预览图确认，再导出终版}}
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：代码剪辑（不用 AE，作者所述）
+
+**状态**：已入库（周日清理入库：2026-12-13）　**复查日期**：2027-03-13
+
+---
+
+## C226 · 剪纸定格动画 45 秒多镜头短片：世界设定、锁定角色与道具、13 个带时间段的镜头（雪橇女孩逃离雪崩）、只用画面内声音并标注音效时间点、跨镜头一致性与禁止项
+
+- 作者：TechHalla @techhalla
+- 链接：https://x.com/techhalla/status/2132440401092997335
+- 发布时间：2026-12-14 19:39（Asia/Shanghai）
+- 互动快照：主帖 赞 796 · 收藏 805 · 转 62 · 引用 5 · 回复 38（抓取于 2026-12-15 约 12:00–12:10（Asia/Shanghai））
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：一条完整的多镜头叙事视频提示词，用 [WORLD]、[CAST + PROPS - LOCKED]、[SHOT LIST]、[AUDIO]、[CONSISTENCY] 五个分区组织。世界设定把剪纸定格的材质写得很具体：纸层之间的真实阴影、纸纤维与撕边、透过薄纸的背光、12 帧定格节奏和微距景深，还规定了三种手工镜头语言。角色与道具标为“锁定”，并写明“每个镜头都是同一个女孩”。镜头表把 45 秒拆成 13 个带起止秒数的镜头，每个镜头一个动作节拍，从逃离雪崩推进到获救后的安静收尾。音频只允许画面内声音，逐个标出音效出现的秒数，并禁止音乐、屏幕文字和字幕。一致性部分再次锁定角色、道具和风格，列出不要真人实拍、不要 CGI 顺滑感、不要标志。
+
+**原文（原语言，逐字保留）**
+
+```
+[WORLD]
+A cut-paper stop-motion animation: every element is layered hand-cut paper and card in a deep diorama with real shadows between the layers, visible paper fibres and torn edges, soft backlight glowing through thin tissue layers, snowflakes of tiny paper dots hanging on threads, stop-motion timing at 12 frames per second, miniature depth of field. A steep snowy mountain slope with paper pine forests, a frozen river, and a paper village with warm lit windows in the valley. Inventive handmade camera: layers sliding past at different speeds for parallax, low shots along the snow surface, a big overhead of the whole diorama. Multi-shot sequence with hard cuts between 13 shots. Everything is already moving in the very first second.
+[CAST + PROPS - LOCKED]
+- The girl: about ten, a red paper coat, a white knitted hat, two dark braids, mittens. Same girl in every shot.
+- Her wooden sled with a rope.
+- The avalanche: a huge rolling wave of torn white tissue paper and cotton wool.
+- Her shaggy grey paper dog waiting at the bottom near the village.
+[SHOT LIST]
+Multi-shot sequence with hard cuts between 13 shots.
+Shot 1 (0-3s) exactly the opening composition: the girl races her sled down the steep slope while the tissue-paper avalanche crashes down the mountain behind her, paper pines bending.
+Shot 2 (3-6s) close on her face, braids flying, eyes wide; she looks back over her shoulder.
+Shot 3 (6-9s) low shot along the snow: the avalanche rolling toward the lens, layers of paper tumbling over each other, trees snapping and flipping into the wave.
+Shot 4 (9-12s) she leans hard and steers the sled between two paper pines, missing one by a hair.
+Shot 5 (12-15s) a paper rock ledge ahead; the sled launches off it and flies through the air over the layers.
+Shot 6 (15-18s) she lands hard, nearly tips, digs one mitten into the snow and rights the sled.
+Shot 7 (18-22s) big overhead of the diorama: the tiny red figure, the white wave spreading behind her, the village and the frozen river below.
+Shot 8 (22-25s) the frozen river: she shoots across the ice, the paper ice cracking into pieces behind her runners.
+Shot 9 (25-29s) the avalanche hits the river and stops, piling up in a great white wall of torn paper at the bank, snowflakes swirling.
+Shot 10 (29-33s) she rolls off the sled in the snow at the edge of the village, breathing hard, and turns to look.
+Shot 11 (33-37s) the grey paper dog bounds up and knocks her over, licking her face; she laughs.
+Shot 12 (37-41s) the village doors open, little paper villagers with lanterns step out, staring up at the mountain.
+Shot 13 (41-45s) wide, almost still: the girl and the dog sitting on the sled in front of the warm windows, the white wall of paper snow stopped at the river, snowflakes drifting.
+[AUDIO]
+Only diegetic sound. Wind, the hiss of the sled runners, a deep rumbling roar of the avalanche growing from 0s, paper rustling and tearing, trees cracking at 6s, the sled thumping down at 15s, ice cracking at 22s, the avalanche booming to a stop at 26s then silence, panting, the dog barking at 33s and the girl laughing, villagers murmuring at 37s. No music. No on-screen text, no subtitles.
+[CONSISTENCY]
+Same girl, same red coat, same sled and dog in every shot. Everything stays cut-paper stop-motion from start to finish: paper layers, real shadows between them, torn edges, 12 fps stop-motion timing. No live action, no CGI smoothness, no logos.
+```
+
+**中文译文**
+
+```
+[世界]
+一部剪纸定格动画：每个元素都是层层叠叠的手工剪纸和卡纸，构成一个有纵深的立体布景，层与层之间有真实的阴影，可见纸纤维和撕边，柔和的背光透过薄薄的薄纸层发光，细小纸点做的雪花挂在线上，定格动画以每秒 12 帧的节奏运动，微距景深。一道陡峭的雪山坡，有纸做的松树林、一条冰封的河流，山谷里有一个窗户透出暖光的纸做村庄。富有创意的手工镜头：各层以不同速度滑过形成视差，贴着雪面的低角度镜头，一个俯瞰整个立体布景的大俯拍。多镜头序列，13 个镜头之间硬切。第一秒画面里一切就已经在动。
+[角色 + 道具 - 锁定]
+- 女孩：大约十岁，红色纸外套，白色针织帽，两条深色辫子，戴连指手套。每个镜头都是同一个女孩。
+- 她的木雪橇，带一根绳子。
+- 雪崩：由撕碎的白色薄纸和棉花组成的巨大翻滚浪潮。
+- 她那只毛茸茸的灰色纸狗，在山脚的村庄附近等着。
+[镜头表]
+多镜头序列，13 个镜头之间硬切。
+镜头 1（0-3 秒）正好是开场构图：女孩乘着雪橇冲下陡坡，身后薄纸雪崩从山上倾泻而下，纸松树被压弯。
+镜头 2（3-6 秒）特写她的脸，辫子飞扬，眼睛睁大；她回头看向身后。
+镜头 3（6-9 秒）贴着雪面的低角度镜头：雪崩朝镜头滚来，一层层纸相互翻滚，树木折断并被卷进浪潮。
+镜头 4（9-12 秒）她用力倾斜身体，驾着雪橇从两棵纸松树之间穿过，差一点就撞上一棵。
+镜头 5（12-15 秒）前方出现一道纸做的岩石边缘；雪橇从上面冲出，飞越层层纸面。
+镜头 6（15-18 秒）她重重落地，差点翻倒，把一只连指手套插进雪里稳住雪橇。
+镜头 7（18-22 秒）俯瞰立体布景的大俯拍：小小的红色身影，身后扩散开来的白色浪潮，下方的村庄和冰封的河流。
+镜头 8（22-25 秒）冰封的河流：她飞驰过冰面，纸做的冰面在雪橇滑板后面裂成碎片。
+镜头 9（25-29 秒）雪崩冲到河边停下，在岸边堆成一堵巨大的白色撕纸墙，雪花旋舞。
+镜头 10（29-33 秒）她在村庄边缘的雪地里从雪橇上滚下来，喘着粗气，转身回望。
+镜头 11（33-37 秒）灰色纸狗奔过来把她扑倒，舔她的脸；她笑起来。
+镜头 12（37-41 秒）村里的门打开，提着灯笼的小纸村民走出来，抬头望向山。
+镜头 13（41-45 秒）远景，几乎静止：女孩和狗坐在雪橇上，身后是透出暖光的窗户，白色的纸雪墙停在河边，雪花飘落。
+[音频]
+只用画面内的声音。风声、雪橇滑板的嘶嘶声、从 0 秒开始逐渐增强的低沉雪崩轰鸣、纸张的沙沙声和撕裂声、6 秒时树木断裂声、15 秒时雪橇落地的撞击声、22 秒时冰面开裂声、26 秒时雪崩轰然停止然后一片寂静、喘息声、33 秒时狗的叫声和女孩的笑声、37 秒时村民的低语。不要音乐。不要屏幕文字，不要字幕。
+[一致性]
+每个镜头都是同一个女孩、同一件红外套、同一副雪橇和同一只狗。从头到尾都保持剪纸定格动画风格：纸层、层间真实阴影、撕边、每秒 12 帧的定格节奏。不要真人实拍，不要 CGI 的顺滑感，不要标志。
+```
+
+**原文说明**：原文取自 @techhalla 帖子正文单独一行 “prompt” 之后的全部内容，英文原文，逐字保留。
+
+**可复用模板**
+
+```
+[WORLD]
+{{风格与材质}}：{{场景}}。{{镜头语言}}。多镜头序列，{{N}} 个镜头之间硬切。
+[CAST + PROPS - LOCKED]
+- {{角色}}：{{外观}}。每个镜头保持一致。
+- {{道具}}
+[SHOT LIST]
+镜头 1 ({{起止秒}}) {{动作}}
+……
+镜头 {{N}} ({{起止秒}}) {{收尾画面}}
+[AUDIO]
+只用画面内的声音。{{音效及出现秒数}}。不要音乐。不要屏幕文字，不要字幕。
+[CONSISTENCY]
+{{跨镜头一致性要求}}。不要{{禁止项}}。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：视频生成模型（作者以一张参考图作起始帧生成 45 秒成片，未写明模型名）
+
+**状态**：已入库（每日采集自动入库：2026-12-15）　**复查日期**：2027-03-15
+
+---
+
+## C293 · Seedance 2.5 皮克斯风格 3D 母女短片：从清晨起床、出门、厨房帮忙到女儿送玫瑰和卡片安慰疲惫的母亲，结尾统一视觉风格与竖屏格式
+
+- 作者：Zarnab Ai @Zarnab_with_Ai
+- 链接：https://x.com/Zarnab_with_Ai/status/2129175607296843964
+- 发布时间：2026-12-05 19:26（Asia/Shanghai）
+- 互动快照：主帖 赞 4471 · 收藏 828 · 转 145 · 引用 8 · 回复 41（抓取于 2026-12-18 约 11:54–12:20（Asia/Shanghai））
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：一条按时间顺序推进的多场景叙事短片提示词。它先用一句话定下题材和情感基调，再按“故事开始—接着—场景转换—后来”推进：清晨卧室叫醒、穿衣准备、出门、厨房一起做饭，最后是女儿拿着玫瑰和写着“I LOVE MOM”的卡片安慰疲惫的母亲，情节有起伏和情感落点；人物外形（卷发、发髻、格子裙、蝴蝶结）在叙述中反复交代，有助于保持一致；结尾用“Visual Style”和“Format”两段统一画风、光线、画幅，并要求全程角色外观一致。
+
+**原文（原语言，逐字保留）**
+
+```
+ 
+Create a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughter.
+
+The story begins in a cozy pink bedroom during the early morning. A cute little toddler with curly brown hair is sitting on her pink bed, yawning and rubbing her sleepy eyes. Her mother, a beautiful young woman with long, voluminous reddish-brown curly hair tied in a messy bun, gently wakes her up.
+
+The mother lovingly helps her daughter get dressed, puts on her shoes and socks, and prepares a small yellow backpack for her. The little girl looks adorable in her red-and-white checkered dress with white bows in her curly hair.
+
+Next, the mother takes her daughter through the hallway toward the front door. A father stands nearby holding a coffee mug and smartphone, smiling as they leave for the day.
+
+The scene transitions to a beautiful, warm kitchen with cream-colored cabinets, wooden countertops, indoor plants, soft golden lighting, and a cozy family atmosphere.
+
+The mother prepares fresh food while her little daughter happily helps her by holding a small green bowl and collecting cherry tomatoes. They share sweet smiles and playful moments together.
+
+Later, the mother sits alone on a wooden kitchen chair, looking tired and emotional, resting her face in her hands. Her little daughter quietly approaches her, holding a beautiful red rose and a handmade card that says "I LOVE MOM."
+
+The little girl gently hugs her mother. The mother smiles emotionally, embraces her daughter tightly, and kisses her lovingly.
+
+Visual Style: High-quality Pixar-inspired 3D animation, adorable expressive characters, realistic curly hair, detailed facial expressions, cinematic camera movements, warm golden lighting, beautiful cozy interiors, soft shadows, vibrant yet natural colors, emotional storytelling, smooth character animation, professional animated movie quality.
+
+Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the entire video.
+```
+
+**中文译文**
+
+```
+创作一部温馨感人的电影感 3D 动画短片，讲述一位慈爱的母亲和她可爱的小女儿。
+
+故事开始于清晨一间舒适的粉色卧室。一个长着棕色卷发的可爱小女孩坐在她的粉色床上，打着哈欠，揉着惺忪的睡眼。她的母亲是一位美丽的年轻女性，留着浓密蓬松的红棕色长卷发，随意地盘成发髻，她温柔地叫醒女儿。
+
+母亲充满爱意地帮女儿穿好衣服、穿上鞋袜，并为她准备一个黄色小背包。小女孩穿着红白格子连衣裙，卷发上系着白色蝴蝶结，十分可爱。
+
+接着，母亲带着女儿穿过走廊走向前门。父亲站在附近，手里拿着咖啡杯和智能手机，微笑着目送她们出门。
+
+场景转换到一间漂亮、温暖的厨房，有奶油色橱柜、木质台面、室内植物、柔和的金色光线和温馨的家庭氛围。
+
+母亲准备新鲜食物，小女儿开心地帮忙，手里拿着一个绿色小碗，收集小番茄。她们相视甜笑，一起嬉闹。
+
+后来，母亲独自坐在厨房的木椅上，显得疲惫而情绪低落，双手捂着脸。小女儿悄悄走近她，手里拿着一朵漂亮的红玫瑰和一张写着“I LOVE MOM”的手工卡片。
+
+小女孩轻轻抱住母亲。母亲感动地微笑，紧紧抱住女儿，并充满爱意地亲吻她。
+
+视觉风格：高质量皮克斯风格 3D 动画，可爱而富有表现力的角色，逼真的卷发，细腻的面部表情，电影感的镜头运动，温暖的金色光线，漂亮舒适的室内环境，柔和的阴影，鲜艳而自然的色彩，情感化的叙事，流畅的角色动画，专业动画电影品质。
+
+格式：竖屏 9:16，电影感叙事，平滑转场，整段视频中角色外观保持一致。
+```
+
+**原文说明**：原文取自 @Zarnab_with_Ai 帖子“Prompt 👇”之后的全部内容，英文原文，逐字保留。该帖发布于 2026-12-05，是今天搜索结果中被引用的帖子，互动过门槛且不在 seen_ids 中。
+
+**可复用模板**
+
+```
+Create a heartwarming cinematic 3D animated short film about {{主角关系}}.
+
+The story begins in {{场景}}. {{开场动作}}
+
+Next, {{情节推进}}
+
+The scene transitions to {{新场景}}.
+
+Later, {{情感转折}}
+
+Visual Style: High-quality Pixar-inspired 3D animation, ... consistent character appearance ...
+
+Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the entire video.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Seedance 2.5（帖子所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-18）　**复查日期**：2027-03-18
+
+---
+
+## C294 · Seedance 2.5 皮克斯风格 3D 家庭故事：先写一家三口的角色一致性，再按 SCENE 1–11 加最终场景逐场写日常片段，末尾列出要避免的问题
+
+- 作者：Zarnab Ai @Zarnab_with_Ai
+- 链接：https://x.com/Zarnab_with_Ai/status/2125782953456545895
+- 发布时间：2026-11-26 10:45（Asia/Shanghai）
+- 互动快照：主帖 赞 833 · 收藏 206 · 转 88 · 引用 9 · 回复 67（抓取于 2026-12-18 约 11:54–12:20（Asia/Shanghai））
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：一条分场景编号的家庭叙事提示词。开头单独设“CHARACTER CONSISTENCY”段，写清一家三口的外形并要求全程保持面部、发型、比例和设计一致；正文用 SCENE 1 到 SCENE 11 加最终场景，每场一个小标题和一两句画面描述，覆盖早餐、团聚、玩耍、成长、散步等日常片段，最后以全家围桌的镜头收束；“VISUAL STYLE”段统一画质；末尾“IMPORTANT”列出要避免的问题：面部变化、手部变形、服装不一致、角色重复，并要求场景之间自然衔接。
+
+**原文（原语言，逐字保留）**
+
+```
+ 
+Create a beautiful, heartwarming, cinematic 3D animated family story in a high-quality Pixar-inspired animation style, vertical 9:16 format.
+
+CHARACTER CONSISTENCY:
+A beautiful blonde mother with expressive blue eyes, a loving father with short brown hair, and their adorable little blonde daughter with big blue eyes. Maintain identical facial features, hairstyles, body proportions, and character designs throughout every scene.
+
+SCENE 1 – MOM'S MORNING ROUTINE
+The mother is preparing breakfast in a beautiful, sunlit modern kitchen. She mixes ingredients in a bowl, cooks delicious food, and enjoys a peaceful morning. Warm sunlight streams through large windows.
+
+SCENE 2 – A FAMILY MOMENT
+The mother walks through the cozy living room. The front door opens and the father arrives home. They greet each other with warm smiles and loving expressions.
+
+SCENE 3 – PLAYTIME CHAOS
+Their little daughter plays enthusiastically with colorful toys in the living room. Toys are scattered everywhere. The parents watch her with amused expressions.
+
+SCENE 4 – MOTHER AND DAUGHTER
+The mother lovingly helps her daughter get dressed and fixes her hair. Show adorable interactions, gentle smiles, and emotional family bonding.
+
+SCENE 5 – HAPPY BREAKFAST
+The little girl sits at the kitchen table eating delicious pancakes with fruit. Show a beautiful close-up of her adorable expressions and excitement.
+
+SCENE 6 – FAMILY EVENING
+The entire family sits together on the living room floor, playing with colorful toys and enjoying quality time. Warm nighttime lighting creates a cozy atmosphere.
+
+SCENE 7 – GROCERY SHOPPING
+The father takes the daughter shopping at a modern supermarket. He pushes a shopping cart filled with groceries while the little girl happily explores the store.
+
+SCENE 8 – BATH TIME
+Show a sweet family moment near a beautiful indoor swimming pool. The father lovingly helps the little girl enjoy the water.
+
+SCENE 9 – GROWING UP
+Show the daughter as she grows older, with the same recognizable facial features. Beautiful close-up portrait shots, natural expressions, and emotional storytelling.
+
+SCENE 10 – FAMILY WALK
+The mother, father, and little daughter walk together through a beautiful green park during golden hour. They hold hands and smile happily.
+
+SCENE 11 – COOKING TOGETHER
+Show delicious food being prepared in the kitchen, close-up shots of cooking, stirring a pot, and a beautifully arranged family dinner.
+
+FINAL SCENE – BEAUTIFUL FAMILY MEMORIES
+The family sits together around a dining table, sharing food, smiling, and enjoying a peaceful moment. End with a heartwarming cinematic shot of the family together.
+
+VISUAL STYLE:
+High-end 3D animated movie quality, ultra-detailed characters, expressive faces, realistic fabric textures, beautiful environments, soft cinematic lighting, natural body movements, smooth camera transitions, depth of field, vibrant yet warm colors, emotional storytelling, and consistent character appearances.
+
+IMPORTANT: Every scene must flow naturally into the next. Keep the same characters throughout the entire video. Avoid facial changes, distorted hands, inconsistent clothing, and character duplication. Make the result look like a professional animated family movie.
+```
+
+**中文译文**
+
+```
+创作一个美丽、温馨、有电影感的 3D 动画家庭故事，采用高质量的皮克斯风格动画，竖屏 9:16 格式。
+
+角色一致性：
+一位美丽的金发母亲，有一双富有表现力的蓝眼睛；一位慈爱的父亲，留着棕色短发；以及他们可爱的金发小女儿，有一双大大的蓝眼睛。在每个场景中都保持完全相同的面部特征、发型、身体比例和角色设计。
+
+场景 1 – 妈妈的晨间日常
+母亲正在一间漂亮、阳光充足的现代厨房里准备早餐。她在碗里搅拌食材，烹饪美味的食物，享受宁静的早晨。温暖的阳光从大窗户照进来。
+
+场景 2 – 家人团聚时刻
+母亲走过舒适的客厅。前门打开，父亲回到家。他们带着温暖的笑容和充满爱意的表情互相问候。
+
+场景 3 – 玩耍时的混乱
+他们的小女儿在客厅里兴致勃勃地玩着彩色玩具。玩具散落得到处都是。父母带着被逗乐的表情看着她。
+
+场景 4 – 母女时光
+母亲充满爱意地帮女儿穿衣服、整理头发。展现可爱的互动、温柔的微笑和感人的家庭亲情。
+
+场景 5 – 快乐的早餐
+小女孩坐在厨房餐桌旁，吃着美味的水果松饼。用漂亮的特写展现她可爱的表情和兴奋。
+
+场景 6 – 家庭夜晚
+全家人一起坐在客厅地板上，玩着彩色玩具，享受共处的时光。温暖的夜间灯光营造出舒适的氛围。
+
+场景 7 – 买菜
+父亲带女儿去一家现代超市购物。他推着装满食品杂货的购物车，小女孩开心地在店里探索。
+
+场景 8 – 洗澡时间
+在一个漂亮的室内游泳池旁展现温馨的家庭时刻。父亲充满爱意地帮助小女孩在水中玩耍。
+
+场景 9 – 成长
+展现女儿逐渐长大的过程，保持相同的、可辨认的面部特征。漂亮的特写肖像镜头、自然的表情和情感化的叙事。
+
+场景 10 – 家庭散步
+母亲、父亲和小女儿在黄金时刻一起走过一座漂亮的绿色公园。他们手牵着手，开心地笑着。
+
+场景 11 – 一起做饭
+展现厨房里准备美食的过程、烹饪和搅拌锅子的特写镜头，以及一桌摆放精美的家庭晚餐。
+
+最后一个场景 – 美好的家庭回忆
+全家人围坐在餐桌旁，分享食物，微笑着，享受宁静的时刻。以一家人在一起的温馨电影感镜头结束。
+
+视觉风格：
+高端 3D 动画电影品质，超精细的角色，富有表现力的面孔，逼真的织物纹理，漂亮的环境，柔和的电影感灯光，自然的身体动作，流畅的镜头转场，景深，鲜艳而温暖的色彩，情感化的叙事，以及一致的角色外观。
+
+重要：每个场景都必须自然地过渡到下一个场景。整段视频中保持相同的角色。避免面部变化、手部变形、服装不一致和角色重复。让成品看起来像一部专业的动画家庭电影。
+```
+
+**原文说明**：原文取自 @Zarnab_with_Ai 帖子“Prompt 👇”之后的全部内容，英文原文，逐字保留。该帖发布于 2026-11-26，是今天搜索结果中被引用的帖子，互动过门槛且不在 seen_ids 中。
+
+**可复用模板**
+
+```
+Create a beautiful, heartwarming, cinematic 3D animated family story in a high-quality Pixar-inspired animation style, vertical 9:16 format.
+
+CHARACTER CONSISTENCY:
+{{角色外形}}. Maintain identical facial features, hairstyles, body proportions, and character designs throughout every scene.
+
+SCENE 1 – {{场景名}}
+{{画面描述}}
+...
+FINAL SCENE – {{结尾}}
+...
+
+VISUAL STYLE:
+...
+
+IMPORTANT: Every scene must flow naturally into the next. Keep the same characters throughout the entire video. Avoid facial changes, distorted hands, inconsistent clothing, and character duplication. ...
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Seedance 2.5（帖子所述）
+
+**状态**：已入库（每日采集自动入库：2026-12-18）　**复查日期**：2027-03-18
+
+---
+
+## C312 · 防穿帮导演开机指令：先定故事大纲和角色三视图并锁死视觉资产，再写分镜（景别、运镜、光影、动作、衔接），转成英文视频提示词，列成表格等确认
+
+- 作者：贝吉塔Again™ @0xjackkk
+- 链接：https://x.com/0xjackkk/status/2134141986055864339
+- 发布时间：2026-12-19 12:21（Asia/Shanghai）
+- 互动快照：主帖 赞 130 · 收藏 200 · 转 16 · 引用 0 · 回复 17（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-19
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：明确要求按四步走，不要直接生图。第一步先固定角色设定和三视图，后续镜头都锁定这份视觉资产，针对切镜换脸的问题。分镜要求写清景别、运镜、光影、动作和衔接点。最后一步要求列成表格等用户确认后才批量生成，设置了人工确认点。
+
+**原文（原语言，逐字保留）**
+
+```
+接下来用导演工作流帮我做一条 [30秒/60秒] 的 [悬疑/科普/产品广告] 短片，主题是：[填你的想法]。
+严格按四步走，别直接瞎生图：
+1. 先输出完整故事大纲和角色设定表，生成固定的人物三视图/参考图，后面所有镜头必须锁死这份视觉资产；
+2. 拆解分镜脚本，每个镜头明确写出：景别、运镜方式、光影氛围、人物动作和衔接点，总时长控制在合理节奏内；
+3. 把每个分镜转成适配 Muse Video 2 的精炼英文视频提示词，保证相邻镜头光影和服装完全连贯；
+4. 全部列成表格给我确认，我拍板后再开始批量生图生视频。
+```
+
+**中文译文**：原文为中文
+
+**原文说明**：原文取自 @0xjackkk 帖子 2134141986055864339 正文中给出的提示词，中文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+接下来用导演工作流帮我做一条 [{{时长}}] 的 [{{类型}}] 短片，主题是：[{{主题}}]。
+严格按四步走，别直接瞎生图：
+1. 先输出完整故事大纲和角色设定表，生成固定的人物三视图/参考图，后面所有镜头必须锁死这份视觉资产；
+2. 拆解分镜脚本，每个镜头明确写出：景别、运镜方式、光影氛围、人物动作和衔接点，总时长控制在合理节奏内；
+3. 把每个分镜转成适配 {{视频模型}} 的精炼英文视频提示词，保证相邻镜头光影和服装完全连贯；
+4. 全部列成表格给我确认，我拍板后再开始批量生图生视频。
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　–输入材料　–示例　✓输出格式　✓验收与停止条件　–迭代
+
+**适用模型**：Muse Video 2（帖子所述）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
+
+---
+
+## C317 · 以分镜图为参考生成 15 秒定格动画短片：声明参考图只用于角色、材质和叙事，按秒写 6 段镜头，规定摄影、音效并禁止任何文字和版式
+
+- 作者：Abhishek @HeyAbhishek
+- 链接：https://x.com/HeyAbhishek/status/2134986516783051264
+- 提示词所在页面：https://x.com/HeyAbhishek/status/2134986599062757529
+- 发布时间：2026-12-21 20:17（Asia/Shanghai）
+- 互动快照：主帖 赞 89 · 收藏 104 · 转 10 · 引用 1 · 回复 8（抓取于 2026-12-23 补采读取（Asia/Shanghai））
+- 补采标注：12-21
+- 场景：M AI 短剧 / 漫剧与影视
+
+**好在哪里**：开头声明上传图只作视觉参考，参考板的版式绝不能出现在视频里，并要求画面铺满全屏。角色一致性部分逐项列出要保持的外观特征。镜头按 0-2 秒到 12-15 秒分段，写清动作、剪辑和运镜。最后列出禁止出现的文字、边框、分屏等元素。
+
+**原文（原语言，逐字保留）**
+
+```
+Create a 15-second horizontal landscape 16:9 video.
+
+Use the uploaded image exclusively as a visual reference for character identity, handcrafted materials, environment, lighting, cinematic compositions and narrative progression.
+
+Generate a finished cinematic short film with completely clean, edge-to-edge imagery. Every shot must occupy the entire screen.
+
+The reference image is a visual storytelling guide. Its presentation layout must never appear in the generated video.
+
+VISUAL STYLE
+
+Premium handcrafted stop-motion animation featuring physically constructed miniature environments, hand-sculpted puppets, needle-felted wool, visible fabric stitching, practical cinematic lighting, detailed handmade materials and macro photography.
+
+Use authentic frame-by-frame stop-motion movement with deliberate poses, subtle stepped motion and charming handmade imperfections.
+
+CHARACTER CONSISTENCY
+
+Preserve the exact appearance of the little boy, his messy brown wool hair, expressive eyes, freckles, mustard-yellow raincoat and yellow rubber boots.
+
+Maintain the golden retriever puppy's soft golden fur, floppy ears, expressive eyes and teal collar.
+
+Keep the crimson umbrella, wooden bench and miniature village consistent throughout.
+
+CINEMATIC SEQUENCE
+
+0-2 seconds
+
+Open directly inside the miniature village during heavy evening rain. The boy sits on a wooden bench beneath his red umbrella. His puppy sits beside him outside its coverage, getting wet. Water drips from the umbrella's edges. Slowly push the camera forward.
+
+2-4 seconds
+
+Cut to an intimate close-up of the puppy. A raindrop lands on its nose. It sneezes softly, its floppy ears bounce and tiny droplets scatter. Cut to the boy turning toward the puppy with concern.
+
+4-7 seconds
+
+The boy gently extends his arm and moves the umbrella over the puppy until it is completely sheltered. His own head and shoulders become exposed to the rain. Maintain realistic umbrella movement and physical contact.
+
+7-9 seconds
+
+Raindrops fall onto the boy's hair and roll down his cheeks. He smiles gently. The puppy looks up at him, tilts its head and pauses.
+
+9-12 seconds
+
+The puppy takes several tiny steps across the bench toward the boy. It places its front paws on his thigh and carefully climbs into his lap. The boy supports it with his free arm while bringing the umbrella back toward the center.
+
+12-15 seconds
+
+The puppy settles against the boy's chest and gently licks his cheek. The boy closes his eyes, smiles and lovingly cuddles the puppy. Both are now sheltered beneath the umbrella. Slowly pull the camera back, revealing the glowing miniature village and rain-filled cobblestone street. Hold the emotional ending.
+
+CINEMATOGRAPHY
+
+Natural cinematic cuts, intimate reaction shots, gentle camera movements, shallow depth of field, realistic rain reflections and warm amber lighting contrasted against a cool blue evening.
+
+AUDIO
+
+Gentle rainfall, soft umbrella droplets, a tiny puppy sneeze, subtle fabric movements, delicate paw sounds and emotional piano music.
+
+No dialogue or narration.
+
+STRICT OUTPUT REQUIREMENTS
+
+Every shot must be a clean, full-screen cinematic composition containing only elements belonging to the physical miniature world.
+
+Keep all four corners completely free of graphics.
+
+No visible text, numbers, letters, timestamps, labels, badges, captions, subtitles, annotations, arrows, borders, grids, split screens, graphic overlays or title cards.
+
+Never display the uploaded reference image directly.
+
+Preserve consistent character designs, realistic physical interactions and authentic handcrafted stop-motion movement throughout the entire film.
+```
+
+**中文译文**
+
+```
+创作一段 15 秒的横版 16:9 视频。
+
+仅将上传的图片作为角色身份、手工艺材质、环境、灯光、电影构图和叙事推进的视觉参考。
+
+生成一部完成的电影感短片，画面完全干净、铺满边缘。每个镜头都必须占满整个屏幕。
+
+参考图是视觉叙事指南。它的版面布局绝不能出现在生成的视频中。
+
+视觉风格
+
+高端手工定格动画，具有实体搭建的微缩环境、手工雕刻的偶、针刺羊毛、可见的织物缝线、实景电影灯光、精细的手工材质和微距摄影。
+
+使用真实的逐帧定格动画运动，有刻意的姿态、细微的阶跃式动作和迷人的手工瑕疵。
+
+角色一致性
+
+保持小男孩的外形完全一致：凌乱的棕色羊毛头发、富有表现力的眼睛、雀斑、芥末黄雨衣和黄色雨靴。
+
+保持金毛幼犬的柔软金色毛发、垂耳、富有表现力的眼睛和青绿色项圈一致。
+
+让红色雨伞、木长椅和微缩村庄在全程保持一致。
+
+电影序列
+
+0-2 秒
+
+直接在傍晚大雨中的微缩村庄里开场。男孩坐在木长椅上，撑着红伞。他的小狗坐在他旁边，在伞的覆盖范围之外，被雨淋湿。水从伞边滴落。摄像机缓慢向前推进。
+
+2-4 秒
+
+切到小狗的亲密特写。一滴雨落在它的鼻子上。它轻轻打了个喷嚏，垂耳弹跳，细小的水珠飞散。切到男孩带着关切转向小狗。
+
+4-7 秒
+
+男孩轻轻伸出手臂，把伞移到小狗上方，直到它完全被遮住。他自己的头和肩膀暴露在雨中。保持真实的伞的移动和身体接触。
+
+7-9 秒
+
+雨滴落在男孩的头发上，顺着他的脸颊滚落。他温柔地微笑。小狗抬头看着他，歪着头，停顿了一下。
+
+9-12 秒
+
+小狗沿着长椅向男孩迈出几小步。它把前爪搭在他的大腿上，小心地爬进他的怀里。男孩用空着的手臂扶住它，同时把伞移回中间。
+
+12-15 秒
+
+小狗依偎在男孩胸前，轻轻舔他的脸颊。男孩闭上眼睛，微笑着，深情地抱着小狗。他们俩现在都在伞下避雨。摄像机缓慢拉远，展现出灯光闪烁的微缩村庄和雨水中的鹅卵石街道。停留在这个情感化的结尾。
+
+摄影
+
+自然的电影剪辑、亲密的反应镜头、轻柔的摄像机运动、浅景深、真实的雨中倒影，以及暖琥珀色灯光与冷蓝色傍晚的对比。
+
+音频
+
+轻柔的雨声、伞上细微的滴水声、小狗小小的喷嚏声、细微的衣物摩擦声、轻巧的爪子声和情感丰富的钢琴音乐。
+
+没有对白或旁白。
+
+严格的输出要求
+
+每个镜头都必须是干净、全屏的电影构图，只包含属于实体微缩世界的元素。
+
+保持四个角完全没有任何图形。
+
+不要出现可见的文字、数字、字母、时间戳、标签、徽章、说明、字幕、注释、箭头、边框、网格、分屏、图形叠加或标题卡。
+
+绝不直接显示上传的参考图。
+
+在整部影片中保持角色设计一致、身体互动真实，以及真实的手工定格动画运动。
+```
+
+**原文说明**：原文取自 @HeyAbhishek 作者自己的回复 2134986599062757529（主帖 2134986516783051264），英文原文，逐字保留（脚本提取，未经手改）。
+
+**可复用模板**
+
+```
+Create a {{时长}}-second horizontal landscape 16:9 video.
+Use the uploaded image exclusively as a visual reference for character identity, handcrafted materials, environment, lighting, cinematic compositions and narrative progression.
+...
+CINEMATIC SEQUENCE
+0-2 seconds
+{{镜头 1}}
+...
+AUDIO
+...
+STRICT OUTPUT REQUIREMENTS
+...
+No visible text, numbers, letters, timestamps, labels, badges, captions, subtitles, annotations, arrows, borders, grids, split screens, graphic overlays or title cards.
+```
+
+**九要素清单**：✓目标　–背景与动机　–角色　✓指令与约束　✓输入材料　–示例　✓输出格式　–验收与停止条件　–迭代
+
+**适用模型**：Seedance 2.6（作者回复所述，Omni Reference）
+
+**状态**：已入库（补采 12-19 至 12-22：2026-12-23）　**复查日期**：2027-03-23
 
 ---

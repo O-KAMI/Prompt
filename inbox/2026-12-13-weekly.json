@@ -1,0 +1,669 @@
+{
+ "date": "2026-12-13",
+ "kind": "weekly_cleanup",
+ "run_at": "2026-12-13 20:00–20:20（Asia/Shanghai）",
+ "library_before": 138,
+ "library_after": 200,
+ "link_check": {
+  "x_ids_checked": 80,
+  "x_missing_or_deleted_or_protected": 0,
+  "official_urls_checked": 14,
+  "official_suspected_dead": 0,
+  "note": "Anthropic 提示词页本机重定向到地区不可用页，OpenAI 两页本机 403；网页读取工具可读到正文，判为出口限制。详见 link_check_2026-12-13.txt。"
+ },
+ "dedupe": {
+  "merged": [],
+  "note": "归一化后无完全重复；5 字片段重合最高 0.559（C056/C119），低于 60% 送审线。同一 X 文章拆出的多条是不同提示词，不合并。"
+ },
+ "engagement_refresh": {
+  "fetched_at": "2026-12-13 20:01（Asia/Shanghai）",
+  "x_entries": 108,
+  "note": "旧快照保留在各条目 source.engagement_history。"
+ },
+ "filed": [
+  {
+   "id": "C139",
+   "scenario": "B",
+   "title": "AI UGC 生产流水线总提示词：分 5 步搭建角色、锚点包、480p 草稿、成本记录和草稿模式每日例行任务，花钱前先问",
+   "url": "https://x.com/maxxmalist/status/2130456123563991148",
+   "author": "@maxxmalist"
+  },
+  {
+   "id": "C140",
+   "scenario": "I",
+   "title": "JSON 结构化角色提示词：健身房高角度自拍，分 meta、subject、environment、lighting_and_color、photography_technical 五组写清外貌、姿势、服装和镜头参数",
+   "url": "https://x.com/maxxmalist/status/2130456123563991148",
+   "author": "@maxxmalist"
+  },
+  {
+   "id": "C141",
+   "scenario": "B",
+   "title": "每日例行任务：调研 48 小时内最火的 5 条健身 UGC，只取结构不取文字，产出 10 条分节拍提示词和 6 页幻灯片草稿，记录成本后等我挑 2 条",
+   "url": "https://x.com/maxxmalist/status/2130456123563991148",
+   "author": "@maxxmalist"
+  },
+  {
+   "id": "C142",
+   "scenario": "F",
+   "title": "10 秒竖屏健身房 UGC 视频：用 @image1 锁定人物身份，按 0:00-0:03.5 等时间段写三个节拍和硬切，末尾列出声音与排除项",
+   "url": "https://x.com/maxxmalist/status/2130456123563991148",
+   "author": "@maxxmalist"
+  },
+  {
+   "id": "C143",
+   "scenario": "I",
+   "title": "多轮编辑一次只改一处：三轮分别放入场景、只换上衣、只改姿势，每轮写明保持不变的内容",
+   "url": "https://x.com/maxxmalist/status/2130456123563991148",
+   "author": "@maxxmalist"
+  },
+  {
+   "id": "C144",
+   "scenario": "F",
+   "title": "TVC 流体与固态微距镜头的 5 块通用公式：1000fps 微距慢动作与顶部留白、主体与真实质地、8 秒内单一连续动作、硬性禁词、控音后缀，附奶浪和切苹果糖两个范例",
+   "url": "https://x.com/369Serena/status/2129845197198827522",
+   "author": "@369Serena"
+  },
+  {
+   "id": "C145",
+   "scenario": "M",
+   "title": "TVC 开工定调：烧视频积分前先核实官网配料与海报色盘、出字体样张与静帧验白边、列 8 幕文案和 5 段 Veo 提示词草案确认；附看图纠偏话术",
+   "url": "https://x.com/369Serena/status/2129845197198827522",
+   "author": "@369Serena"
+  },
+  {
+   "id": "C146",
+   "scenario": "M",
+   "title": "逐帧拆解参考商业视频：先只分析不生成，抽帧拼分镜总览和转场放大图，拆幕数、转场与制作方式，分工镜头，为目标品牌给分镜替换表",
+   "url": "https://x.com/369Serena/status/2129845197198827522",
+   "author": "@369Serena"
+  },
+  {
+   "id": "C147",
+   "scenario": "M",
+   "title": "验片与代码合片：每段抽 12 帧挑最稳的 2 秒窗口，筛掉混入杂音的音轨再与 BGM 混音，先出 9 宫格预览确认后导出终版",
+   "url": "https://x.com/369Serena/status/2129845197198827522",
+   "author": "@369Serena"
+  },
+  {
+   "id": "C148",
+   "scenario": "C",
+   "title": "把跑通的商业 TVC 流程封装成可复用 Skill：一个总控入口、固定物理底线但配色字体一牌一策、三道质检闸门、独立剪辑包；附两步加新剪辑包",
+   "url": "https://x.com/369Serena/status/2129845197198827522",
+   "author": "@369Serena"
+  },
+  {
+   "id": "C149",
+   "scenario": "C",
+   "title": "保存好成果到 examples/：用清楚的名字保存，并在开头加两行说明它是什么、为什么效果好",
+   "url": "https://x.com/notmissing_/status/2130288396274962938",
+   "author": "@notmissing_"
+  },
+  {
+   "id": "C150",
+   "scenario": "C",
+   "title": "让 AI 一次一问地采访我，写出公司大脑的五个文件，指出与附件不符之处，并标出猜测",
+   "url": "https://x.com/notmissing_/status/2130288396274962938",
+   "author": "@notmissing_"
+  },
+  {
+   "id": "C151",
+   "scenario": "C",
+   "title": "纠正之后更新公司大脑：找出导致错误的文件，按类型决定写进哪个文件，保存前先给我看改动",
+   "url": "https://x.com/notmissing_/status/2130288396274962938",
+   "author": "@notmissing_"
+  },
+  {
+   "id": "C152",
+   "scenario": "C",
+   "title": "AGENTS.md 模板：业务简介、按用途指向各文件、始终遵守的规则、找不到内容时的处理",
+   "url": "https://x.com/notmissing_/status/2130288396274962938",
+   "author": "@notmissing_"
+  },
+  {
+   "id": "C153",
+   "scenario": "C",
+   "title": "在文件夹里创建公司大脑的空文件和 examples 目录，暂时不写其他内容",
+   "url": "https://x.com/notmissing_/status/2130288396274962938",
+   "author": "@notmissing_"
+  },
+  {
+   "id": "C154",
+   "scenario": "C",
+   "title": "把反复要做的任务变成技能：SKILL.md 写清何时用、需要什么、步骤、完成标准和何时停下询问",
+   "url": "https://x.com/notmissing_/status/2130288396274962938",
+   "author": "@notmissing_"
+  },
+  {
+   "id": "C155",
+   "scenario": "C",
+   "title": "读取文件夹全部文件并写 AGENTS.md：业务简介、文件索引、通用规则和找不到时的处理，60 行以内，只指向不复制",
+   "url": "https://x.com/notmissing_/status/2130288396274962938",
+   "author": "@notmissing_"
+  },
+  {
+   "id": "C156",
+   "scenario": "C",
+   "title": "每月检查公司大脑：列出过时、矛盾、失效规则和可移出的内容，逐项建议修复，批准前不改",
+   "url": "https://x.com/notmissing_/status/2130288396274962938",
+   "author": "@notmissing_"
+  },
+  {
+   "id": "C157",
+   "scenario": "C",
+   "title": "测试各 AI 工具是否读懂公司大脑：问产品、价格和禁忌，并要求说明答案来自哪个文件",
+   "url": "https://x.com/notmissing_/status/2130288396274962938",
+   "author": "@notmissing_"
+  },
+  {
+   "id": "C158",
+   "scenario": "L",
+   "title": "方法 15 程序辅助提示：用代码从数据中计算，先检查日期格式、缺失值和重复并说明处理方式，返回结果、脚本和核对",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C159",
+   "scenario": "L",
+   "title": "方法 4 角色与受众提示：以某个角色审阅作品，聚焦该角色关心的内容，面向特定受众写，并区分事实与假设",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C160",
+   "scenario": "L",
+   "title": "方法 2 单样本提示：说明转换任务和缺失字段规则，给出一组示例输入输出，再给新输入",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C161",
+   "scenario": "B",
+   "title": "方法 18 Agent 提示：写清成果与完成标准、输入与去处、允许的操作、限制，边做边核实，验证/受阻/到限即停并汇报",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C162",
+   "scenario": "L",
+   "title": "方法 20 后退提示：先找出解释问题所需的一般原理并说明适用条件，再应用到具体事实并检查例外",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C163",
+   "scenario": "L",
+   "title": "方法 9 提示链：分三次调用依次抽取、对照来源核查、只用核查过的条目写输出，每次单独运行并传递已核查结果",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C164",
+   "scenario": "L",
+   "title": "方法 11 核查与验证链：先起草，列出可能改变结论的说法并转成中性提问，单独核对后标记支持/矛盾/未解决，只在有依据处修改",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C165",
+   "scenario": "L",
+   "title": "给 Agent 的元提示：从 20 个模板中为任务选出最合适的一个（或组合两个），填好所有占位符并说明理由，缺信息就问",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C166",
+   "scenario": "L",
+   "title": "方法 10 迭代修订：按列出的标准修订草稿，保留必须保留的内容，只做有依据的修改，返回修订稿和未解决的问题",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C167",
+   "scenario": "L",
+   "title": "方法 6 结构化提示：从文本中抽取信息为表格/列表/JSON，规定字段与允许值，缺失写“Not stated”，只写文本所说",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C168",
+   "scenario": "L",
+   "title": "方法 3 少样本提示：把输入分到若干标签或“Unclear”，给出带标签示例（含模糊输入归为 Unclear），新输入只给一个标签",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C169",
+   "scenario": "B",
+   "title": "方法 14 ReAct 与工具使用：写明目标和可用工具，使用实时信息，每步先查看结果，记录证据，列出禁止操作并标出需确认事项",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C170",
+   "scenario": "L",
+   "title": "方法 1 零样本提示：写明任务、受众、输出格式与长度、必须包含或避免的规则，只用提供的文本",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C171",
+   "scenario": "L",
+   "title": "方法 16 多模态提示：查看两份图像/音频/视频，写明任务，每次引用具体元素/区域/时间点，区分所见与猜测，标出无法可靠识别的内容",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C172",
+   "scenario": "L",
+   "title": "方法 5 基于材料与 RAG：只用给定文档回答，每点引用出处，区分原文与解读，没有答案就说明，标出矛盾",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C173",
+   "scenario": "L",
+   "title": "方法 19 多样本提示：用带标签示例集给新记录打标签，保持标签定义，标出规则和示例都未覆盖的情况，返回记录 ID、标签和所用示例 ID",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C174",
+   "scenario": "L",
+   "title": "方法 8 分解与由易到难：把目标拆成按顺序求解的几个部分，每阶段检查单位、假设和定义，最后给出答案并列出未解决的输入",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C175",
+   "scenario": "L",
+   "title": "方法 17 元提示：改进现有提示词，给出失败案例和成功标准，提出最小修复，用新例子设计测试，测试前不声称更好",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C176",
+   "scenario": "L",
+   "title": "方法 7 思维链：给出示例题目和示例解题过程，再解新题，先展示简短过程再给最终答案",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C177",
+   "scenario": "L",
+   "title": "方法 13 思维树：提出 3 个可行方案，按约束和成功标准评估，发展最强方案并检验关键假设，淘汰违反硬约束的，推荐一个并说明不确定之处",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C178",
+   "scenario": "L",
+   "title": "方法 12 自洽性：解题并按固定格式返回最终答案和简短可核对的解释，不以其他尝试为证据，在独立对话中运行 3–5 次后比较答案",
+   "url": "https://x.com/hooeem/status/2130421184592335293",
+   "author": "@hooeem"
+  },
+  {
+   "id": "C179",
+   "scenario": "I",
+   "title": "叙事式场景描述：哑光陶瓷浓缩咖啡杯，写清主体、状态、台面环境、低角度构图和右侧留白",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C180",
+   "scenario": "I",
+   "title": "摄影师式真实感描述：中画幅 6x7 胶片相机、105mm、暖调 400 彩色负片、自然窗光，写可见皮肤毛孔和织物纹理，并列避免项",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C181",
+   "scenario": "I",
+   "title": "文字编辑：把钴蓝色沙发重新包成暖赤陶色羊羔绒（带 HEX 色值），更换大理石基座材质，并列出保持不变的物品、光线和角度",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C182",
+   "scenario": "I",
+   "title": "草图标注编辑：按蓝色虚线圈和箭头移动休闲椅，把红圈标出的木方块换成落地灯，移除所有手绘标记并匹配光线阴影",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C183",
+   "scenario": "I",
+   "title": "遮罩编辑：只把被遮罩的牛仔裤换成图 2 的黑色羊毛百褶中长裙，锁定风衣、姿势和台阶",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C184",
+   "scenario": "I",
+   "title": "原地提取：把街拍中的每件服装提取到透明背景，用幽灵模特方式重建被遮挡部分，边缘清晰、无投影",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C185",
+   "scenario": "I",
+   "title": "模切贴纸：瑞士网格圆形徽章，用 HEX 色值指定配色，写出贴纸文字、白色模切轮廓、边距、透明背景和无投影",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C186",
+   "scenario": "I",
+   "title": "图层分解：把 16:9 海报分解为 4 个对齐图层，修补背景、修复被遮挡的字母，各元素单独透明 PNG，保持原始位置和尺寸",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C187",
+   "scenario": "I",
+   "title": "景深分层：把游戏主视觉分解为 4 个对齐景深图层用于 2.5D 视差，重建被遮挡的石拱，保持原始位置和比例",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C188",
+   "scenario": "I",
+   "title": "分层广告：把人像变成带可编辑矢量文字图层的 16:9 广告，分别写出标题和副标题及其字体、颜色，保持主体和场景，不要其他文字",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C189",
+   "scenario": "I",
+   "title": "转换已有幻灯片为分层 SVG：标题、数据指标和标签为实时可编辑文字图层，照片单独一层",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C190",
+   "scenario": "I",
+   "title": "包装贴标：把图 2 的标签包裹到图 1 的空白铝罐上，指定缎面油墨和文字 HEX 色值，露出罐盖，让字样随水珠弯曲",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C191",
+   "scenario": "I",
+   "title": "从已确认主图分支口味：生成两种口味罐，以及一罐喝完、拉环打开并被横向挤压的罐子，字母随金属起皱",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C192",
+   "scenario": "I",
+   "title": "参考字体匹配：只把图 1 的两个标题词重排为图 2 的粗板衬线字体，保持高度、颜色、其他元素和光照",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C193",
+   "scenario": "I",
+   "title": "多语言本地化：把幻灯片英文全部译为西班牙语并逐条给出译文（含小字标签），保持网格、旋钮和阴影",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C194",
+   "scenario": "I",
+   "title": "搜索支撑的信息图：先搜索黑巧克力各阶段的典型时长和温度，再设计 16:9 五阶段流程图，每阶段下标注经核实的数据",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C195",
+   "scenario": "I",
+   "title": "从 PDF 生成幻灯片：总结 PDF 中第三季度的三个增长驱动因素，做成简洁的 16:9 高管幻灯片并指定两种 HEX 配色",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+   "author": "Google Cloud Blog · The ultimate Nano Banana prompting guide"
+  },
+  {
+   "id": "C196",
+   "scenario": "L",
+   "title": "Gemini 3 综合最佳实践模板：系统指令用 XML 标签分角色、步骤、约束和输出格式，用户提示分背景、任务和末尾指令",
+   "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+   "author": "Google · Gemini API Prompt design strategies"
+  },
+  {
+   "id": "C197",
+   "scenario": "B",
+   "title": "Gemini 官方 Agent 系统指令模板：行动前按依赖与约束、风险评估、溯因推理、结果评估、信息来源、精确引用、完整性、坚持与重试上限推理，最后才行动",
+   "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+   "author": "Google · Gemini API Prompt design strategies"
+  },
+  {
+   "id": "C198",
+   "scenario": "A",
+   "title": "为他人写作：区分帮助写作的背景信息和应写进沟通内容的信息，去掉无关背景、内部讨论和用户不会想分享给该受众的信息",
+   "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra",
+   "author": "OpenAI · Using GPT-6.3"
+  },
+  {
+   "id": "C199",
+   "scenario": "E",
+   "title": "代码驱动动画：WebGL、Blender 等软件中的 2D/3D 动画要结合真实物理、准确人体结构和构图，避免对生成图像做平面 2D 扭曲或变形",
+   "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra",
+   "author": "OpenAI · Using GPT-6.3"
+  },
+  {
+   "id": "C200",
+   "scenario": "E",
+   "title": "Remotion「Launch Video on X」：OpenClawd 发布片，1080x700、30fps、约 37 秒，规定配乐与音量、8 个场景各自的帧数时长与界面内容、转场动画、统一窗口外观、配色和字体",
+   "url": "https://www.remotion.dev/prompts/launch-video-on-x",
+   "author": "Remotion Prompt Showcase"
+  }
+ ],
+ "watch_pool_review": [
+  {
+   "id": "2129444923275690070",
+   "handle": "@weiinberg",
+   "likes": 152,
+   "bookmarks": 56,
+   "result": "仍未达门槛，留观察池"
+  },
+  {
+   "id": "2119715993039884364",
+   "handle": "@dking_ai",
+   "likes": 2,
+   "bookmarks": 1,
+   "result": "仍未达门槛，留观察池"
+  },
+  {
+   "id": "2129819912398860703",
+   "handle": "@meAsifAi",
+   "likes": 7,
+   "bookmarks": 17,
+   "result": "仍未达门槛，留观察池"
+  },
+  {
+   "id": "2124936885092933783",
+   "handle": "@fayzonnn",
+   "likes": 0,
+   "bookmarks": 0,
+   "result": "仍未达门槛，留观察池"
+  },
+  {
+   "id": "2125892326472233017",
+   "handle": "@zaryanbliss",
+   "likes": 2,
+   "bookmarks": 1,
+   "result": "仍未达门槛，留观察池"
+  },
+  {
+   "id": "2129227931167908034",
+   "handle": "@0x110119",
+   "likes": 1,
+   "bookmarks": 1,
+   "result": "仍未达门槛，留观察池"
+  },
+  {
+   "id": "2130456123563991148",
+   "handle": "@maxxmalist",
+   "likes": 387,
+   "bookmarks": 1108,
+   "result": "过门槛，拆分入库 C139–C143"
+  },
+  {
+   "id": "2130421184592335293",
+   "handle": "@hooeem",
+   "likes": 101,
+   "bookmarks": 208,
+   "result": "过门槛，21 个模板入库 C158–C178"
+  },
+  {
+   "id": "2130288396274962938",
+   "handle": "@notmissing_",
+   "likes": 85,
+   "bookmarks": 149,
+   "result": "按收藏/赞规则过门槛（收藏 149 ≥ 100 且 收藏/赞 1.75 ≥ 0.5），9 条入库 C149–C157"
+  },
+  {
+   "id": "2129909889636114584",
+   "handle": "@noahduck283",
+   "likes": 140,
+   "bookmarks": 169,
+   "result": "引用原帖为 @369Serena 文章 2129845197198827522（赞 2187、收藏 4519），从原作者入库 C144–C148"
+  },
+  {
+   "id": "2130212617935622522",
+   "handle": "@oran_ge",
+   "likes": 404,
+   "bookmarks": 634,
+   "result": "过门槛但只有一句话，留观察池"
+  },
+  {
+   "id": "2129557605106553169",
+   "handle": "@vista8",
+   "likes": 73,
+   "bookmarks": 78,
+   "result": "未达门槛且只有一句话，留观察池"
+  },
+  {
+   "id": "2130520010221355298",
+   "handle": "@akokoi1",
+   "likes": 313,
+   "bookmarks": 250,
+   "result": "过门槛但只有一句话，留观察池"
+  },
+  {
+   "id": "2131246086270693752",
+   "handle": "@l_ljq94913",
+   "likes": 356,
+   "bookmarks": 435,
+   "result": "内容偏擦边，不入库"
+  },
+  {
+   "id": "2131508644986679510",
+   "handle": "@nayuengin",
+   "likes": 6645,
+   "bookmarks": 4818,
+   "result": "原文很短，留观察池"
+  },
+  {
+   "id": "2131827237108486381",
+   "handle": "@AlexFinn",
+   "likes": 865,
+   "bookmarks": 1064,
+   "result": "一句话，留观察池"
+  },
+  {
+   "id": "2131694236802416728",
+   "handle": "@EpiphanyFall",
+   "likes": 1258,
+   "bookmarks": 793,
+   "result": "一句话，留观察池"
+  },
+  {
+   "id": "2131483662709592168",
+   "handle": "@MatthewBerman",
+   "likes": 9242,
+   "bookmarks": 2268,
+   "result": "一句玩笑，留观察池"
+  },
+  {
+   "id": "2131776958002573772",
+   "handle": "@simonw",
+   "likes": 665,
+   "bookmarks": 130,
+   "result": "一句玩笑，留观察池"
+  },
+  {
+   "url": "https://www.remotion.dev/prompts/launch-video-on-x",
+   "handle": "Remotion 官方",
+   "result": "官方来源不看互动；译文已补齐，入库 C200"
+  }
+ ],
+ "reports_check": "无新期可核对：早报最新仍为 2026-12-13，周报仍只有 2026-12-07 至 12-11。",
+ "threshold_adjustment": {
+  "before": {
+   "普通": "赞≥300 或 收藏≥200",
+   "种子": "赞≥100 或 收藏≥50",
+   "收藏比例": "收藏≥100 且 收藏/赞≥0.5",
+   "官方": "不看互动",
+   "小号": "被≥2 个种子转引"
+  },
+  "after": "不变",
+  "reason": [
+   "本周每日采集 12-12 有 42 条、12-13 有 96 条（其中 72 条未见过）过门槛，但分别只入库 3 条和 12 条；多数过门槛帖是成品演示、产品公告或没有完整提示词原文，瓶颈在原文完整性，不在门槛高低。",
+   "已入库 X 来源条目（按当前快照）收藏数中位数 423，四分之一分位 208，与普通门槛收藏≥200 接近；降门槛会引入更多一句话或演示帖。",
+   "本周观察池中过门槛后入库的 4 个来源都有多段完整原文；仍留在观察池的过门槛条目都是一句话或玩笑，说明门槛没有漏掉有完整原文的优质帖。",
+   "收藏比例规则本周让 @notmissing_（赞 85、收藏 149）进入拆分入库，说明补充规则有效。",
+   "因此本周门槛保持不变，下周继续观察。"
+  ]
+ },
+ "seed_account_proposals": [
+  {
+   "handle": "@Voxyz_ai",
+   "reason": "库内 4 个不同帖子共 4 条（C011、C012、C061、C064），覆盖 Agent Harness 与网页设计；当前快照赞/收藏分别为 150/216、391/877、1664/2645、795/1344。",
+   "links": [
+    "https://x.com/Voxyz_ai/status/2124880659889938848",
+    "https://x.com/Voxyz_ai/status/2120141188304965959",
+    "https://x.com/Voxyz_ai/status/2130377748552003651",
+    "https://x.com/Voxyz_ai/status/2131539538401255699"
+   ]
+  },
+  {
+   "handle": "@fofrAI",
+   "reason": "3 个不同帖子共 3 条 Nano Banana 3 完整提示词（C052、C073、C075）；赞/收藏 5627/7988、4934/4719、1118/420。",
+   "links": [
+    "https://x.com/fofrAI/status/2130387363301879969",
+    "https://x.com/fofrAI/status/2130742061485711704",
+    "https://x.com/fofrAI/status/2131027783585239199"
+   ]
+  },
+  {
+   "handle": "@gregisenberg",
+   "reason": "2 个不同帖子共 2 条 Agent 提示词（C066、C068）；赞/收藏 4435/15106、1546/2580。",
+   "links": [
+    "https://x.com/gregisenberg/status/2129944612173398437",
+    "https://x.com/gregisenberg/status/2130296613776048313"
+   ]
+  },
+  {
+   "handle": "@369Serena",
+   "reason": "原文章《真干货 | Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片》拆出 5 条完整提示词（C144–C148）；赞 2187、收藏 4519。目前只有 1 个帖子入库，作为中文影视方向候选。",
+   "links": [
+    "https://x.com/369Serena/status/2129845197198827522"
+   ]
+  },
+  {
+   "handle": "@0xCodez",
+   "reason": "一篇 X 文章拆出 21 条（库内该作者共 21 条）；赞 1062、收藏 2236。目前只有 1 个帖子入库，建议观察是否持续产出。",
+   "links": [
+    "https://x.com/0xCodez/status/2131667061084446925"
+   ]
+  },
+  {
+   "handle": "@51bodila",
+   "reason": "一篇 X 文章拆出多条完整工作流提示词（库内该作者共 11 条）；赞 199、收藏 423。目前只有 1 个帖子入库。",
+   "links": [
+    "https://x.com/51bodila/status/2131767814860001647"
+   ]
+  }
+ ],
+ "seed_note": "只是提议，未改任何设置。",
+ "failures_or_idle": []
+}
